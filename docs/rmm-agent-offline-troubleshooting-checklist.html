@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-resource-feed-campaign="rmm_offline_inventory_triage">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -39,7 +39,8 @@
       </div>
       <section class="use" aria-labelledby="readonly-offline-inventory">
         <h2 id="readonly-offline-inventory">Pull a read-only list before opening device tickets</h2>
-        <p>If you use Nizlo and self-host n8n, the <a href="https://github.com/izikipizi/n8n-nodes-nizlo/blob/main/examples/offline-windows-endpoints.json">offline Windows endpoints example</a> retrieves up to 100 active Windows endpoints currently reported offline. It starts inactive and contains no credentials. Install the Nizlo community node and select a local Nizlo credential with the <code>devices.view</code> permission before a manual run.</p>
+        <p>If you use Nizlo and self-host n8n, the <a data-trial-campaign href="n8n-rmm-integration.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_offline_inventory_triage#built-in-offline-windows-template">built-in HTTP Request workflow</a> retrieves up to 100 active Windows endpoints currently reported offline without a community node. If you already have the Nizlo community node installed, its <a href="https://github.com/izikipizi/n8n-nodes-nizlo/blob/main/examples/offline-windows-endpoints.json">offline Windows endpoints example</a> retrieves the same list.</p>
+        <p>Both examples start inactive and contain no credentials. Set up a local Nizlo credential with <code>devices.view</code> before running either workflow manually in an authorized workspace.</p>
         <p>Use the results as a starting list for the impact checks above. Match the device ID and site against your inventory, then check for expected shutdowns or maintenance. A result at the 100-record limit may be a partial list. If you are investigating an archived endpoint, check the console directly because the workflow only retrieves active records.</p>
       </section>
       <section class="use"><h2>When is an offline RMM agent resolved?</h2><p>Resolution requires more than a green heartbeat. The endpoint must report under the correct customer and durable device identity; monitoring, scripting, patching, and remote support must produce current results and audit evidence; duplicate or retired records must be reconciled; and every unresolved endpoint must have an owner, due date, escalation path, and time-bounded exception.</p></section>
@@ -47,5 +48,6 @@
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo offers Windows-first RMM and IT-management software. The workflow is vendor-neutral and does not claim that Nizlo—or any other platform—can safely repair every offline agent without vendor documentation and environment-specific authorization.</aside>
     </main>
     <footer><div class="wrap">Maintained by Nizlo · Updated November 28, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <script src="assets/trial-campaign.js" defer></script>
   </body>
 </html>
