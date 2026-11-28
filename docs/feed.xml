@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-28T16:22:48Z</updated>
+  <updated>2026-11-28T17:35:32Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Check the active adapter before retrying a DNS job</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime#powershell-runtime-evidence" />
+    <updated>2026-11-28T17:35:32Z</updated>
+    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>Check the active Windows interface, IPv4 and IPv6 settings, and the DHCP or static DNS baseline before retrying a job. The full 24-step checklist and CSV remain available. Includes a worked restart example and a tested PowerShell probe to compare the runner and terminal editions, versions and process architecture.</summary>
+  </entry>
   <entry>
     <title>RMM articles with companion worksheets</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#published-articles</id>
@@ -91,17 +103,7 @@
     <category term="patching" /><category term="maintenance-window" /><category term="calculator" />
     <summary>Estimate staged Windows patch duration, retries and safety reserve. The worked example shows how to set a last-start cutoff and account for Windows Update actions that can run past the scheduled window.</summary>
   </entry>
-  <entry>
-    <title>Check the active adapter before retrying a DNS job</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
-    <updated>2026-11-28T10:14:46Z</updated>
-    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>Check the active Windows interface, IPv4 and IPv6 settings, and the DHCP or static DNS baseline before retrying a job. The full 24-step checklist and CSV remain available. Includes a worked restart example to verify endpoint state before retrying an interrupted installer.</summary>
-  </entry>
+
   <entry>
     <title>n8n RMM integration: read-only MSP workflows</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html</id>
