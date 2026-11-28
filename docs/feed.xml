@@ -15,8 +15,8 @@
   <entry>
     <title>RMM alert ownership and escalation matrix template</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
     <updated>2026-11-28T21:27:50Z</updated>
     <category term="monitoring" />
