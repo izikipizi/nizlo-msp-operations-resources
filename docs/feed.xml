@@ -6,12 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-28T19:09:37Z</updated>
+  <updated>2026-11-28T21:27:50Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM alert ownership and escalation matrix template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
+    <updated>2026-11-28T21:27:50Z</updated>
+    <category term="monitoring" />
+    <category term="alerting" />
+    <category term="escalation" />
+    <category term="ownership" />
+    <category term="template" />
+    <summary>Rehearse an after-hours gateway outage with separate acknowledgement and response deadlines, a fallback page, and a recovery check. The editable CSV includes 27 example rules for assigning ownership, timing, and evidence.</summary>
+  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -871,18 +885,6 @@
     <category term="due-diligence" />
     <category term="template" />
     <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
-  </entry>
-  <entry>
-    <title>RMM alert ownership and escalation matrix template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
-    <updated>2026-11-10T00:00:00Z</updated>
-    <category term="monitoring" />
-    <category term="alerting" />
-    <category term="escalation" />
-    <category term="ownership" />
-    <category term="template" />
-    <summary>Use 27 example alert rules to assign signal, response, service and escalation owners with severity, confirmation, acknowledgement, notification, evidence, closure, and tuning fields.</summary>
   </entry>
   <entry>
     <title>MSP daily, weekly, monthly, and quarterly maintenance checklist</title>
