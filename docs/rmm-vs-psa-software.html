@@ -27,7 +27,7 @@
             "headline": "RMM vs PSA Software: Differences, Integration, and Buyer Checks",
             "description": "A vendor-neutral guide to the different operating centers of RMM and PSA software and the integration evidence MSPs should test before buying.",
             "datePublished": "2026-11-07",
-            "dateModified": "2026-11-27",
+            "dateModified": "2026-11-28",
             "author": { "@type": "Person", "name": "Kip Ecklund" },
             "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
             "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html",
@@ -83,7 +83,7 @@
           <thead><tr><th>Check</th><th>RMM evidence</th><th>PSA evidence</th><th>Integration evidence</th></tr></thead>
           <tbody>
             <tr><td><strong>1. Primary record</strong></td><td>Durable endpoint identity and current operational state.</td><td>Company, contact, request, agreement, owner, and work history.</td><td>Document the authoritative system and foreign key for every shared record.</td></tr>
-            <tr><td><strong>2. Monitoring and intake</strong></td><td>Condition, threshold, confirmation, suppression, and recovery.</td><td>Email, portal, phone, alert, project, or scheduled-work intake.</td><td>Prove which confirmed conditions create tickets and which remain RMM-only.</td></tr>
+            <tr><td><strong>2. Monitoring and intake</strong></td><td>Condition, threshold, confirmation, suppression, and recovery.</td><td>Email, portal, phone, alert, project, or scheduled-work intake.</td><td><a href="#prove-psa-connector">Test which conditions create tickets</a> and which stay in the RMM.</td></tr>
             <tr><td><strong>3. Routing</strong></td><td>Customer, site, endpoint, policy, alert type, and severity.</td><td>Queue, issue, sub-issue, priority, work type, resource, and escalation.</td><td>Test defaults and unmapped values; do not assume new monitor types route safely.</td></tr>
             <tr><td><strong>4. Service obligations</strong></td><td>Operational urgency and endpoint impact.</td><td>Agreement coverage, SLA clocks, business hours, exclusions, and approvals.</td><td>Verify that an alert does not silently receive the wrong SLA or contract.</td></tr>
             <tr><td><strong>5. Technician action</strong></td><td>Script, patch, service action, remote session, and resulting telemetry.</td><td>Assignment, notes, checklist, time, expense, status, and client update.</td><td>Link evidence without copying secrets or creating conflicting histories.</td></tr>
@@ -105,6 +105,13 @@
         </div>
         <p class="note"><strong>A ticket is not endpoint health.</strong> A PSA ticket can be closed while an endpoint condition remains active, and an RMM alert can clear before the customer impact is resolved. Define separate operational and service-closure criteria, then reconcile them.</p>
         <p class="note"><strong>Built-in ticketing is not automatically a full PSA.</strong> An RMM may create, assign, update, and close operational tickets without owning contracts, project accounting, technician utilization, procurement, invoicing, or profitability. Use the <a href="https://nizlo.com/solutions/rmm-with-ticketing?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_with_ticketing&amp;utm_content=rmm_psa_boundary">RMM-with-ticketing workflow guide</a> to define the alert-to-ticket boundary, then verify separately which commercial and service-delivery records still need a PSA.</p>
+      </section>
+
+      <section aria-labelledby="prove-psa-connector">
+        <h2 id="prove-psa-connector">How to test what an RMM-to-PSA connector does</h2>
+        <p>Bring one test customer and an authorized sandbox to the demo. Ask the vendor to show a successful connection and the exact customer record and fields it can read. Record who can access the preview, the credential scope and the time of the read.</p>
+        <p>If your workflow requires automatic ticket creation, test it separately. Generate a harmless alert in the sandbox, then check that the PSA has one ticket under the intended customer and queue. Repeat the same alert to check for duplicates and record which plan covers the behavior. Give record preview, ticket creation and status sync separate rows in the decision matrix.</p>
+        <p>For a current example, see <a href="https://nizlo.com/integrations?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_psa_integration&amp;utm_content=connector_scope">Nizlo's named connector previews and their limits</a>. HaloPSA, Autotask and ConnectWise Manage can verify API access and preview selected client or company records. Automatic synchronization and PSA ticket creation are outside the current preview scope.</p>
       </section>
 
       <section aria-labelledby="model-title">
@@ -153,7 +160,7 @@
       <aside class="note"><strong>Repair-shop workflow boundary:</strong> use the <a href="https://nizlo.com/guides/repair-shop-software-vs-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=repair_shop_software_vs_rmm&amp;utm_content=rmm_psa_comparison">repair-shop software vs RMM guide</a> to identify which intake, estimate, parts, invoice, ticket, asset, monitoring, patching, automation, and remote-support records need a repair platform, PSA, RMM, or an explicit integration.</aside>
       <aside class="note"><strong>Relationship disclosure:</strong> this vendor-neutral guide is maintained by the Nizlo team. Nizlo develops RMM and IT-management software; it does not claim to replace every PSA workflow or pass every control above. Product scope changes, so verify current capabilities directly and test with authorized non-critical records.</aside>
     </main>
-    <footer class="wrap"><span>Maintained by Nizlo · Updated November 27, 2026</span><span><a href="templates/rmm-psa-all-in-one-decision-matrix.csv">All-in-one matrix</a> · <a href="rmm-api-integration-preflight-checklist.html">Integration checklist</a> · <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM scorecard</a> · <a href="./">Resource library</a></span></footer>
+    <footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="templates/rmm-psa-all-in-one-decision-matrix.csv">All-in-one matrix</a> · <a href="rmm-api-integration-preflight-checklist.html">Integration checklist</a> · <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM scorecard</a> · <a href="./">Resource library</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
