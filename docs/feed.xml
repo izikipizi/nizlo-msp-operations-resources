@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-29T17:47:44Z</updated>
+  <updated>2026-11-29T19:59:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP CVE remediation evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html" />
+    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
+    <updated>2026-11-29T19:59:30Z</updated>
+    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
+    <summary>Track remediation from vulnerability intake through independent rescan and closure. The two-customer pilot explains how to check customer boundaries for findings, exports, approvals, and job receipts before rollout.</summary>
+  </entry>
   <entry>
     <title>RMM articles with companion worksheets</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#published-articles</id>
@@ -630,15 +640,6 @@
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="MSP standards" /><category term="IT service provider governance" /><category term="evidence readiness" />
     <summary>Organize governance, workforce, service, security, continuity, supplier, customer, exit, and improvement evidence across twenty-four vendor-neutral controls without claiming an unofficial certification.</summary>
-  </entry>
-  <entry>
-    <title>MSP CVE remediation evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
-    <updated>2026-11-12T00:00:00Z</updated>
-    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
-    <summary>Track vulnerability intake, exposed-device scope, risk priority, security-to-IT ownership, canary deployment, rollout failures, compensating controls, independent validation, residual risk, and closure across 24 controls.</summary>
   </entry>
   <entry>
     <title>RMM vs MDM responsibility matrix</title>
