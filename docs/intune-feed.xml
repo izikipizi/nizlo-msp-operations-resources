@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-11-28T16:45:56Z</updated>
+  <updated>2026-11-29T18:03:15Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -16,10 +16,11 @@
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#intune-maintenance-window-pilot</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=maintenance_window_pilot#intune-maintenance-window-pilot" />
     <link rel="related" title="Reconcile an offline laptop after a missed window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=offline_laptop#laptop-missed-patch-window" />
-    <updated>2026-11-28T16:45:56Z</updated>
+    <link rel="related" title="Model the full kiosk patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=kiosk_window_budget#intune-kiosk-pilot" />
+    <updated>2026-11-29T18:03:15Z</updated>
     <category term="intune" />
     <category term="windows-update" />
-    <summary>Check the local time, installed update, and restart on two authorized pilot devices before promoting a Windows Update maintenance window. The related example shows how to record an offline laptop and verify its update on reconnect.</summary>
+    <summary>Check the local time, installed update, and restart on two authorized pilot devices before promoting a Windows Update maintenance window. The related examples cover an offline laptop that misses the window and a kiosk pilot budget with a retry and safety reserve.</summary>
     <content type="html">
       &lt;p&gt;Choose two supported pilot devices in different time zones. In this example, their Intune policy uses Install and restart with a 21:00–23:00 window. Both devices use 21:00 in their own local time, so compare local timestamps before judging an unexpected event.&lt;/p&gt;
       &lt;p&gt;Record the device time zone, selected update action, expected update, installation start and completion, and restart time. Downloads can happen outside this window. An installation that starts inside the window can finish afterward. A successful policy assignment only confirms delivery of the policy.&lt;/p&gt;
