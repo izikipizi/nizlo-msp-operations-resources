@@ -6,12 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-29T17:41:53Z</updated>
+  <updated>2026-11-29T17:47:44Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM articles with companion worksheets</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#published-articles</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles#published-articles" />
+    <link rel="related" title="Plan the first day on one authorized endpoint" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles&amp;utm_content=companion_first_day#nizlo-first-device" />
+    <link rel="related" title="Use the 24-control MFA recovery-code worksheet" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles&amp;utm_content=mfa_recovery_worksheet" />
+    <link rel="related" title="Shiftctl guide to alert escalation and shift handover" href="https://shiftctl.com/blog/rmm-alert-management-msp" />
+    <link rel="related" title="Run the after-hours alert drill" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles&amp;utm_content=shiftctl_worksheet#after-hours-site-example" />
+    <updated>2026-11-29T17:47:44Z</updated>
+    <category term="RMM" />
+    <category term="worksheets" />
+    <summary>Pair Kip Ecklund’s published articles with worksheets for verifying the first RMM agent, closing patch exceptions, handling MFA recovery codes, documenting technician access, and triaging endpoints that stop checking in. All worksheets are public and require no signup. Use the first-day plan to apply the checks on one authorized device.</summary>
+  </entry>
   <entry>
     <title>RMM endpoint disappeared: first 15 minutes and repair-or-reinstall checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html</id>
@@ -76,17 +89,6 @@
     <updated>2026-11-28T17:35:32Z</updated>
     <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Check the active Windows interface, IPv4 and IPv6 settings, and the DHCP or static DNS baseline before retrying a job. The full 24-step checklist and CSV remain available. Includes a worked restart example and a tested PowerShell probe to compare the runner and terminal editions, versions and process architecture.</summary>
-  </entry>
-  <entry>
-    <title>RMM articles with companion worksheets</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#published-articles</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles#published-articles" />
-    <link rel="related" title="Plan the first day on one authorized endpoint" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles&amp;utm_content=companion_first_day#nizlo-first-device" />
-    <link rel="related" title="Use the 24-control MFA recovery-code worksheet" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=published_articles&amp;utm_content=mfa_recovery_worksheet" />
-    <updated>2026-11-28T16:22:48Z</updated>
-    <category term="RMM" />
-    <category term="worksheets" />
-    <summary>Pair Kip Ecklund’s published articles with worksheets for verifying the first RMM agent, closing patch exceptions, handling MFA recovery codes, documenting technician access, and triaging endpoints that stop checking in. All worksheets are public and require no signup. Use the first-day plan to apply the checks on one authorized device.</summary>
   </entry>
   <entry>
     <title>MSP QBR agenda and client report checklist</title>
