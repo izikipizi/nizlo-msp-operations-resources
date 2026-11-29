@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-29T22:47:11Z</updated>
+  <updated>2026-11-29T23:48:58Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP CVE remediation evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=offline_rescan_example#runtime-rescan-handoff" />
+    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
+    <updated>2026-11-29T23:48:58Z</updated>
+    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
+    <summary>After a .NET update job succeeds on seven Windows endpoints, a fresh scan clears four, still finds the old runtime on two, and cannot reach one. Use the worked handoff to assign the next scan and keep every device accounted for. The register also includes a two-customer pilot for checking findings, exports, and approvals.</summary>
+  </entry>
   <entry>
     <title>RMM checkout and billing readiness checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html</id>
@@ -46,16 +56,6 @@
     <summary>Compare monthly cost, first-year cost and payback using the same device and technician counts. In the editable 200-endpoint example, monthly savings of $70 recover a $1,050 migration cost in month 15. Use your own quotes and include any retained tools and overlap.</summary>
   </entry>
 
-  <entry>
-    <title>MSP CVE remediation evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html" />
-    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
-    <updated>2026-11-29T19:59:30Z</updated>
-    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
-    <summary>Track remediation from vulnerability intake through independent rescan and closure. The two-customer pilot explains how to check customer boundaries for findings, exports, approvals, and job receipts before rollout.</summary>
-  </entry>
   <entry>
     <title>RMM articles with companion worksheets</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#published-articles</id>
