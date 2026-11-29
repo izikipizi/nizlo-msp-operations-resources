@@ -4,15 +4,15 @@
   const explicitCampaign = campaignFields.map((field) => referral.get(field)?.trim());
   let values = explicitCampaign;
 
-  // The directory uses a clean outbound URL. Attribute it only when the
-  // browser reports its origin and this resource opts into that placement.
-  const appleBookmarksOrigin = "https://cbookmarks.github.io/";
-  if (
-    campaignFields.every((field) => !referral.has(field)) &&
-    document.documentElement.dataset.referralPlacement === "apple-community-bookmarks" &&
-    document.referrer.startsWith(appleBookmarksOrigin)
-  ) {
-    values = ["apple_community_bookmarks", "referral", "macos_rmm_pilot_matrix"];
+  // Attribute clean publisher links only on the resource they point to,
+  // and only when the browser supplies the corresponding referrer.
+  const placement = document.documentElement.dataset.referralPlacement;
+  const publisher = [
+    ["apple-community-bookmarks", "https://cbookmarks.github.io/", "apple_community_bookmarks", "macos_rmm_pilot_matrix"],
+    ["shiftctl-alert-management", "https://shiftctl.com/", "shiftctl", "rmm_alert_management"],
+  ].find(([name, origin]) => name === placement && document.referrer.startsWith(origin));
+  if (publisher && campaignFields.every((field) => !referral.has(field))) {
+    values = [publisher[2], "referral", publisher[3]];
   }
   // Identify the directory only when the browser reports its origin.
   const feedSource = [
