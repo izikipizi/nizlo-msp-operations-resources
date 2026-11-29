@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-28","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-11-29","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -101,6 +101,7 @@
     <p><code>Complete monthly operating cost = recurring software + recurring labor</code></p>
     <p><code>First-year total = (complete monthly operating cost × 12) + one-time implementation/migration</code></p>
     <p><code>36-month total = (complete monthly operating cost × 36) + one-time implementation/migration</code></p>
+    <p><code>Payback month = extra one-time cost ÷ monthly savings, rounded up to the next full billing month</code>. Enter any overlap or remaining contract charges in the one-time amount if they are outside the recurring cost.</p>
   </section>
 
   <section class="formula" aria-labelledby="included-seats-heading">
@@ -143,7 +144,7 @@
     <p><a data-trial-campaign href="rmm-vs-psa-software.html">Separate RMM and PSA responsibilities</a><br />Map functional ownership before treating two products as substitutes.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","technicians","laborRate","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
@@ -209,6 +210,17 @@ function cards(result){return [
   ["First-year total",money(result.firstYear)],["36-month total",money(result.threeYear)],["Per endpoint / month",money(result.perEndpoint)],["Per technician / month",money(result.perTechnician)]
 ].map(([label,value])=>`<div class="result"><span>${label}</span><strong>${value}</strong></div>`).join("")}
 let latest;
+function payback(a, b) {
+  const monthlySavings = Math.round(Math.abs(a.monthly - b.monthly) * 100);
+  if (!monthlySavings) return "No monthly savings";
+
+  const [lowerMonthly, higherMonthly] = a.monthly < b.monthly ? [a, b] : [b, a];
+  const extraOneTime = Math.round((lowerMonthly.oneTime - higherMonthly.oneTime) * 100);
+  if (extraOneTime <= 0) return `${lowerMonthly.name} has no extra one-time cost`;
+
+  const month = Math.ceil(extraOneTime / monthlySavings);
+  return `Month ${month} · ${lowerMonthly.name}`;
+}
 function update(){
   const a=calculate("a"),b=calculate("b");latest={a,b};
   document.getElementById("aResults").innerHTML=cards(a);document.getElementById("bResults").innerHTML=cards(b);
@@ -217,7 +229,8 @@ function update(){
   const comparisons = [
     ["Lower monthly operating cost",`${lower("monthly")} · ${money(delta("monthly"))} difference`],
     ["Lower first-year cost",`${lower("firstYear")} · ${money(delta("firstYear"))} difference`],
-    ["Lower 36-month cost",`${lower("threeYear")} · ${money(delta("threeYear"))} difference`]
+    ["Lower 36-month cost",`${lower("threeYear")} · ${money(delta("threeYear"))} difference`],
+    ["Payback on the lower monthly stack",payback(a, b)]
   ];
   document.getElementById("comparison").replaceChildren(...comparisons.map(([label, value]) => {
     const card = document.createElement("div");
@@ -230,7 +243,7 @@ function update(){
     return card;
   }));
 }
-function summary(){const {a,b}=latest;return `RMM + ticketing stack cost comparison\nScope: ${number("endpoints")} endpoints, ${number("technicians")} technicians, ${money(number("laborRate"))}/hour loaded labor\n\n${a.name}\nSoftware/month: ${money(a.software)}\nLabor/month: ${money(a.labor)}\nComplete monthly: ${money(a.monthly)}\nFirst year: ${money(a.firstYear)}\n36 months: ${money(a.threeYear)}\n\n${b.name}\nSoftware/month: ${money(b.software)}\nLabor/month: ${money(b.labor)}\nComplete monthly: ${money(b.monthly)}\nFirst year: ${money(b.firstYear)}\n36 months: ${money(b.threeYear)}\n\nArithmetic only; verify scope, feature fit, pilot evidence, and written terms.`}
+function summary(){const {a,b}=latest;return `RMM + ticketing stack cost comparison\nScope: ${number("endpoints")} endpoints, ${number("technicians")} technicians, ${money(number("laborRate"))}/hour loaded labor\n\n${a.name}\nSoftware/month: ${money(a.software)}\nLabor/month: ${money(a.labor)}\nComplete monthly: ${money(a.monthly)}\nFirst year: ${money(a.firstYear)}\n36 months: ${money(a.threeYear)}\n\n${b.name}\nSoftware/month: ${money(b.software)}\nLabor/month: ${money(b.labor)}\nComplete monthly: ${money(b.monthly)}\nFirst year: ${money(b.firstYear)}\n36 months: ${money(b.threeYear)}\n\nPayback on the lower monthly stack: ${payback(a, b)}\n\nArithmetic only; verify scope, feature fit, pilot evidence, and written terms.`}
 function csv(){const {a,b}=latest;const rows=[["Metric",a.name,b.name],["Currency",currency(),currency()],["Managed endpoints",number("endpoints"),number("endpoints")],["Technicians",number("technicians"),number("technicians")],["Technicians included in base fee",a.includedTechnicians,b.includedTechnicians],["Billable technician seats",a.billableTechnicians,b.billableTechnicians],["Recurring software monthly",a.software,b.software],["Operating labor monthly",a.labor,b.labor],["Complete monthly operating cost",a.monthly,b.monthly],["Annual run rate",a.annual,b.annual],["One-time implementation and migration",a.oneTime,b.oneTime],["First-year total",a.firstYear,b.firstYear],["36-month total",a.threeYear,b.threeYear],["Effective cost per endpoint monthly",a.perEndpoint,b.perEndpoint],["Effective cost per technician monthly",a.perTechnician,b.perTechnician]];return rows.map(row=>row.map(value=>`"${String(value).replaceAll('"','""')}"`).join(",")).join("\r\n")}
 document.querySelectorAll("input").forEach(input=>input.addEventListener("input",update));
 currencyField.addEventListener("change", update);
