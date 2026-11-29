@@ -56,11 +56,21 @@
   </ol>
   <p>The drill passes when the expected queue, fallback contact and customer route are verified on one incident. If the alert fired but the queue never got a ticket, use the <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html">missing-ticket checklist</a> before widening the paging rule.</p>
 </section>
+<section class="note" aria-labelledby="alert-integration-pilot">
+  <h2 id="alert-integration-pilot">Test alert deduplication and recovery before enabling paging</h2>
+  <p>In an isolated workspace, route synthetic alerts to a test queue and leave paging, customer notifications and PSA ticket creation disabled. Choose a single synthetic alert and record the source event ID, alert ID and expected queue.</p>
+  <ol>
+    <li><strong>Create.</strong> Send the test alert and check that the destination records one incident with the expected customer, severity and queue.</li>
+    <li><strong>Retry.</strong> Replay the same delivery. Confirm the incident count stays at one and no duplicate action runs. Where the source provides both delivery and alert IDs, keep them separate so a retried delivery and a later lifecycle event are distinguishable.</li>
+    <li><strong>Recover.</strong> Send the matching recovery event using the same alert identity. Confirm the original incident closes and its timeline shows the recovery. If it stays open, compare the IDs and timestamps before changing the routing rule.</li>
+  </ol>
+  <p>Keep the three source event times and the single destination incident reference in the worksheet. See <a href="https://shiftctl.com/docs">Shiftctl’s alerting documentation</a> for an example of duplicate collapse and recovery handling.</p>
+</section>
 <aside class="note"><strong>Distributed-retail alerting example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-retail?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_retail&amp;utm_content=alert_escalation">RMM for retail IT guide</a> to define store, endpoint-role, business-hours, offline-device, patch, service, and remote-support scenarios, then map each alert to an owner, escalation path, evidence requirement, and closure test.</aside>
 <aside class="note"><strong>Safe use:</strong> the CSV contains example rules, not production defaults. Delete or rewrite them before use. Test each rule with controlled events and do not store passwords, tokens, recovery codes, or sensitive payload contents in the matrix.</aside>
 <aside class="note"><strong>How to apply it:</strong> begin with alerts that indicate loss of control, security protection, backup recoverability, service availability, and broken ticket routing. Map each rule to a documented owner, response path, customer communication policy, evidence requirement, and closure test. Review false positives and missed events together so tuning does not remove needed coverage.</aside>
 <aside class="note"><strong>When the alert fires without a ticket.</strong> Record the alert ID and timestamp, then check the routing decision and destination ticket before paging another technician. Use the <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html">missing-ticket troubleshooting checklist</a> to confirm whether the integration suppressed, merged, or failed to deliver the alert.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any RMM, PSA, service desk, monitoring platform, or incident workflow and does not claim that every product exposes every listed field.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.93.0">Version 1.93.0</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.93.0">Version 1.93.0</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
