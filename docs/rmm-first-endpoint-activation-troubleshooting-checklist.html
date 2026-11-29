@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-11-28","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-11-29","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -49,7 +49,6 @@
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#agent-installed-no-check-in">The installer ran and the device has never checked in</a></li>
-<li><a href="#nizlo-windows-service-check">The Nizlo Windows MSI finished, but no device appeared</a></li>
 <li><a href="#online-inventory-empty">The device is online, but inventory is still empty</a></li>
 <li><a href="#unexpected-device-check-in">A device checked in that was outside the approved pilot</a></li>
 <li><a data-trial-campaign href="rmm-software-deployment-install-failed-troubleshooting-checklist.html#already-enrolled">The endpoint checks in, but an app deployment failed</a></li>
@@ -77,14 +76,16 @@
 </ol>
 </article>
 <article aria-labelledby="windows-agent-service-after-install">
+<span id="nizlo-windows-service-check"></span>
 <h2 id="windows-agent-service-after-install">The Nizlo MSI finished and the device is missing</h2>
 <p>On the Windows computer you tried to enroll, open Command Prompt or PowerShell and run this read-only Service Control command:</p>
 <pre><code>sc.exe query "Nizlo RMM Agent"</code></pre>
 <ul>
 <li><strong>Error 1060:</strong> Windows has no installed service under that name. Confirm you ran the workspace's agent MSI on this computer, then <a href="#windows-msi-event-evidence">look up the installer result</a> around the time setup ran. <a href="https://learn.microsoft.com/en-us/windows/win32/debug/system-error-codes--1000-1299-">Microsoft documents error 1060</a>.</li>
-<li><strong>STOPPED:</strong> Record the Windows and service exit codes and the time. Use the <a href="rmm-agent-offline-troubleshooting-checklist.html#first-15-minutes">local service checks</a> to investigate the stop before reinstalling.</li>
-<li><strong>RUNNING:</strong> Confirm that you are viewing the intended workspace, customer and site. Continue with <a href="#agent-installed-no-check-in">enrollment and connection checks</a> if the device still has no fresh check-in.</li>
+<li><strong>STOPPED:</strong> Record the Windows and service exit codes and the time. Compare them with the installer result and local Windows events. Use the <a href="rmm-agent-offline-troubleshooting-checklist.html#first-15-minutes">local service checks</a> to investigate the stop before reinstalling.</li>
+<li><strong>RUNNING:</strong> The service is present. Confirm that you are viewing the intended workspace, customer and site. Continue with <a href="#agent-installed-no-check-in">enrollment and connection checks</a> if the device still has no fresh check-in.</li>
 </ul>
+<p>Use the <a data-trial-campaign href="https://nizlo.com/guides/nizlo-rmm-security-indicators?utm_source=github_pages&amp;utm_medium=activation_guide&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=windows_service_check">published Nizlo Windows service reference</a> to confirm the name and expected destination. If the endpoint still has no check-in, use the <a href="#first-endpoint-support-ticket">support ticket outline</a> to send the result without including any enrollment token or private installer URL.</p>
 </article>
 <article><h2 id="agent-installed-no-check-in">1. Define exactly what failed</h2><p>Record the last stage you can prove, the first stage you cannot prove, the endpoint name, operating system build, architecture, installer version, local time and UTC time. A dashboard with no endpoint does not prove that the installer never ran; an installed service does not prove enrollment.</p></article>
 <article><h2>2. Verify the test is authorized and supported</h2><ul><li>Use a designated test endpoint with an owner and rollback plan.</li><li>Confirm the operating system, edition, architecture, and required runtime match the vendor's current support documentation.</li><li>Verify the installer is current and came from the intended workspace or customer.</li><li>Check file integrity or signature when the vendor publishes a signature or checksum.</li><li>Run with the documented elevation level. Capture the exit code rather than assuming a quiet installer succeeded.</li></ul></article>
@@ -121,18 +122,7 @@
   StartTime = (Get-Date).AddHours(-2)
 } -MaxEvents 25 | Select-Object TimeCreated, Id, LevelDisplayName</code></pre>
   <p>Match a record to the install time and, in Event Viewer, check locally that the product in the event is Nizlo. A same-time event for another MSI does not describe this attempt. If there are no matching events or you cannot read the log, record that along with the installer error. No matching event by itself leaves the installer result unknown.</p>
-  <p><a href="#first-endpoint-support-ticket">Send Nizlo the local time and time zone, the event ID if available, and the on-screen error code</a>. Leave out raw event messages, private MSI links, file paths containing enrollment details and enrollment tokens. If setup finished successfully, <a href="#nizlo-windows-service-check">check whether the agent service started</a>. <a href="https://learn.microsoft.com/en-us/windows/win32/msi/event-logging">Microsoft Learn: Windows Installer event logging</a></p>
-</article>
-<article aria-labelledby="nizlo-windows-service-check">
-<h2 id="nizlo-windows-service-check">The Nizlo Windows installer finished. Is the agent service running?</h2>
-<p>On the authorized Windows endpoint that ran the MSI, open PowerShell and query the installed service. This command reads its state without starting, stopping, or changing it.</p>
-<pre><code>sc.exe query "Nizlo RMM Agent"</code></pre>
-<ul>
-  <li><strong>Service missing:</strong> error 1060 means Windows has no service registered under that name. Record the installer result and UTC time, then verify that the intended device ran the workspace-scoped MSI.</li>
-  <li><strong>Service stopped:</strong> record the Windows and service exit codes. Compare the time with the installer result and local Windows events before retrying.</li>
-  <li><strong>Service running:</strong> preserve the result and continue with the workspace, customer and site checks below. A running service alone does not show that the agent enrolled or reported.</li>
-</ul>
-<p>Use the <a data-trial-campaign href="https://nizlo.com/guides/nizlo-rmm-security-indicators?utm_source=github_pages&amp;utm_medium=activation_guide&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=windows_service_check">published Nizlo Windows service reference</a> to confirm the name and expected destination. If the endpoint still has no check-in, use the <a href="#first-endpoint-support-ticket">support ticket outline</a> to send the result without including any enrollment token or private installer URL.</p>
+  <p><a href="#first-endpoint-support-ticket">Send Nizlo the local time and time zone, the event ID if available, and the on-screen error code</a>. Leave out raw event messages, private MSI links, file paths containing enrollment details and enrollment tokens. If setup finished successfully, <a href="#windows-agent-service-after-install">check whether the agent service started</a>. <a href="https://learn.microsoft.com/en-us/windows/win32/msi/event-logging">Microsoft Learn: Windows Installer event logging</a></p>
 </article>
 <article><h2>4. Verify identity and enrollment data</h2><ul><li>Confirm the workspace, tenant, customer, site, token, or enrollment code belongs to the intended destination.</li><li>Check whether the enrollment credential expired, was revoked, or was copied with extra characters.</li><li>Search for a stale or duplicate endpoint identity before creating another record. If this is a Nizlo device, <a href="#nizlo-archived-endpoint">check whether the endpoint was archived</a>.</li><li>Do not delete an existing record until you know what audit history, policy assignment, or billing data deletion would remove.</li></ul></article>
 <aside class="note"><strong>Two records for one machine?</strong> Before retrying enrollment, use the <a href="rmm-duplicate-device-identity-troubleshooting-checklist.html">duplicate device checklist</a> to compare device IDs, serial number, customer and site, and last check-in. If you find a single archived Nizlo record, use the restore steps below.</aside>
@@ -199,6 +189,6 @@
 </section>
 <section aria-labelledby="primary-sources"><h2 id="primary-sources">Primary command references</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query">Microsoft Learn: <code>sc.exe query</code></a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">Microsoft Learn: <code>Test-NetConnection</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp">Microsoft Learn: <code>netsh winhttp</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings">Microsoft Learn: Windows Time service tools and settings</a></li></ul></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. The tracked trial link above points to Nizlo. No vendor is assumed to pass these checks.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
