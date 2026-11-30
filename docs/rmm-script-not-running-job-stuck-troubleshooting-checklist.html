@@ -57,6 +57,7 @@
           <li>Start with a read-only check. If the active interface or the configuration owner is unclear, stop and hand off with the job record and adapter details.</li>
           <li>If a change is approved, test a business-critical name and confirm RMM check-in on the pilot. Preserve a recovery path. <a href="https://learn.microsoft.com/en-us/powershell/module/dnsclient/set-dnsclientserveraddress?view=windowsserver2025-ps">Microsoft documents that resetting DNS restores DHCP-assigned addresses</a>. If the original configuration was static, restore the recorded addresses instead.</li>
         </ol>
+        <p>If the RMM and your terminal report different results, <a href="#powershell-runtime-evidence">compare both PowerShell runtimes with the downloadable probe</a>.</p>
       </section>
       <section class="use" id="powershell-runtime-evidence">
         <h2>Confirm which PowerShell engine ran the RMM job</h2>
