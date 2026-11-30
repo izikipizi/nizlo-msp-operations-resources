@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en" data-resource-feed-campaign="alert_fleet_change"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Alert Noise Baseline Worksheet &amp; Formulas for IT Operations | Nizlo</title>
 <meta name="description" content="Measure alert volume, duplicates, false positives, actionable yield, acknowledgement time, and resolution time with a free 23-field CSV and repeatable 14-day method." />
@@ -49,7 +49,7 @@
 
 <section aria-labelledby="alert-rate-fleet-change"><h2 id="alert-rate-fleet-change">Compare alert rates when the monitored fleet changes</h2>
 <p>Suppose a rule emits 280 alerts across 100 in-scope endpoints in the first 14 days. After 20 endpoints are offboarded, it emits 224 alerts across 80 endpoints in the next 14 days. The count is down 20%, but both periods produced <strong>20 alerts per 100 endpoint-days</strong> (280 ÷ 1,400 × 100 and 224 ÷ 1,120 × 100). The lower count is consistent with the smaller fleet.</p>
-<p>Sum the number of endpoints assigned to the same rule on each day. Keep temporarily offline devices in that planned scope and record missed check-ins separately. Compare similar device groups and check that known actionable test alerts still reach their assigned recipient. Use the <a href="rmm-alert-escalation-matrix-template.html">escalation matrix</a> to record the owner and fallback for that check.</p>
+<p>Sum the number of endpoints assigned to the same rule on each day. Keep temporarily offline devices in that planned scope and record missed check-ins separately. Compare similar device groups and check that known actionable test alerts still reach their assigned recipient. Use the <a data-trial-campaign href="rmm-alert-escalation-matrix-template.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=alert_fleet_change&amp;utm_content=escalation_matrix">escalation matrix</a> to record the owner and fallback for that check.</p>
 </section>
 
 <section><h2>Decision guardrails</h2><div class="grid">
@@ -68,4 +68,5 @@
 
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this worksheet. The method is designed for use with any RMM, monitoring platform, PSA, service desk, or incident workflow; it does not claim that every product exposes every field.</aside></main>
 <footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<script src="assets/trial-campaign.js" defer></script>
 </body></html>
