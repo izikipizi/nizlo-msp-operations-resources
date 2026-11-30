@@ -37,6 +37,15 @@
         <section class="card"><h2>5. Repair safely</h2><ol start="17"><li>Define the expected recovery interval, functions to test, success evidence, stop condition, escalation point, and rollback before execution.</li><li>Fix the diagnosed service, network, certificate, policy, platform, or resource dependency first and preserve the actor, command or change, time, output, and result.</li><li>Prefer the vendor-supported repair path to an immediate reinstall so enrollment identity, configuration, and failure evidence remain intact.</li><li>If reinstall is necessary, authorize it explicitly; prove the old agent is removed; control tenant and site placement; and reconcile old and new records before scaling.</li></ol></section>
         <section class="card"><h2>6. Validate and close</h2><ol start="21"><li>Confirm a new heartbeat, current inventory, expected agent version, and healthy service state after the documented ingestion interval.</li><li>Test monitoring, one bounded script, a fresh patch scan, and remote support separately; capture the corresponding audit evidence.</li><li>Reconcile the whole affected cohort into recovered, retired, duplicate, wrong-tenant, offline, unknown, or owned-exception states.</li><li>Record the cause, prevention change, monitoring improvement, residual risk, approver, review date, customer acceptance, and closure evidence.</li></ol></section>
       </div>
+      <section class="use" aria-labelledby="site-heartbeat-triage">
+        <h2 id="site-heartbeat-triage">When several endpoints at one site stop checking in</h2>
+        <p>Suppose 12 endpoints at one site last checked in within the same two-minute window while another site in the same tenant is still reporting. Group the device IDs and last heartbeat times in one incident. Ask the site contact whether the affected devices are on and whether local network access changed.</p>
+        <ol>
+          <li>Compare one affected device with one reporting device. Record their network segment, policy, and agent version. A reporting device on the same site can help isolate the affected segment.</li>
+          <li>On the affected device, capture service state and test the vendor-documented connection from the agent's execution context where supported. Compare the first error with proxy, firewall, or DNS changes during the same window. Assign the shared incident to the team that owns the failing dependency once you have evidence.</li>
+          <li>After the approved fix, check for a fresh heartbeat and inventory on the original devices. Reconcile all 12 against the incident list and open separate device tickets for exceptions that still fail.</li>
+        </ol>
+      </section>
       <section class="use" aria-labelledby="windows-sleep-wake-triage">
         <h2 id="windows-sleep-wake-triage">Was Windows asleep when the heartbeat stopped?</h2>
         <p>Compare the last RMM heartbeat and the first missed check with Windows sleep and wake events for the same device and time zone. Use approved local or out-of-band access if the RMM session is unavailable.</p>
