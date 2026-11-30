@@ -129,6 +129,7 @@ try {
 </section>
 <section class="phase" aria-labelledby="read-only-customer-mapping">
   <h2 id="read-only-customer-mapping">Test client mapping before syncing RMM inventory</h2>
+  <p><a href="data/rmm-client-inventory-mapping-fixture.json" download>Download the synthetic JSON test data</a>. It contains two source customers, the mapping for one client, two import runs, and the expected included and skipped device IDs.</p>
   <p>Use synthetic devices to check that a connector sends each endpoint only to its approved destination customer. Set up two source customers with similarly named sites and map only one. Resolve each device by its customer ID and verify the site's parent customer before publishing inventory.</p>
   <ul>
     <li><strong>Mapped device:</strong> Map customer A to the test client. Allow only the device ID, approved display label, agent platform, and last check-in into the client inventory.</li>

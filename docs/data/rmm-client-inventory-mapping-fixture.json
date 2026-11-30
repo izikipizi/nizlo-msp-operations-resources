@@ -1,0 +1,124 @@
+{
+  "description": "Synthetic test records for a read-only customer inventory mapping. Each data group models one page of the public API. No network calls are required.",
+  "contract": "https://nizlo.com/openapi.json",
+  "clientMapping": {
+    "00000000-0000-4000-8000-000000000001": "example-client-a"
+  },
+  "customers": {
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "name": "Example Customer A"
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "name": "Example Customer B"
+      }
+    ],
+    "total": 2,
+    "page": 1,
+    "pageSize": 50
+  },
+  "runs": [
+    {
+      "name": "initial import",
+      "sites": {
+        "items": [
+          {
+            "id": "00000000-0000-4000-8000-000000000011",
+            "customerId": "00000000-0000-4000-8000-000000000001",
+            "name": "Main Office"
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000012",
+            "customerId": "00000000-0000-4000-8000-000000000002",
+            "name": "Main Office"
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "pageSize": 50
+      },
+      "devices": {
+        "items": [
+          {
+            "id": "00000000-0000-4000-8000-000000000021",
+            "customerId": "00000000-0000-4000-8000-000000000001",
+            "siteId": "00000000-0000-4000-8000-000000000011",
+            "hostname": "sample-a",
+            "displayName": "Sample endpoint A",
+            "agentPlatform": "WINDOWS",
+            "lastSeenAt": "2026-11-01T13:00:00Z"
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000022",
+            "customerId": "00000000-0000-4000-8000-000000000002",
+            "siteId": "00000000-0000-4000-8000-000000000012",
+            "hostname": "sample-b",
+            "displayName": "Sample endpoint B",
+            "agentPlatform": "WINDOWS",
+            "lastSeenAt": "2026-11-01T13:05:00Z"
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "pageSize": 50
+      }
+    },
+    {
+      "name": "repeat after site rename",
+      "sites": {
+        "items": [
+          {
+            "id": "00000000-0000-4000-8000-000000000011",
+            "customerId": "00000000-0000-4000-8000-000000000001",
+            "name": "Central Office"
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000012",
+            "customerId": "00000000-0000-4000-8000-000000000002",
+            "name": "Main Office"
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "pageSize": 50
+      },
+      "devices": {
+        "items": [
+          {
+            "id": "00000000-0000-4000-8000-000000000021",
+            "customerId": "00000000-0000-4000-8000-000000000001",
+            "siteId": "00000000-0000-4000-8000-000000000011",
+            "hostname": "sample-a",
+            "displayName": "Sample endpoint A",
+            "agentPlatform": "WINDOWS",
+            "lastSeenAt": "2026-11-01T13:00:00Z"
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000022",
+            "customerId": "00000000-0000-4000-8000-000000000002",
+            "siteId": "00000000-0000-4000-8000-000000000012",
+            "hostname": "sample-b",
+            "displayName": "Sample endpoint B",
+            "agentPlatform": "WINDOWS",
+            "lastSeenAt": "2026-11-01T13:05:00Z"
+          }
+        ],
+        "total": 2,
+        "page": 1,
+        "pageSize": 50
+      }
+    }
+  ],
+  "expected": {
+    "publishedDeviceIds": [
+      "00000000-0000-4000-8000-000000000021"
+    ],
+    "skippedDeviceIds": [
+      "00000000-0000-4000-8000-000000000022"
+    ],
+    "destinationClient": "example-client-a",
+    "rowsAfterEachRun": 1
+  }
+}
