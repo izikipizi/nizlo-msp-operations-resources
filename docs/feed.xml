@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T04:07:45Z</updated>
+  <updated>2026-11-30T04:32:37Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM first-endpoint pilot acceptance checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
+    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
+    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
+    <updated>2026-11-30T04:32:37Z</updated>
+    <category term="selection" />
+    <category term="template" />
+    <category term="rmm-pilot" />
+    <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot.</summary>
+  </entry>
   <entry>
     <title>RMM endpoint disappeared: first 15 minutes and repair-or-reinstall checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html</id>
@@ -276,17 +288,6 @@
     <category term="policy" />
     <category term="checklist" />
     <summary>Check whether a third-party app is running the approved version after an update. In this 12-device example, eight updates are verified. Keep the pending restarts, failed installation and offline device visible in the report.</summary>
-  </entry>
-  <entry>
-    <title>RMM first-endpoint pilot acceptance checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
-    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
-    <updated>2026-11-28T03:24:00Z</updated>
-    <category term="selection" />
-    <category term="template" />
-    <category term="rmm-pilot" />
-    <summary>Record who signed the installer, when the first endpoint checked in, and which customer, site, and policy it received. For a PC refresh, give the service desk both asset IDs and have them verify that the replacement checks in under the intended customer, site, and policy before closing monitoring acceptance.</summary>
   </entry>
   <entry>
     <title>MSP managed service margin calculator</title>
