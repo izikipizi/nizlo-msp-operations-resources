@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T08:13:05Z</updated>
+  <updated>2026-11-30T08:44:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -31,11 +31,12 @@
     <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?hosting_self_fees=45&amp;hosting_self_minutes=120&amp;hosting_vendor_fees=115&amp;hosting_vendor_minutes=30&amp;hosting_hourly_rate=60&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hosting_cost_share#self-hosted-rmm-operator-cost" />
     <link rel="related" title="Verify Action1 coverage after replacing endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=action1_replacement_coverage#action1-free-coverage-check" />
     <link rel="related" title="Compare an annual term paid monthly" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_term_monthly_invoices#annual-term-monthly-invoices" />
-    <updated>2026-11-30T08:13:05Z</updated>
+    <link rel="related" title="Edit the first-year budget for 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-ceiling-50&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=quote_calculator#calculator-form" />
+    <updated>2026-11-30T08:44:56Z</updated>
     <category term="pricing" />
     <category term="selection" />
     <category term="template" />
-    <summary>Comparing RMM quotes paid monthly? Separate the amount due each month from the minimum term. In a worked two-user Core example, the annual option totals $3,096. The monthly option costs $2,862 for nine billed months and $3,180 for ten, where the signed order allows a clean exit.</summary>
+    <summary>Compare the cost of two RMM quotes over the same period. In the editable 50-endpoint example, a hypothetical $300 setup fee leaves $162.50 per month in a $2,250 first-year budget. A separate two-technician example compares an annual commitment paid monthly with a flexible monthly plan.</summary>
   </entry>
   <entry>
     <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
