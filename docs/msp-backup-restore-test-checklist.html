@@ -50,7 +50,7 @@
         "headline":"Backup Restore Test Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist and public CSV for planning, executing, evidencing, and closing a managed backup restore test.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-11-07",
+        "dateModified":"2026-11-30",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html",
@@ -148,6 +148,11 @@
         </ol></section>
       </div>
       <section class="use"><h2>Definition of a successful restore test</h2><p>A restore test succeeds when an authorized recovery point produces the expected usable data in a safe destination; integrity, permissions, dependencies, recovery timing, and data-loss timing are measured against defined targets; production remains protected; and every exception has an owner and a retest path. A green backup-job status alone is not proof of recoverability.</p></section>
+      <section class="use" aria-labelledby="recovering-the-rmm">
+        <h2 id="recovering-the-rmm">Test recovery of the RMM separately</h2>
+        <p>Record separate results for restoring customer data and recovering the RMM used to manage the affected endpoints. For the RMM drill, name the person who escalates the outage, confirm what configuration can be recovered, and time how long it takes for an isolated pilot endpoint to report in. If restores depend on the RMM, test how a technician can start a restore while the console is unavailable.</p>
+        <p>Use the <a href="rmm-vendor-due-diligence-evidence-register.html#rmm-recovery-ownership">RMM recovery questions for hosted and self-hosted tools</a> to record who owns each step and what evidence the provider or your team can produce.</p>
+      </section>
       <section class="use" aria-labelledby="faq-title"><h2 id="faq-title">Backup restore test questions</h2><h3>What should a restore test verify?</h3><p>Verify scope, recovery point, isolation, object counts, content integrity, permissions, application usability, RPO and RTO evidence, exceptions, cleanup, and approval.</p><h3>How often should an MSP test restores?</h3><p>Set the cadence from workload criticality, client commitments, recovery objectives, change frequency, prior failures, and risk, then schedule the next test at closure.</p><h3>Does a successful backup job prove recoverability?</h3><p>No. A green job does not prove that the data can be restored safely, opened, reconciled, timed, and accepted.</p><h3>Is the checklist free?</h3><p>Yes. The page and nine-field CSV are public and ungated and require no account or email address.</p></section>
       <aside class="disclosure"><strong>Evaluate the bundle, then test recovery:</strong> review <a href="https://nizlo.com/suite?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=nizlo_suite&amp;utm_content=backup_restore_test">Nizlo's published RMM and cloud-backup suite</a> for included endpoint and storage scope, then verify representative restores, RPO, RTO, permissions, integrity, and exceptions with this checklist.</aside>
       <aside class="disclosure"><strong>Kaseya 365 Endpoint backup example:</strong> use the <a href="https://nizlo.com/compare/kaseya-365-endpoint-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=kaseya_365_endpoint_alternative&amp;utm_content=backup_restore_test">Kaseya 365 Endpoint alternative comparison</a> to define the bundled backup scope, then verify representative recovery points, integrity, permissions, dependencies, RPO, RTO, exceptions, cleanup, and acceptance evidence.</aside>
