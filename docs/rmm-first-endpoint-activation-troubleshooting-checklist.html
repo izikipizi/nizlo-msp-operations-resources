@@ -45,6 +45,7 @@
 <li><a href="#agent-or-technician-app">Nizlo Remote opened, but the device is missing</a></li>
 <li><a href="#windows-agent-system-type">The Windows installer may not match the device architecture</a></li>
 <li><a href="#windows-installer-signing">Nizlo is still preparing the Windows installer</a></li>
+<li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
 <li><a href="#installer-warning-evidence">Chrome or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
@@ -105,6 +106,8 @@
 <h2 id="windows-installer-signing">When Nizlo is still preparing the Windows installer</h2>
 <p><strong>Waiting for signing</strong> or <strong>Signing your installer</strong> means the workspace-specific package is still being prepared. Leave the setup open while that message is displayed. Check the browser’s downloads list after the file is offered.</p>
 <p>If the wait ends with a message that signing is taking longer than usual, select <strong>Download MSI</strong> in the same setup to reuse that preparation. If the arrow beside it offers <strong>Download ZIP · clean filenames</strong>, use the signed setup provided by your workspace and follow the included instructions. Keep the ZIP and its contents within your approved deployment process.</p>
+<h3 id="signing-finished-after-you-left">Resume after leaving setup</h3>
+<p>Signing can finish after you close the setup. Open the browser’s Downloads list on the computer that requested the MSI and check whether the file finished saving. If it did, <a href="#resume-prepared-installer">finish installing and verify the first check-in</a>. If there is no completed file and the original setup is still open, choose <strong>Download MSI</strong> once in that setup. If you closed it, <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">reopen first-endpoint setup</a> in the same workspace, prepare one fresh package, and stay there until the browser saves it.</p>
 <p>If preparation still stalls, contact <a href="https://nizlo.com/support?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=installer_signing_wait">Nizlo Support</a> with the displayed status and the approximate time. Keep private setup files, links, and enrollment tokens out of the message. If the browser or Windows actually blocked a file, follow the <a href="#installer-warning-evidence">warning evidence steps</a> with protections enabled.</p>
 </article>
 <article aria-labelledby="installer-warning-evidence">
