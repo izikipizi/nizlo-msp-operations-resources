@@ -50,7 +50,7 @@
 <main class="wrap">
 <div class="eyebrow">30 controls · 16 discovery questions · Public CSV · No signup</div>
 <h1>Free MSP onboarding checklist: discovery, evidence, and go-live.</h1>
-<p class="lede">An MSP onboarding is not complete when agents install or passwords arrive. Use the 16-question discovery questionnaire to collect operating facts, reconcile 30 controls in the evidence register, and pass a six-gate go-live review before steady-state support begins.</p>
+<p class="lede">Start with the 16-question discovery questionnaire and a <a href="#client-onboarding-kickoff">30-minute client kickoff</a>. Track the decisions in the 30-control evidence register, then use the six go-live gates to decide when steady-state support can begin.</p>
 <div class="actions"><a class="button primary" href="templates/msp-client-onboarding-questionnaire.csv" download>Download the questionnaire</a><a class="button" href="msp-client-onboarding-timeline-calculator.html">Build the onboarding timeline</a><a class="button" href="msp-client-onboarding-raci-matrix.html">Assign roles in the RACI matrix</a><a class="button" href="templates/msp-client-onboarding-evidence-register.csv" download>Download the evidence register</a><a class="button" href="templates/msp-client-onboarding-go-live-acceptance.csv" download>Download the go-live acceptance record</a><a class="button" href="six-week-msp-onboarding-project-plan.html">Sequence the six-week onboarding plan</a><a class="button" href="endpoint-inventory-cmdb-template.html">Reconcile endpoint inventory</a><a class="button" href="msp-backup-restore-test-checklist.html">Prove backup recovery</a><a class="button" href="https://nizlo.com/guides/rmm-vs-psa?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_psa&amp;utm_content=client_onboarding">Assign onboarding evidence to RMM or PSA</a><a class="button" href="https://nizlo.com/guides/rmm-vs-it-asset-management?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_it_asset_management&amp;utm_content=client_onboarding">Assign RMM and ITAM lifecycle records</a><a class="button" href="https://nizlo.com/guides/msp-client-onboarding-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=msp_client_onboarding">Open the full 10-step MSP client onboarding guide</a><a class="button" href="msp-qbr-agenda-client-report-checklist.html">Plan the first client QBR</a></div>
 <section class="grid" aria-label="MSP client onboarding phases">
 <article><h2>Authorize and scope</h2><p>Name the decision owners, record included and excluded systems, define shared responsibilities, and capture maintenance or action constraints before access changes.</p></article>
@@ -58,6 +58,24 @@
 <article><h2>Establish controlled access</h2><p>Create named least-privilege access with MFA, test every required trust path, and give shared or temporary credentials an owner and expiry.</p></article>
 <article><h2>Prove the operating model</h2><p>Pilot RMM placement, alert routing, patch behavior, remote actions, audit records, backup recovery, ticket ownership, and escalation before broader rollout.</p></article>
 <article><h2>Accept with exceptions visible</h2><p>Obtain named customer acceptance only after every residual risk, missing asset, failed control, and documentation gap has an owner, due date, and follow-up.</p></article>
+</section>
+<section class="register" aria-labelledby="client-onboarding-kickoff">
+<h2 id="client-onboarding-kickoff">MSP client kickoff agenda for a 30-minute discovery call</h2>
+<p>Send the <a href="templates/msp-client-onboarding-questionnaire.csv" download>16-question discovery form</a> before the call. Invite the customer’s service owner and someone who knows the current tools. Use the meeting to settle what needs approval and assign evidence collection.</p>
+<div class="table-wrap">
+<table>
+<caption>Kickoff timing and decisions to record</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">Discuss</th><th scope="col">Record</th></tr></thead>
+<tbody>
+<tr><td>0–5 min</td><td>Business hours, critical workflows, and who can approve an outage</td><td>Named approver, alternate contact, and any blackout dates.</td></tr>
+<tr><td>5–15 min</td><td>Agreed scope, current management tools, and which inventories the MSP can verify</td><td>Approved sites and services, current owners, and who will provide each missing export.</td></tr>
+<tr><td>15–25 min</td><td>First pilot device, maintenance window, and what counts as a pass</td><td>Approved device and window, expected check-in and inventory evidence, and who can stop or roll back the pilot.</td></tr>
+<tr><td>25–30 min</td><td>Unanswered questions and the date of the next review</td><td>An owner and due date for each open item. Record which work can proceed while it is open.</td></tr>
+</tbody>
+</table>
+</div>
+<p>For example, if the customer reports that “any evening is fine” but finance closes its books on Thursday, record the confirmed blackout, the source of that decision, and the approver in the Change control row. Carry the approved window into the evidence register before scheduling the pilot. Keep unanswered questions open until the owner provides evidence.</p>
+<p>Use the <a data-trial-campaign href="https://nizlo.com/guides/msp-client-onboarding-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=msp_client_onboarding&amp;utm_content=kickoff_agenda#questionnaire">full checklist and copyable discovery questions</a> to prepare the agenda.</p>
 </section>
 <section class="register" aria-labelledby="register-heading">
 <h2 id="register-heading">Evidence register preview</h2>
