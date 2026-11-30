@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-28",
+  "dateModified": "2026-11-29",
   "version": "1.93.0",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -55,6 +55,7 @@
     <li><strong>Verify recovery before closing.</strong> When both probes have succeeded for ten minutes, log the recovery evidence, check whether child devices have reconnected, and record the customer update if one was sent.</li>
   </ol>
   <p>The drill passes when the expected queue, fallback contact and customer route are verified on one incident. If the alert fired but the queue never got a ticket, use the <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html">missing-ticket checklist</a> before widening the paging rule.</p>
+  <p>After a routing or suppression change, rerun the drill and compare the alert rate against the number of endpoints in scope. Use the <a data-trial-campaign href="rmm-alert-noise-baseline-worksheet.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=alert_fleet_change&amp;utm_content=site_outage_drill#alert-rate-fleet-change">worked before-and-after example</a> if the fleet changed between measurement windows.</p>
 </section>
 <section class="note" aria-labelledby="alert-integration-pilot">
   <h2 id="alert-integration-pilot">Test alert deduplication and recovery before enabling paging</h2>
