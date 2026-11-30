@@ -6,12 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T08:44:56Z</updated>
+  <updated>2026-11-30T09:04:18Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP client onboarding questionnaire</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-questionnaire.csv</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_client_onboarding_kickoff&amp;utm_content=questionnaire#client-onboarding-kickoff" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-questionnaire.csv" />
+    <updated>2026-11-30T09:04:18Z</updated>
+    <category term="client-lifecycle" />
+    <category term="discovery" />
+    <category term="template" />
+    <summary>Send sixteen discovery questions before the client call. The 30-minute kickoff agenda helps confirm scope, record change approval and blackout dates, identify the first pilot device and assign evidence owners.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -853,17 +864,6 @@
     <category term="pilot" />
     <category term="free-trial" />
     <summary>Run a 14-day, no-card RMM evaluation with one representative endpoint, evidence gates, and an explicit stop, extend, or adopt decision.</summary>
-  </entry>
-  <entry>
-    <title>MSP client onboarding questionnaire</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-questionnaire.csv</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-questionnaire.csv" />
-    <updated>2026-11-03T00:00:00Z</updated>
-    <category term="client-lifecycle" />
-    <category term="discovery" />
-    <category term="template" />
-    <summary>Ask sixteen consistent discovery questions about authority, scope, assets, identity, applications, networks, management tools, privileged access, governance, recovery, change control, escalation, known risks, and acceptance.</summary>
   </entry>
   <entry>
     <title>RMM RFP requirements matrix template</title>
