@@ -6,12 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T02:43:38Z</updated>
+  <updated>2026-11-30T03:20:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Keep your RMM or bundle backup? A worked quote comparison</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_backup_break_even&amp;utm_content=feed_entry#rmm-backup-break-even" />
+    <link rel="enclosure" type="text/csv" length="4335" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-11-26.csv" />
+    <link rel="related" type="text/html" href="https://github.com/izikipizi/nizlo-msp-operations-resources/releases/tag/rmm-pricing-2026-11-26" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#compare-two-vendor-quotes" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_tier_limits#free-tier-billing-thresholds" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_alternative&amp;utm_content=two_technician_cost#atera-mixed-fleet-cost" />
+    <link rel="related" title="Compare workspace and per-endpoint quotes for 50 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workspace_break_even#workspace-break-even" />
+    <updated>2026-11-30T03:20:56Z</updated>
+    <category term="pricing" />
+    <category term="dataset" />
+    <summary>For two technicians and eight protected Windows devices within 1 TB, Nizlo Suite costs $113.50 per month and standalone Backup adds $29.50 to the RMM you keep. The subscription-only break-even is an existing RMM bill of $84 per month. Use the editable backup quote to model your protected device count, then price any extra storage, retained tools and transition costs separately.</summary>
+  </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
@@ -226,20 +241,6 @@
     <updated>2026-11-28T10:03:24Z</updated>
     <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
     <summary>Download two inactive workflows using n8n's built-in HTTP Request node. Read up to 50 active critical alerts or up to 100 active Windows endpoints reported offline in an authorized Nizlo workspace. The guide covers credential setup and expected results.</summary>
-  </entry>
-  <entry>
-    <title>Compare RMM quotes for 50 endpoints and two technicians</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workspace_break_even#workspace-break-even" />
-    <link rel="enclosure" type="text/csv" length="4335" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-11-26.csv" />
-    <link rel="related" type="text/html" href="https://github.com/izikipizi/nizlo-msp-operations-resources/releases/tag/rmm-pricing-2026-11-26" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#compare-two-vendor-quotes" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_tier_limits#free-tier-billing-thresholds" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_alternative&amp;utm_content=two_technician_cost#atera-mixed-fleet-cost" />
-    <updated>2026-11-28T09:10:47Z</updated>
-    <category term="pricing" />
-    <category term="dataset" />
-    <summary>Nizlo Core starts at $59/month and Scale at $79/month, each with one technician. The editable 50-endpoint examples add a second technician for $10/month, bringing Core to $69/month and Scale to $89/month. An illustrative $2.50-per-endpoint quote totals $125/month. Adjust the fleet size and add required tools or setup fees. The source-dated CSV covers 14 products.</summary>
   </entry>
   <entry>
     <title>Check bundled endpoint protection before changing RMM</title>
