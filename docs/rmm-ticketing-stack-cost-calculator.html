@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-29","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-11-30","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -114,7 +114,10 @@
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
     <p><a data-trial-campaign href="?example=renewal-payback#comparison-heading">Load the 200-endpoint renewal example</a>. In this illustration, the current stack costs $700 a month, including $200 for ticketing. The proposed RMM and ticketing bundle costs $520 a month, plus $110 for a separate patching tool. Both options assume the same ongoing admin time, which is excluded from this example.</p>
-    <p>The proposed stack saves $70 a month but costs $1,050 to switch. That leaves it $210 more expensive in year one ($8,610 versus $8,400). The one-time cost is recovered after 15 months if the savings hold. Add any period of double billing, remaining contract charges, or difference in admin time when modeling your renewal.</p>
+    <p>The proposed stack saves $70 a month but costs $1,050 to switch. That leaves it $210 more expensive in year one ($8,610 versus $8,400). The one-time cost is recovered after 15 months if the savings hold.</p>
+    <h3 id="renewal-one-month-overlap">What one month of double billing changes</h3>
+    <p>If the old $700 stack stays billable for an extra month after the new one starts, switching costs rise to $1,750 and year one rises to $9,310. That is $910 above staying, and the cumulative costs match in month 25. Use the old bill that actually overlaps the new subscription and subtract any credit. Record each recurring bill once.</p>
+    <p>Use the <a data-trial-campaign href="rmm-migration-cost-calculator.html#overlap">parallel-run field in the migration calculator</a> when billing overlaps for only part of a month or when some tools stay after the switch.</p>
   </section>
 
   <section class="formula" aria-labelledby="hybrid-quote-cost">
