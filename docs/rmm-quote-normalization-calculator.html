@@ -47,6 +47,7 @@
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
+    <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. The yearly examples use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">Review the 50- and 51-device rates</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR or GBP and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
@@ -163,7 +164,7 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated November 30, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "minimum": 0,
@@ -205,11 +206,18 @@ const retainedToolExamples = new Map([
   ["naverisk-starting-price", { ...fiftyDeviceExample, "technicians": 2, "base": 110 }],
   ["nizlo-core-retained-tools", { ...billingUnitExamples.get("nizlo-core-50"), "technicians": 2, "addon-flat": 41 }],
 ]);
+const heliosTierExamples = new Map([
+  ["helios-starter-monthly", { ...fiftyDeviceExample, "included-endpoints": 50, "base": 79 }],
+  ["helios-growth-monthly", { ...fiftyDeviceExample, "endpoints": 51, "included-endpoints": 250, "base": 159 }],
+  ["helios-starter-yearly", { ...fiftyDeviceExample, "included-endpoints": 50, "base": 65 }],
+  ["helios-growth-yearly", { ...fiftyDeviceExample, "endpoints": 51, "included-endpoints": 250, "base": 129 }],
+]);
 const examples = new Map([
   ...billingUnitExamples,
   ...retainedToolExamples,
   ...workspaceComparisonExamples,
   ...intuneBudgetExamples,
+  ...heliosTierExamples,
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["standalone-backup-8", {
     ...fiftyDeviceExample,
@@ -258,23 +266,25 @@ const isRetainedToolExample = retainedToolExamples.has(exampleName);
 const isStandaloneBackupExample = exampleName === "standalone-backup-8";
 const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum";
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
+const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const unlimitedEndpointExamples = new Set(["nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isQuoteCeilingExample;
+const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
 
 function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
     document.getElementById(id).value = amount;
   }
   unlimitedEndpointsField.checked = unlimitedEndpointExamples.has(exampleName);
-  if (usesSourceUsd) currencyField.value = "USD";
+  if (sourceCurrency) currencyField.value = sourceCurrency;
   calculate();
 }
 const currencyField = document.getElementById("currency");
 const supportedCurrencies = new Set(Array.from(currencyField.options, option => option.value));
 const supportedCurrency = (currency) => supportedCurrencies.has(currency) ? currency : "USD";
-currencyField.value = usesSourceUsd ? "USD" : supportedCurrency(query.get("currency"));
+currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"));
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample;
@@ -283,6 +293,7 @@ document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
+document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 const endpointRateField = document.getElementById("endpoint-rate");
 endpointRateField.required = isQuotedMinimumExample;
 const value=id=>Math.max(0,Number(document.getElementById(id).value)||0);
