@@ -19,6 +19,7 @@
   const feedSource = [
     ["https://rss.mobi/", "rss_mobi"],
     ["https://rssamp.com/", "rssamp"],
+    ["https://forrss.com/", "forrss"],
   ].find(([origin]) => document.referrer.startsWith(origin))?.[1];
   const [source, medium, campaign] = explicitCampaign;
   const isIntuneFeed = source === "nizlo_intune_feed" && campaign === "intune_field_notes";
