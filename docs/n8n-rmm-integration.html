@@ -26,7 +26,7 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-11-28",
+    "dateModified":"2026-11-30",
     "inLanguage":"en",
     "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
@@ -116,6 +116,9 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
         <article class="panel"><h3>HTTP 401</h3><p>Check that the node has a local Header Auth credential selected. Verify that it uses the <code>Authorization</code> header, the <code>Bearer</code> prefix and an active token. Confirm the request still points to the documented Nizlo API origin.</p></article>
         <article class="panel"><h3>HTTP 403</h3><p>Check the token scope and the technician's current workspace permissions. Use <code>devices.view</code> for the offline Windows request or <code>alerts.view</code> for the critical alerts request. Ask the workspace owner to review access if the required read permission is unavailable.</p></article>
       </div>
+      <h3 id="verify-workspace-before-empty-result">Verify the token’s workspace when the result is unexpectedly empty</h3>
+      <p>If the test workflow returns HTTP 200 with no matches even though the Nizlo console shows a matching device or alert, make one manual <code>GET /api/v1/auth/me</code> call using the same local Header Auth credential. In the n8n execution view, compare the returned <code>tenantId</code> and permission names with the intended test workspace before changing any filters.</p>
+      <p>Keep this check separate from the starter workflow. If the tenant differs, stop and select the credential created in the intended workspace. If it matches, compare the status, OS or severity filters against one known test record. Record whether the tenant and filter matched. Leave account IDs, email addresses, and tokens out of shared evidence.</p>
       <p>Share only the status, sanitized request details and a safe example result if you ask for help. Keep the token and authorization header out of logs and screenshots. <a href="https://nizlo.com/openapi.json">Nizlo response contract</a> · <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/#response">n8n response options</a></p>
     </section>
 
@@ -145,7 +148,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
 
     <aside class="disclosure"><strong>Relationship and limitation disclosure:</strong> Nizlo maintains this page and the linked node; Kip Ecklund founded Nizlo. The initial implementation and documentation were AI-assisted and human-reviewed. This is a functional first-party integration, not an independent endorsement by n8n. Personal access tokens remain attached to an active Nizlo technician identity, and their effective permissions are the intersection of token scope and that technician's current role. Independent service accounts are not currently available.</aside>
   </main>
-  <footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
+  <footer class="wrap"><span>Maintained by Nizlo · Updated November 30, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
