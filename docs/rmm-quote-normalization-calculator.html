@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR or GBP.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-29","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-11-30","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -46,6 +46,7 @@
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
+    <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR or GBP and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
@@ -209,6 +210,7 @@ const examples = new Map([
   ...retainedToolExamples,
   ...workspaceComparisonExamples,
   ...intuneBudgetExamples,
+  ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["standalone-backup-8", {
     ...fiftyDeviceExample,
     "endpoints": 8, "technicians": 0, "included-techs": 0,
@@ -255,10 +257,11 @@ const isIntuneBudgetExample = intuneBudgetExamples.has(exampleName);
 const isRetainedToolExample = retainedToolExamples.has(exampleName);
 const isStandaloneBackupExample = exampleName === "standalone-backup-8";
 const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum";
+const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const unlimitedEndpointExamples = new Set(["nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
-const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample;
+const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isQuoteCeilingExample;
 
 function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
@@ -279,6 +282,7 @@ document.getElementById("workspace-comparison-context").hidden = !isWorkspaceCom
 document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample;
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
+document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 const endpointRateField = document.getElementById("endpoint-rate");
 endpointRateField.required = isQuotedMinimumExample;
 const value=id=>Math.max(0,Number(document.getElementById(id).value)||0);
