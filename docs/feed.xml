@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T06:50:47Z</updated>
+  <updated>2026-11-30T07:08:29Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM remote access session authorization checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
+    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
+    <updated>2026-11-30T07:08:29Z</updated>
+    <category term="remote-access" />
+    <category term="security" />
+    <category term="checklist" />
+    <summary>Use the session ticket to record approved scope and have a second technician verify the result. The Windows pilot checklist shows what to prepare on the managed endpoint and the approved technician PC before connecting.</summary>
+  </entry>
   <entry>
     <title>RMM stack cost calculator: compare quotes and estimate payback</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
@@ -150,17 +162,6 @@
     <category term="pricing" />
     <category term="dataset" />
     <summary>For two technicians and eight protected Windows devices within 1 TB, Nizlo Suite costs $113.50 per month and standalone Backup adds $29.50 to the RMM you keep. The subscription-only break-even is an existing RMM bill of $84 per month. Use the editable backup quote to model your protected device count, then price any extra storage, retained tools and transition costs separately.</summary>
-  </entry>
-  <entry>
-    <title>RMM remote access session authorization checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
-    <updated>2026-11-30T01:10:32Z</updated>
-    <category term="remote-access" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Copy the remote-support session ticket before your next RMM pilot. Record the approved scope before connecting, then link the session audit record and have a second technician verify the result and closure. The checklist also covers authorization, revocation and attended diagnostics consent.</summary>
   </entry>
   <entry>
     <title>MSP CVE remediation evidence register</title>
