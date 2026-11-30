@@ -3419,6 +3419,83 @@
     },
     {
       "profile": "tabular-data-resource",
+      "name": "msp-client-onboarding-partial-handoff-example",
+      "title": "Worked partial MSP client handoff",
+      "description": "Six filled fictional go-live rows showing a blocked file-service restore, an excluded spare device, and a pending workstation-only handoff.",
+      "path": "templates/msp-client-onboarding-partial-handoff-example.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 3298,
+      "hash": "sha256:9e9f7416a4a875e76395c7adecf6d5973675590c762f235450ad92df86ba7a08",
+      "schema": {
+        "fields": [
+          {
+            "name": "gate_id",
+            "type": "string"
+          },
+          {
+            "name": "go_live_gate",
+            "type": "string"
+          },
+          {
+            "name": "ready_when",
+            "type": "string"
+          },
+          {
+            "name": "stop_condition",
+            "type": "string"
+          },
+          {
+            "name": "msp_owner",
+            "type": "string"
+          },
+          {
+            "name": "customer_owner",
+            "type": "string"
+          },
+          {
+            "name": "evidence_links",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "exception_owner",
+            "type": "string"
+          },
+          {
+            "name": "exception_due_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "msp_acceptance_name",
+            "type": "string"
+          },
+          {
+            "name": "msp_acceptance_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "customer_acceptance_name",
+            "type": "string"
+          },
+          {
+            "name": "customer_acceptance_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "gate_id"
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
       "name": "msp-cve-remediation-evidence-register",
       "title": "MSP CVE remediation evidence register",
       "description": "Twenty-four controls and thirteen fields for scoping exposed devices, prioritizing risk, piloting changes, reconciling failures, validating closure, and governing exceptions.",
