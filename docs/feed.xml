@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T04:32:37Z</updated>
+  <updated>2026-11-30T04:40:21Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_consent_timeout&amp;utm_content=attended_session#attended-consent-timeout" />
+    <link rel="related" title="Verify recovery in the device record" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery#check-recovery-in-rmm" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-remote-access-not-connecting-troubleshooting-checklist.csv" />
+    <updated>2026-11-30T04:40:21Z</updated>
+    <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>When attended remote support expires, ask whether the user saw the prompt and compare their report with the session reference and audit timestamps. Use one authorized attended retest and record approval, the intended endpoint, and the session start and end. Includes the 24-step troubleshooting worksheet.</summary>
+  </entry>
   <entry>
     <title>RMM first-endpoint pilot acceptance checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
@@ -337,15 +347,6 @@
     <updated>2026-11-28T02:23:13Z</updated>
     <category term="MSP onboarding" /><category term="calculator" /><category term="project planning" />
     <summary>Build an adjustable six-phase MSP client onboarding timeline that skips weekends and entered customer blackout dates. Export phase date ranges as CSV or calendar events and confirm the evidence and approvals before go-live.</summary>
-  </entry>
-  <entry>
-    <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery#check-recovery-in-rmm" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-remote-access-not-connecting-troubleshooting-checklist.csv" />
-    <updated>2026-11-27T15:26:58Z</updated>
-    <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>Use 24 checks to isolate an authorized remote-support failure. Verify recovery by matching the technician, endpoint identity, and session timestamps in the device activity record.</summary>
   </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>
