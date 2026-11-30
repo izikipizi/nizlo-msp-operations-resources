@@ -6,12 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-11-30T05:58:18Z</updated>
+  <updated>2026-11-30T06:06:32Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_partial_handoff#onboarding-scope-decision" />
+    <link rel="enclosure" type="text/csv" length="3298" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-partial-handoff-example.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#pilot-reconciliation-heading" />
+    <updated>2026-11-30T06:06:32Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#incumbent-handoff-heading" />
+    <category term="client-lifecycle" />
+    <category term="onboarding" />
+    <category term="template" />
+    <summary>When a restore fails during onboarding, keep that service with the prior provider while you decide whether workstations can transfer separately. The filled worksheet records six readiness gates, a blocked restore, the pending handoff, and who owns the next checks.</summary>
+  </entry>
   <entry>
     <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
@@ -502,18 +515,6 @@
     <category term="template" />
     <category term="exception-management" />
     <summary>Use the scanner's file path to distinguish an old shared .NET runtime from one bundled with an app. Record the owner, test the fix on one pilot device, and rescan the original finding before closing it.</summary>
-  </entry>
-  <entry>
-    <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#pilot-reconciliation-heading" />
-    <updated>2026-11-26T17:11:21Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#incumbent-handoff-heading" />
-    <category term="client-lifecycle" />
-    <category term="onboarding" />
-    <category term="template" />
-    <summary>Use the worked examples to assign alert, change, and restore responsibility when the outgoing MSP misses the handoff date, then check the evidence before accepting service.</summary>
   </entry>
   <entry>
     <title>RMM pricing calculator and free cost tools</title>
