@@ -127,6 +127,16 @@ try {
   <p>Add the token to n8n’s credential store and record the response status, filters and UTC run time from a manual test before scheduling either workflow.</p>
   <p>The <a href="https://github.com/izikipizi/n8n-nodes-nizlo">optional Nizlo community node and its examples</a> require a self-hosted installation from the reviewed GitHub release. The built-in templates run without installing that package.</p>
 </section>
+<section class="phase" aria-labelledby="read-only-customer-mapping">
+  <h2 id="read-only-customer-mapping">Test client mapping before syncing RMM inventory</h2>
+  <p>Use synthetic devices to check that a connector sends each endpoint only to its approved destination customer. Set up two source customers with similarly named sites and map only one. Resolve each device by its customer ID and verify the site's parent customer before publishing inventory.</p>
+  <ul>
+    <li><strong>Mapped device:</strong> Map customer A to the test client. Allow only the device ID, approved display label, agent platform, and last check-in into the client inventory.</li>
+    <li><strong>Unmapped device:</strong> Leave customer B unmapped. A device under its similarly named site stays out of the test client. Log the skipped ID and a reason without writing the device record to the client portal.</li>
+    <li><strong>Repeat run:</strong> Rename the mapped site and run the import again. Verify that the existing device updates under the same client and the unmapped device stays out. Stop the pilot if a device moves clients or a repeat creates a duplicate.</li>
+  </ul>
+  <p>For a Nizlo evaluation, the public <a href="https://nizlo.com/openapi.json">OpenAPI contract</a> documents the customer, site and device reads. The device list provides <code>agentPlatform</code> and <code>lastSeenAt</code>. Use a permission-limited technician token for the test.</p>
+</section>
 <section class="sources"><h2>Primary references</h2><ul><li><a href="https://api-security.owasp.org/editions/2023/en/0x11-t10/">OWASP API Security Top 10 — 2023</a>, including authorization, authentication, resource consumption, inventory, and unsafe API-consumption risks.</li><li><a href="https://www.nist.gov/publications/guidelines-api-protection-cloud-native-systems">NIST SP 800-228: Guidelines for API Protection for Cloud-Native Systems</a>, covering API risk analysis and pre-runtime/runtime controls.</li></ul></section>
 <section class="phase"><h2>RMM API integration checklist questions</h2><div class="criteria">
 <article class="criterion"><strong>What is an RMM API integration checklist?</strong><span>A pre-production review of identity, permissions, tenant boundaries, data handling, failure behavior, evidence, rollback, ownership, and acceptance.</span></article>
