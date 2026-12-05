@@ -26,7 +26,7 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-11-30",
+    "dateModified":"2026-12-05",
     "inLanguage":"en",
     "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
@@ -106,6 +106,8 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
       <p><a href="downloads/n8n-nizlo-offline-windows-endpoints-http.json" download>Download the offline Windows workflow (JSON)</a></p>
       <p>Import the workflow inactive. In the HTTP Request node, select or create a Header Auth credential with the name <code>Authorization</code> and value <code>Bearer YOUR_TOKEN</code>. Run it manually in an authorized test workspace.</p>
       <p>Check <code>items</code> for the first page of matches and <code>total</code> for the overall count. Use the <a href="#verify-first-manual-run">first-run checks</a> to distinguish an empty result from a credential or access error.</p>
+      <h3 id="offline-windows-page-two">When more than 100 devices match</h3>
+      <p>For example, if page 1 returns 100 <code>items</code> and <code>total</code> is 125, change only <code>page</code> to <code>2</code> and run the node again. Keep the same workspace credential, filters, and <code>pageSize=100</code>. Expect up to 25 further records if the matched set stays the same. Compare device IDs and record both fetch times before combining the pages because endpoints can change status between requests. See the <a href="https://nizlo.com/openapi.json">public API contract</a> for the paging fields.</p>
     </section>
 
     <section aria-labelledby="verify-first-manual-run">
@@ -148,7 +150,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
 
     <aside class="disclosure"><strong>Relationship and limitation disclosure:</strong> Nizlo maintains this page and the linked node; Kip Ecklund founded Nizlo. The initial implementation and documentation were AI-assisted and human-reviewed. This is a functional first-party integration, not an independent endorsement by n8n. Personal access tokens remain attached to an active Nizlo technician identity, and their effective permissions are the intersection of token scope and that technician's current role. Independent service accounts are not currently available.</aside>
   </main>
-  <footer class="wrap"><span>Maintained by Nizlo · Updated November 30, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
+  <footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
