@@ -42,6 +42,7 @@
 <h2 id="choose-installer-stage">Where did setup stop?</h2>
 <ul>
 <li><a href="#verification-link-missing">The verification email has not arrived</a></li>
+<li><a href="#installer-help-in-enrollment">I can sign in and need help with the installer</a></li>
 <li><a href="#browser-console-or-agent">A browser shortcut opened the console</a></li>
 <li><a href="#agent-or-technician-app">Nizlo Remote opened, but the device is missing</a></li>
 <li><a href="#windows-agent-system-type">The Windows installer may not match the device architecture</a></li>
@@ -67,6 +68,12 @@
 <h2 id="verification-link-missing">The verification email has not arrived</h2>
 <p>In your existing workspace, open <a href="https://app.nizlo.com/admin/security">Account security</a> and select <strong>Send verification email</strong>. Nizlo sends a link that expires in one hour. The verification email is separate from the code in your authenticator app.</p>
 <p>Check spam or your mail quarantine, then open the latest verification email. Complete two-factor setup in Account security and select <strong>Refresh status</strong> before returning to <a href="https://app.nizlo.com/admin/enrollment">Enrollment</a>. If the email still does not arrive, <a data-trial-campaign href="https://nizlo.com/support?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=verification_link_missing">contact support</a> with the approximate send time and time zone. Keep verification links and authenticator codes private.</p>
+<p>Already verified? <a href="#installer-help-in-enrollment">Find the troubleshooting link beside the download instructions</a>.</p>
+</article>
+<article aria-labelledby="installer-help-in-enrollment">
+<h2 id="installer-help-in-enrollment">Find installer help inside Enrollment</h2>
+<p>In the Nizlo workspace where you’re enrolling the device, open <strong>Enrollment</strong> and select <strong>Install agent</strong>. In the installer steps, use <strong>Troubleshoot download, installation, or check-in</strong> beside the download instructions. Start at the first step you cannot verify: whether the file saved, whether setup finished, or whether the device checked in.</p>
+<p>For browser or Windows security warnings, <a href="#installer-warning-evidence">record the warning before continuing</a>. For a completed installation with no device in the console, <a href="#agent-installed-no-check-in">check enrollment and the first heartbeat</a>. See the <a href="https://nizlo.com/updates#update-agent-installation-help">Nizlo release note for the in-app help link</a>.</p>
 </article>
 <article aria-labelledby="browser-console-or-agent">
 <h2 id="browser-console-or-agent">A browser shortcut opened the Nizlo console</h2>
