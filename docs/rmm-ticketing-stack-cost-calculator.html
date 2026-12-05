@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-30","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-05","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -113,6 +113,13 @@
     <p>Use the <a href="rmm-quote-comparison-worksheet.html">RMM quote comparison worksheet</a> to record the base price, included seats, and renewal terms before comparing the totals.</p>
   </section>
 
+  <section class="formula" aria-labelledby="different-psa-seat-counts">
+    <h2 id="different-psa-seat-counts">Price RMM and PSA seats separately when the roles differ</h2>
+    <p><a data-trial-campaign href="?example=separate-psa-seats#comparison-heading">Load the three-technician example</a>. All three technicians need RMM access. Two need a full PSA for contract and billing work, assuming the third can do their assigned work without a paid PSA seat.</p>
+    <p>At <a href="https://syncrosecure.com/pricing/">Syncro Core's published monthly rate</a> of $159 per user, three bundled seats cost <strong>$477 per month</strong>. At <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=rmm_ticketing_stack_cost&amp;utm_content=separate_psa_seats">Nizlo Scale's published monthly rates</a>, three RMM seats cost <strong>$99 per month</strong>. Two retained PSA seats at an illustrative $150 each bring the separate stack to <strong>$399 per month</strong>. If the third person needs a PSA seat, the same stack rises to <strong>$549 per month</strong>.</p>
+    <p>Compare permissions, ticket edits, client billing handoffs, and audit records before choosing a seat count. At $99 for RMM, the separate PSA can cost up to $378 a month before software costs match the $477 bundle. Replace the illustrative amount with your quote and enter any migration or integration labor separately. Published rates checked December 5, 2026. Amounts are USD before tax and add-ons.</p>
+  </section>
+
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
     <p><a data-trial-campaign href="?example=renewal-payback#comparison-heading">Load the 200-endpoint renewal example</a>. In this illustration, the current stack costs $700 a month, including $200 for ticketing. The proposed RMM and ticketing bundle costs $520 a month, plus $110 for a separate patching tool. Both options assume the same ongoing admin time, which is excluded from this example.</p>
@@ -149,7 +156,7 @@
     <p><a data-trial-campaign href="rmm-vs-psa-software.html">Separate RMM and PSA responsibilities</a><br />Map functional ownership before treating two products as substitutes.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 29, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","technicians","laborRate","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
@@ -164,6 +171,12 @@ const money = value => new Intl.NumberFormat("en-US", {
 
 const exampleKey = new URLSearchParams(window.location.search).get("example");
 const examples = new Map([
+  ["separate-psa-seats", {
+    currency: "USD",
+    scope: { endpoints: 100, technicians: 3, laborRate: 0 },
+    a: { Name: "Syncro Core monthly", Technician: 159 },
+    b: { Name: "Nizlo Scale with two PSA seats", Base: 79, Included: 1, Technician: 10, Ticketing: 300 },
+  }],
   ["hybrid-100-endpoints", {
     currency: "USD",
     scope: { endpoints: 100, technicians: 2, laborRate: 0 },
