@@ -6,12 +6,48 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-05T08:50:44Z</updated>
+  <updated>2026-12-05T13:58:36Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM remote access session authorization checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
+    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
+    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
+    <updated>2026-12-05T13:58:36Z</updated>
+    <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
+    <category term="remote-access" />
+    <category term="security" />
+    <category term="checklist" />
+    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
+  </entry>
+  <entry>
+    <title>RMM patch-compliance report template and calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html" />
+    <updated>2026-12-05T13:58:36Z</updated>
+    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
+    <category term="patch-management" />
+    <category term="calculator" />
+    <category term="reporting" />
+    <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
+  </entry>
+  <entry>
+    <title>Endpoint inventory template and CMDB spreadsheet</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html" />
+    <updated>2026-12-05T13:58:36Z</updated>
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=import_readiness#cmdb-import-readiness" />
+    <link rel="related" title="Work through two agent records after a reimage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=reimage_example#reimage-duplicate-example" />
+    <category term="inventory" />
+    <category term="cmdb" />
+    <summary>Download a free 23-field endpoint inventory CSV. A worked reimage example shows how to check whether two agent records refer to the same device, preserve the stable asset ID, and assign an owner when evidence conflicts.</summary>
+  </entry>
   <entry>
     <title>RMM evaluation scorecard and comparison template</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
@@ -84,16 +120,6 @@
     <summary>Compare verified Windows patch coverage across a fictional 1,400-device fleet. Reconcile unknown devices, pending reboots, confirmed installs, failures and deferrals before releasing the next ring. Includes the existing 24-check triage guide and evidence worksheet. Verify whether a Windows endpoint restarted after an update with a read-only PowerShell check and a worked UTC timeline.</summary>
   </entry>
   <entry>
-    <title>Endpoint inventory template and CMDB spreadsheet</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html" />
-    <updated>2026-12-05T01:58:30Z</updated>
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=import_readiness#cmdb-import-readiness" />
-    <category term="inventory" />
-    <category term="cmdb" />
-    <summary>Download a free 23-field endpoint inventory CSV for durable device identity, ownership, lifecycle, management state, source provenance, freshness, exceptions, and safer CMDB synchronization. Before importing, use the sample check to reconcile a renamed device, a stale record, and a conflicting owner against their original sources.</summary>
-  </entry>
-  <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_suite_vs_selective_replacement#separate-rmm-from-suite" />
@@ -136,19 +162,6 @@
     <category term="activation" />
     <category term="first endpoint" />
     <summary>If signing in lands you on the Enrollment list, use Install agent to resume first-device setup. The first-day guide also shows how to resume with a saved installer and verify a fresh check-in at the intended site before testing scripts or policies.</summary>
-  </entry>
-  <entry>
-    <title>RMM remote access session authorization checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
-    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
-    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
-    <updated>2026-11-30T09:33:25Z</updated>
-    <category term="remote-access" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Use the session ticket to record approval and have a second technician verify the result. The after-hours drill separates alert delivery, technician acknowledgement, and fallback escalation before an authorized remote session.</summary>
   </entry>
   <entry>
     <title>MSP client onboarding questionnaire</title>
@@ -863,16 +876,6 @@
     <category term="vendor-exit" />
     <category term="template" />
     <summary>Use thirty-two controls to plan contract review, inventory, exports, automation, credentials, replacement readiness, coexistence, cutover, source removal, access revocation, data disposition, commercial closure, acceptance, and stabilization.</summary>
-  </entry>
-  <entry>
-    <title>RMM patch-compliance report template and calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html" />
-    <updated>2026-11-08T00:00:00Z</updated>
-    <category term="patch-management" />
-    <category term="calculator" />
-    <category term="reporting" />
-    <summary>Download a free 20-field CSV report template and calculate strict verified patch compliance from an explicit endpoint denominator, with independent field context for scope, stale evidence, exception ownership, next actions, and verification.</summary>
   </entry>
   <entry>
     <title>RMM free trial: no credit card required</title>
