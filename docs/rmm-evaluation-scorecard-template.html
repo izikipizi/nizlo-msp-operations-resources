@@ -69,6 +69,16 @@
   </ol>
   <p>Use the <a href="windows-patch-policy-review-checklist.html#autopatch-and-rmm">patch ownership checklist</a> to record who installed the update, and the <a data-trial-campaign href="msp-tool-consolidation-savings-calculator.html#retained-tools-example">worked quote comparison</a> to model the costs that stay.</p>
 </section>
+<section class="note" aria-labelledby="month-end-reconciliation">
+  <h2 id="month-end-reconciliation">Rehearse month-end billing and reporting before switching</h2>
+  <p>If you plan to consolidate RMM and ticketing, test whether the proposed stack can reproduce one client’s invoice and service report. Use an anonymized closed month or synthetic records. Keep the same contract rules, cutoff, and time zone across candidates.</p>
+  <ol>
+    <li><strong>Reconcile the invoice.</strong> Compare eligible devices or users, service inclusions, approved ticket time, and exceptions against the agreement. If the baseline is 38 billable devices and the export shows 39, identify the extra record and check whether it was eligible at the cutoff. Do not bill from an unreconciled export.</li>
+    <li><strong>Rebuild the report.</strong> Trace one reported SLA result and one patch figure back to their tickets or device records. Keep offline devices, open tickets, and paused SLA timers visible so readers can explain how the figures were calculated.</li>
+    <li><strong>Time the handoff.</strong> Have a second technician repeat the close from the exports and written steps. Count manual corrections and minutes. Record which billing, ticketing, or reporting tools still need to stay.</li>
+  </ol>
+  <p>Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html">quote worksheet</a> to carry retained subscriptions into the comparison. Use the <a href="msp-tool-consolidation-savings-calculator.html#retained-tools-example">consolidation calculator</a> to account for recurring close time. Capture the report evidence under Reporting and the repeat run under Technician usability.</p>
+</section>
 <section class="calculator" aria-labelledby="calculator-title">
 <div class="calculator-head"><div><div class="eyebrow">Interactive · Runs in your browser</div><h2 id="calculator-title">Weighted RMM evaluation calculator</h2><p>Adjust the weights for your environment, then score only observed trial behavior. Nothing entered here is transmitted or saved.</p></div><button class="button" type="button" id="reset-scorecard">Reset</button></div>
 <p>Before scoring Windows patch management, compare the same approved update and reporting cutoff across candidates. Use the <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">worked fleet coverage example</a> to reconcile verified installs, pending reboots and unknown devices against the same device list.</p>
