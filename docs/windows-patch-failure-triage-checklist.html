@@ -172,6 +172,11 @@
         <h3>Worked example: the retry changes the console result</h3>
         <p>A patch job showed an error at 09:10 UTC. An approved retry was queued at 09:18 UTC. Preserve the initial job receipt, create a readable snapshot with <code>Get-WindowsUpdateLog</code>, and record when it was collected. Use the update identifier and matching endpoint events to separate the two attempts.</p>
         <p>After the retry finishes, generate a second snapshot if you need newer events. Keep the two collections separate. If the console says the retry succeeded but the latest scan still lists the update as missing, record both observations and hold closure until fresh endpoint evidence resolves the discrepancy.</p>
+        <h3 id="verify-post-update-restart">Verify a Windows restart after an update</h3>
+        <p>When a required restart is in doubt, record the boot time from the affected endpoint before and after the approved maintenance window. This read-only PowerShell command returns that timestamp in UTC.</p>
+        <p><code>(Get-CimInstance Win32_OperatingSystem -Property LastBootUpTime -ErrorAction Stop).LastBootUpTime.ToUniversalTime().ToString('o')</code></p>
+        <p>For example, if a patch reports success at 02:12 UTC and the boot time still reads 18:04 UTC the day before, the endpoint has no verified post-patch restart. If boot time advances to 02:24 UTC, check the System log for the restart type and correlate it with the original job. Then confirm the update or build and rerun the affected business-service check before closing the ticket. Record an unavailable result as unknown.</p>
+        <p>For the property and event providers, see <a href="https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-operatingsystem">Microsoft's operating system class reference</a> and <a href="https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-unexpected-reboots-system-event-logs">reboot event guidance</a>.</p>
         <h3 id="kb5132057-preview-evidence">Example: the November 2026 Windows 11 preview fails</h3>
         <p>Suppose one authorized Windows 11 25H2 x64 pilot device fails to install the optional KB5132057 preview. Keep the original error, build, architecture, attempt time and delivery channel with the job receipt. The channel tells you which instructions to check.</p>
         <ul>
