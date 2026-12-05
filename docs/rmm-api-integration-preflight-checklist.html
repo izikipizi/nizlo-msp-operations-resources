@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-11-28","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-05","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -56,6 +56,18 @@
     <li><strong>Check coverage.</strong> Use enough approved pilot devices to cross a page boundary. Reconcile unique device IDs against the expected inventory. Flag a scan that changes mid-run for review before sending the report.</li>
     <li><strong>Check customer grouping.</strong> Include two test customers with the same display name and group by stable customer ID. Preserve only the fields the reviewer needs.</li>
   </ul>
+</section>
+
+<section class="decision" id="customer-alert-coverage">
+  <h2>Test an open-alert report against customer inventory</h2>
+  <p>Build the first report with synthetic records. Make one row per customer ID, count unique endpoints from inventory, and count unique alerts whose status is <code>OPEN</code>. Use the same filters on every page. Send counts and collection time to reviewers. Keep hostnames and alert bodies out of this summary.</p>
+  <p>For Nizlo, check the <a href="https://nizlo.com/openapi.json">current OpenAPI contract</a> before connecting. <code>GET /customers</code> and <code>GET /devices?view=summary</code> require <code>devices.view</code>. <code>GET /alerts?status=OPEN</code> requires <code>alerts.view</code>. Keep the report within one authorized workspace and join by <code>customerId</code>, never by display name.</p>
+  <ul>
+    <li><strong>Two customers named Example Clinic.</strong> The first has two unique endpoints and two unique open alerts. The second has one endpoint and no open alerts. Expect two separate rows even if the same alert also appears on a second page.</li>
+    <li><strong>One alert with an unrecognized customer ID.</strong> Leave it out of all customer rows and account for it separately. Check the inventory coverage before attributing it to a customer.</li>
+    <li><strong>A denied or missing alert page.</strong> Mark alert counts unavailable. A complete, successful read with no matching alert IDs is the evidence needed to show zero.</li>
+  </ul>
+  <p><a data-trial-campaign href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=customer_alert_coverage">Review the Nizlo read API and token scope</a></p>
 </section>
 
 <section class="decision" id="powershell-first-read">
@@ -149,5 +161,5 @@ try {
 <aside class="disclosure"><strong>ManageEngine Endpoint Central MSP API scenario:</strong> use the <a href="https://nizlo.com/compare/manageengine-endpoint-central-msp-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=manageengine_endpoint_central_msp_alternative&amp;utm_content=api_integration_preflight">Endpoint Central MSP alternative comparison</a> to identify API, edition, deployment, tenant-boundary, authentication, permission, support, and pilot claims that need controlled integration tests and dated evidence.</aside>
 <aside class="disclosure"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. It can be used to assess Nizlo or any other RMM API. It is an operational starting point, not a security certification, penetration test, legal opinion, or guarantee.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script></body></html>
