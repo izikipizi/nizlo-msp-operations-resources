@@ -40,6 +40,11 @@
       </div>
       <section class="use"><h2>Definition of a completed RMM automation job</h2><p>A job is complete only when the intended endpoint state—not merely the console label—is verified for the correct tenant and durable device identity; every target is reconciled; privileged activity is attributable to an actor and script version; temporary access and artifacts are removed; and failures, exclusions, unknowns, and partial changes have owners and dated next actions.</p></section>
       <section class="use"><h2>When the job runs but the app fails to install</h2><p>If the endpoint ran the package, collect the installer exit code and log. Check any pending restart and confirm the expected app version on the device. Use the <a href="rmm-software-deployment-install-failed-troubleshooting-checklist.html">software deployment troubleshooting checklist</a> to distinguish installer failure from an incorrect detection rule.</p></section>
+      <section class="use" id="verify-the-canary-result">
+        <h2>Verify what the canary changed</h2>
+        <p>Suppose an approved script moves a scheduled inventory export to a new folder. On one representative test endpoint, record the original settings and capture a fresh test export before the change. After the job exits, run the same export and verify its new location and contents. Repeat after the next applicable policy refresh if another system manages that setting.</p>
+        <p>Hold the next wave if the export still uses its old location, the output is missing, or the setting reverts. Record the job, execution account, test timestamp, expected result, observed result, and who approves the next test. For more on setting up that test, see <a href="https://www.techwrix.com/the-15-minute-canary-test-before-endpoint-automation/">the 15-minute canary guide on Techwrix</a> by Nizlo founder Kip Ecklund.</p>
+      </section>
       <section class="use" id="restart-during-job">
         <h2>Check the endpoint before retrying a job interrupted by a restart</h2>
         <p>Suppose a package job starts at 02:03 UTC, its last progress arrives at 02:06, and the next endpoint check-in is at 02:14. A boot time inside that gap supports a restart during the job. It leaves open whether the package finished or whether the job lost its result.</p>
