@@ -6,12 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-05T18:11:13Z</updated>
+  <updated>2026-12-05T18:29:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Test an open-alert report against customer inventory</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
+    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
+    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
+    <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
+    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
+    <updated>2026-12-05T18:29:56Z</updated>
+    <category term="integration" />
+    <category term="security" />
+    <category term="checklist" />
+    <summary>Use synthetic records to test a read-only customer alert report. Separate customers with identical names, count duplicate alerts once, and show a missing page as unavailable rather than zero.</summary>
+  </entry>
   <entry>
     <title>RMM first-endpoint pilot acceptance checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
@@ -145,22 +162,6 @@
     <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains.</summary>
   </entry>
 
-  <entry>
-    <title>Test an open-alert report against customer inventory</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
-    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
-    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
-    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
-    <updated>2026-12-05T04:10:11Z</updated>
-    <category term="integration" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Use synthetic records to test a read-only customer alert report. Separate customers with identical names, count duplicate alerts once, and show a missing page as unavailable rather than zero.</summary>
-  </entry>
   <entry>
     <title>Verify the result of an RMM script on one canary</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
