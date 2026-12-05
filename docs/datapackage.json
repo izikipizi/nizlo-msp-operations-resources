@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.107.0",
+  "version": "1.108.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -96,6 +96,51 @@
     "MSP evidence readiness"
   ],
   "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "rmm-psa-month-end-rehearsal",
+      "title": "RMM and PSA month-end rehearsal worksheet",
+      "description": "Nine synthetic checks for reconciling invoice lines, SLA and patch reporting, close labor, and release approval during a pilot.",
+      "path": "templates/rmm-psa-month-end-rehearsal.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1705,
+      "hash": "sha256:c5a0bf625775a673b1658bec87fdd6fdd2f5f035629a93ed07c62048b896b4df",
+      "schema": {
+        "fields": [
+          {
+            "name": "Check",
+            "type": "string"
+          },
+          {
+            "name": "Example input",
+            "type": "string"
+          },
+          {
+            "name": "Expected result",
+            "type": "string"
+          },
+          {
+            "name": "Observed result",
+            "type": "string"
+          },
+          {
+            "name": "Evidence reference",
+            "type": "string"
+          },
+          {
+            "name": "Owner",
+            "type": "string"
+          },
+          {
+            "name": "Status",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "Check"
+      }
+    },
     {
       "profile": "tabular-data-resource",
       "name": "msp-professional-standards-evidence-readiness-checklist",

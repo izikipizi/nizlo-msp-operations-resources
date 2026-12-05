@@ -1,0 +1,10 @@
+Check,Example input,Expected result,Observed result,Evidence reference,Owner,Status
+Billing period and time zone,"November 2026 agreement uses America/New_York","Use the same cutoff in device, time, and reporting exports",,,,
+Billable device count,"38 eligible devices and one device enrolled after the cutoff","Invoice basis is 38; keep the extra record in the exception log",,,,
+Duplicate device identifier,"Two records for one laptop after an agent reinstall","Bill the laptop once and document both source IDs",,,,
+Billable technician time,"240 logged minutes; 30 pending approval; 60 of the 210 approved minutes are eligible overage","Use 210 approved minutes as the basis; separate the 60 eligible overage minutes before calculating any charge",,,,
+Invoice line and amount,"38 devices at USD 18 per device and one approved overage hour at USD 125","Expect USD 684 for devices and USD 125 for labor; subtotal USD 809 before tax",,,,
+SLA report denominator,"19 eligible closed tickets; 18 met the SLA; one open ticket stays in the backlog","Report 18 of 19 met (94.7 percent); keep the open ticket visible outside the closed-ticket measure",,,,
+Windows patch status,"38 devices in scope; 35 verified installed; 2 need a restart; 1 is offline and unknown","Report 35 of 38 verified; show the 2 restart cases and 1 unknown separately",,,,
+Manual-work time,"First run takes 23 minutes; second operator takes 18 minutes after reading the handoff","Record both measurements and list the retained tools and each manual step",,,,
+Release decision,"An unexplained count or invoice difference remains open","Hold invoicing or publication until the billing owner and service desk lead resolve and sign off",,,,
