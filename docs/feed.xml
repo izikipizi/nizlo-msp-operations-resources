@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-05T17:07:53Z</updated>
+  <updated>2026-12-05T17:55:55Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP QBR agenda and client report checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_service_baseline&amp;utm_content=worked_example#qbr-30-day-baseline" />
+    <link rel="related" title="Work through two patch decisions at the QBR" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_patch_decisions&amp;utm_content=worked_example#qbr-patch-decisions" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-qbr-agenda-client-report-checklist.csv" />
+    <updated>2026-12-05T17:55:55Z</updated>
+    <category term="service-delivery" /><category term="client-reporting" /><category term="template" />
+    <summary>Build a 30-day MSP service baseline before renewal. See a worked ticket-response example with missing timestamps, reconcile endpoint coverage, and test an escalation handoff. Use the existing CSV to assign a next action, owner, and evidence to each gap.</summary>
+  </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
@@ -335,16 +345,6 @@
     <updated>2026-11-28T17:55:38Z</updated>
     <category term="operations" /><category term="software deployment" /><category term="application installation" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Use 24 vendor-neutral checks to separate package delivery, prerequisite, installer, security-control, detection, partial-state, and reporting failures before safely retrying a remote software deployment. Includes a tested PowerShell example that helps verify whether the job runner receives a native installer exit code.</summary>
-  </entry>
-  <entry>
-    <title>MSP QBR agenda and client report checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html" />
-    <link rel="related" title="Work through two patch decisions at the QBR" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_patch_decisions&amp;utm_content=worked_example#qbr-patch-decisions" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-qbr-agenda-client-report-checklist.csv" />
-    <updated>2026-11-28T14:58:27Z</updated>
-    <category term="service-delivery" /><category term="client-reporting" /><category term="template" />
-    <summary>Run an evidence-led MSP quarterly business review with twenty-four agenda items covering scope, service health, endpoint coverage, alerts, patching, security, automation, projects, continuity, commercial decisions, and named actions. The worked patch example shows how to report 108 verified devices out of 120 and assign next steps for the 12 unresolved devices.</summary>
   </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
