@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-05T19:31:24Z</updated>
+  <updated>2026-12-05T20:07:28Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -15,7 +15,8 @@
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_midterm_seat_cost#midterm-technician-seat" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats#seasonal-technician-seats" />
+    <link rel="related" title="Price a technician seat added mid-contract" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_midterm_seat_cost#midterm-technician-seat" />
     <link rel="related" title="Compare billing units at 50 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_billing_units_50_devices#compare-billing-units-at-50" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hybrid_100_endpoint_quote#hybrid-100-endpoint-example" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_to_pilot#quote-example" />
@@ -34,11 +35,11 @@
     <link rel="related" title="Edit the first-year budget for 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-ceiling-50&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=quote_calculator#calculator-form" />
     <link rel="related" title="Compare monthly and yearly rates at the Helios device threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=helios_device_threshold#helios-50-device-threshold" />
     <link rel="related" title="Compare a suite with selective replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_suite_vs_selective_replacement#separate-rmm-from-suite" />
-    <updated>2026-12-05T19:31:24Z</updated>
+    <updated>2026-12-05T20:07:28Z</updated>
     <category term="pricing" />
     <category term="selection" />
     <category term="template" />
-    <summary>Compare RMM quotes over the same period. A worked example shows the cost of adding a technician mid-contract when the seat shares the existing renewal date or starts a separate term. Record both service dates and invoice dates before approving an added seat.</summary>
+    <summary>Compare full-year technician seats, seasonal add-ons, and a monthly seat minimum across the same year. The worksheet includes a worked example for an MSP with nine full-time technicians and four people on temporary assignments.</summary>
   </entry>
   <entry>
     <title>Keep your RMM or bundle backup? A worked quote comparison</title>
