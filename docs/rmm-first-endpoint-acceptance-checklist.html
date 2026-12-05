@@ -16,7 +16,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"RMM first-endpoint pilot acceptance checklist",
 "description":"A vendor-neutral CSV with five evidence gates for accepting the first endpoint in an RMM pilot: identity, controlled alerting, authorized action receipts, patch reconciliation, and clean removal.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-11-28","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-05","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM pilot checklist","RMM proof of concept","first endpoint","RMM acceptance criteria","MSP software evaluation"],
 "variableMeasured":["Acceptance gate","Success criterion","Evidence","Stop condition","Owner","Status"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-endpoint-acceptance.csv","encodingFormat":"text/csv"},
@@ -39,6 +39,11 @@
 <p>Save the installer version and signer, the device's first check-in time, and its assigned customer, site, and policy together. If one device appears under the right customer but the wrong site, use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#nizlo-first-device-wrong-site">site placement check for Nizlo</a> before running jobs. If the workspace or customer is wrong, or the device appears twice, pause remote actions and ask the owner to verify enrollment and access.</p>
 <p>For the installer, access, alert, and removal checks that surround that first check-in, use <a href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes">TechNovice's first 30 minutes after installing an RMM agent</a>, written by Nizlo's founder. Add the results to the <a href="rmm-security-evidence-checklist.html#first-30-minutes">security evidence checklist</a> before deciding whether to expand the pilot.</p>
 <p>If you need a worksheet your team can adapt and redistribute, use the <a data-trial-campaign href="rmm-pilot-test-evidence-pack.html">RMM pilot test evidence pack</a>, available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+</section>
+<section class="note" aria-labelledby="downloaded-but-no-check-in">
+<h2 id="downloaded-but-no-check-in">When the installer downloaded but the device hasn’t checked in</h2>
+<p>In a one-device pilot, the browser shows a completed download at 09:10 and the console still has no device at 09:25. Record download as complete and leave acceptance open. Check whether the installer ran on the intended computer, then record the installation result and whether the documented agent service exists. For Nizlo on Windows, use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-agent-service-after-install">read-only agent service check</a>.</p>
+<p>If setup finished and the service is running, give the workspace owner the device name, installer version, intended workspace and site, and the attempt time with time zone. Ask the owner to verify accepted enrollment separately from the first online check-in. Keep the installer and enrollment credentials out of the ticket. Close the identity and placement gate after the expected device appears in the intended site and reports fresh data.</p>
 </section>
 <section class="note" aria-labelledby="field-refresh-handoff">
 <h2 id="field-refresh-handoff">Hand a replacement PC from the field team to the service desk</h2>
