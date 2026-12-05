@@ -53,7 +53,7 @@
         "headline":"RMM Remote Access Session Authorization Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, conducting, auditing, revoking, and reviewing RMM remote-access sessions.",
         "datePublished":"2026-11-04",
-        "dateModified":"2026-11-30",
+        "dateModified":"2026-12-05",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html",
@@ -161,6 +161,16 @@ Session closure, temporary access revocation and follow-up owner</pre>
         <p>Apply the same test to each candidate. For Nizlo’s supported Windows workflow, see <a data-trial-campaign href="https://nizlo.com/solutions/rmm-with-remote-access?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_access_pilot&amp;utm_content=second_technician_review">RMM with built-in remote access</a>.</p>
         <h3 id="remote-pilot-two-computers">Prepare the two computers for the Windows pilot</h3>
         <p>On the computer you manage, enroll the Nizlo endpoint agent and verify its current check-in, customer, and site before opening the ticket. On the approved technician PC, use the <a data-trial-campaign href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_access_pilot&amp;utm_content=technician_client#technician-setup">official Nizlo Remote setup</a>. The technician PC does not need to be enrolled to connect. Verify the technician’s permission for the managed endpoint, then start from that endpoint’s record.</p>
+      </section>
+      <section class="use" aria-labelledby="remote-access-scope-check">
+        <h2 id="remote-access-scope-check">Check that a technician can reach only the approved site</h2>
+        <p>Use two noncritical lab endpoints in separate test sites and one technician test account. Give the account remote-support permission for Site A only. Have the reviewer record the assigned role, site, test endpoint IDs, and expected results before the pilot starts.</p>
+        <ol>
+          <li><strong>Site A should work.</strong> Match the approved test ticket to the endpoint record. Complete one harmless attended action with consent where required, close the session, and verify the session record.</li>
+          <li><strong>Site B should stay out of scope.</strong> Use the ordinary console with the test account. If the endpoint is hidden, record that result. If the product intentionally shows inventory across sites, confirm the remote-support action is unavailable or denied before a session starts. Record the visible outcome for the reviewer.</li>
+          <li><strong>Retest after removal.</strong> Remove the temporary Site A permission, open a fresh console session as the test technician, and check that Site A no longer permits a new remote session. Keep the approval and removal times with the pilot record.</li>
+        </ol>
+        <p>Move to a broader pilot only after the positive and negative results match the approved scope and a second technician can review the evidence.</p>
       </section>
       <section class="use" aria-labelledby="after-hours-alert-to-session">
         <h2 id="after-hours-alert-to-session">Test 24/7 monitoring and the after-hours response separately</h2>
