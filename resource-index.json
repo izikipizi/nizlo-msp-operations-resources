@@ -5,7 +5,7 @@
     "url": "https://nizlo.com/",
     "resources_url": "https://nizlo.com/tools"
   },
-  "updated": "2026-11-25",
+  "updated": "2026-12-05",
   "resources": [
     {
       "id": "windows-patch-maintenance-window-calculator",
@@ -1105,6 +1105,17 @@
     }
   ],
   "templates": [
+    {
+      "id": "rmm-psa-month-end-rehearsal",
+      "title": "RMM and PSA month-end rehearsal worksheet",
+      "category": "selection",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=resource_index&utm_medium=resource&utm_campaign=rmm_month_end_reconciliation&utm_content=worksheet#month-end-reconciliation",
+      "download_url": "https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv",
+      "format": "text/csv",
+      "controls": 9,
+      "access": "public",
+      "account_required": false
+    },
     {
       "id": "rmm-agent-repair-reinstall-decision-matrix",
       "title": "Offline RMM agent repair or reinstall decision matrix",
