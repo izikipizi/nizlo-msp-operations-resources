@@ -40,6 +40,11 @@
       li + li { margin-top:.55rem; }
       .use,.sources,.faq { margin:0 0 4rem; padding:1.5rem; border-left:4px solid var(--teal); background:var(--panel); }
       .sources ul { margin-bottom:0; }
+      .evidence-table { overflow-x:auto; }
+      .evidence-table table { width:100%; min-width:34rem; border-collapse:collapse; }
+      .evidence-table caption { text-align:left; font-weight:800; margin-bottom:.5rem; }
+      .evidence-table th,.evidence-table td { padding:.6rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+      .evidence-table:focus-visible { outline:2px solid var(--soft); outline-offset:2px; }
       .faq details { padding:1rem 0; border-top:1px solid var(--line); }
       .faq details:first-of-type { border-top:0; }
       .faq summary { cursor:pointer; font-weight:850; }
@@ -184,7 +189,24 @@
           <li>After each PC reconnects, record three results separately: whether the PC restarted, whether Windows shows the expected update or build, and whether the console clears the pending-restart state after its next documented refresh. Record the time at which each result becomes visible.</li>
           <li>Compare the two restart paths within each tool first. If a manual restart leaves a console pending even though a fresh endpoint scan confirms installation, preserve both receipts and ask that vendor how it reconciles restarts outside the prompt. Keep third-party application updates in a separate test.</li>
         </ol>
-        <p>See <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings">Microsoft's update-ring settings</a> for deadlines and restart behavior, then record both runs in the <a href="templates/windows-update-log-evidence-worksheet.csv" download>Windows Update evidence worksheet</a>.</p>
+        <h4 id="restart-pilot-worked-example">Read a disagreement between the endpoint and the console</h4>
+        <p>In this illustration, each endpoint's boot time advanced after the restart action, and a fresh endpoint check confirmed the same approved update. All times are UTC. The labels Tool A and Tool B represent hypothetical tools.</p>
+        <div class="evidence-table" role="region" aria-labelledby="restart-pilot-worked-example" tabindex="0">
+          <table>
+            <caption>Illustrative evidence from four lab PCs</caption>
+            <thead>
+              <tr><th scope="col">Pilot PC</th><th scope="col">Restart path</th><th scope="col">New boot time</th><th scope="col">Update verified</th><th scope="col">First fresh console result</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Tool A · PC 1</th><td>Update prompt</td><td>02:14</td><td>02:17</td><td>02:27 · Cleared</td></tr>
+              <tr><th scope="row">Tool A · PC 2</th><td>Start menu</td><td>02:15</td><td>02:18</td><td>02:28 · Still pending</td></tr>
+              <tr><th scope="row">Tool B · PC 3</th><td>Update prompt</td><td>02:16</td><td>02:19</td><td>02:26 · Cleared</td></tr>
+              <tr><th scope="row">Tool B · PC 4</th><td>Start menu</td><td>02:17</td><td>02:20</td><td>02:29 · Cleared</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For PC 2, confirm that the console's underlying device observation is newer than 02:18. If only the dashboard refreshed, wait for the documented device scan and leave the console result unverified. If the device observation is fresh and still shows pending, keep the conflicting records and escalate the reconciliation before authorizing another reboot.</p>
+        <p>See <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings">Microsoft's update-ring settings</a> for deadlines and restart behavior. Record all four runs in the <a href="templates/windows-update-log-evidence-worksheet.csv" download>Windows Update evidence worksheet</a>.</p>
         <h3 id="kb5132057-preview-evidence">Example: the November 2026 Windows 11 preview fails</h3>
         <p>Suppose one authorized Windows 11 25H2 x64 pilot device fails to install the optional KB5132057 preview. Keep the original error, build, architecture, attempt time and delivery channel with the job receipt. The channel tells you which instructions to check.</p>
         <ul>
