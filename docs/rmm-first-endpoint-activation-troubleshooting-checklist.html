@@ -50,6 +50,7 @@
 <li><a href="#installer-warning-evidence">Chrome or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
+<li><a href="#mac-setup-terminal">The Mac setup file is ready to run</a></li>
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#agent-installed-no-check-in">The installer ran and the device has never checked in</a></li>
 <li><a href="#online-inventory-empty">The device is online, but inventory is still empty</a></li>
@@ -83,9 +84,14 @@
 <p>If a download started, open the target computer's browser downloads list and confirm the file finished saving before you try to run it. If it is incomplete and the installer setup is still open, choose <strong>Download MSI</strong> again for Windows or <strong>Download again</strong> for Mac or Linux. This retries the prepared package. If the setup is closed or the link has expired, return to Enrollment in the same workspace and prepare one fresh package. If a browser or Windows warning stopped it, <a href="#installer-warning-evidence">record the warning and verify the installer source</a> before retrying.</p>
 <ol>
 <li>Open <a href="https://app.nizlo.com/admin/enrollment">Nizlo Enrollment</a> in your existing workspace. Select <strong>Install agent</strong> and verify the customer, site, and platform for the authorized test computer.</li>
-<li>If you prepared the package from your own workstation, use your approved software delivery method to get the workspace-specific installer onto the target computer. Keep private installer links and enrollment credentials within that approved workflow. If the original download link has expired or was scoped to the wrong customer or site, prepare a fresh, correctly scoped package.</li>
-<li>On Windows or macOS, open the completed installer on the approved target computer. On Linux, verify <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#ubuntu-first-device">the Ubuntu version and architecture</a>, then open Terminal on that device and follow the command shown in Enrollment for the downloaded Linux setup file. If your browser saved it outside Downloads, use the actual saved path.</li>
-<li>In the same Nizlo workspace, confirm the expected hostname, customer, site, and a fresh check-in. If setup finished and the device is still absent, use the <a href="#windows-agent-service-after-install">Nizlo Windows service check</a> or the <a href="#agent-installed-no-check-in">general enrollment checks</a> before generating another installer.</li>
+<li>Download the reusable Nizlo Windows MSI on the PC you want to enroll. For a deployment method intended for distribution, follow the instructions in Enrollment and keep private links and credentials inside your approved delivery workflow. If a link has expired or belongs to the wrong customer or site, prepare a fresh package for the intended device.</li>
+<li>Follow the step for your platform.
+<ul>
+<li><strong>Windows:</strong> Open the completed MSI on the approved target PC after checking any browser or Windows warning. Approve the administrator prompt only for the verified installer.</li>
+<li id="mac-setup-terminal"><strong>macOS:</strong> On the authorized Mac, open Terminal and run <code>bash ~/Downloads/Install-Nizlo-Agent.command</code> if the browser saved it there. If the file has a different name or location, type <code>bash</code> followed by a space, drag the actual downloaded file from Finder into Terminal, and press Return. Approve the Mac administrator prompt when requested. Delete the setup file after installation because it contains a private enrollment credential.</li>
+<li><strong>Linux:</strong> Verify <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#ubuntu-first-device">the Ubuntu version and architecture</a>. Open Terminal on the target device and follow the command in Enrollment for the downloaded setup file. Use the actual saved path.</li>
+</ul></li>
+<li>In the same Nizlo workspace, confirm the expected hostname, customer, site, and a fresh check-in. If setup finished and the device is still absent, use the <a href="#windows-agent-service-after-install">Nizlo Windows service check</a> on Windows or the <a href="#agent-installed-no-check-in">general enrollment checks</a> on other platforms before generating another installer.</li>
 </ol>
 </article>
 <article aria-labelledby="windows-agent-service-after-install">

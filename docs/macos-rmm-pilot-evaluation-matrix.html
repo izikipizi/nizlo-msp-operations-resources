@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-10","dateModified":"2026-11-28","version":"2026-11-10",
+  "datePublished":"2026-11-10","dateModified":"2026-12-05","version":"2026-11-10",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-entered macOS RMM pilot review with evidence links, bounded tests, pass criteria, stop conditions, owners, exceptions, and retest dates.",
   "keywords":["macOS RMM","Mac RMM","RMM for Mac","macOS RMM checklist","Mac RMM evaluation","Apple silicon RMM","RMM MDM coexistence"],
@@ -70,7 +70,7 @@
   <h2 id="one-mac-pilot">Start the pilot with one Mac</h2>
   <ol>
     <li>Choose one authorized, noncritical Mac. Record its architecture, expected customer and site, and the MDM that owns configuration profiles and updates.</li>
-    <li>Install the matching package. Verify the device appears in the expected site, then refresh inventory and confirm that the console shows a new check-in. A device in the wrong site or a stale check-in needs investigation before the pilot expands.</li>
+    <li>Install the matching package. If Nizlo Enrollment downloaded a setup file, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#mac-setup-terminal">follow the Mac Terminal steps for the saved file</a>. Verify the device appears in the expected site, then refresh inventory and confirm that the console shows a new check-in. A device in the wrong site or a stale check-in needs investigation before the pilot expands.</li>
     <li>Record remote support separately. Use the normal technician role and <a href="#mac-remote-support-decline">test both declining and approving an attended request</a>. Confirm access ends when the approved session closes.</li>
   </ol>
   <p>Enter the check-in time, evidence link, owner, and retest date in the <a href="templates/macos-rmm-pilot-evaluation-matrix.csv" download>pilot CSV</a>. Carry the result into the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#first-day-evidence">first-day trial record</a> and use the full Mac matrix before expanding beyond the test device.</p>
