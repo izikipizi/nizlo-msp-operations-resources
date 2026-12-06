@@ -77,11 +77,22 @@ function parseCsvHeader(source) {
 const allFiles = await listFiles(docsRoot);
 const htmlFiles = allFiles.filter((path) => path.endsWith(".html"));
 const sitemap = await readFile(join(docsRoot, "sitemap.xml"), "utf8");
-const sitemapUrls = new Set(
-  [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]),
+const sitemapEntries = Array.from(
+  sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),
+  ([, url]) => url,
 );
+const sitemapUrls = new Set(sitemapEntries);
 
 const errors = [];
+const publishedUrls = new Set(allFiles.map(localUrlFor));
+if (sitemapUrls.size !== sitemapEntries.length) {
+  errors.push("docs/sitemap.xml: duplicate URLs");
+}
+for (const url of sitemapUrls) {
+  if (!publishedUrls.has(url)) {
+    errors.push(`docs/sitemap.xml: URL has no published canonical file: ${url}`);
+  }
+}
 
 const [repositoryIndex, hostedIndex] = await Promise.all(
   [repositoryRoot, docsRoot].map(async (directory) =>
@@ -102,7 +113,7 @@ if (!isDeepStrictEqual(repositoryIndex, hostedIndex)) {
 }
 
 const publishedPaths = new Set(
-  allFiles.map((path) => new URL(localUrlFor(path)).pathname),
+  Array.from(publishedUrls, (url) => new URL(url).pathname),
 );
 for (const group of ["resources", "templates", "datasets"]) {
   for (const { id, ...fields } of repositoryIndex[group]) {
@@ -292,6 +303,13 @@ for (const path of htmlFiles) {
     }
     if (!sitemapUrls.has(canonical)) {
       throw new Error(`${relativePath}: canonical is absent from sitemap.xml`);
+    }
+    for (const [meta] of source.matchAll(/<meta\b[^>]*>/gi)) {
+      if (!/\sname\s*=\s*(["'])(?:robots|googlebot)\1/i.test(meta)) continue;
+      const content = meta.match(/\scontent\s*=\s*(["'])(.*?)\1/i)?.[2] ?? "";
+      if (/(?:^|[\s,])(?:noindex|none)(?=$|[\s,])/i.test(content)) {
+        throw new Error(`${relativePath}: sitemap page is marked noindex`);
+      }
     }
 
     const h1Count = (source.match(/<h1(?:\s|>)/g) ?? []).length;
