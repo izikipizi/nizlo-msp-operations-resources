@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-10","dateModified":"2026-12-05","version":"2026-11-10",
+  "datePublished":"2026-11-10","dateModified":"2026-12-06","version":"2026-11-10",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-entered macOS RMM pilot review with evidence links, bounded tests, pass criteria, stop conditions, owners, exceptions, and retest dates.",
   "keywords":["macOS RMM","Mac RMM","RMM for Mac","macOS RMM checklist","Mac RMM evaluation","Apple silicon RMM","RMM MDM coexistence"],
@@ -69,12 +69,17 @@
 <section class="note" aria-labelledby="one-mac-pilot">
   <h2 id="one-mac-pilot">Start the pilot with one Mac</h2>
   <ol>
-    <li>Choose one authorized, noncritical Mac. Record its architecture, expected customer and site, and the MDM that owns configuration profiles and updates.</li>
+    <li>Choose one authorized, noncritical Mac. <a href="#match-mac-installer">Confirm the Mac’s hardware type</a>, then record the expected customer and site and the MDM that owns configuration profiles and updates.</li>
     <li>Install the matching package. If Nizlo Enrollment downloaded a setup file, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#mac-setup-terminal">follow the Mac Terminal steps for the saved file</a>. Verify the device appears in the expected site, then refresh inventory and confirm that the console shows a new check-in. A device in the wrong site or a stale check-in needs investigation before the pilot expands.</li>
     <li>Record remote support separately. Use the normal technician role and <a href="#mac-remote-support-decline">test both declining and approving an attended request</a>. Confirm access ends when the approved session closes.</li>
   </ol>
   <p>Enter the check-in time, evidence link, owner, and retest date in the <a href="templates/macos-rmm-pilot-evaluation-matrix.csv" download>pilot CSV</a>. Carry the result into the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#first-day-evidence">first-day trial record</a> and use the full Mac matrix before expanding beyond the test device.</p>
     <p>Before enrolling another Mac, <a href="#mac-sleep-and-reconnect">check what happens after sleep and reconnect</a>, especially if your users work away from the office.</p>
+</section>
+<section class="note" aria-labelledby="match-mac-installer">
+  <h2 id="match-mac-installer">Choose the Apple silicon or Intel RMM installer</h2>
+  <p>On the Mac you intend to manage, open <strong>Apple menu → About This Mac</strong>. When it shows an Apple chip, choose <strong>Apple silicon</strong> in Enrollment. When it shows an Intel processor, choose <strong>Intel</strong>. Check the target Mac even if you prepare the installer from a different computer. <a href="https://support.apple.com/en-us/116943">Apple’s hardware identification guide</a> shows both cases.</p>
+  <p><strong>Example:</strong> An Apple-silicon Mac can run Intel software through <a href="https://developer.apple.com/documentation/Apple-Silicon/about-the-rosetta-translation-environment">Rosetta</a>. If the software you are checking is Intel-based but About This Mac shows an Apple chip, select the Apple-silicon installer. Keep the intended customer and site with the device record, then confirm a fresh check-in in that site before running other pilot tests.</p>
 </section>
   <section class="note" aria-labelledby="mac-sleep-and-reconnect">
     <h2 id="mac-sleep-and-reconnect">Verify that the same Mac checks in after sleep</h2>
@@ -104,6 +109,6 @@
 <aside class="note"><strong>Do not store secrets in the worksheet:</strong> link to approved evidence systems. Do not place FileVault recovery keys, passwords, tokens, private keys, customer data, or support-session contents in this CSV.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform with a native macOS agent, maintains this vendor-neutral template. The worksheet does not claim that Nizlo or any other vendor passes every control.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="citation.html">Citation</a> · <a href="resource-index.json">Machine-readable index</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="citation.html">Citation</a> · <a href="resource-index.json">Machine-readable index</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script src="assets/trial-campaign.js?v=20261127" defer></script>
 </body></html>
