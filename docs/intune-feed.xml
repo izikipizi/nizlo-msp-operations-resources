@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-05T04:31:59Z</updated>
+  <updated>2026-12-06T22:23:26Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Compare Intune Remediations and RMM jobs when a laptop reconnects</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#intune-remediation-pilot</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=remediation_pilot#intune-remediation-pilot" />
+    <link rel="related" href="https://learn.microsoft.com/en-us/intune/device-management/tools/deploy-remediations" />
+    <updated>2026-12-06T22:23:26Z</updated>
+    <category term="intune" />
+    <category term="remediations" />
+    <summary>Use one approved Windows laptop and verify detection, missed schedules, recovery and the no-repair result separately. Measure a returning laptop before choosing the owner for each job.</summary>
+  </entry>
   <entry>
     <title>Test both Windows restart paths after a deferral</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#compare-restart-after-deferral</id>
