@@ -65,6 +65,11 @@
     </script>
     <style>
       :root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(1020px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back,.muted{color:var(--muted)}main{padding:4.5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:920px;margin:.65rem 0 1rem;font-size:clamp(2.5rem,7vw,5.1rem);line-height:.98;letter-spacing:-.05em}.lede{max-width:830px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3rem}.button{display:inline-flex;padding:.8rem 1.05rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}section{margin:3rem 0}h2{margin:0 0 .7rem;font-size:2rem;line-height:1.15}.decision{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.card{padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}.card h3{margin:.1rem 0 .45rem}.card p{margin:0;color:var(--muted)}table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}th,td{padding:1rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{color:#8be7e4}.note{margin-top:1.2rem;padding:1.35rem 1.5rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:760px){main{padding-top:3.5rem}.decision{grid-template-columns:1fr}table{display:block;overflow-x:auto}footer{flex-direction:column}}
+      #session-calculator{margin-top:1.25rem;max-width:48rem}
+      #session-calculator label,#session-calculator output{display:block;margin-top:.85rem;font-weight:700}
+      #session-calculator textarea{display:block;width:100%;min-height:6rem;margin:.35rem 0 .8rem;padding:.7rem;border:1px solid var(--muted);border-radius:.55rem;background:var(--bg);color:var(--text);font:inherit;resize:vertical}
+      #session-calculator button{font:inherit;font-weight:800;cursor:pointer}
+      #session-calculator :is(textarea,button):focus-visible{outline:3px solid #8be7e4;outline-offset:3px}
     </style>
   </head>
   <body>
@@ -73,7 +78,7 @@
       <p class="eyebrow">Vendor-neutral buying guide</p>
       <h1>RMM vs remote desktop software: do you need access, operations, or both?</h1>
       <p class="lede">Remote desktop software lets a technician view or control a computer. RMM adds ongoing endpoint identity, health, alerts, inventory, patch workflows, automation, reporting, and often multi-tenant operating controls. One can include the other, but they are not the same buying decision.</p>
-      <div class="actions"><a class="button primary" href="#checks">Use the eight checks</a><a class="button" href="rmm-remote-access-not-connecting-troubleshooting-checklist.html">Troubleshoot a failed session</a><a class="button" href="https://nizlo.com/guides/what-is-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=what_is_rmm&amp;utm_content=remote_desktop_comparison">Learn what an RMM does</a><a class="button" href="https://nizlo.com/guides/rmm-vs-remote-desktop?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=comparison_checklist">Read the full RMM vs remote desktop guide</a><a class="button" href="https://nizlo.com/compare/goto-resolve-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=goto_resolve_alternative&amp;utm_content=remote_desktop_buyer_checks">Apply the checks to GoTo Resolve</a><a class="button" href="https://nizlo.com/guides/rmm-vs-mdm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=remote_desktop_comparison">Compare RMM with MDM</a><a class="button" href="https://nizlo.com/remote-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop">See one disclosed RMM example</a></div>
+      <div class="actions"><a class="button primary" href="#checks">Use the eight checks</a><a class="button" href="#session-calculator-title">Calculate session overlap</a><a class="button" href="rmm-remote-access-not-connecting-troubleshooting-checklist.html">Troubleshoot a failed session</a><a class="button" href="https://nizlo.com/guides/what-is-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=what_is_rmm&amp;utm_content=remote_desktop_comparison">Learn what an RMM does</a><a class="button" href="https://nizlo.com/guides/rmm-vs-remote-desktop?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=comparison_checklist">Read the full RMM vs remote desktop guide</a><a class="button" href="https://nizlo.com/compare/goto-resolve-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=goto_resolve_alternative&amp;utm_content=remote_desktop_buyer_checks">Apply the checks to GoTo Resolve</a><a class="button" href="https://nizlo.com/guides/rmm-vs-mdm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=remote_desktop_comparison">Compare RMM with MDM</a><a class="button" href="https://nizlo.com/remote-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop">See one disclosed RMM example</a></div>
 
       <section aria-labelledby="decision-title">
         <h2 id="decision-title">Start with the job to be done</h2>
@@ -127,6 +132,18 @@
         <p>Suppose four technicians need their own logins, two technicians typically work at the same time, and one sometimes supports two devices at once. At that peak you have four named operators, two active technicians, and three simultaneous sessions. An unattended pool is another count. If 30 devices need unattended access, record 30 even if only two are connected at once.</p>
         <p>Take a representative week of session start and end times to the vendor. Ask which count the quote bills and confirm what happens at the limit. For named access and session allowances, see the <a href="https://nizlo.com/compare/anydesk-alternative?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_support_licensing&amp;utm_content=concurrency_example">AnyDesk comparison</a>. For technician capacity versus unattended-device plans, see the <a href="https://nizlo.com/compare/zoho-assist-alternative?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_support_licensing&amp;utm_content=concurrency_example">Zoho Assist comparison</a>. Price continuous monitoring and patching separately if your remote-support quote leaves those jobs with another tool.</p>
         <p>If two technicians regularly overlap, compare two concurrent technician licenses against two named RMM seats. If they work separate shifts, model one shared concurrent license and verify how many device sessions each technician can open. The <a data-trial-campaign href="https://nizlo.com/compare/screenconnect-alternative?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_support_licensing&amp;utm_content=screenconnect_standard_vs_core">worked ScreenConnect and Nizlo comparison</a> puts both scenarios on the same annual billing basis.</p>
+          <form id="session-calculator" class="card" aria-labelledby="session-calculator-title">
+            <h3 id="session-calculator-title">Calculate peak session overlap</h3>
+            <p id="session-help">Use one representative shift in a single time zone. Enter one line per session as technician ID, start, and end in 24-hour time. Use aliases, split overnight work at midnight, and use 24:00 as an end time only. The calculation runs in this page.</p>
+            <label for="session-rows">Session log</label>
+            <textarea id="session-rows" rows="4" maxlength="20000" aria-describedby="session-help" spellcheck="false">tech-a,09:00,09:45
+tech-b,09:15,09:40
+tech-a,09:20,09:35
+tech-c,09:45,10:10</textarea>
+            <button type="submit" class="button primary">Calculate peak overlap</button>
+            <output id="session-result" for="session-rows" role="status"></output>
+            <p>Count anyone who needs a named login separately if they are absent from the log. List unattended devices separately too. Repeat for a busier shift before sizing the quote.</p>
+          </form>
       </section>
 
       <section aria-labelledby="faq-title">
@@ -143,5 +160,67 @@
     </main>
     <footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="https://nizlo.com/guides/rmm-evaluation-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop">RMM evaluation checklist</a> · <a href="rmm-remote-access-session-authorization-checklist.html">Remote-access authorization</a> · <a href="./">Resource library</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
+    <script>
+
+      (() => {
+        const form = document.getElementById("session-calculator");
+        const input = document.getElementById("session-rows");
+        const result = document.getElementById("session-result");
+
+        function minutes(value, allowMidnight) {
+          if (allowMidnight && value === "24:00") return 1440;
+          if (!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value)) return null;
+          const [hours, mins] = value.split(":").map(Number);
+          return hours * 60 + mins;
+        }
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const rows = input.value.split(/\r?\n/);
+          const events = [];
+          const technicians = new Set();
+
+          for (const [index, row] of rows.entries()) {
+            if (!row.trim()) continue;
+            const [technician, start, end, ...extra] = row.split(",").map((value) => value.trim());
+            const from = minutes(start, false);
+            const to = minutes(end, true);
+            if (!/^[a-z0-9_-]{1,32}$/i.test(technician) ||
+                from === null || to === null || from >= to || extra.length) {
+              result.textContent = "Line " + (index + 1) + " needs a technician ID and two times in order, such as tech-a,09:00,09:30.";
+              return;
+            }
+            const id = technician.toLowerCase();
+            technicians.add(id);
+            events.push({ id, time: from, change: 1 }, { id, time: to, change: -1 });
+          }
+
+          if (!events.length) {
+            result.textContent = "Enter at least one session.";
+            return;
+          }
+
+          events.sort((first, second) => first.time - second.time || first.change - second.change);
+          const active = new Map();
+          let sessions = 0;
+          let peakTechnicians = 0;
+          let peakSessions = 0;
+
+          for (const { id, change } of events) {
+            const count = (active.get(id) ?? 0) + change;
+            if (count) active.set(id, count);
+            else active.delete(id);
+            sessions += change;
+            peakTechnicians = Math.max(peakTechnicians, active.size);
+            peakSessions = Math.max(peakSessions, sessions);
+          }
+
+          result.textContent = "Technician IDs in this log: " + technicians.size +
+            " · Peak active technicians: " + peakTechnicians +
+            " · Peak open sessions: " + peakSessions;
+        });
+      })();
+
+    </script>
 </body>
 </html>
