@@ -1,0 +1,58 @@
+{
+  "title": "Remote support and endpoint management annual pricing examples",
+  "checkedOn": "2026-12-06",
+  "currency": "USD",
+  "billingTerm": "annual",
+  "publisher": "Nizlo",
+  "publisherRole": "Nizlo develops Nizlo RMM",
+  "scenario": {
+    "endpoints": 40,
+    "technicians": 2,
+    "concurrentTechnicians": 2
+  },
+  "examples": [
+    {
+      "product": "Splashtop SOS",
+      "scope": "Remote support",
+      "licenseBasis": "concurrent technician",
+      "annualUnitUsd": 259,
+      "licenseCount": 2,
+      "annualScenarioTotalUsd": 518,
+      "source": "https://www.splashtop.com/pricing",
+      "notes": "Lower advertised annual SOS option. Confirm managed-computer allowances and quote terms."
+    },
+    {
+      "product": "Splashtop SOS",
+      "scope": "Remote support",
+      "licenseBasis": "concurrent technician",
+      "annualUnitUsd": 399,
+      "licenseCount": 2,
+      "annualScenarioTotalUsd": 798,
+      "source": "https://www.splashtop.com/pricing",
+      "notes": "Higher advertised annual SOS option. Confirm managed-computer allowances and quote terms."
+    },
+    {
+      "product": "Splashtop AEM",
+      "scope": "Endpoint management",
+      "licenseBasis": "base tier for up to 100 endpoints",
+      "annualUnitUsd": 1188,
+      "licenseCount": 1,
+      "annualScenarioTotalUsd": 1188,
+      "source": "https://www.splashtop.com/autonomous-endpoint-management/pricing",
+      "notes": "The base tier applies even with fewer than 100 endpoints. Quote add-ons separately."
+    },
+    {
+      "product": "Nizlo Core",
+      "scope": "Remote monitoring and management",
+      "licenseBasis": "workspace plus named technician",
+      "annualBaseUsd": 590,
+      "includedTechnicians": 1,
+      "additionalTechnicians": 1,
+      "annualAdditionalTechnicianUsd": 100,
+      "annualScenarioTotalUsd": 690,
+      "source": "https://nizlo.com/pricing",
+      "notes": "One named technician included. This scenario adds one named technician at the published annual rate."
+    }
+  ],
+  "limitations": "The examples use publicly advertised annual prices and omit taxes, discounts, implementation, and optional add-ons. Product scope differs and the figures are not quotes."
+}
