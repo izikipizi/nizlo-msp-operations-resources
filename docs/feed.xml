@@ -13,20 +13,6 @@
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
   <entry>
-    <title>Endpoint inventory template and CMDB spreadsheet</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=feed_entry#cmdb-import-readiness" />
-    <updated>2026-12-06T04:44:58Z</updated>
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=import_readiness#cmdb-import-readiness" />
-    <link rel="related" title="Work through two agent records after a reimage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=reimage_example#reimage-duplicate-example" />
-    <link rel="related" title="Resolve a retired asset that still checks in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=retirement_conflict#retirement-conflict-example" />
-    <link rel="enclosure" type="text/csv" length="838" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/endpoint-inventory-cmdb-readiness.csv" />
-    <link rel="related" type="text/html" title="Read the companion article at ITSM.tools" href="https://itsm.tools/endpoint-cmdb/" />
-    <category term="inventory" />
-    <category term="cmdb" />
-    <summary>Download a free 23-field endpoint inventory CSV. A worked reimage example shows how to check whether two agent records refer to the same device, preserve the stable asset ID, and assign an owner when evidence conflicts. A second example shows how to handle a retired asset that still checks in. The companion article by Kip Ecklund at ITSM.tools explains how to test inventory against everyday service-desk decisions.</summary>
-  </entry>
-  <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=repeat_download#check-before-downloading-again" />
@@ -46,6 +32,20 @@
     <category term="troubleshooting" />
     <category term="activation" />
     <summary>If a Windows installer was downloaded twice but no endpoint appeared, find the first step you can verify. Check the saved file, the original Windows Installer result, or the installed agent service before making another attempt. The verification steps show what a successful confirmation looks like and how to return to the workspace.</summary>
+  </entry>
+  <entry>
+    <title>Endpoint inventory template and CMDB spreadsheet</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=feed_entry#cmdb-import-readiness" />
+    <updated>2026-12-06T04:44:58Z</updated>
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=import_readiness#cmdb-import-readiness" />
+    <link rel="related" title="Work through two agent records after a reimage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=reimage_example#reimage-duplicate-example" />
+    <link rel="related" title="Resolve a retired asset that still checks in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=endpoint_inventory_cmdb&amp;utm_content=retirement_conflict#retirement-conflict-example" />
+    <link rel="enclosure" type="text/csv" length="838" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/endpoint-inventory-cmdb-readiness.csv" />
+    <link rel="related" type="text/html" title="Read the companion article at ITSM.tools" href="https://itsm.tools/endpoint-cmdb/" />
+    <category term="inventory" />
+    <category term="cmdb" />
+    <summary>Download a free 23-field endpoint inventory CSV. A worked reimage example shows how to check whether two agent records refer to the same device, preserve the stable asset ID, and assign an owner when evidence conflicts. A second example shows how to handle a retired asset that still checks in. The companion article by Kip Ecklund at ITSM.tools explains how to test inventory against everyday service-desk decisions.</summary>
   </entry>
   <entry>
     <title>RMM vs PSA software: differences, integration, and buyer checks</title>
