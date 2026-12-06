@@ -6,12 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T00:47:24Z</updated>
+  <updated>2026-12-06T01:12:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Atera-to-Syncro export and migration validation worksheet</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ai_handoff#ai-ticket-summary-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/atera-to-syncro-export-validation-worksheet.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#export-atera-device-inventory" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#atera-syncro-overlap" />
+    <updated>2026-12-06T01:12:31Z</updated>
+    <category term="Atera" />
+    <category term="Syncro" />
+    <category term="RMM migration" />
+    <category term="data export" />
+    <link rel="related" title="Catch tickets that change after the one-time Syncro import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets#atera-syncro-cutover-ticket-changes" />
+    <summary>The new example prices one fully billed overlap month for a two-technician Atera-to-Syncro migration. Use the validation worksheet to check customer, ticket and agent placement before ending the old subscription. A cutover example shows how to reconcile tickets that change after the one-time import.</summary>
+  </entry>
   <entry>
     <title>RMM trial-to-paid rollout decision checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html</id>
@@ -505,20 +520,6 @@
     <category term="pricing" />
     <category term="calculator" />
     <summary>Compare the first twelve months of staying with the first twelve months of switching. See what concurrent RMM bills and labor do to the budget, then calculate how long it takes to recover the switching cost after cutover.</summary>
-  </entry>
-  <entry>
-    <title>Atera-to-Syncro export and migration validation worksheet</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ai_handoff#ai-ticket-summary-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/atera-to-syncro-export-validation-worksheet.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#export-atera-device-inventory" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#atera-syncro-overlap" />
-    <updated>2026-11-27T11:11:08Z</updated>
-    <category term="Atera" />
-    <category term="Syncro" />
-    <category term="RMM migration" />
-    <category term="data export" />
-    <summary>The new example prices one fully billed overlap month for a two-technician Atera-to-Syncro migration. Use the validation worksheet to check customer, ticket and agent placement before ending the old subscription.</summary>
   </entry>
   <entry>
     <title>MSP SLA response time template</title>

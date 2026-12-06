@@ -28,7 +28,7 @@
   <ol>
     <li><strong>Keep the source exports.</strong> Save the ticket, customer and device records you need, along with their filters and row counts. Preserve invoices and required attachments separately. Syncro's importer excludes Atera invoices.</li>
     <li><strong>Map ticket statuses first.</strong> In Syncro, open <strong>Admin → RMM Settings → Migration Tools → Atera</strong>. Review the <a href="https://syncro.helpjuice.com/atera-importer">one-time importer instructions</a> and confirm the approved scope with the migration owner before running the import.</li>
-    <li><strong>Check the queue as a technician.</strong> For example, pick one source ticket that was Closed and one that was Pending. Compare the imported IDs and statuses, then check whether each ticket appears in the intended working queue. Syncro says imported Atera tickets do not arrive under its Resolved status. Hold the queue handoff until the owner accounts for any unexpected open work. <a href="#ticket-reconciliation-example">See the ticket reconciliation example</a>.</li>
+    <li><strong>Check the queue as a technician.</strong> For example, pick one source ticket that was Closed and one that was Pending. Compare the imported IDs and statuses, then check whether each ticket appears in the intended working queue. Syncro says imported Atera tickets do not arrive under its Resolved status. Hold the queue handoff until the owner accounts for any unexpected open work. <a href="#ticket-reconciliation-example">See the ticket reconciliation example</a>. Then <a href="#atera-syncro-cutover-ticket-changes">check for changes between import and cutover</a>.</li>
   </ol>
   <p>Reconcile devices separately after destination agents check in. The <a href="#export-atera-device-inventory">device inventory export</a> gives you the source list to match against the destination.</p>
 </section>
@@ -55,6 +55,21 @@
   </div>
   <p><a href="downloads/atera-syncro-ticket-reconciliation-log.csv" download>Download the row-by-row ticket reconciliation log (CSV)</a>. Replace the fictional example rows with approved source and destination IDs. Keep one row for each destination record, and leave the destination ID blank for a missing ticket or an approved archive-only record. Compare distinct source ticket IDs within the same source customer before accepting the pilot. Use access-controlled evidence references and leave ticket content, attachments and credentials out of the log.</p>
   <p>Check status mappings with the technician who owns the queue before accepting the pilot. Use the <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-syncro?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_syncro_migration&amp;utm_content=ticket_reconciliation#atera-to-syncro-migration">Atera-to-Syncro export steps</a> to identify which records need a separate export or rebuild.</p>
+</section>
+<section class="section" aria-labelledby="atera-syncro-cutover-ticket-changes">
+  <h2 id="atera-syncro-cutover-ticket-changes">Catch tickets that change after the one-time Syncro import</h2>
+  <p>Syncro describes the Atera importer as a <a href="https://syncro.helpjuice.com/atera-importer">one-time process</a>. Pick a cutover time and record which queue technicians should update before and after it. Capture an Atera ticket list at the import and again at handoff using the same customer scope. Keep both timestamps in UTC and compare source ticket IDs, status, and the latest relevant technician or customer activity. <a href="https://support.atera.com/hc/en-us/articles/23356740871836-Atera-Data-Export-FAQ">Atera’s export FAQ</a> distinguishes report summaries from complete ticket exports.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Fictional change after import</th><th scope="col">Handoff check</th></tr></thead>
+      <tbody>
+        <tr><td>A-104 was Pending at import and received a customer reply before handoff.</td><td>Find its existing Syncro ticket. Record the pending action and owner on that ticket, then confirm it appears in the working queue.</td></tr>
+        <tr><td>A-105 was opened after import and has no Syncro match.</td><td>Assign a technician to carry it over once. Record both IDs and verify the receiving queue before redirecting customer replies.</td></tr>
+        <tr><td>A-106 closed in Atera after import and still looks open in Syncro.</td><td>Check the source disposition and apply the team’s approved destination status. Confirm it no longer inflates the open-work queue.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Use the existing <a href="downloads/atera-syncro-ticket-reconciliation-log.csv" download>ticket reconciliation log</a> to record the mapping and any exceptions. Keep customer messages in approved systems and use references in the log. Hold the cutover for unresolved ticket ownership, and confirm how to handle any rerun with Syncro before invoking the importer again. <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-syncro?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_syncro_migration&amp;utm_content=cutover_ticket_changes#atera-to-syncro-migration">Review the full export and migration steps</a>.</p>
 </section>
 <section class="section" aria-labelledby="ai-ticket-summary-test">
   <h2 id="ai-ticket-summary-test">Verify ticket summaries after migration</h2>
