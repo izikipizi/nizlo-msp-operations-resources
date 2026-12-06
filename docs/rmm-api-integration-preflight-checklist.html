@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-05","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-06","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -50,7 +50,8 @@
 <section class="decision" id="stale-device-inventory">
   <h2>Worked preflight for a seven-day stale-device report</h2>
   <p>Start with the vendor's current API contract. In the <a href="https://nizlo.com/openapi.json">Nizlo OpenAPI 3.1 contract</a>, <code>GET /devices</code> uses the <code>https://app.nizlo.com/api/v1</code> base URL and returns <code>items</code>, <code>total</code>, <code>page</code>, and <code>pageSize</code>. The date cutoff and customer grouping belong to the report. Review the <a data-trial-campaign href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=stale_device_example">API documentation for token scope and testing</a> before connecting a workspace.</p>
-  <p id="api-catalog-auth-boundary">The <a href="https://apis.io/apis/nizlo-com/nizlo-rmm-api/">independent APIs.io catalog</a> now lists the nine operations from the published Nizlo contract. An anonymous check can reach <code>GET /billing/plans</code>. To verify device access for your integration, use an authorized workspace and a least-privileged token, then compare <code>GET /devices</code> with the first-party contract.</p>
+  <p id="api-catalog-auth-boundary">Use the <a href="https://nizlo.com/apis.json">first-party API index</a> to find the canonical OpenAPI contract. On December 6, the <a href="https://apis.io/api/v1/providers/nizlo-com/operations?limit=25">independent APIs.io operation listing</a> returned 18 rows for nine distinct HTTP method and path pairs. It listed each operation in the full contract and again in a category-specific specification. Count each pair once when deciding what your integration can call.</p>
+  <p>The contract marks <code>GET /billing/plans</code> as available without authentication. The eight other operations require a personal access token. To verify device access, test <code>GET /devices</code> only in an authorized workspace with a permission-limited token, and compare the response with the first-party contract.</p>
   <ul>
     <li><strong>Check the cutoff.</strong> Freeze the UTC report time and test check-ins just before, at, and after seven days. Record how you handle devices that have never checked in.</li>
     <li><strong>Check coverage.</strong> Use enough approved pilot devices to cross a page boundary. Reconcile unique device IDs against the expected inventory. Flag a scan that changes mid-run for review before sending the report.</li>
@@ -172,5 +173,5 @@ try {
 <aside class="disclosure"><strong>ManageEngine Endpoint Central MSP API scenario:</strong> use the <a href="https://nizlo.com/compare/manageengine-endpoint-central-msp-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=manageengine_endpoint_central_msp_alternative&amp;utm_content=api_integration_preflight">Endpoint Central MSP alternative comparison</a> to identify API, edition, deployment, tenant-boundary, authentication, permission, support, and pilot claims that need controlled integration tests and dated evidence.</aside>
 <aside class="disclosure"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. It can be used to assess Nizlo or any other RMM API. It is an operational starting point, not a security certification, penetration test, legal opinion, or guarantee.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script></body></html>
