@@ -393,6 +393,20 @@ for (const path of htmlFiles) {
       }
     }
 
+    for (const match of source.matchAll(/<a\s+[^>]*\bhref=["'](https:\/\/(?:app\.)?nizlo\.com\/signup(?:[?#][^"']*)?)["'][^>]*>/gi)) {
+      const destination = new URL(match[1].replaceAll("&amp;", "&"));
+      if (!["core", "scale"].includes(destination.searchParams.get("plan"))) {
+        errors.push(`${relativePath}: trial link must select Core or Scale explicitly`);
+      }
+      const campaignFields = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
+      if (campaignFields.some((field) => !destination.searchParams.get(field)?.trim())) {
+        errors.push(`${relativePath}: trial link is missing campaign attribution`);
+      }
+      if (!/\sdata-trial-campaign(?=\s|=|>)/i.test(match[0])) {
+        errors.push(`${relativePath}: trial link cannot carry incoming campaign attribution`);
+      }
+    }
+
     for (const match of source.matchAll(/href="([^"]+)"/g)) {
       const href = match[1];
       if (/^(?:https?:|mailto:|tel:|data:|javascript:)/.test(href)) continue;
