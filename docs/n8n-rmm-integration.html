@@ -68,7 +68,7 @@
       <a class="button" href="#built-in-offline-windows-template">Try the offline Windows workflow</a>
       <a class="button" href="#built-in-customer-sites-template">Try the customer site workflow</a>
       <a class="button" href="https://github.com/izikipizi/n8n-nodes-nizlo">Review the source</a>
-      <a class="button" href="https://github.com/izikipizi/n8n-nodes-nizlo/releases/tag/v0.1.0">Open release v0.1.0</a>
+      <a class="button" href="#install-community-node">Install the community node</a>
       <a class="button" href="rmm-api-integration-preflight-checklist.html">Use the API preflight</a>
       <a class="button" href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=n8n_rmm_integration">Review the Nizlo API</a>
       <a class="button" href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=integration_guide">Follow the n8n workflow guide</a>
@@ -86,8 +86,18 @@
       <tr><td>Alerts</td><td>Get many</td><td>Search, IDs, status, severity, assignment, and source</td></tr>
     </tbody></table><p>List operations support bounded limits or stable pagination to the reported total. The required token permission is <code>devices.view</code> for customers, sites, and endpoints, and <code>alerts.view</code> for alerts.</p></section>
 
-    <section><h2>Install from the public GitHub package</h2><div class="panel"><p>An administrator of a self-hosted n8n instance with community nodes enabled can review the public release and install the tagged version from GitHub:</p><pre><code>cd ~/.n8n/nodes
-npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n after installation. Review n8n's current <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">community-node installation and management guidance</a> and your own change-control requirements before adding any third-party package to production.</p></div></section>
+    <section aria-labelledby="install-community-node">
+      <h2 id="install-community-node">Install the community node on self-hosted n8n</h2>
+      <div class="panel">
+        <p>Version 0.1.0 is distributed through its <a href="https://github.com/izikipizi/n8n-nodes-nizlo/releases/tag/v0.1.0">GitHub release</a>. Use the GitHub tag for manual installation. Searching for the package name in n8n or npm does not install this release.</p>
+        <p>Run these commands as the account that runs n8n, using its persistent data directory. The commands use the default location. If you deploy n8n in a container, use the data directory inside the container that runs n8n.</p>
+        <pre><code>mkdir -p ~/.n8n/nodes
+cd ~/.n8n/nodes
+npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre>
+        <p>Restart n8n and search for <strong>Nizlo</strong> in the node picker before adding a credential. If you only want to try a read-only request, start with the <a href="#built-in-http-template">built-in HTTP Request example</a>, which works without a community-node install.</p>
+        <p>Review the <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">n8n installation and management guidance</a> before adding third-party code to production.</p>
+      </div>
+    </section>
 
     <section aria-labelledby="built-in-http-template">
       <h2 id="built-in-http-template">Read critical alerts with n8n's built-in HTTP Request node</h2>
