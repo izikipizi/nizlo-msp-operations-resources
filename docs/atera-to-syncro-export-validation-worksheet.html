@@ -27,7 +27,7 @@
   <h2 id="atera-syncro-import-quick-start">How to export Atera data and import it into Syncro</h2>
   <p id="atera-api-key-prerequisite"><strong>Confirm Atera API access before scheduling the import.</strong> <a href="https://syncro.helpjuice.com/atera-importer">Syncro’s importer requires an Atera API key</a>. <a href="https://support.atera.com/hc/en-us/articles/360020846580-Atera-s-free-subscription-trial#h_01M2T9XREQDCSZJ0SATB0JWSTB">Atera says API access requires a paid subscription</a>. If your Atera account is still on a trial, preserve any records you can export from the console and confirm the API prerequisite before committing to the cutover.</p>
   <ol>
-    <li><strong>Keep the source exports.</strong> Save the ticket, customer and device records you need, along with their filters and row counts. Preserve <a href="#atera-invoices-after-syncro-import">invoices</a> and required attachments separately. Syncro's importer excludes Atera invoices.</li>
+    <li><strong>Keep the source exports.</strong> Save the ticket, customer and device records you need, along with their filters and row counts. Preserve <a href="#atera-invoices-after-syncro-import">invoices</a> and <a href="#atera-ticket-attachments">required ticket attachments</a> separately. Syncro's importer excludes Atera invoices.</li>
     <li><strong>Map ticket statuses first.</strong> In Syncro, open <strong>Admin → RMM Settings → Migration Tools → Atera</strong>. Review the <a href="https://syncro.helpjuice.com/atera-importer">one-time importer instructions</a> and confirm the approved scope with the migration owner before running the import.</li>
     <li><strong>Check the queue as a technician.</strong> For example, pick one source ticket that was Closed and one that was Pending. Compare the imported IDs and statuses, then check whether each ticket appears in the intended working queue. Syncro says imported Atera tickets do not arrive under its Resolved status. Hold the queue handoff until the owner accounts for any unexpected open work. <a href="#ticket-reconciliation-example">See the ticket reconciliation example</a>. Then <a href="#atera-syncro-cutover-ticket-changes">check for changes between import and cutover</a>.</li>
   </ol>
@@ -71,6 +71,15 @@
     </table>
   </div>
   <p>Use the existing <a href="downloads/atera-syncro-ticket-reconciliation-log.csv" download>ticket reconciliation log</a> to record the mapping and any exceptions. Keep customer messages in approved systems and use references in the log. Hold the cutover for unresolved ticket ownership, and confirm how to handle any rerun with Syncro before invoking the importer again. <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-syncro?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_syncro_migration&amp;utm_content=cutover_ticket_changes#atera-to-syncro-migration">Review the full export and migration steps</a>.</p>
+</section>
+<section class="section" aria-labelledby="atera-ticket-attachments">
+  <h2 id="atera-ticket-attachments">Preserve Atera ticket attachments before closing the old workspace</h2>
+  <p><a href="https://support.atera.com/hc/en-us/articles/23356740871836-Atera-Data-Export-FAQ">Atera's export FAQ</a> says bulk exports omit attachments and that they must be downloaded individually. <a href="https://syncro.helpjuice.com/atera-importer">Syncro's importer documents ticket and comment fields</a> without specifying attachment transfer. Verify required files independently of the ticket import.</p>
+  <ol>
+    <li>Have the retention owner identify the tickets and files to keep. Record the source customer and ticket ID beside each retained file reference in your restricted archive.</li>
+    <li>Keep the parent ticket ID with the file. For example, if tickets A-104 and A-105 each contain <code>diagnostics.zip</code>, retain two distinct records. A matching filename gives no evidence that both files were retained.</li>
+    <li>Open a sample as an authorized technician using the archive reference and check that it belongs to the correct customer and ticket. Record exceptions and their owners before ending access to Atera. Use the <a href="downloads/atera-syncro-ticket-reconciliation-log.csv" download>ticket reconciliation log</a> for references and exceptions. Keep the files in the restricted archive.</li>
+  </ol>
 </section>
 <section class="section" aria-labelledby="atera-invoices-after-syncro-import">
   <h2 id="atera-invoices-after-syncro-import">Export Atera invoices separately before switching to Syncro</h2>

@@ -127,6 +127,7 @@
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/atera-to-syncro-export-validation-worksheet.csv" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#export-atera-device-inventory" />
     <link rel="related" title="Export Atera invoices separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-invoices-after-syncro-import" />
+    <link rel="related" title="Preserve Atera ticket attachments" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-ticket-attachments" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#atera-syncro-overlap" />
     <updated>2026-12-06T01:12:31Z</updated>
     <category term="Atera" />
