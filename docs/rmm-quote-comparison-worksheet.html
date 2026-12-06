@@ -36,6 +36,14 @@
 ]}
 </script>
 <style>:root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(980px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:870px;margin:.65rem 0 1rem;font-size:clamp(2.6rem,7vw,5.3rem);line-height:.96;letter-spacing:-.055em}.lede{max-width:790px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3rem}.button{display:inline-flex;padding:.8rem 1.05rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}article{padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}h2{margin:.2rem 0 .6rem;font-size:1.45rem}article p{margin:0;color:var(--muted)}.note{margin-top:2rem;padding:1.35rem 1.5rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:700px){main{padding-top:3.5rem}.grid{grid-template-columns:1fr}footer{flex-direction:column}}</style>
+<style>
+  .table-wrap { overflow-x: auto; }
+  .table-wrap:focus-visible { outline: 3px solid #8be7e4; outline-offset: 4px; }
+  .table-wrap table { width: 100%; min-width: 35rem; border-collapse: collapse; text-align: left; }
+  .table-wrap caption { margin-bottom: .65rem; text-align: left; }
+  .table-wrap th, .table-wrap td { padding: .6rem .7rem; border-bottom: 1px solid var(--line); }
+  .table-wrap th { color: var(--text); }
+</style>
 </head><body>
 <header><nav class="wrap"><a class="brand" href="./"><span class="mark">N</span><span>Nizlo MSP Operations Resources</span></a><a class="back" href="templates/">All templates</a></nav></header>
 <main class="wrap"><div class="eyebrow">30 fields · Public CSV · No signup</div><h1>Free RMM pricing comparison worksheet.</h1>
@@ -226,9 +234,21 @@
 <section class="wrap" aria-labelledby="atera-datto-quote-threshold">
   <aside class="note">
     <h2 id="atera-datto-quote-threshold">Compare an Atera subscription with a Datto RMM quote</h2>
-    <p>For two technicians, <a href="https://www.atera.com/blog/rmm-pricing/">Atera’s published starting MSP rate</a> gives a twelve-month software baseline of <strong>$3,336</strong> on monthly billing ($139 × 2 × 12), or <strong>$3,096</strong> on annual billing ($129 × 2 × 12). Record the billing term and confirm the plan covers your pilot before using either baseline.</p>
-    <p>If a competing proposal includes a hypothetical $600 one-time implementation fee, its recurring subtotal can be at most <strong>$228/month</strong> to match the monthly-billed Atera baseline in year one, or <strong>$208/month</strong> to match the annual-billed baseline. The $600 fee and the resulting thresholds are examples. Use your written Datto quote, including its device minimum, required modules, and renewal terms.</p>
-    <p>These thresholds assume the same retained tools and exclude taxes. If the Datto proposal requires a separate PSA, include its cost before comparing totals. Use Nizlo’s <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-datto-rmm?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_datto_quote_threshold&amp;utm_content=quote_worksheet#pilot">Atera vs. Datto RMM pilot checklist</a> to confirm that both proposals cover the same work.</p>
+    <p>Use <a href="https://www.atera.com/msp-pricing-/">Atera’s published MSP rates</a> for the plan that covers your pilot. Pro covers Windows. Growth adds Mac and Linux support. Verify the workflows you need on each operating system before choosing the plan.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="atera-datto-cost-caption">
+      <table>
+        <caption id="atera-datto-cost-caption">Two technicians over 12 months, with an illustrative $600 Datto implementation fee</caption>
+        <thead><tr><th scope="col">Atera plan and billing</th><th scope="col">Rate per technician</th><th scope="col">Atera year one</th><th scope="col">Matching Datto recurring subtotal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pro, monthly</th><td>$139/month</td><td>$3,336</td><td>$228/month</td></tr>
+          <tr><th scope="row">Pro, annual</th><td>$129/month equivalent</td><td>$3,096</td><td>$208/month</td></tr>
+          <tr><th scope="row">Growth, monthly</th><td>$189/month</td><td>$4,536</td><td>$328/month</td></tr>
+          <tr><th scope="row">Growth, annual</th><td>$159/month equivalent</td><td>$3,816</td><td>$268/month</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>For each row, subtract the one-time implementation fee from the 12-month Atera total and divide by 12. For example, ($3,816 − $600) ÷ 12 = $268/month. The result is a matching budget for all recurring costs in the Datto proposal. Use your written quote for the actual fees, committed license count, metered usage, required modules, and renewal terms.</p>
+    <p>The table excludes taxes and assumes both options retain the same tools. If the Datto proposal requires a separate PSA, include that subscription in its recurring subtotal. Use Nizlo’s <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-datto-rmm?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_datto_quote_threshold&amp;utm_content=quote_worksheet#pilot">Atera vs. Datto RMM pilot checklist</a> to confirm that both proposals cover the same work.</p>
   </aside>
 </section>
 <section class="wrap" aria-labelledby="atera-syncro-overlap">
