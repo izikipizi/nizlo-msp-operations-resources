@@ -122,6 +122,17 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
       </ol>
       <p>The workflow does not send data to another application. Keep customer names and IDs within your approved workspace and redact them in shared execution screenshots. <a href="https://nizlo.com/openapi.json">Read the Nizlo API contract</a>.</p>
     </section>
+    <section aria-labelledby="customer-site-reconciliation">
+      <h2 id="customer-site-reconciliation">Reconcile one customer’s active sites before importing them</h2>
+      <p>Use this workflow when you need to confirm that the available site list belongs to your intended customer before mapping it into a service desk or asset inventory. It checks the customer ID and site identities, sorts the results by name, and reports whether the first page is complete.</p>
+      <p><a href="downloads/n8n-nizlo-customer-sites-reconciliation.json" download>Download the customer-site reconciliation workflow (JSON)</a></p>
+      <ol>
+        <li>Import the workflow inactive. In <strong>Configure authorized customer</strong>, replace the UUID placeholder with one customer ID from an authorized Nizlo test workspace.</li>
+        <li>In <strong>Read first active site page</strong>, select a local Header Auth credential. The token and technician role need <code>devices.view</code>.</li>
+        <li>Run manually. If <code>completeForThisSnapshot</code> is false, use <code>nextPage</code> to continue the same customer-filtered read before importing the list. Investigate a customer mismatch instead of using the results.</li>
+      </ol>
+      <p>The workflow reads up to 50 active sites. It does not send the results to another application. Import and execution were tested in n8n 2.50.7 against a simulated API.</p>
+    </section>
     <section aria-labelledby="verify-first-manual-run">
       <h2 id="verify-first-manual-run">Verify the first manual run</h2>
       <p>Keep the workflow inactive and run it once in the test workspace. Open the HTTP Request node output or error and record the endpoint, filters, UTC run time and response status.</p>

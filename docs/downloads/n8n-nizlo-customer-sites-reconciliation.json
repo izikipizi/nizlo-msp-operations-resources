@@ -1,0 +1,172 @@
+{
+  "name": "Reconcile active sites for one Nizlo customer",
+  "nodes": [
+    {
+      "parameters": {
+        "width": 400,
+        "height": 230,
+        "content": "## Reconcile active sites for one Nizlo customer\n\nUse this workflow before importing sites into a service desk or an asset inventory. It checks that results belong to the intended customer, lists sites in name order, and reports whether the first page represents the full active list. It runs manually and sends no data to another system."
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6000",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "width": 400,
+        "height": 230,
+        "content": "## Configure and authorize the request\n\nIn Configure authorized customer, replace the UUID placeholder with a customer ID from your authorized test workspace. Select a local Header Auth credential in Read first active site page. Use the Authorization header with a Bearer token limited to `devices.view`. Keep the token in the credential store. The technician role must also have `devices.view`."
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6001",
+      "name": "Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        420,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "width": 400,
+        "height": 230,
+        "content": "## Interpret the output\n\nAn empty list with a reported total of zero is a valid result. If `completeForThisSnapshot` is false, the list is partial. Review the next page using the same customer filter before importing or comparing it. A scope or response mismatch stops the workflow. Redact customer names and IDs before sharing execution output.\n\n[Setup reference](https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=n8n_workflow&utm_medium=template&utm_campaign=n8n_customer_site_reconciliation#built-in-customer-sites-template)"
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6002",
+      "name": "Output",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        840,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6100",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        80,
+        350
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const customerId = 'REPLACE_WITH_CUSTOMER_UUID';\nif (!/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(customerId)) {\n  throw new Error('Set the customer UUID in Configure authorized customer before running.');\n}\nreturn [{ json: { customerId: customerId.toLowerCase() } }];"
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6101",
+      "name": "Configure authorized customer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        340,
+        350
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://app.nizlo.com/api/v1/sites",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "customerId",
+              "value": "={{ $json.customerId }}"
+            },
+            {
+              "name": "lifecycle",
+              "value": "active"
+            },
+            {
+              "name": "page",
+              "value": "1"
+            },
+            {
+              "name": "pageSize",
+              "value": "50"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 10000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6102",
+      "name": "Read first active site page",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        600,
+        350
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = $input.first().json;\nconst customerId = $('Configure authorized customer').first().json.customerId;\n\nif (!Array.isArray(response.items) || !Number.isInteger(response.total) ||\n    response.total < response.items.length || response.page !== 1 ||\n    response.pageSize !== 50 || response.items.length > 50) {\n  throw new Error('Unexpected site listing response. Verify the request and API contract.');\n}\nconst siteIds = new Set();\nconst sites = response.items.map((site) => {\n  if (typeof site?.customerId !== 'string' || site.customerId.toLowerCase() !== customerId ||\n      typeof site.id !== 'string' || !site.id || typeof site.name !== 'string' || siteIds.has(site.id)) {\n    throw new Error('Site identity or customer scope did not match. Stop reconciliation.');\n  }\n  siteIds.add(site.id);\n  return { siteId: site.id, siteName: site.name, onlineCount: site.onlineCount ?? null };\n});\nsites.sort((left, right) => left.siteName.localeCompare(right.siteName) ||\n  left.siteId.localeCompare(right.siteId));\n\nreturn [{\n  json: {\n    customerId,\n    reportedActiveSites: response.total,\n    sitesOnThisPage: sites.length,\n    completeForThisSnapshot: response.total === sites.length,\n    nextPage: response.total > sites.length ? 2 : null,\n    sites,\n  },\n}];"
+      },
+      "id": "421fbef4-b1cd-4d5a-9c83-98fa6a4c6103",
+      "name": "Validate and summarize site coverage",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        860,
+        350
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Configure authorized customer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Configure authorized customer": {
+      "main": [
+        [
+          {
+            "node": "Read first active site page",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read first active site page": {
+      "main": [
+        [
+          {
+            "node": "Validate and summarize site coverage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": []
+}
