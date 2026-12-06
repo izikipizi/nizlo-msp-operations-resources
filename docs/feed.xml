@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T17:29:47Z</updated>
+  <updated>2026-12-06T17:43:43Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
+    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
+    <updated>2026-12-06T17:43:43Z</updated>
+    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
+    <summary>Rehearse one month-end close before consolidating your RMM and PSA. The worked example reconciles prorated device additions, replacements, and the customer report while measuring how much manual work remains.</summary>
+  </entry>
   <entry>
     <title>Verify the result of an RMM script on one canary</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
@@ -147,15 +157,6 @@
     <category term="inventory" />
     <category term="cmdb" />
     <summary>Download a free 23-field endpoint inventory CSV. A worked reimage example shows how to check whether two agent records refer to the same device, preserve the stable asset ID, and assign an owner when evidence conflicts. A second example shows how to handle a retired asset that still checks in. The companion article by Kip Ecklund at ITSM.tools explains how to test inventory against everyday service-desk decisions.</summary>
-  </entry>
-  <entry>
-    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
-    <updated>2026-12-06T02:32:21Z</updated>
-    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
-    <summary>Rehearse one month-end close before consolidating your RMM and PSA. The worked example reconciles prorated device additions, replacements, and the customer report while measuring how much manual work remains.</summary>
   </entry>
   <entry>
     <title>RMM pilot test plan and evidence pack</title>
