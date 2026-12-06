@@ -61,7 +61,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-05",
+        "dateModified":"2026-12-06",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -207,6 +207,9 @@
         </div>
         <p>For PC 2, confirm that the console's underlying device observation is newer than 02:18. If only the dashboard refreshed, wait for the documented device scan and leave the console result unverified. If the device observation is fresh and still shows pending, keep the conflicting records and escalate the reconciliation before authorizing another reboot.</p>
         <p>See <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings">Microsoft's update-ring settings</a> for deadlines and restart behavior. Record all four runs in the <a href="templates/windows-update-log-evidence-worksheet.csv" download>Windows Update evidence worksheet</a>.</p>
+        <h3 id="reconcile-patch-reports">Which patch report answers which question?</h3>
+        <p>Match the same device, update or build, and observation time across sources. Use the <a href="https://learn.microsoft.com/en-us/intune/intune-service/configuration/device-profile-monitor">Intune profile report</a> to check policy delivery, <a href="https://learn.microsoft.com/windows/deployment/update/update-compliance-v2-workbook">Windows Update for Business reports</a> to check rollout status, and <a href="https://learn.microsoft.com/en-us/defender-vulnerability-management/tvm-hunt-exposed-devices">Defender Vulnerability Management</a> to check reported exposure. Keep an inventory or directory record for device identity and scope. Verify installation and restart on the endpoint itself when the reports disagree.</p>
+        <p><strong>Example.</strong> A pilot PC shows the expected build after its 02:15 UTC restart. The RMM’s pending-restart observation is from 02:09 UTC and the Defender exposure report is from 02:05 UTC. Record installation and restart as verified. Keep reporting reconciliation and exposure review open until fresh observations are available. If the RMM still reports pending after a fresh scan, preserve both observations and investigate before scheduling another restart.</p>
         <h3 id="kb5132057-preview-evidence">Example: the November 2026 Windows 11 preview fails</h3>
         <p>Suppose one authorized Windows 11 25H2 x64 pilot device fails to install the optional KB5132057 preview. Keep the original error, build, architecture, attempt time and delivery channel with the job receipt. The channel tells you which instructions to check.</p>
         <ul>
