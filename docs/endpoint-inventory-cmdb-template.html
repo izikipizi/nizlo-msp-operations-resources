@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-06",
   "version": "2026-11-17",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -113,9 +113,18 @@
 </ol>
 <p>Use the <a href="msp-client-offboarding-evidence-register.html">client offboarding evidence register</a> to track the person responsible, approval, and closure evidence.</p>
 </section>
-<aside class="note" id="cmdb-import-readiness"><strong>Check a small sample before importing:</strong> reconcile one renamed device, one stale record, and one conflicting owner against the original sources. Send records with unresolved identity or ownership to the exception queue. Kip Ecklund, founder of Nizlo, explains how to define the handoff in <a href="https://itsm.tools/endpoint-cmdb/">his ITSM.tools article on endpoint inventory before a CMDB project</a>.</aside>
+<section class="note" aria-labelledby="cmdb-import-readiness">
+<h2 id="cmdb-import-readiness">Run a three-record CMDB import test</h2>
+<p>Make a copy of the <a href="templates/endpoint-inventory-cmdb-readiness.csv" download>inventory CSV</a> and test the mapping with three synthetic devices in a non-production CMDB. For each device, record the target record ID and compare the before and after values.</p>
+<ol>
+<li><strong>Renamed device.</strong> Change <code>device_name</code> on a row whose <code>record_id</code> and hardware identity still match. Expect an update to the same CMDB record. Search for both hostnames after import and confirm there is only one record for that device.</li>
+<li><strong>Stale observation.</strong> Supply an older <code>source_observed_at_utc</code> and <code>last_check_in_utc</code> than the target already has. Expect the newer observation to remain in place. If the import cannot compare observation times, hold older rows out of the import and verify the filter on this sample.</li>
+<li><strong>Conflicting owner.</strong> Give the asset register and collector different <code>primary_user</code> values. Preserve the approved assignment in the target and route the disagreement to the <code>exception_owner</code> with a <code>next_review_at_utc</code>. Also test an empty incoming value and verify it preserves the current assignment.</li>
+</ol>
+<p>Re-run the same file and check that row counts and assignments stay stable. Keep the before and after extract with the import decision. Kip Ecklund, founder of Nizlo, describes the upstream inventory decisions in <a href="https://itsm.tools/endpoint-cmdb/">his ITSM.tools article on endpoint inventory before a CMDB project</a>.</p>
+</section>
 <section aria-labelledby="faq-heading" style="margin-top:2.5rem"><h2 id="faq-heading">Endpoint inventory template FAQ</h2><div class="grid"><article><h2>What fields belong in endpoint inventory?</h2><p>Use durable device identifiers, owner and location, operating system, lifecycle and management states, last check-in, source and observation time, exceptions, an exception owner, and a next review date.</p></article><article><h2>Can this spreadsheet feed a CMDB?</h2><p>Yes—after field mapping and a non-production import test. Preserve stable record IDs and source provenance, and review duplicates before synchronization.</p></article><article><h2>How often should records be reviewed?</h2><p>Monitor collection freshness continuously and assign explicit review dates to stale, conflicting, or unknown records. Do not let unmanaged or unobserved endpoints remain unresolved.</p></article><article><h2>Is the CSV free?</h2><p>Yes. The 23-field CSV is public and ungated. Delete the clearly marked example row before use.</p></article></div></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any inventory, ITAM, RMM, directory, service-desk, or CMDB workflow and does not claim compatibility with every system.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/blob/main/docs/endpoint-inventory-cmdb-template.html">Current source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/blob/main/docs/endpoint-inventory-cmdb-template.html">Current source</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
