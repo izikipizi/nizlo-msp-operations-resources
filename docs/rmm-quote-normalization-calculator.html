@@ -89,6 +89,7 @@
     <ul class="breakdown" id="breakdown"></ul>
     <div class="actions"><button class="button" type="button" id="copy">Copy normalized summary</button><a data-trial-campaign class="button" href="rmm-quote-comparison-worksheet.html">Open quote comparison worksheet</a><a data-trial-campaign class="button" href="https://nizlo.com/guides/rmm-pricing-models?utm_source=github_pages&amp;utm_medium=external_calculator&amp;utm_campaign=rmm_quote_normalization">Compare pricing models</a><a data-trial-campaign class="button" href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=external_calculator&amp;utm_campaign=rmm_quote_normalization">Use Nizlo's published pricing as one input</a></div>
     <div class="actions"><button class="button" type="button" id="download-quote">Download worksheet row (CSV)</button></div>
+    <p class="hint">The worksheet row records recurring rates as monthly equivalents and preserves the original endpoint rate and period in the assumptions. Record the vendor’s invoice dates separately.</p>
     <p class="hint">Open the CSV in your spreadsheet and copy the data row into the comparison worksheet. Fill in the vendor, source, and contract dates from the proposal. Quotes shorter than 12 months leave the year-one total blank until you know the remaining cost.</p>
     <div id="copy-status" role="status"></div>
   </section>
@@ -173,7 +174,7 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "minimum": 0,
@@ -332,19 +333,21 @@ function calculate(){
  const endpoints=value("endpoints"),techs=value("technicians"),base=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),techRate=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
  const minimumPaidEndpoints=unlimitedEndpoints ? 0 : value("minimum-paid-endpoints");
  const endpointRatePeriod=document.getElementById("endpoint-rate-period").value === "year" ? "year" : "month";
- const endpointUnits=unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints,endpoints-includedEndpoints),techUnits=Math.max(0,techs-includedTechs),endpointCharge=(endpointUnits*endpointRate)/(endpointRatePeriod==="year"?12:1),techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
+ const monthlyEndpointRate = endpointRatePeriod === "year" ? endpointRate / 12 : endpointRate;
+ const endpointUnits=unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints,endpoints-includedEndpoints),techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
  const cashCostLabel=term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
  const cashCostNote=term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
  worksheetRow = {
    currency,
+   billing_basis: "Monthly equivalents for comparison",
    contract_term_months: term,
    minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency}; ${minimumPaidEndpoints} minimum paid endpoints`,
    base_platform_fee: base.toFixed(2),
    included_technicians: includedTechs,
    included_endpoints: unlimitedEndpoints ? "Unlimited" : includedEndpoints,
    additional_technician_fee: techRate.toFixed(2),
-   additional_endpoint_fee: (unlimitedEndpoints ? 0 : endpointRate).toFixed(2),
+   additional_endpoint_fee: unlimitedEndpoints ? "0.00" : monthlyEndpointRate.toFixed(endpointRatePeriod === "year" ? 8 : 2),
    mandatory_addons_monthly: addonCharge.toFixed(2),
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
