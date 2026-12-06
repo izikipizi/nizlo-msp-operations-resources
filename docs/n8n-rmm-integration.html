@@ -141,6 +141,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre>
         <li>In <strong>Read first active site page</strong>, select a local Header Auth credential. The token and technician role need <code>devices.view</code>.</li>
         <li>Run manually. If <code>completeForThisSnapshot</code> is false, use <code>nextPage</code> to continue the same customer-filtered read before importing the list. Investigate a customer mismatch instead of using the results.</li>
       </ol>
+      <p>Once you have the complete site list, resolve any site IDs without a CMDB location. Then use the <a data-trial-campaign href="endpoint-inventory-cmdb-template.html#cmdb-import-readiness">three-record CMDB import test</a> to check that renamed devices keep their record IDs, older observations stay out, and conflicting owners go to review.</p>
       <p>The workflow reads up to 50 active sites. It does not send the results to another application. Import and execution were tested in n8n 2.50.7 against a simulated API.</p>
     </section>
     <section aria-labelledby="verify-first-manual-run">
