@@ -6,12 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T01:23:53Z</updated>
+  <updated>2026-12-06T01:33:05Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Windows patch exception review and closure template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
+    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
+    <updated>2026-12-06T01:33:05Z</updated>
+    <category term="patch-management" />
+    <category term="template" />
+    <category term="exception-management" />
+    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
+  </entry>
   <entry>
     <title>RMM quote normalization calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
@@ -578,20 +592,6 @@
     <category term="endpoint-management" />
     <category term="comparison" />
     <summary>Compare RMM, remote support, MDM, and endpoint management. Test who owns patch deployment and who verifies the resulting state across Windows, macOS, and Linux.</summary>
-  </entry>
-  <entry>
-    <title>Windows patch exception review and closure template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
-    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
-    <updated>2026-11-26T17:39:22Z</updated>
-    <category term="patch-management" />
-    <category term="template" />
-    <category term="exception-management" />
-    <summary>Use the scanner's file path to distinguish an old shared .NET runtime from one bundled with an app. Record the owner, test the fix on one pilot device, and rescan the original finding before closing it.</summary>
   </entry>
   <entry>
     <title>RMM pricing calculator and free cost tools</title>

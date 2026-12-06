@@ -41,6 +41,16 @@
 <p>When it reconnects, read the installed update, pending restart state, and last boot time. If the update is still applicable, confirm the approved catch-up window and the update policy before starting work. If it is installed and awaiting a restart, schedule only the remaining step with the affected user. Close the exception after fresh evidence confirms the expected update and any required restart are complete. Otherwise, keep the exception open with a next check and an escalation time.</p>
 <p>For Intune-managed devices, compare the event against the actual device-local window, assigned action, update availability, and any deadline, grace period, or expedited policy that might take priority. An action that began inside the window can finish outside it. <a href="https://learn.microsoft.com/en-us/intune/device-updates/maintenance-windows#troubleshoot-unexpected-behavior">Microsoft's maintenance-window troubleshooting guidance</a> covers those distinctions.</p>
 </section>
+<section class="note" aria-labelledby="patch-window-fleet-reconciliation">
+<h2 id="patch-window-fleet-reconciliation">Reconcile the whole fleet after a missed patch window</h2>
+<p>In this example, 100 laptops were in scope for one Windows update. On Monday morning, 86 had fresh evidence of the expected build and any required restart. Six had no fresh check-in, five had an installation failure, and three still needed a restart. Report <strong>86 of 100 verified</strong>, with 14 still open.</p>
+<ul>
+<li><strong>6 with no fresh check-in:</strong> The service desk coordinates a reconnect with each user by Tuesday noon. Collect a fresh update scan before deciding what work remains.</li>
+<li><strong>5 failed installs:</strong> The patch owner reviews the recorded error and schedules a retry in the next approved window. Check the resulting build and restart state afterward.</li>
+<li><strong>3 waiting to restart:</strong> The customer’s device owner approves a restart slot. Record the restart and verify the expected build with a fresh scan.</li>
+</ul>
+<p>Count each endpoint once. When a device reconnects and reports a failed install, move it from the check-in group to the failure group. Keep the denominator at 100 unless the customer approves and documents a change to the original scope. Record the report timestamp so a later update does not overwrite what was known on Monday.</p>
+</section>
 <section class="note" aria-labelledby="patch-exception-client-review">
 <h2 id="patch-exception-client-review">Bring unresolved exceptions to the client review</h2>
 <p>Group the open rows by the decision needed. For a pending restart, name who can approve the window. For a stale device, name who will confirm its inventory status and collect a fresh check-in. A stale device stays in scope until the inventory owner confirms its disposition.</p>
