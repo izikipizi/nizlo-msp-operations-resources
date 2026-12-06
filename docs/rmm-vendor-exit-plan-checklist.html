@@ -67,6 +67,15 @@
   <h2 id="msp-handoff-evidence">Check the export before the outgoing MSP closes access</h2>
   <p>Record when read access ends and who can provide a final export. Open a sample of devices, policy assignments, scripts, and audit records in approved storage, then compare the export counts with the source console. Record what could not be exported and name an owner to resolve each gap before sign-off. Use the <a href="rmm-migration-workbook-template.html#provider-handoff-title">worked provider handoff</a> when devices may still be offline on the transfer date.</p>
 </aside>
+<section class="note" aria-labelledby="offline-agent-removal-at-exit">
+  <h2 id="offline-agent-removal-at-exit">Reconcile offline devices before closing agent removal</h2>
+  <p>In a fictional 40-device exit, technicians verified removal on 37 devices. The client recorded disposal of one device, and two laptops are offline. Report <strong>37 removals verified, one disposal documented, and two exceptions open</strong>. Keep the disposal evidence and the removal evidence separate.</p>
+  <ol>
+    <li>Before the old console closes, record the two laptops’ stable asset identifiers, last check-in, assigned users, and a client-approved way to reach each one. Record who can perform the vendor-supported removal after the contract ends.</li>
+    <li>When each laptop returns, match it to the inventory record and confirm the new support path. Verify source-agent removal on the device using the <a data-trial-campaign href="rmm-agent-uninstall-verification-checklist.html">agent removal checklist</a>. Keep the exception open if the technician cannot reach the device or prove removal.</li>
+    <li>Separate the billing or contract cutoff from technical acceptance. If the cutoff cannot move, record the two open exceptions, accountable owners, due dates and the client’s decision. A retired record in the old console or an absent heartbeat does not prove the software was removed.</li>
+  </ol>
+</section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral template. It may be used when leaving Nizlo or another RMM. It is operational guidance, not legal advice, certification, or proof that a migration is safe without current evidence and authorized testing.</aside></main>
 <footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script></body></html>
