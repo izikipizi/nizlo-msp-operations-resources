@@ -26,9 +26,9 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-12-05",
+    "dateModified":"2026-12-06",
     "inLanguage":"en",
-    "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
+    "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n active customer sites workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
     "about":["n8n RMM integration","n8n community node","MSP automation","RMM API","Nizlo"]
   }</script>
@@ -62,10 +62,11 @@
   <main class="wrap">
     <div class="eyebrow">Public source · MIT license · Version 0.1.0 · Read-only</div>
     <h1>n8n RMM integration for read-only MSP workflows</h1>
-    <p class="lede">Connect a self-hosted n8n instance to the Nizlo RMM API without beginning with write access. Use the two built-in HTTP Request templates to check active critical alerts and offline Windows endpoints. The optional community node also reads customer and site records.</p>
+    <p class="lede">Connect a self-hosted n8n instance to the Nizlo RMM API without beginning with write access. Use built-in HTTP Request templates to check active critical alerts, review offline Windows endpoints, or list sites for one customer. The optional community node also reads customer records.</p>
     <div class="actions">
       <a class="button primary" href="#built-in-http-template">Try the built-in HTTP workflow</a>
       <a class="button" href="#built-in-offline-windows-template">Try the offline Windows workflow</a>
+      <a class="button" href="#built-in-customer-sites-template">Try the customer site workflow</a>
       <a class="button" href="https://github.com/izikipizi/n8n-nodes-nizlo">Review the source</a>
       <a class="button" href="https://github.com/izikipizi/n8n-nodes-nizlo/releases/tag/v0.1.0">Open release v0.1.0</a>
       <a class="button" href="rmm-api-integration-preflight-checklist.html">Use the API preflight</a>
@@ -110,6 +111,17 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
       <p>For example, if page 1 returns 100 <code>items</code> and <code>total</code> is 125, change only <code>page</code> to <code>2</code> and run the node again. Keep the same workspace credential, filters, and <code>pageSize=100</code>. Expect up to 25 further records if the matched set stays the same. Compare device IDs and record both fetch times before combining the pages because endpoints can change status between requests. See the <a href="https://nizlo.com/openapi.json">public API contract</a> for the paging fields.</p>
     </section>
 
+    <section aria-labelledby="built-in-customer-sites-template">
+      <h2 id="built-in-customer-sites-template">List active sites for one customer</h2>
+      <p>Use this starter to reconcile site names for one customer before mapping them to a service desk, asset inventory, or reporting workflow. It uses built-in n8n nodes and reads the first 50 active sites from an authorized Nizlo test workspace.</p>
+      <p><a href="downloads/n8n-nizlo-customer-sites-http.json" download>Download the customer site workflow (JSON)</a></p>
+      <ol>
+        <li>Import the workflow and leave it inactive. In the HTTP Request node, replace <code>REPLACE_WITH_CUSTOMER_UUID</code> with the customer ID from the same workspace. If you need the ID, make a separate authorized <code>GET /api/v1/customers</code> read.</li>
+        <li>Select a local Header Auth credential with name <code>Authorization</code> and value <code>Bearer YOUR_TOKEN</code>. The token and technician role need <code>devices.view</code>.</li>
+        <li>Run it manually. Compare the returned <code>items</code> and <code>total</code> with the customer record in Nizlo. If <code>total</code> is greater than 50, read the next page explicitly before treating the list as complete.</li>
+      </ol>
+      <p>The workflow does not send data to another application. Keep customer names and IDs within your approved workspace and redact them in shared execution screenshots. <a href="https://nizlo.com/openapi.json">Read the Nizlo API contract</a>.</p>
+    </section>
     <section aria-labelledby="verify-first-manual-run">
       <h2 id="verify-first-manual-run">Verify the first manual run</h2>
       <p>Keep the workflow inactive and run it once in the test workspace. Open the HTTP Request node output or error and record the endpoint, filters, UTC run time and response status.</p>
@@ -150,7 +162,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
 
     <aside class="disclosure"><strong>Relationship and limitation disclosure:</strong> Nizlo maintains this page and the linked node; Kip Ecklund founded Nizlo. The initial implementation and documentation were AI-assisted and human-reviewed. This is a functional first-party integration, not an independent endorsement by n8n. Personal access tokens remain attached to an active Nizlo technician identity, and their effective permissions are the intersection of token scope and that technician's current role. Independent service accounts are not currently available.</aside>
   </main>
-  <footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
+  <footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="./">Resource library</a> · <a href="rmm-api-integration-preflight-checklist.html">API preflight</a> · <a href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation&amp;utm_content=footer">Workflow guide</a> · <a href="https://github.com/izikipizi/n8n-nodes-nizlo">Source</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
