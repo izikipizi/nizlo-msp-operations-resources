@@ -112,7 +112,7 @@
 <h3 id="check-before-downloading-again">Check the first attempt before downloading again</h3>
 <ol>
 <li><strong>Setup never opened.</strong> In the browser’s Downloads list on the target computer, find the completed package and open its folder. If you chose the ZIP, extract it before opening the MSI. If Windows blocked the file, <a href="#installer-warning-evidence">record the warning</a> before continuing.</li>
-<li><strong>Setup opened and stopped.</strong> Record the exact message and local time. <a href="#windows-msi-event-evidence">Check the Windows installer event</a> from that attempt so a retry does not hide the original failure.</li>
+<li><strong>Setup opened and stopped.</strong> Record the exact message and local time. <a href="#windows-msi-event-evidence">Check the Windows installer event</a> from that attempt and <a href="#windows-msi-retry-decision">use the return code to decide whether to retry</a> so a retry does not hide the original failure.</li>
 <li><strong>Setup finished, but no endpoint appeared.</strong> <a href="#windows-agent-service-after-install">Check whether the Nizlo agent service is present and running</a>. If it is running, check the intended workspace and first heartbeat before reinstalling.</li>
 </ol>
 <p>If a download started, open the target computer's browser downloads list and confirm the file finished saving before you try to run it. If it is incomplete and the installer setup is still open, choose <strong>Download MSI</strong> again for Windows or <strong>Download again</strong> for Mac or Linux. This retries the prepared package. If the setup is closed or the link has expired, return to Enrollment in the same workspace and prepare one fresh package. If a browser or Windows warning stopped it, <a href="#installer-warning-evidence">record the warning and verify the installer source</a> before retrying.</p>
@@ -186,6 +186,13 @@
   StartTime = (Get-Date).AddHours(-2)
 } -MaxEvents 25 | Select-Object TimeCreated, Id, LevelDisplayName</code></pre>
   <p>Match a record to the install time and, in Event Viewer, check locally that the product in the event is Nizlo. A same-time event for another MSI does not describe this attempt. If there are no matching events or you cannot read the log, record that along with the installer error. No matching event by itself leaves the installer result unknown.</p>
+    <h3 id="windows-msi-retry-decision">Decide what to do before downloading again</h3>
+  <p>Use the result from this attempt. These are <a href="https://learn.microsoft.com/en-us/windows/win32/msi/error-codes">Windows Installer return codes</a>, which are distinct from the Event Viewer event ID.</p>
+  <ul>
+    <li><strong>1602:</strong> Setup was canceled. If the installer is verified and the install is authorized, try the saved package once and watch for the setup prompt.</li>
+    <li><strong>1618:</strong> Another installation is in progress. Let that installation finish before retrying the saved package. If it remains stuck, ask the device owner to check the active installation.</li>
+    <li><strong>3010:</strong> Setup succeeded and requests a restart. Restart in an approved window, then check the agent service and a fresh check-in.</li>
+  </ul>
   <p><a href="#first-endpoint-support-ticket">Send Nizlo the local time and time zone, the event ID if available, and the on-screen error code</a>. Leave out raw event messages, private MSI links, file paths containing enrollment details and enrollment tokens. If setup finished successfully, <a href="#windows-agent-service-after-install">check whether the agent service started</a>. <a href="https://learn.microsoft.com/en-us/windows/win32/msi/event-logging">Microsoft Learn: Windows Installer event logging</a></p>
 </article>
 <article><h2>4. Verify identity and enrollment data</h2><ul><li>Confirm the workspace, tenant, customer, site, token, or enrollment code belongs to the intended destination.</li><li>Check whether the enrollment credential expired, was revoked, or was copied with extra characters.</li><li>Search for a stale or duplicate endpoint identity before creating another record. If this is a Nizlo device, <a href="#nizlo-archived-endpoint">check whether the endpoint was archived</a>.</li><li>Do not delete an existing record until you know what audit history, policy assignment, or billing data deletion would remove.</li></ul></article>
