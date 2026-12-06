@@ -81,6 +81,15 @@
   <p>On the Mac you intend to manage, open <strong>Apple menu → About This Mac</strong>. When it shows an Apple chip, choose <strong>Apple silicon</strong> in Enrollment. When it shows an Intel processor, choose <strong>Intel</strong>. Check the target Mac even if you prepare the installer from a different computer. <a href="https://support.apple.com/en-us/116943">Apple’s hardware identification guide</a> shows both cases.</p>
   <p><strong>Example:</strong> An Apple-silicon Mac can run Intel software through <a href="https://developer.apple.com/documentation/Apple-Silicon/about-the-rosetta-translation-environment">Rosetta</a>. If the software you are checking is Intel-based but About This Mac shows an Apple chip, select the Apple-silicon installer. Keep the intended customer and site with the device record, then confirm a fresh check-in in that site before running other pilot tests.</p>
 </section>
+<section class="note" aria-labelledby="compare-pckgr-mac-coverage">
+<h2 id="compare-pckgr-mac-coverage">Compare Pckgr RMM and Nizlo in a fleet with Intel Macs</h2>
+<p>Suppose an MSP manages 40 Windows PCs and 10 Macs, with six Apple silicon Macs and four Intel Macs. If the help desk needs remote support and catalogue app updates, make a separate pass decision for each Mac architecture and workflow.</p>
+<ul>
+  <li><strong>Pckgr RMM.</strong> Its documentation describes remote desktop and catalogue app updates on macOS 12 or later on Apple silicon, with a local permission approval for the first remote session. Plan how to support and update the four Intel Macs separately. Pckgr's published app rollback applies to Windows. <a href="https://pckgr.com/rmm/remote-desktop">Remote desktop requirements</a> · <a href="https://pckgr.com/rmm/patch-management">Pckgr patching scope</a></li>
+  <li><strong>Nizlo.</strong> Use the matching Intel or Apple silicon agent and test unattended support after the approved macOS permissions are in place. Keep a separate tool for Mac app updates. <a data-trial-campaign href="https://nizlo.com/solutions/macos-rmm?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=macos_rmm_pilot&amp;utm_content=pckgr_mixed_fleet">Nizlo macOS coverage</a></li>
+</ul>
+<p>Use one authorized, noncritical Mac of each architecture. Record whether its inventory checks in, whether the technician can reconnect after permissions are granted, and which tool verifies one approved app version change. If a workflow stays with another tool, carry its cost into the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#pckgr-annual-rmm-pricing">12-month licensing comparison</a> so both quotes cover the same work. Vendor documentation checked December 6, 2026.</p>
+</section>
   <section class="note" aria-labelledby="mac-sleep-and-reconnect">
     <h2 id="mac-sleep-and-reconnect">Verify that the same Mac checks in after sleep</h2>
     <ol>

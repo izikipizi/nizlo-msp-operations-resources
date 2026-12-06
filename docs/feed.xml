@@ -585,6 +585,7 @@
   <entry>
     <title>macOS RMM pilot evaluation matrix</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
+    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
     <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
