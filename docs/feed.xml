@@ -538,6 +538,7 @@
     <title>Easy RMM setup and technician training plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff#mobile-technician-handoff" />
+    <link rel="related" title="Practice two devices with the same name" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_technician_training#ambiguous-endpoint-exercise" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-technician-onboarding-training-plan.csv" />
     <updated>2026-11-27T14:01:34Z</updated>
     <category term="easy RMM setup" /><category term="RMM training" /><category term="technician onboarding" /><category term="MSP operations" />
