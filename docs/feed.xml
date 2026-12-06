@@ -6,12 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T02:15:35Z</updated>
+  <updated>2026-12-06T02:30:07Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM pilot test plan and evidence pack</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ubuntu_architecture_pilot#ubuntu-architecture-pilot" />
+    <updated>2026-12-06T02:30:07Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
+    <category term="evaluation" />
+    <category term="pilot" />
+    <category term="template" />
+    <summary>Use separate Ubuntu x64 and ARM64 pilot records to verify enrollment, monitoring, alert routing and removal. The worked example shows how to limit rollout while one architecture still needs a routing retest.</summary>
+  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -546,17 +557,6 @@
     <category term="SLA" />
     <category term="template" />
     <summary>Read a worked German-language example of an after-hours alert handoff. Check whether the backup responder takes over, then measure acknowledgement, restoration and resolution separately.</summary>
-  </entry>
-  <entry>
-    <title>RMM pilot test plan and evidence pack</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pilot_alert_timing#alert-to-ticket-timing" />
-    <updated>2026-11-27T04:29:07Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
-    <category term="evaluation" />
-    <category term="pilot" />
-    <category term="template" />
-    <summary>Measure fault detection, ticket routing and verified recovery with worked online and offline pilot runs. The offline example records reconnect time separately, so MSPs can distinguish the delay while the device was unreachable from the time the RMM took to detect the fault after reconnect.</summary>
   </entry>
   <entry>
     <title>Beste RMM voor een MSP: Nederlandse evaluatiematrix</title>
