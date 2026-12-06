@@ -8,6 +8,18 @@
   "updated": "2026-12-06",
   "resources": [
     {
+      "id": "precios-rmm-nizlo",
+      "title": "Precios de Nizlo RMM y prueba de 14 días",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html",
+      "canonical_guide": "https://nizlo.com/pricing",
+      "format": "text/html",
+      "audience": ["MSP", "IT team"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Nizlo publica esta guía sobre sus propios planes."
+    },
+    {
       "id": "windows-patch-maintenance-window-calculator",
       "title": "Windows patch maintenance window calculator",
       "category": "patching",
