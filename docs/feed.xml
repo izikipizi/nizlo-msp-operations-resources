@@ -6,12 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T18:23:51Z</updated>
+  <updated>2026-12-06T18:28:15Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM vendor exit plan checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=pilot_plan#outgoing-console-unavailable" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
+    <updated>2026-12-06T18:28:15Z</updated>
+    <category term="migration" />
+    <category term="vendor-exit" />
+    <category term="template" />
+    <summary>Use the vendor exit register and a worked pilot plan when the outgoing RMM console is unavailable. Reconcile inventory independently, separate workstation and server tests, and assign one owner for patching and reboots.</summary>
+  </entry>
   <entry>
     <title>n8n RMM integration: read-only MSP workflows</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html</id>
@@ -914,17 +925,6 @@
     <category term="comparison" />
     <category term="RMM" />
     <summary>Use one common discovery, pilot, coexistence, cutover, rollback, and cleanup workflow with source-dated comparison paths for teams replacing Atera, ConnectWise RMM, Datto RMM, SuperOps, or Syncro.</summary>
-  </entry>
-  <entry>
-    <title>RMM vendor exit plan checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
-    <updated>2026-11-05T00:00:00Z</updated>
-    <category term="migration" />
-    <category term="vendor-exit" />
-    <category term="template" />
-    <summary>Use thirty-two controls to plan contract review, inventory, exports, automation, credentials, replacement readiness, coexistence, cutover, source removal, access revocation, data disposition, commercial closure, acceptance, and stabilization.</summary>
   </entry>
   <entry>
     <title>RMM free trial: no credit card required</title>
