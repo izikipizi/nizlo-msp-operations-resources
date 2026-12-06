@@ -120,6 +120,13 @@
     <p>Compare permissions, ticket edits, client billing handoffs, and audit records before choosing a seat count. At $99 for RMM, the separate PSA can cost up to $378 a month before software costs match the $477 bundle. Replace the illustrative amount with your quote and enter any migration or integration labor separately. Published rates checked December 5, 2026. Amounts are USD before tax and add-ons.</p>
   </section>
 
+  <section class="formula" aria-labelledby="eight-tech-labor-break-even">
+    <h2 id="eight-tech-labor-break-even">When one hour of reporting reverses an eight-technician quote</h2>
+    <p><a data-trial-campaign href="?example=eight-tech-month-end#comparison-heading">Load the eight-technician example</a> for an illustrative 1,000-endpoint fleet. At <a href="https://www.atera.com/blog/rmm-pricing/">Atera’s published MSP starting rate</a> of $139 per technician on monthly billing, eight seats cost $1,112 per month. At <a data-trial-campaign href="https://nizlo.com/pricing">Nizlo Scale’s published rates</a>, eight seats cost $149. An illustrative $900 monthly retained PSA quote brings the separate stack to $1,049. Rates checked December 6, 2026. Amounts are USD before taxes and other add-ons.</p>
+    <p>The separate stack’s software bill is $63 lower in this scenario. At $75 per hour, 50.4 minutes of extra hands-on work consumes that difference. Add one extra hour a month to the separate stack and its modeled cost increases to $1,124, or $12 more than the bundle. Enter only the additional time when the shared work is the same for both stacks.</p>
+    <p>Use the <a data-trial-campaign href="rmm-vs-psa-software.html#month-end-report-reconciliation">same closed-month invoice and report</a> to measure how long both workflows take. Replace the sample PSA price and labor with your own numbers, confirm the plan covers the required workflows, and enter transition costs separately.</p>
+  </section>
+
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
     <p><a data-trial-campaign href="?example=renewal-payback#comparison-heading">Load the 200-endpoint renewal example</a>. In this illustration, the current stack costs $700 a month, including $200 for ticketing. The proposed RMM and ticketing bundle costs $520 a month, plus $110 for a separate patching tool. Both options assume the same ongoing admin time, which is excluded from this example.</p>
@@ -174,6 +181,12 @@ const money = value => new Intl.NumberFormat("en-US", {
 
 const exampleKey = new URLSearchParams(window.location.search).get("example");
 const examples = new Map([
+  ["eight-tech-month-end", {
+    currency: "USD",
+    scope: { endpoints: 1000, technicians: 8, laborRate: 75 },
+    a: { Name: "Atera MSP starting plan monthly", Technician: 139 },
+    b: { Name: "Nizlo Scale with retained PSA", Base: 79, Included: 1, Technician: 10, Ticketing: 900 },
+  }],
   ["separate-psa-seats", {
     currency: "USD",
     scope: { endpoints: 100, technicians: 3, laborRate: 0 },

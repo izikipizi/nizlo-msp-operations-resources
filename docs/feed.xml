@@ -6,12 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T17:43:43Z</updated>
+  <updated>2026-12-06T17:46:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM stack cost calculator: compare quotes and estimate payback</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=hybrid-100-endpoints&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hybrid_cost_calculator#shared-heading" />
+    <link rel="related" title="Try the 200-endpoint renewal payback example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=renewal-payback&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost#comparison-heading" />
+    <link rel="related" title="See what one extra bill changes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_overlap#renewal-one-month-overlap" />
+    <link rel="related" title="Model three RMM seats and two PSA seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=separate-psa-seats&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_seat_split#different-psa-seat-counts" />
+    <link rel="related" title="Test school separation and patch coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot#two-school-pilot" />
+    <link rel="related" title="Model reporting labor in an eight-technician quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=eight-tech-month-end&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=eight_technician_cost#eight-tech-labor-break-even" />
+    <updated>2026-12-06T17:46:31Z</updated>
+    <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
+    <summary>Compare monthly cost, first-year cost and payback using the same device and technician counts. In the 200-endpoint renewal example, one extra $700 bill raises first-year cost to $9,310 and moves payback from month 15 to month 25. A second example shows how different RMM and PSA seat counts can change which stack costs less.</summary>
+  </entry>
   <entry>
     <title>RMM vs PSA software: differences, integration, and buyer checks</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
@@ -35,18 +48,6 @@
     <updated>2026-12-06T17:29:47Z</updated>
     <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Use a sample inventory export to check its actual location and output after an authorized script change. Verify that the setting persists through the applicable policy refresh before expanding the next wave. Includes the DNS, restart and runtime evidence examples and a free worksheet.</summary>
-  </entry>
-  <entry>
-    <title>RMM stack cost calculator: compare quotes and estimate payback</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=hybrid-100-endpoints&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hybrid_cost_calculator#shared-heading" />
-    <link rel="related" title="Try the 200-endpoint renewal payback example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=renewal-payback&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost#comparison-heading" />
-    <link rel="related" title="See what one extra bill changes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_overlap#renewal-one-month-overlap" />
-    <link rel="related" title="Model three RMM seats and two PSA seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=separate-psa-seats&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_seat_split#different-psa-seat-counts" />
-    <link rel="related" title="Test school separation and patch coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot#two-school-pilot" />
-    <updated>2026-12-06T17:24:08Z</updated>
-    <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
-    <summary>Compare monthly cost, first-year cost and payback using the same device and technician counts. In the 200-endpoint renewal example, one extra $700 bill raises first-year cost to $9,310 and moves payback from month 15 to month 25. A second example shows how different RMM and PSA seat counts can change which stack costs less.</summary>
   </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
