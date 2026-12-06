@@ -66,8 +66,17 @@
 <section class="note" aria-labelledby="boundary-register-example">
   <h2 id="boundary-register-example">Turn an access decision into a test</h2>
   <p>Pair a permission record with an allowed and an excluded case. For example, confirm that a patch operator can review an approved workstation group and cannot run the same job against its excluded payroll server. Record the test identity, date, and result in the register. Re-run the check when the group or role changes.</p>
+  <h3 id="two-customer-access-test">Test customer separation before adding a second client</h3>
+  <p>Use a technician test account and two authorized lab records, one for Customer A and one for Customer B. Both may have the same hostname. Use the customer, site, and device ID to tell the records apart.</p>
+  <ol>
+    <li><strong>Allowed.</strong> Sign in with the scoped technician role. Confirm it can view inventory for the approved Customer A device and record the device ID and test time.</li>
+    <li><strong>Excluded.</strong> Confirm Customer B is absent from the same role's device search and reports. If your product offers separate export permissions, test that boundary too. Retain an approved audit record or screenshot without customer data.</li>
+    <li><strong>Decision.</strong> Stop expanding access if Customer B is visible. Record the role, surface, approver and remediation owner, then repeat both cases after the role changes.</li>
+  </ol>
+  <p>Use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_boundary_register&amp;utm_content=customer_scope_pilot#nizlo-first-device">first-device pilot plan</a> to record enrollment and customer assignment before running the access test.</p>
   <p>Kip Ecklund walks through a full example in <a href="https://msp-channel.com/blogs/24996-the-rmm-boundary-register-every-msp-should-keep">The RMM boundary register every MSP should keep</a>, published by MSP Channel Insights.</p>
 </section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any RMM or privileged-access workflow and does not claim that every product exposes every listed permission.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 26, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
+  <script src="assets/trial-campaign.js" defer></script>
 </body></html>
