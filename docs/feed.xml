@@ -6,12 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T01:12:31Z</updated>
+  <updated>2026-12-06T01:23:53Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM quote normalization calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=worksheet_export#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=nizlo-core-retained-tools&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=naverisk_retained_tools&amp;utm_content=two_technician_example#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=annual_rmm_quotes&amp;utm_content=device_commitment_eur#mindestabnahme-kundenverlust" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=annual-device#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html#endpoint-growth-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#renewal-cap-example" />
+    <updated>2026-12-06T01:23:53Z</updated>
+    <category term="pricing" />
+    <category term="quote" />
+    <category term="calculator" />
+    <link rel="related" title="Check whether required add-ons use the same device minimum" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_addon_billing_basis#addon-billing-basis" />
+    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced. Two presets compare add-ons charged on managed devices or the full device commitment.</summary>
+  </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
@@ -452,21 +468,6 @@
     <category term="RMM evaluation" />
     <category term="MDM" />
     <summary>Evaluate when an encrypted Mac resumes monitoring and remote support after a restart. Record the console before unlock, time the first new check-in afterward, and test the support session separately. Includes the 24-control pilot CSV and retains the separate sleep test.</summary>
-  </entry>
-  <entry>
-    <title>RMM quote normalization calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=worksheet_export#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=nizlo-core-retained-tools&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=naverisk_retained_tools&amp;utm_content=two_technician_example#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=annual_rmm_quotes&amp;utm_content=device_commitment_eur#mindestabnahme-kundenverlust" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=annual-device#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html#endpoint-growth-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#renewal-cap-example" />
-    <updated>2026-11-28T02:40:03Z</updated>
-    <category term="pricing" />
-    <category term="quote" />
-    <category term="calculator" />
-    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced.</summary>
   </entry>
   <entry>
     <title>MSP client onboarding timeline calculator</title>

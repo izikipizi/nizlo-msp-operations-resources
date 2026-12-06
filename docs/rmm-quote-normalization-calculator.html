@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR or GBP.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-30","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-05","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -107,6 +107,15 @@
   <p><a data-trial-campaign href="?example=endpoint-minimum#calculator-form">Load the 100-device minimum quote</a></p>
   <p>For a price quoted per device per year, see the <a data-trial-campaign href="beste-rmm-voor-msp-evaluatiematrix.html#jaarkosten-voorbeeld" hreflang="nl">worked annual-price and renewal example in euros (Dutch)</a>. It shows how a 100-device floor and setup fee can change which offer costs less over two years.</p>
 </aside>
+<aside class="note" aria-labelledby="addon-billing-basis">
+  <h2 id="addon-billing-basis">Check whether required add-ons use the same device minimum</h2>
+  <p>Two illustrative quotes each cover 60 managed devices with a 100-device minimum and a base license rate of $2.50 per device. The required add-on costs $0.60 per device. Ask whether that add-on uses the 60 managed endpoints or the 100-device commitment.</p>
+  <ul>
+    <li><strong>Add-on charged on 60 managed devices.</strong> The base license is $250 and the add-on is $36, for <strong>$286 monthly</strong> and <strong>$3,432 over 12 months</strong>. <a data-trial-campaign href="?example=addon-on-managed-devices#calculator-form">Load the managed-device quote</a>.</li>
+    <li><strong>Add-on charged on 100 committed devices.</strong> The base license is $250 and the add-on is $60, for <strong>$310 monthly</strong> and <strong>$3,720 over 12 months</strong>. <a data-trial-campaign href="?example=addon-on-committed-devices#calculator-form">Load the committed-device quote</a>.</li>
+  </ul>
+  <p>The difference is $24 per month, or $288 in the first year, before tax or setup fees. The second preset puts the $60 in <strong>Other required monthly fees</strong>. Leave the per-endpoint add-on field at zero for that fee so it only appears once. Recalculate the flat amount if the committed quantity changes, and record the billing basis on the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html">quote comparison worksheet</a>.</p>
+</aside>
 <aside class="note" aria-labelledby="endpoint-growth-example">
   <h2 id="endpoint-growth-example">Compare an endpoint quote before and after fleet growth</h2>
   <p>Suppose a quote charges $2.50 per device with a 100-device minimum. The contract allows billed quantities to increase monthly. Starting with 80 devices costs $250 per month. Growing to 125 devices costs $312.50 per month at the same rate.</p>
@@ -164,7 +173,7 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 30, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "minimum": 0,
@@ -225,6 +234,8 @@ const examples = new Map([
     "base": 25, "included-endpoints": 5, "endpoint-rate": 1.5, "term": 1,
   }],
   ["endpoint-minimum", endpointMinimumExample],
+  ["addon-on-managed-devices", { ...endpointMinimumExample, "addon-endpoint": 0.6 }],
+  ["addon-on-committed-devices", { ...endpointMinimumExample, "addon-flat": 60 }],
   ["quoted-endpoint-minimum", {
     ...endpointMinimumExample,
     "endpoints": 50, "technicians": 2, "included-techs": 2,
