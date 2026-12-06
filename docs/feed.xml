@@ -6,12 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T17:24:08Z</updated>
+  <updated>2026-12-06T17:29:47Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Verify the result of an RMM script on one canary</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_script_canary&amp;utm_content=export_check#verify-the-canary-result" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime#powershell-runtime-evidence" />
+    <link rel="related" title="Read the Techwrix canary test guide" href="https://www.techwrix.com/the-15-minute-canary-test-before-endpoint-automation/" />
+    <updated>2026-12-06T17:29:47Z</updated>
+    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>Use a sample inventory export to check its actual location and output after an authorized script change. Verify that the setting persists through the applicable policy refresh before expanding the next wave. Includes the DNS, restart and runtime evidence examples and a free worksheet.</summary>
+  </entry>
   <entry>
     <title>RMM stack cost calculator: compare quotes and estimate payback</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
@@ -373,19 +387,6 @@
     <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains.</summary>
   </entry>
 
-  <entry>
-    <title>Verify the result of an RMM script on one canary</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_script_canary&amp;utm_content=export_check#verify-the-canary-result" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime#powershell-runtime-evidence" />
-    <updated>2026-12-05T02:59:37Z</updated>
-    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>Use a sample inventory export to check its actual location and output after an authorized script change. Verify that the setting persists through the applicable policy refresh before expanding the next wave. Includes the DNS, restart and runtime evidence examples and a free worksheet.</summary>
-  </entry>
   <entry>
     <title>MSP client onboarding questionnaire</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-questionnaire.csv</id>
