@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR or GBP.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-05","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -32,7 +32,7 @@
 }</script>
 <style>
 :root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--panel2:#0d2933;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--teal2:#8be7e4;--ink:#03282d;--good:#8de3b0}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--teal2);outline-offset:3px}.wrap{width:min(1120px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:4.4rem 0 4rem}.eyebrow{color:var(--teal2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:940px;margin:.65rem 0 1rem;font-size:clamp(2.5rem,7vw,5rem);line-height:.98;letter-spacing:-.052em}.lede{max-width:850px;margin:0;color:var(--muted);font-size:1.12rem}.privacy{margin:1.4rem 0 2.2rem;color:var(--teal2);font-weight:750}.calculator{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(310px,.92fr);gap:1.25rem;align-items:start}.panel{padding:1.35rem;border:1px solid var(--line);border-radius:1.15rem;background:linear-gradient(145deg,rgba(14,41,50,.97),rgba(8,28,35,.98));box-shadow:0 20px 60px rgba(0,0,0,.16)}.panel h2{margin:.1rem 0 .3rem;font-size:1.45rem}.hint{margin:0 0 1.25rem;color:var(--muted);font-size:.94rem}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.field{display:grid;gap:.38rem}.field-wide{grid-column:1/-1}label{font-weight:760}.sub{display:block;color:var(--muted);font-size:.82rem;font-weight:500}input,select{width:100%;padding:.78rem .82rem;border:1px solid var(--line);border-radius:.7rem;background:#061a21;color:var(--text);font:inherit}input:hover,select:hover{border-color:#3a6670}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:1.1rem}.result{padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:rgba(5,24,30,.72)}.result span{display:block;color:var(--muted);font-size:.84rem}.result strong{display:block;margin-top:.1rem;font-size:1.45rem;line-height:1.2}.result small{display:block;margin-top:.28rem;color:var(--muted)}.positive strong{color:var(--good)}.breakdown{margin:.9rem 0 0;padding-left:1.2rem;color:var(--muted)}.breakdown strong{color:var(--text)}.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}.button{display:inline-flex;align-items:center;justify-content:center;padding:.76rem .95rem;border-radius:.72rem;border:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-weight:800;text-decoration:none;cursor:pointer}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.formula,.note,.faq{margin-top:1.2rem;padding:1.15rem 1.25rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}.formula code{color:var(--text)}.formula ul{margin:.6rem 0 0;padding-left:1.2rem}.faq h2{margin:.1rem 0 .8rem;color:var(--text)}.faq h3{margin:1rem 0 .25rem;color:var(--text);font-size:1rem}.faq p{margin:0}.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.25rem}.next article{padding:1.25rem;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.next h2{font-size:1.15rem;margin:0 0 .4rem}.next p{color:var(--muted);margin:0 0 .8rem}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:840px){main{padding-top:3rem}.calculator{grid-template-columns:1fr}.next{grid-template-columns:1fr}}@media(max-width:600px){.fields,.results{grid-template-columns:1fr}.field-wide{grid-column:auto}nav,footer{align-items:flex-start;flex-direction:column}}
-.results[hidden] { display: none; }
+.results[hidden], #suite-backup-field[hidden] { display: none; }
 .coverage-toggle { display: flex; align-items: center; gap: .55rem; }
 .coverage-toggle input { width: auto; accent-color: var(--teal); }
 </style></head><body>
@@ -43,6 +43,7 @@
 <section class="calculator" aria-label="RMM quote normalization calculator">
   <form class="panel" id="calculator-form">
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
+    <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
@@ -55,6 +56,7 @@
     <div class="fields">
       <div class="field"><label for="currency">Quote currency</label><select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
       <div class="field"><label for="endpoints">Managed endpoints</label><input id="endpoints" type="number" min="0" step="1" value="100" inputmode="numeric" /></div>
+      <div id="suite-backup-field" class="field" hidden><label for="protected-devices">Protected Windows devices <span class="sub">$1.50/month per device above five</span></label><input id="protected-devices" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
       <div class="field"><label for="managed-users">Managed users <span class="sub">Optional, for monthly cost per user</span></label><input id="managed-users" type="number" min="1" step="1" inputmode="numeric" /></div>
       <div class="field"><label for="technicians">Technicians</label><input id="technicians" type="number" min="0" step="1" value="2" inputmode="numeric" /></div>
       <div class="field"><label for="base">Monthly base fee <span class="sub">Before variable usage</span></label><input id="base" type="number" min="0" step="0.01" value="99" inputmode="decimal" /></div>
@@ -229,6 +231,10 @@ const examples = new Map([
   ...intuneBudgetExamples,
   ...heliosTierExamples,
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
+  ["suite-backup-8", {
+    ...fiftyDeviceExample,
+    "technicians": 2, "base": 99, "tech-rate": 10, "protected-devices": 8, "term": 1,
+  }],
   ["standalone-backup-8", {
     ...fiftyDeviceExample,
     "endpoints": 8, "technicians": 0, "included-techs": 0,
@@ -276,13 +282,14 @@ const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isIntuneBudgetExample = intuneBudgetExamples.has(exampleName);
 const isRetainedToolExample = retainedToolExamples.has(exampleName);
 const isStandaloneBackupExample = exampleName === "standalone-backup-8";
+const isSuiteBackupExample = exampleName === "suite-backup-8";
 const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum";
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
-const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isQuoteCeilingExample;
+const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample;
 const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
 
 function resetExample() {
@@ -297,12 +304,15 @@ const currencyField = document.getElementById("currency");
 const supportedCurrencies = new Set(Array.from(currencyField.options, option => option.value));
 const supportedCurrency = (currency) => supportedCurrencies.has(currency) ? currency : "USD";
 currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"));
+currencyField.disabled = isSuiteBackupExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample;
 document.getElementById("workspace-comparison-context").hidden = !isWorkspaceComparison;
 document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample;
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
+document.getElementById("suite-backup-context").hidden = !isSuiteBackupExample;
+document.getElementById("suite-backup-field").hidden = !isSuiteBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
@@ -334,10 +344,13 @@ function calculate(){
  const minimumPaidEndpoints=unlimitedEndpoints ? 0 : value("minimum-paid-endpoints");
  const endpointRatePeriod=document.getElementById("endpoint-rate-period").value === "year" ? "year" : "month";
  const monthlyEndpointRate = endpointRatePeriod === "year" ? endpointRate / 12 : endpointRate;
- const endpointUnits=unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints,endpoints-includedEndpoints),techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
+ const protectedDevices = isSuiteBackupExample ? Math.floor(value("protected-devices")) : 0;
+ const protectedDeviceCharge = Math.max(0, protectedDevices - 5) * 1.5;
+ const endpointUnits=unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints,endpoints-includedEndpoints),techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
  const cashCostLabel=term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
  const cashCostNote=term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
+ const backupAssumptions = `Suite Backup: ${protectedDevices} protected Windows devices, ${money.format(protectedDeviceCharge)} in additional device charges per month. Assumes usage within the 1 TB storage pool.`;
  worksheetRow = {
    currency,
    billing_basis: "Monthly equivalents for comparison",
@@ -352,7 +365,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}`,
+   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
@@ -363,7 +376,7 @@ function calculate(){
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
  document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\nRecurring monthly: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\nTotal ${term}-month contract: ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}Assumptions: base ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\nRecurring monthly: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\nTotal ${term}-month contract: ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}Assumptions: base ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
