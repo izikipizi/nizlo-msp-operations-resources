@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Nizlo public feeds</title>
+  </head>
+  <body>
+    <outline type="rss"
+      text="Nizlo MSP Operations Resources"
+      title="Nizlo MSP Operations Resources"
+      xmlUrl="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml"
+      htmlUrl="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
+    <outline type="rss"
+      text="Intune and RMM field notes from Nizlo"
+      title="Intune and RMM field notes from Nizlo"
+      xmlUrl="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml"
+      htmlUrl="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
+    <outline type="rss"
+      text="Nizlo product release notes"
+      title="Nizlo product release notes"
+      xmlUrl="https://nizlo.com/updates/feed.xml"
+      htmlUrl="https://nizlo.com/updates" />
+  </body>
+</opml>
