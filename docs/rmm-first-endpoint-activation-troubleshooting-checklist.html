@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-05","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-06","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -51,6 +51,7 @@
 <li><a href="#installer-warning-evidence">Chrome or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
+<li><a href="#check-before-downloading-again">I already downloaded twice and still have no endpoint</a></li>
 <li><a href="#mac-setup-terminal">The Mac setup file is ready to run</a></li>
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#agent-installed-no-check-in">The installer ran and the device has never checked in</a></li>
@@ -93,6 +94,12 @@
 <article aria-labelledby="resume-prepared-installer">
 <h2 id="resume-prepared-installer">Prepared an installer? Resume on the device you want to manage</h2>
 <p>Preparing or downloading the installer leaves the device list unchanged until the agent runs on the target computer and checks in.</p>
+<h3 id="check-before-downloading-again">Check the first attempt before downloading again</h3>
+<ol>
+<li><strong>Setup never opened.</strong> In the browser’s Downloads list on the target computer, find the completed package and open its folder. If you chose the ZIP, extract it before opening the MSI. If Windows blocked the file, <a href="#installer-warning-evidence">record the warning</a> before continuing.</li>
+<li><strong>Setup opened and stopped.</strong> Record the exact message and local time. <a href="#windows-msi-event-evidence">Check the Windows installer event</a> from that attempt so a retry does not hide the original failure.</li>
+<li><strong>Setup finished, but no endpoint appeared.</strong> <a href="#windows-agent-service-after-install">Check whether the Nizlo agent service is present and running</a>. If it is running, check the intended workspace and first heartbeat before reinstalling.</li>
+</ol>
 <p>If a download started, open the target computer's browser downloads list and confirm the file finished saving before you try to run it. If it is incomplete and the installer setup is still open, choose <strong>Download MSI</strong> again for Windows or <strong>Download again</strong> for Mac or Linux. This retries the prepared package. If the setup is closed or the link has expired, return to Enrollment in the same workspace and prepare one fresh package. If a browser or Windows warning stopped it, <a href="#installer-warning-evidence">record the warning and verify the installer source</a> before retrying.</p>
 <ol>
 <li>Open <a href="https://app.nizlo.com/admin/enrollment">Nizlo Enrollment</a> in your existing workspace. Select <strong>Install agent</strong> and verify the customer, site, and platform for the authorized test computer.</li>
