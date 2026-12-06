@@ -315,9 +315,10 @@
   <entry>
     <title>RMM patch-compliance report template and calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
     <updated>2026-12-05T13:58:36Z</updated>
     <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
+    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
     <category term="patch-management" />
     <category term="calculator" />
     <category term="reporting" />
