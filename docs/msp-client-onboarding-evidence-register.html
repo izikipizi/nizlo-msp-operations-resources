@@ -142,9 +142,17 @@
 </section>
 <section class="register" aria-labelledby="worked-example-heading">
 <h2 id="worked-example-heading">Worked example: record an alert-routing failure before go-live</h2>
-<p>In this fictional pilot, a test alert from a spare workstation creates a ticket in the daytime queue during an after-hours test. The customer has contracted for after-hours response. Fill in the monitoring and service desk row of the <a href="templates/msp-client-onboarding-go-live-acceptance.csv" download>go-live acceptance CSV</a> like this:</p>
+<p>In this fictional pilot, the client and MSP agree that the on-call queue must receive a ticket and a technician must acknowledge it within five minutes of the test alert. The five minutes are the agreed target for this drill. Run the test on an authorized spare workstation using a benign test alert. Record the event and ticket references in the monitoring and service desk row of the <a href="templates/msp-client-onboarding-go-live-acceptance.csv" download>go-live acceptance CSV</a>.</p>
+<table>
+<caption>After-hours routing test record (all times UTC)</caption>
+<thead><tr><th scope="col">Attempt</th><th scope="col">Trigger and ticket</th><th scope="col">Expected queue</th><th scope="col">Observed queue and acknowledgement</th><th scope="col">Decision</th></tr></thead>
+<tbody>
+<tr><th scope="row">Initial drill</th><td>21:10:00 · DRILL-041</td><td>On-call</td><td>Daytime queue at 21:10:12. No acknowledgement by 21:15:00.</td><td>Blocked. Ticket creation worked. Routing and acknowledgement failed.</td></tr>
+<tr><th scope="row">Retest after correction</th><td>21:25:00 · DRILL-042</td><td>On-call</td><td>On-call queue at 21:25:14. Technician acknowledged at 21:27:20, 2 minutes 20 seconds after the trigger.</td><td>Routing and acknowledgement passed. Record both handoff approvals before switching coverage.</td></tr>
+</tbody>
+</table>
 <ul>
-<li><strong>Status and evidence.</strong> Blocked. Reference the test ticket, the expected on-call queue, the observed queue, and the UTC test time.</li>
+<li><strong>Status and evidence.</strong> Match the test event to the ticket, queue-entry timestamp and named on-call acknowledgement. Keep the failed result and the retest as separate records. If the handoff requires a fallback route, test and record that path separately.</li>
 <li><strong>Owners and deadline.</strong> The MSP service desk lead owns the routing correction. The customer's IT lead confirms the after-hours escalation contact. Set and record a UTC retest deadline before the planned handoff.</li>
 <li><strong>Release decision.</strong> Hold the handoff and keep the existing response arrangement in effect. Repeat the test after the correction, capture acknowledgement in the expected queue, and record both parties' acceptance once the gate passes.</li>
 </ul>
