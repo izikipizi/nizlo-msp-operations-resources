@@ -100,6 +100,16 @@
   </ol>
   <p>Record encryption ownership under MAC-19, reconnect under MAC-22, and remote support under MAC-16 in the CSV. If the required workflow depends on someone being onsite to unlock a remote Mac, document who can do that before expanding the rollout. See <a href="https://support.apple.com/guide/deployment/manage-filevault-with-device-management-dep0a2cb7686/web">Apple's FileVault device management guidance</a> for the encryption and recovery responsibilities.</p>
 </section>
+<section class="note" aria-labelledby="apple-silicon-update-authorization">
+  <h2 id="apple-silicon-update-authorization">Test update authorization on an Apple silicon Mac</h2>
+  <p>Use an approved lab Mac that’s already enrolled in the mobile device management service (MDM). Choose one supported macOS update and a maintenance window when nobody is working on it. Record the current and target builds, the Mac’s local time zone, and who owns update enforcement.</p>
+  <ol>
+    <li><strong>Record the expected authorization path.</strong> Check whether the MDM reports a bootstrap token for the device. For enforced updates on Apple silicon, Apple says macOS uses an available token to authorize the update or prompts the user for credentials. Ask who can handle that prompt during the planned window.</li>
+    <li><strong>Record the update state in MDM.</strong> Keep separate observations for waiting, download and preparation, and installation. If it stalls, record the status and time for the MDM owner. Apple lists offline devices, low battery and insufficient storage as possible causes.</li>
+    <li><strong>Verify the Mac after the window.</strong> Match the observed build to the intended update and confirm a fresh RMM check-in on the same device. A current heartbeat shows the agent is reporting. Keep the update ticket open if you still need evidence of authorization or installation.</li>
+  </ol>
+  <p>If the Mac needs user input when nobody is available, assign the exception before adding more devices. Use <a href="https://support.apple.com/guide/deployment/install-and-enforce-software-updates-depd30715cbb/web">Apple’s software update guidance</a> for the authorization and restart behavior. Keep it separate from the <a href="#filevault-restart-pilot">FileVault check after restart</a>. For Nizlo’s role in this pilot, see <a data-trial-campaign href="https://nizlo.com/solutions/macos-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=mac_rmm_update_authorization&amp;utm_content=pilot_matrix">Nizlo’s Mac RMM coverage</a>.</p>
+</section>
 <section class="note" aria-labelledby="mixed-fleet-pilot">
   <h2 id="mixed-fleet-pilot">Run the matrix on a mixed fleet</h2>
   <p>Start with one authorized, noncritical Mac and one representative Windows device. Record the tenant and site, verify that both devices check in, and capture one inventory result and one support result per operating system. Keep your existing MDM in charge of Mac configuration and updates until you have tested who owns each control.</p>
