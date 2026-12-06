@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Export Atera to Syncro: 24-Control Migration Worksheet</title>
-<meta name="description" content="Export Atera to Syncro with a free migration worksheet. Verify customer and ticket mappings, spot duplicate or missing tickets, and reconcile one pilot before rollout." />
+<meta name="description" content="Export Atera to Syncro with a free migration worksheet. Verify customer and ticket mappings, spot duplicate or missing tickets, preserve invoices, and reconcile one pilot before rollout." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html" />
 <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
@@ -27,7 +27,7 @@
   <h2 id="atera-syncro-import-quick-start">How to export Atera data and import it into Syncro</h2>
   <p id="atera-api-key-prerequisite"><strong>Confirm Atera API access before scheduling the import.</strong> <a href="https://syncro.helpjuice.com/atera-importer">Syncro’s importer requires an Atera API key</a>. <a href="https://support.atera.com/hc/en-us/articles/360020846580-Atera-s-free-subscription-trial#h_01M2T9XREQDCSZJ0SATB0JWSTB">Atera says API access requires a paid subscription</a>. If your Atera account is still on a trial, preserve any records you can export from the console and confirm the API prerequisite before committing to the cutover.</p>
   <ol>
-    <li><strong>Keep the source exports.</strong> Save the ticket, customer and device records you need, along with their filters and row counts. Preserve invoices and required attachments separately. Syncro's importer excludes Atera invoices.</li>
+    <li><strong>Keep the source exports.</strong> Save the ticket, customer and device records you need, along with their filters and row counts. Preserve <a href="#atera-invoices-after-syncro-import">invoices</a> and required attachments separately. Syncro's importer excludes Atera invoices.</li>
     <li><strong>Map ticket statuses first.</strong> In Syncro, open <strong>Admin → RMM Settings → Migration Tools → Atera</strong>. Review the <a href="https://syncro.helpjuice.com/atera-importer">one-time importer instructions</a> and confirm the approved scope with the migration owner before running the import.</li>
     <li><strong>Check the queue as a technician.</strong> For example, pick one source ticket that was Closed and one that was Pending. Compare the imported IDs and statuses, then check whether each ticket appears in the intended working queue. Syncro says imported Atera tickets do not arrive under its Resolved status. Hold the queue handoff until the owner accounts for any unexpected open work. <a href="#ticket-reconciliation-example">See the ticket reconciliation example</a>. Then <a href="#atera-syncro-cutover-ticket-changes">check for changes between import and cutover</a>.</li>
   </ol>
@@ -71,6 +71,12 @@
     </table>
   </div>
   <p>Use the existing <a href="downloads/atera-syncro-ticket-reconciliation-log.csv" download>ticket reconciliation log</a> to record the mapping and any exceptions. Keep customer messages in approved systems and use references in the log. Hold the cutover for unresolved ticket ownership, and confirm how to handle any rerun with Syncro before invoking the importer again. <a data-trial-campaign href="https://nizlo.com/compare/atera-vs-syncro?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_syncro_migration&amp;utm_content=cutover_ticket_changes#atera-to-syncro-migration">Review the full export and migration steps</a>.</p>
+</section>
+<section class="section" aria-labelledby="atera-invoices-after-syncro-import">
+  <h2 id="atera-invoices-after-syncro-import">Export Atera invoices separately before switching to Syncro</h2>
+  <p><a href="https://syncro.helpjuice.com/atera-importer">Syncro’s Atera Importer documentation</a> says Atera invoices are excluded. In Atera, open <strong>Billing → Invoices</strong>, filter by customer and period, and export the approved records. The <a href="https://support.atera.com/hc/en-us/articles/23084972939164-Atera-Billing-and-Invoicing-module-FAQ">Atera invoicing FAQ</a> documents CSV export and separate QuickBooks and Xero workflows. Ask the billing owner which system will remain authoritative for historical invoices and open balances.</p>
+  <p><strong>Illustrative handoff.</strong> A customer has a paid $300 invoice and a $500 invoice with $200 paid. The billing owner expects one open invoice with a $300 balance after cutover. Preserve both source invoice references and match their balances to the accounting system. If those invoices are already there, do not create them again from imported tickets. Keep the first Syncro invoice in draft until the billing owner confirms it contains only new charges approved for that period.</p>
+  <p>Record the last billed date, the accounting owner, and the first billing period the new system owns. Check that a ticket carried over for service history cannot accidentally become a new charge. Use the <a data-trial-campaign href="rmm-vs-psa-software.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=atera_syncro_migration&amp;utm_content=invoice_archive#month-end-close-test">worked month-end close test</a> to review the first draft invoice and customer report together.</p>
 </section>
 <section class="section" aria-labelledby="ai-ticket-summary-test">
   <h2 id="ai-ticket-summary-test">Verify ticket summaries after migration</h2>
