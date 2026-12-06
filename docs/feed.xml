@@ -6,12 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T22:00:33Z</updated>
+  <updated>2026-12-06T22:13:15Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP managed service margin calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <updated>2026-12-06T22:13:15Z</updated>
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Compare two fictional RMM renewal quotes and see when added technician time consumes a $50 license saving. Load either example, edit the inputs, and keep migration costs separate.</summary>
+  </entry>
   <entry>
     <title>RMM network device monitoring checklist: 24 acceptance tests</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html</id>
@@ -568,16 +579,6 @@
     <category term="renewal" />
     <category term="vendor-management" />
     <summary>Confirm when bundled protection and alert access end, verify the replacement on an authorized pilot device and price overlap before switching RMM. The full renewal checklist, notice starting point and deadline calculator remain available.</summary>
-  </entry>
-  <entry>
-    <title>MSP managed service margin calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <updated>2026-11-28T03:20:15Z</updated>
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>Compare the cost of serving a first 10-device managed customer with shared tools versus a new RMM workspace. Edit the separate tools and labor inputs, check your break-even, and use the linked pilot before committing to a recurring price.</summary>
   </entry>
   <entry>
     <title>macOS RMM pilot evaluation matrix</title>

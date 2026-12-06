@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for modeling managed-service revenue, direct delivery cost, contribution margin, break-even price, and target-margin endpoint pricing.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-11-28","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint service revenue","Client base fees","RMM and security tool cost","Delivery labor","Contribution margin","Break-even price","Target-margin price","Copyable results"]
 }</script>
@@ -70,11 +70,22 @@
   <section class="panel" aria-labelledby="result-heading"><h2 id="result-heading">Modeled result</h2><p class="hint">These values change immediately as the assumptions change.</p><div class="results">
     <div class="result"><span>Recurring service revenue</span><strong id="revenue">—</strong></div><div class="result"><span>Included monthly delivery cost</span><strong id="cost">—</strong></div><div class="result good"><span>Modeled monthly contribution</span><strong id="contribution">—</strong></div><div class="result" id="marginCard"><span>Modeled contribution margin</span><strong id="margin">—</strong></div><div class="result"><span>Included cost / endpoint</span><strong id="costPerEndpoint">—</strong></div><div class="result"><span>Break-even endpoint price</span><strong id="breakEven">—</strong></div><div class="result good"><span>Endpoint price for target margin</span><strong id="targetPrice">—</strong></div><div class="result"><span>Difference from current price</span><strong id="priceGap">—</strong></div>
   </div><div class="actions"><button class="button" type="button" id="copy">Copy pricing summary</button></div><p class="hint" id="status" role="status" aria-live="polite"></p></section>
+  <section class="panel" aria-labelledby="rmm-repricing-example">
+    <h2 id="rmm-repricing-example">A $50 RMM saving can disappear in 50 minutes</h2>
+    <p>In this fictional renewal, an MSP earns $2,400 each month from 50 endpoints. Shared monthly delivery costs are $1,550. The current RMM costs $140 per month and a comparable quote is $90. At a loaded labor rate of $60 an hour, the $50 difference covers 50 extra technician minutes per month.</p>
+    <p>If the new workflow adds 90 minutes a month, it adds $90 in labor. Monthly contribution falls from <strong>$710 (29.6%)</strong> to <strong>$670 (27.9%)</strong>. The new workflow costs $40 more to deliver each month. Setup and migration costs are separate.</p>
+    <p>Before promising a renewal price, use the same customer scope and time the same alert, patch follow-up, and reporting tasks in both pilots. Record hands-on technician time and how often each task repeats. Normalize the actual quote and retest your service price with that monthly estimate.</p>
+    <div class="actions">
+      <button class="button" type="button" id="load-current-renewal">Load current RMM costs</button>
+      <button class="button" type="button" id="load-proposed-renewal">Load proposed RMM costs</button>
+      <a data-trial-campaign class="button" href="rmm-quote-normalization-calculator.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_renewal_margin#calculator-form">Normalize your vendor quote</a>
+    </div>
+  </section>
   <section class="formula"><h2>Published formulas</h2><p><code>Revenue = endpoints × endpoint price + clients × client base fee</code></p><p><code>Included cost = endpoints × (RMM + security + other device tools) + endpoints × delivery minutes ÷ 60 × loaded labor rate + clients × client overhead + fixed costs</code></p><p><code>Modeled margin = (revenue − included cost) ÷ revenue</code></p><p><code>Break-even endpoint price = (included cost − client base-fee revenue) ÷ endpoints</code></p><p><code>Target endpoint price = (included cost ÷ (1 − target margin) − client base-fee revenue) ÷ endpoints</code></p></section>
   <aside class="notice"><h2>This is a pricing model, not accounting or financial advice.</h2><p>Accounting definitions of gross margin and direct cost differ. This page reports a modeled contribution margin using only the costs entered. It does not include taxes, sales and marketing, bad debt, churn, utilization changes, escalation spikes, after-hours work, warranty obligations, financing, or scope creep unless you include them in an input.</p><p><strong>Relationship disclosure:</strong> Nizlo maintains this calculator. The new-workspace example uses Nizlo’s published Core rate. Replace it with your own costs to evaluate any vendor.</p></aside>
   <section class="related"><h2>Continue with written evidence</h2><div class="related-grid"><p><a href="msp-technician-capacity-calculator.html">Model technician capacity</a><br />Convert measured ticket demand, handling time, non-ticket work, rework, and headroom into a required-FTE estimate.</p><p><a href="rmm-ticketing-stack-cost-calculator.html">Compare complete stack costs</a><br />Normalize platform, endpoint, technician, ticketing, add-on, labor, implementation, and multi-year costs.</p><p><a href="rmm-quote-comparison-worksheet.html">Compare actual vendor quotes</a><br />Record minimums, included quantities, renewal terms, cancellation, and exit costs.</p><p><a href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=msp_service_margin_calculator">Check Nizlo's disclosed pricing</a><br />Use the public plan prices as one dated input; verify scope and fit separately.</p><p><a href="https://nizlo.com/guides/rmm-pricing-models?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=msp_service_margin_calculator">Compare RMM pricing models</a><br />Separate per-endpoint, per-technician, flat-rate, minimum, and add-on structures.</p><p><a href="rmm-calculators.html">Browse all calculators</a><br />Continue with migration ROI, quote normalization, public pricing, and renewal deadlines.</p></div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","clients","endpointPrice","clientBase","targetMargin","rmmCost","securityCost","otherDeviceCost","minutesPerEndpoint","laborRate","clientOverhead","fixedCost"];const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));const num=id=>Math.max(0,Number.parseFloat(el[id].value)||0);const money=value=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(value);let latest={};
 function update(){const endpoints=Math.max(1,num("endpoints")),clients=Math.max(1,num("clients")),endpointPrice=num("endpointPrice"),clientBase=num("clientBase"),target=Math.min(99.9,num("targetMargin"))/100;const deviceTools=endpoints*(num("rmmCost")+num("securityCost")+num("otherDeviceCost"));const labor=endpoints*num("minutesPerEndpoint")/60*num("laborRate");const clientCosts=clients*num("clientOverhead"),fixed=num("fixedCost"),cost=deviceTools+labor+clientCosts+fixed;const baseRevenue=clients*clientBase,revenue=endpoints*endpointPrice+baseRevenue,contribution=revenue-cost,margin=revenue?contribution/revenue:null;const breakEven=(cost-baseRevenue)/endpoints,targetPrice=(cost/(1-target)-baseRevenue)/endpoints,gap=targetPrice-endpointPrice;latest={endpoints,clients,endpointPrice,clientBase,target,deviceTools,labor,clientCosts,fixed,cost,baseRevenue,revenue,contribution,margin,breakEven,targetPrice,gap};document.getElementById("revenue").textContent=money(revenue);document.getElementById("cost").textContent=money(cost);document.getElementById("contribution").textContent=money(contribution);document.getElementById("margin").textContent=margin===null?"Not available":`${(margin*100).toFixed(1)}%`;document.getElementById("costPerEndpoint").textContent=money(cost/endpoints);document.getElementById("breakEven").textContent=money(Math.max(0,breakEven));document.getElementById("targetPrice").textContent=money(Math.max(0,targetPrice));document.getElementById("priceGap").textContent=`${gap>0?"Raise ":gap<0?"Above target by ":"On target "}${money(Math.abs(gap))}`;document.getElementById("marginCard").className=`result ${margin!==null&&margin>=target?"good":"warn"}`;}
@@ -93,6 +104,17 @@ const firstClientExample = {
   clientOverhead: 0,
   fixedCost: 0,
 };
+const currentRenewalExample = {
+  ...firstClientExample,
+  endpoints: 50,
+  endpointPrice: 48,
+  clientBase: 0,
+  targetMargin: 30,
+  rmmCost: 2.8,
+  otherDeviceCost: 0,
+  minutesPerEndpoint: 0,
+  fixedCost: 1550,
+};
 function loadExample(example) {
   for (const [id, value] of Object.entries(example)) {
     el[id].value = String(value);
@@ -105,6 +127,12 @@ document.getElementById("load-first-client").addEventListener("click", () =>
 );
 document.getElementById("load-first-workspace").addEventListener("click", () =>
   loadExample({ ...firstClientExample, fixedCost: 59 })
+);
+document.getElementById("load-current-renewal").addEventListener("click", () =>
+  loadExample(currentRenewalExample)
+);
+document.getElementById("load-proposed-renewal").addEventListener("click", () =>
+  loadExample({ ...currentRenewalExample, rmmCost: 1.8, minutesPerEndpoint: 1.8 })
 );
 document.querySelectorAll("input").forEach(input=>input.addEventListener("input",update));document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Pricing summary copied."}catch{document.getElementById("status").textContent="Copy was blocked. Select and copy the visible results instead."}});update();
 </script><script src="assets/trial-campaign.js" defer></script></body></html>
