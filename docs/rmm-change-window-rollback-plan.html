@@ -131,7 +131,7 @@
           <div class="card"><strong>Authorization</strong><span>Bind the approval to a release, cohort, reason, target version, security floor, and decision owner.</span></div>
           <div class="card"><strong>Endpoint proof</strong><span>Record the installed hash, signer, version, service state, heartbeat, and a health test that exercises the failed channel.</span></div>
           <div class="card"><strong>Complete denominator</strong><span>Classify every target as approved-new, approved-prior, isolated/manual-recovery, or still unknown.</span></div>
-          <div class="card"><strong>Rollout boundary</strong><span>Show that the queue stopped at the canary or affected wave and that no later cohort received the failed release.</span></div>
+          <div class="card" id="canary-rollout-boundary"><strong>Rollout boundary</strong><span>Record the planned next-wave device count, how many actually started, and the pause timestamp. Compare the command receipt with the queue and device history. Use the <a href="rmm-script-not-running-job-stuck-troubleshooting-checklist.html#canary-go-no-go-record">worked canary decision</a> to record a hold after delayed validation.</span></div>
         </div>
         <p class="note">Primary-source context: <a href="https://csrc.nist.gov/pubs/sp/800/218/final">NIST SP 800-218, Secure Software Development Framework</a> and <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Microsoft Authenticode guidance</a>.</p>
       </section>

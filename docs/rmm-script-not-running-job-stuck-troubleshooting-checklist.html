@@ -44,6 +44,13 @@
         <h2>Verify what the canary changed</h2>
         <p>Suppose an approved script moves a scheduled inventory export to a new folder. On one representative test endpoint, record the original settings and capture a fresh test export before the change. After the job exits, run the same export and verify its new location and contents. Repeat after the next applicable policy refresh if another system manages that setting.</p>
         <p>Hold the next wave if the export still uses its old location, the output is missing, or the setting reverts. Record the job, execution account, test timestamp, expected result, observed result, and who approves the next test. For more on setting up that test, see <a href="https://www.techwrix.com/the-15-minute-canary-test-before-endpoint-automation/">the 15-minute canary guide on Techwrix</a> by Nizlo founder Kip Ecklund.</p>
+        <h3 id="canary-go-no-go-record">Example decision when the console shows success</h3>
+        <ol>
+          <li><strong>09:00 UTC, baseline.</strong> Record the original export location, one approved test device, and 12 queued devices that must remain untouched until approval.</li>
+          <li><strong>09:03 UTC, provisional pass.</strong> The job exits successfully. A new export appears in the intended folder and opens. Keep the next wave paused until the scheduled policy refresh.</li>
+          <li><strong>09:20 UTC, hold.</strong> A fresh export after policy refresh goes to the original folder. Record the timestamps, the new export location, and zero of 12 next-wave devices started. Route the conflicting setting to its policy owner, then repeat the same test on the canary after an approved correction.</li>
+        </ol>
+        <p>Record the owner, stop condition, and approved recovery step in the <a href="rmm-change-window-rollback-plan.html#canary-rollout-boundary">rollout and rollback worksheet</a>. Use a fresh export from each checkpoint so files left by a previous run cannot satisfy the test.</p>
         <p>Evaluating an RMM? Use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_canary_pilot&amp;utm_content=canary_checklist#nizlo-first-device">first-device pilot plan</a> to confirm check-in and record the starting state on one authorized endpoint before running a canary.</p>
       </section>
       <section class="use" id="restart-during-job">
