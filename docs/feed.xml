@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T04:44:58Z</updated>
+  <updated>2026-12-06T05:29:22Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -39,13 +39,13 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_msi_events#windows-msi-event-evidence" />
     <link rel="related" title="Check the Windows agent service after MSI setup" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_windows_service#windows-agent-service-after-install" />
     <link rel="related" title="First endpoint enrolled and went offline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#enrolled-then-offline" />
-    <updated>2026-12-06T03:08:38Z</updated>
+    <updated>2026-12-06T05:29:22Z</updated>
     <link rel="related" title="Find installer help inside Enrollment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-help-in-enrollment" />
     <link rel="related" title="Report a first-endpoint setup problem" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#first-endpoint-support-ticket" />
     <category term="deployment" />
     <category term="troubleshooting" />
     <category term="activation" />
-    <summary>If a Windows installer was downloaded twice but no endpoint appeared, find the first step you can verify. Check the saved file, the original Windows Installer result, or the installed agent service before making another attempt.</summary>
+    <summary>If a Windows installer was downloaded twice but no endpoint appeared, find the first step you can verify. Check the saved file, the original Windows Installer result, or the installed agent service before making another attempt. The verification steps show what a successful confirmation looks like and how to return to the workspace.</summary>
   </entry>
   <entry>
     <title>RMM vs PSA software: differences, integration, and buyer checks</title>
