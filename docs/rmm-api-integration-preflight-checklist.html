@@ -129,6 +129,16 @@ try {
 </div></section>
 </div>
 
+<section class="decision" aria-labelledby="server-group-membership-pilot">
+  <h2 id="server-group-membership-pilot">Test whether an RMM server group stays accurate</h2>
+  <p>When comparing RMM platforms, use an authorized lab or synthetic device list to check how a dynamic group handles role changes. For example, list servers approved for the same maintenance window using the platform’s inventory, tags or group preview. Keep the pilot read-only and record when the result was generated.</p>
+  <ol>
+    <li><strong>Initial membership.</strong> Put one eligible server and one ineligible server in the test customer’s inventory. Include a similarly named device under a second test customer. The preview should list only the eligible server and its stable device ID.</li>
+    <li><strong>Change and refresh.</strong> Update the approved role or tag on the test records. Confirm the old member disappears and the new member appears within the agreed refresh time. Record the time of the change and the first correct preview.</li>
+    <li><strong>Missing evidence.</strong> Check how the platform handles a stale device or a missing role value. Keep any unverified device out of the approved target list and record its owner and retest time.</li>
+  </ol>
+  <p>If the product cannot show the current group membership in the console, API or a timestamped export, price the time to maintain a reviewed list by hand. Use the <a href="rmm-vendor-exit-plan-checklist.html">RMM replacement checklist</a> to record the workflow and decide whether it must move with the customer.</p>
+</section>
 <section class="decision"><h2>Minimum production gate</h2><ul><li>No unresolved stop condition in authentication, tenant isolation, write safety, webhook validation, or emergency disable.</li><li>Every conditional result has an owner, compensating control, due date, and approver.</li><li>The final record names the integration version, vendor API version, environment, test tenant, reviewer, and next review date.</li></ul><p>For a connector, browser extension, or marketplace app, also use the <a href="rmm-extension-integration-security-review.html">extension and integration review</a> to document publisher ownership, access, and revocation.</p><p>For a concrete first test, see the <a href="n8n-rmm-integration.html">read-only n8n RMM integration examples</a>. Use an authorized test tenant to verify endpoint and alert access before deciding whether the workflow needs any additional permissions.</p></section>
 <section class="sources" aria-labelledby="n8n-starter-workflows">
   <h2 id="n8n-starter-workflows">Read-only n8n starter workflows</h2>

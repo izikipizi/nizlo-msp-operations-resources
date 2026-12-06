@@ -351,6 +351,7 @@
   <entry>
     <title>Test an open-alert report against customer inventory</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
+    <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
     <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
     <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
