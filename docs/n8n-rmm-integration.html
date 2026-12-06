@@ -87,7 +87,7 @@
     </tbody></table><p>List operations support bounded limits or stable pagination to the reported total. The required token permission is <code>devices.view</code> for customers, sites, and endpoints, and <code>alerts.view</code> for alerts.</p></section>
 
     <section><h2>Install from the public GitHub package</h2><div class="panel"><p>An administrator of a self-hosted n8n instance with community nodes enabled can review the public release and install the tagged version from GitHub:</p><pre><code>cd ~/.n8n/nodes
-npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n after installation. Review n8n's current <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management/">community-node installation and management guidance</a> and your own change-control requirements before adding any third-party package to production.</p></div></section>
+npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n after installation. Review n8n's current <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">community-node installation and management guidance</a> and your own change-control requirements before adding any third-party package to production.</p></div></section>
 
     <section aria-labelledby="built-in-http-template">
       <h2 id="built-in-http-template">Read critical alerts with n8n's built-in HTTP Request node</h2>
@@ -98,7 +98,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
         <li>In your authorized test workspace, open <a href="https://app.nizlo.com/admin/api-access">API Access</a> and create a Nizlo personal access token limited to <code>alerts.view</code>. Add it to an n8n Header Auth credential with the name <code>Authorization</code> and the value <code>Bearer YOUR_TOKEN</code>. Select that credential in the HTTP Request node before running it. Keep the actual token in n8n credentials.</li>
         <li>Run manually and compare the <code>items</code> and <code>total</code> fields with the Nizlo alert list. If <code>total</code> exceeds 50, this workflow displays only the first page. Use the <a href="#verify-first-manual-run">first-run checks</a> if the result is empty or the request fails.</li>
       </ol>
-      <p>For the request and response fields, see the <a href="https://nizlo.com/openapi.json">Nizlo API contract</a> and <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/">n8n's HTTP Request documentation</a>.</p>
+      <p>For the request and response fields, see the <a href="https://nizlo.com/openapi.json">Nizlo API contract</a> and <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest">n8n's HTTP Request documentation</a>.</p>
     </section>
 
     <section aria-labelledby="built-in-offline-windows-template">
@@ -144,7 +144,7 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre><p>Restart n8n a
       <h3 id="verify-workspace-before-empty-result">Verify the token’s workspace when the result is unexpectedly empty</h3>
       <p>If the test workflow returns HTTP 200 with no matches even though the Nizlo console shows a matching device or alert, make one manual <code>GET /api/v1/auth/me</code> call using the same local Header Auth credential. In the n8n execution view, compare the returned <code>tenantId</code> and permission names with the intended test workspace before changing any filters.</p>
       <p>Keep this check separate from the starter workflow. If the tenant differs, stop and select the credential created in the intended workspace. If it matches, compare the status, OS or severity filters against one known test record. Record whether the tenant and filter matched. Leave account IDs, email addresses, and tokens out of shared evidence.</p>
-      <p>Share only the status, sanitized request details and a safe example result if you ask for help. Keep the token and authorization header out of logs and screenshots. <a href="https://nizlo.com/openapi.json">Nizlo response contract</a> · <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/#response">n8n response options</a></p>
+      <p>Share only the status, sanitized request details and a safe example result if you ask for help. Keep the token and authorization header out of logs and screenshots. <a href="https://nizlo.com/openapi.json">Nizlo response contract</a> · <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest#response">n8n response options</a></p>
     </section>
 
     <section><h2>Two workflows for the Nizlo community node</h2><div class="grid">
