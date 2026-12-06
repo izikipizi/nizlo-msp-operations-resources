@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-evidence-register.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-05","version":"2026-11-26",
+  "datePublished":"2026-11-02","dateModified":"2026-12-06","version":"2026-11-26",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-entered MSP onboarding control review with named ownership, evidence, acceptance criteria, exceptions, and follow-up fields.",
   "keywords":["MSP onboarding checklist","MSP client onboarding checklist","MSP client go-live checklist","MSP service readiness checklist","MSP onboarding checklist template","MSP onboarding questionnaire","MSP onboarding process UK","managed services onboarding template","new client onboarding process","RMM deployment checklist","MSP onboarding evidence"],
@@ -50,7 +50,7 @@
 <main class="wrap">
 <div class="eyebrow">30 controls · 16 discovery questions · Public CSV · No signup</div>
 <h1>Free MSP onboarding checklist: discovery, evidence, and go-live.</h1>
-<p class="lede">Start with the 16-question discovery questionnaire and a <a href="#client-onboarding-kickoff">30-minute client kickoff</a>. Track the decisions in the 30-control evidence register, then use the six go-live gates to decide when steady-state support can begin.</p>
+<p class="lede">Start with the 16-question discovery questionnaire and a <a href="#client-onboarding-kickoff">30-minute client kickoff</a>. Decide <a href="#remote-onboarding-decision">what can be onboarded remotely</a>, track the decisions in the 30-control evidence register, then use the six go-live gates to decide when steady-state support can begin.</p>
 <div class="actions"><a class="button primary" href="templates/msp-client-onboarding-questionnaire.csv" download>Download the questionnaire</a><a class="button" href="msp-client-onboarding-timeline-calculator.html">Build the onboarding timeline</a><a class="button" href="msp-client-onboarding-raci-matrix.html">Assign roles in the RACI matrix</a><a class="button" href="templates/msp-client-onboarding-evidence-register.csv" download>Download the evidence register</a><a class="button" href="templates/msp-client-onboarding-go-live-acceptance.csv" download>Download the go-live acceptance record</a><a class="button" href="six-week-msp-onboarding-project-plan.html">Sequence the six-week onboarding plan</a><a class="button" href="endpoint-inventory-cmdb-template.html">Reconcile endpoint inventory</a><a class="button" href="msp-backup-restore-test-checklist.html">Prove backup recovery</a><a class="button" href="https://nizlo.com/guides/rmm-vs-psa?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_psa&amp;utm_content=client_onboarding">Assign onboarding evidence to RMM or PSA</a><a class="button" href="https://nizlo.com/guides/rmm-vs-it-asset-management?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_it_asset_management&amp;utm_content=client_onboarding">Assign RMM and ITAM lifecycle records</a><a class="button" href="https://nizlo.com/guides/msp-client-onboarding-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=msp_client_onboarding">Open the full 10-step MSP client onboarding guide</a><a class="button" href="msp-qbr-agenda-client-report-checklist.html">Plan the first client QBR</a></div>
 <section class="grid" aria-label="MSP client onboarding phases">
 <article><h2>Authorize and scope</h2><p>Name the decision owners, record included and excluded systems, define shared responsibilities, and capture maintenance or action constraints before access changes.</p></article>
@@ -76,6 +76,23 @@
 </div>
 <p>For example, if the customer reports that “any evening is fine” but finance closes its books on Thursday, record the confirmed blackout, the source of that decision, and the approver in the Change control row. Carry the approved window into the evidence register before scheduling the pilot. Keep unanswered questions open until the owner provides evidence.</p>
 <p>Use the <a data-trial-campaign href="https://nizlo.com/guides/msp-client-onboarding-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=msp_client_onboarding&amp;utm_content=kickoff_agenda#questionnaire">full checklist and copyable discovery questions</a> to prepare the agenda.</p>
+</section>
+<section class="register" aria-labelledby="remote-onboarding-decision">
+<h2 id="remote-onboarding-decision">Decide what can be onboarded remotely</h2>
+<p>During discovery, identify the existing deployment path and confirm who can authorize it. Test one approved workstation while the current management tools are available. Match its identity, customer and site, record a fresh check-in, and have a named person verify the result. A directory or device-management enrollment helps with deployment. Local access and recovery still need their own evidence.</p>
+<div class="table-wrap">
+<table>
+<caption>Choose a delivery method for each site</caption>
+<thead><tr><th scope="col">Delivery method</th><th scope="col">Evidence before scheduling</th><th scope="col">Stop and reassess when</th></tr></thead>
+<tbody>
+<tr><td>Remote</td><td>The team proves remote reachability on one approved device. The customer identifies the site contact, how to reach them if the primary network is down, and how the MSP can restore access.</td><td>The only recovery path uses the same connection you are changing, or the customer cannot provide access during the window.</td></tr>
+<tr><td>Remote with local assistance</td><td>A named on-site technician can verify labels, cabling and facilities access under the client's scope. The remote lead handles the approved rollout and holds the stop decision.</td><td>The local person is unconfirmed or cannot identify the device that would need physical intervention.</td></tr>
+<tr><td>On-site first</td><td>Schedule a walk-through when network equipment, local servers, critical dependencies, or fallback access cannot be verified remotely. Document the findings in the register before deciding how to roll out endpoints.</td><td>The site inventory or recovery sequence still depends on assumptions that have no accountable owner.</td></tr>
+</tbody>
+</table>
+</div>
+<p>For example, start a branch rollout with a single workstation on its existing connection. If it enrolls successfully but the proposed firewall change would remove the only route back in, split the endpoint rollout from the network change. Record who can restore the firewall locally and how the remote lead will reach that person during an outage. Keep remote-access settings scoped to named users and approved systems. <a href="https://csrc.nist.gov/pubs/sp/800/46/r2/final">NIST's enterprise remote-access guide</a> covers the access controls and contingency planning behind that decision.</p>
+<p>Use the <a href="rmm-first-endpoint-acceptance-checklist.html#first-check-in-evidence">first endpoint acceptance test</a> for the pilot, then carry the delivery decision and unresolved dependencies into the <a href="https://nizlo.com/guides/msp-client-onboarding-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=msp_client_onboarding&amp;utm_content=remote_onboarding_decision#full-process">full onboarding workflow</a>.</p>
 </section>
 <section class="register" aria-labelledby="register-heading">
 <h2 id="register-heading">Evidence register preview</h2>
