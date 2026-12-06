@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-05","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -140,6 +140,9 @@
     <p><a href="https://senso.cloud/en-gb/pricing/">Senso’s UK pricing</a> lists IT Ops at £3 per managed device per year, excluding VAT. For 240 devices that is £720 per year, equivalent to £60 per month. Confirm the actual term and invoice timing in your quote.</p>
     <p><a data-trial-campaign href="?example=senso-retained-patching#shared-heading">Load the 240-device GBP example</a>. Both stacks allow £100 per month for two hours of administration and £400 for setup. If existing licensing covers patching, the example has £0 in additional patch subscription spend. A separate, illustrative £120/month patching quote increases the first-year total from £2,320 to £3,760. Replace the illustration with your actual quote.</p>
     <p>For the pilot, name which tool owns scheduled patching, reboot notifications, and the post-update check. Confirm remote support and scripting on the same device group. Review <a href="https://senso.cloud/products/it-operations/">Senso’s IT Ops scope</a> against the workflows your team needs. Senso pricing checked November 27, 2026.</p>
+    <h3 id="two-school-pilot">Test school separation and patch coverage</h3>
+    <p>Start with one authorized Windows test device in each of two schools. Set up the site and technician roles as you would for production. Sign in as a technician scoped to School A and confirm that School B’s test device is outside their inventory, remote support, and script scope. Then check that the central IT role can reach both test devices as intended. Use <a href="https://support.senso.cloud/support/solutions/articles/79000116246-adding-a-new-site">Senso’s site setup documentation</a> to map the pilot to your proposed deployment.</p>
+    <p>In Intune, Action1, or your retained patching tool, match both test devices by serial number or another stable inventory identifier. For each device, record its school, patch policy, latest check-in, and who will verify the patch result after reboot. A device visible in the RMM that lacks a patch policy remains a coverage gap. Assign an owner, fix the assignment, and repeat the check before adding more schools.</p>
   </section>
 
   <aside class="notice"><h2>Cost is not feature or operating equivalence.</h2>
@@ -156,7 +159,7 @@
     <p><a data-trial-campaign href="rmm-vs-psa-software.html">Separate RMM and PSA responsibilities</a><br />Map functional ownership before treating two products as substitutes.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","technicians","laborRate","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
