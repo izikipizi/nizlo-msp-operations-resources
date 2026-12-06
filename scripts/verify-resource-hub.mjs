@@ -334,6 +334,17 @@ for (const path of htmlFiles) {
       if (!dataset.creator) {
         throw new Error(`${relativePath}: Dataset is missing creator`);
       }
+      if ("citation" in dataset) {
+        // Use text citations for Dataset markup to avoid the object-type warning
+        // Search Console reported for the patch compliance calculator.
+        const citations = [dataset.citation].flat();
+        if (
+          citations.length === 0 ||
+          citations.some((citation) => typeof citation !== "string" || !citation.trim())
+        ) {
+          throw new Error(`${relativePath}: Dataset citation must use non-empty text`);
+        }
+      }
     }
     if (relativePath === "docs/public-rmm-pricing-dataset.html") {
       if (
