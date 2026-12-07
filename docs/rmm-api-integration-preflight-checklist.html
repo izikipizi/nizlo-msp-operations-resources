@@ -63,6 +63,13 @@
   <p>The <a href="https://github.com/WYRE-AI/msp-claude-plugins/pull/258">merged WYRE design review</a> documents this reporting boundary for Nizlo’s proposed read-only integration. The example can be used to test a report independently of any marketplace package.</p>
 </section>
 
+<section class="decision" id="public-plan-catalog-price-check">
+  <h2>Check the public plan catalog before publishing an API directory price</h2>
+  <p>Open the <a href="https://app.nizlo.com/api/v1/billing/plans">Nizlo public plan catalog</a> without credentials. Read the currency and select the plan by its code. The response reports prices in cents and separates the base workspace price from the additional technician price. Capture the date and billing interval with any figure you quote.</p>
+  <p><strong>Two-technician Core example.</strong> On December 7, 2026, the catalog returned USD, 5,900 cents per month for Core, one included technician, and 1,000 cents per month for each extra technician. The two-technician workspace therefore costs <strong>$69 per month</strong>. Where yearly checkout is offered, the catalog returns 59,000 cents for the workspace and 10,000 cents for the extra technician, or <strong>$690 per year</strong>. Keep those intervals distinct and recheck before publishing or budgeting.</p>
+  <p>The public pricing response provides reference data. Operational reads such as devices and alerts still require a technician token with the appropriate permissions. If the catalog response and a directory listing disagree, check the <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog">current pricing page</a> and report the affected plan and field to the directory maintainer.</p>
+</section>
+
 <section class="decision" id="customer-alert-coverage">
   <h2>Test an open-alert report against customer inventory</h2>
   <p>Build the first report with synthetic records. Make one row per customer ID, count unique endpoints from inventory, and count unique alerts whose status is <code>OPEN</code>. Use the same filters on every page. Send counts and collection time to reviewers. Keep hostnames and alert bodies out of this summary.</p>

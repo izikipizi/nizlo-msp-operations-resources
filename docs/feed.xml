@@ -6,12 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T11:19:14Z</updated>
+  <updated>2026-12-07T11:23:18Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Test an open-alert report against customer inventory</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
+    <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
+    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
+    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
+    <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
+    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
+    <link rel="related" title="Check workspace and technician prices in the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog#public-plan-catalog-price-check" />
+    <updated>2026-12-07T11:23:18Z</updated>
+    <category term="integration" />
+    <category term="security" />
+    <category term="checklist" />
+    <summary>Verify the billing unit, interval and extra technician charge before quoting a Nizlo price. The public catalog example shows a two-technician workspace, with separate monthly and yearly totals. The checklist also covers authorized operational reads and synthetic reporting fixtures.</summary>
+  </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
@@ -521,24 +540,6 @@
     <category term="pilot" />
     <category term="template" />
     <summary>Use separate Ubuntu x64 and ARM64 pilot records to verify enrollment, monitoring, alert routing and removal. The worked example shows how to limit rollout while one architecture still needs a routing retest.</summary>
-  </entry>
-  <entry>
-    <title>Test an open-alert report against customer inventory</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
-    <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
-    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
-    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
-    <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
-    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
-    <updated>2026-12-05T18:29:56Z</updated>
-    <category term="integration" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Use synthetic records to test a read-only customer alert report. Separate customers with identical names, count duplicate alerts once, and show a missing page as unavailable rather than zero.</summary>
   </entry>
   <entry>
     <title>RMM first-endpoint pilot acceptance checklist</title>
