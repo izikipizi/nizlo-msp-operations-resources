@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-07T06:01:37Z</updated>
+  <updated>2026-12-07T08:08:11Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Intune compliance after an RMM patch succeeds</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#patch-receipt-vs-device-compliance</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=patch_vs_compliance#patch-receipt-vs-device-compliance" />
+    <updated>2026-12-07T08:08:11Z</updated>
+    <category term="Intune" /><category term="RMM" /><category term="device compliance" />
+    <summary>Record the patch receipt, the fresh Intune policy evaluation and the Entra sign-in result separately after a Windows update.</summary>
+  </entry>
   <entry>
     <title>Verify Windows Autopilot ownership during a device handoff</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#autopilot-transfer-evidence</id>
