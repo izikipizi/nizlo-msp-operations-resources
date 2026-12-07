@@ -6,12 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T18:41:39Z</updated>
+  <updated>2026-12-07T18:50:14Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Why the 11th Level agent can install and still be pending</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#level-pending-device-cutover</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_device_cutover&amp;utm_content=worked_example#level-pending-device-cutover" />
+    <updated>2026-12-07T18:50:14Z</updated>
+    <category term="pricing" />
+    <summary>Plan a laptop replacement at the 10-device free limit. Verify billing approval, first check-in and removal evidence, and budget for the peak device count.</summary>
+  </entry>
   <entry>
     <title>Breeze Cloud pricing for a 50-device site</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#breeze-cloud-billable-devices</id>
