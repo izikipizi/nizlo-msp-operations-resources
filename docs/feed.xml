@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T18:12:26Z</updated>
+  <updated>2026-12-07T18:17:52Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Check the RMM renewal date when adding a technician seat</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
+    <updated>2026-12-07T18:17:52Z</updated>
+    <category term="contract" />
+    <category term="renewal" />
+    <category term="vendor-management" />
+    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
+  </entry>
   <entry>
     <title>Precios de Nizlo RMM y prueba de 14 días</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
@@ -695,18 +707,6 @@
     <summary>Use 24 vendor-neutral checks to separate package delivery, prerequisite, installer, security-control, detection, partial-state, and reporting failures before safely retrying a remote software deployment. Includes a tested PowerShell example that helps verify whether the job runner receives a native installer exit code.</summary>
   </entry>
 
-  <entry>
-    <title>Check bundled endpoint protection before changing RMM</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#checklist" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#calculator-form" />
-    <updated>2026-11-28T09:01:12Z</updated>
-    <category term="contract" />
-    <category term="renewal" />
-    <category term="vendor-management" />
-    <summary>Confirm when bundled protection and alert access end, verify the replacement on an authorized pilot device and price overlap before switching RMM. The full renewal checklist, notice starting point and deadline calculator remain available.</summary>
-  </entry>
   <entry>
     <title>macOS RMM pilot evaluation matrix</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
