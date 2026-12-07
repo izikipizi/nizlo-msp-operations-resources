@@ -338,36 +338,36 @@ document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilin
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 document.getElementById("gorelo-role-example-context").hidden = !isGoreloRoleExample;
 const endpointRateField = document.getElementById("endpoint-rate");
-endpointRateField.required = isQuotedMinimumExample;
 const value=id=>Math.max(0,Number(document.getElementById(id).value)||0);
 const worksheetColumns = "record_id,vendor,quote_date,currency,billing_basis,contract_term_months,service_start_date,renewal_or_end_date,nonrenewal_notice_days,automatic_renewal_term_months,minimum_spend_or_seats,base_platform_fee,included_technicians,included_endpoints,additional_technician_fee,additional_endpoint_fee,mandatory_addons_monthly,optional_addons_monthly,implementation_fee,training_fee,estimated_monthly_total,estimated_year_one_total,renewal_uplift_or_cap,early_termination_terms,data_export_or_exit_cost,source_or_quote_reference,assumptions,decision_owner,status,notes".split(",");
 let worksheetRow;
 function calculate(){
  const unlimitedEndpoints = unlimitedEndpointsField.checked;
  for (const field of endpointOverageFields) field.disabled = unlimitedEndpoints;
- if (isQuotedMinimumExample) {
-   const needsRate = !unlimitedEndpoints && (!endpointRateField.value || !endpointRateField.validity.valid);
-   document.getElementById("quote-rate-missing").hidden = !needsRate;
-   document.getElementById("quote-results").hidden = needsRate;
-   document.getElementById("breakdown").hidden = needsRate;
-   document.getElementById("copy").disabled = needsRate;
-   document.getElementById("download-quote").disabled = needsRate;
-   if (needsRate) {
-     worksheetRow = undefined;
-     window.quoteSummary = "";
-     document.getElementById("copy-status").textContent = "";
-     return;
-   }
+ const endpoints = value("endpoints");
+ const minimumPaidEndpoints = unlimitedEndpoints ? 0 : value("minimum-paid-endpoints");
+ const endpointUnits = unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints, endpoints - value("included-endpoints"));
+ endpointRateField.required = endpointUnits > 0;
+ const needsRate = endpointRateField.required && !endpointRateField.validity.valid;
+ document.getElementById("quote-rate-missing").hidden = !needsRate;
+ document.getElementById("quote-results").hidden = needsRate;
+ document.getElementById("breakdown").hidden = needsRate;
+ document.getElementById("copy").disabled = needsRate;
+ document.getElementById("download-quote").disabled = needsRate;
+ if (needsRate) {
+   worksheetRow = undefined;
+   window.quoteSummary = "";
+   document.getElementById("copy-status").textContent = "";
+   return;
  }
  const currency = supportedCurrency(currencyField.value);
  const money = new Intl.NumberFormat("en-US", { style: "currency", currency });
- const endpoints=value("endpoints"),techs=value("technicians"),base=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),techRate=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
- const minimumPaidEndpoints=unlimitedEndpoints ? 0 : value("minimum-paid-endpoints");
+ const techs=value("technicians"),base=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),techRate=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
  const endpointRatePeriod=document.getElementById("endpoint-rate-period").value === "year" ? "year" : "month";
  const monthlyEndpointRate = endpointRatePeriod === "year" ? endpointRate / 12 : endpointRate;
  const protectedDevices = isSuiteBackupExample ? Math.floor(value("protected-devices")) : 0;
  const protectedDeviceCharge = Math.max(0, protectedDevices - 5) * 1.5;
- const endpointUnits=unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints,endpoints-includedEndpoints),techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
+ const techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
  const cashCostLabel=term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
  const cashCostNote=term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
