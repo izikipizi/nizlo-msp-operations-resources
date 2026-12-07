@@ -6,12 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T06:43:39Z</updated>
+  <updated>2026-12-07T06:52:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_partial_handoff#onboarding-scope-decision" />
+    <link rel="enclosure" type="text/csv" length="3298" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-partial-handoff-example.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#pilot-reconciliation-heading" />
+    <updated>2026-12-07T06:52:33Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#incumbent-handoff-heading" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#mixed-management-pilot" />
+    <category term="client-lifecycle" />
+    <category term="onboarding" />
+    <category term="template" />
+    <link rel="related" title="Use a repair-bench pilot example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_bench_pilot#repair-bench-to-managed-pilot" />
+    <summary>When a restore fails during onboarding, keep that service with the prior provider while you decide whether workstations can transfer separately. The filled worksheet records six readiness gates, a blocked restore, the pending handoff, and who owns the next checks. A second example shows how to record a fresh RMM check-in alongside stale Intune evidence. It also shows how to document a one-device pilot separately from a one-time repair.</summary>
+  </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
@@ -511,20 +526,6 @@
     <category term="template" />
     <category term="rmm-pilot" />
     <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot.</summary>
-  </entry>
-  <entry>
-    <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_partial_handoff#onboarding-scope-decision" />
-    <link rel="enclosure" type="text/csv" length="3298" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-partial-handoff-example.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#pilot-reconciliation-heading" />
-    <updated>2026-12-05T16:19:22Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#incumbent-handoff-heading" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html#mixed-management-pilot" />
-    <category term="client-lifecycle" />
-    <category term="onboarding" />
-    <category term="template" />
-    <summary>When a restore fails during onboarding, keep that service with the prior provider while you decide whether workstations can transfer separately. The filled worksheet records six readiness gates, a blocked restore, the pending handoff, and who owns the next checks. A second example shows how to record a fresh RMM check-in alongside stale Intune evidence.</summary>
   </entry>
   <entry>
     <title>RMM patch-compliance report template and calculator</title>
