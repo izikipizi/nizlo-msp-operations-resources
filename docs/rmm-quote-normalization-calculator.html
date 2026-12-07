@@ -55,7 +55,7 @@
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. The yearly examples use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">Review the 50- and 51-device rates</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
-    <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
+    <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR or GBP and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
     <p id="manageengine-example-context" class="hint" hidden>This example starts with ManageEngine’s published USD base plan and add-on for 50 endpoints and one technician. The 10-month estimate assumes you can stop monthly billing after 10 months. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#manageengine-billing-term-example">Review the source and annual comparison</a>.</p>
@@ -65,7 +65,8 @@
       <div id="suite-backup-field" class="field" hidden><label for="protected-devices">Protected Windows devices <span class="sub">$1.50/month per device above five</span></label><input id="protected-devices" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
       <div class="field"><label for="managed-users">Managed users <span class="sub">Optional, for monthly cost per user</span></label><input id="managed-users" type="number" min="1" step="1" inputmode="numeric" /></div>
       <div class="field"><label for="technicians">Technicians</label><input id="technicians" type="number" min="0" step="1" value="2" inputmode="numeric" /></div>
-      <div class="field"><label for="base">Monthly base fee <span class="sub">Before variable usage</span></label><input id="base" type="number" min="0" step="0.01" value="99" inputmode="decimal" /></div>
+      <div class="field"><label for="base">Base fee <span class="sub">Before variable usage</span></label><input id="base" type="number" min="0" step="0.01" value="99" inputmode="decimal" /></div>
+      <div class="field"><label for="base-period">Base fee period</label><select id="base-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
       <div class="field"><label for="minimum">Minimum monthly spend <span class="sub">Applied before discount</span></label><input id="minimum" type="number" min="0" step="0.01" value="0" inputmode="decimal" /></div>
       <label class="field-wide coverage-toggle"><input id="unlimited-endpoints" type="checkbox" /> Unlimited endpoints in base fee</label>
       <div class="field"><label for="included-endpoints">Included endpoints</label><input id="included-endpoints" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
@@ -73,7 +74,8 @@
       <div class="field"><label for="endpoint-rate-period">Endpoint price period</label><select id="endpoint-rate-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
       <div class="field"><label for="minimum-paid-endpoints">Minimum paid endpoints <span class="sub">Units billed at the endpoint rate, excluding included endpoints</span></label><input id="minimum-paid-endpoints" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
       <div class="field"><label for="included-techs">Included technicians</label><input id="included-techs" type="number" min="0" step="1" value="1" inputmode="numeric" /></div>
-      <div class="field"><label for="tech-rate">Extra technician / month</label><input id="tech-rate" type="number" min="0" step="0.01" value="25" inputmode="decimal" /></div>
+      <div class="field"><label for="tech-rate">Extra technician fee</label><input id="tech-rate" type="number" min="0" step="0.01" value="25" inputmode="decimal" /></div>
+      <div class="field"><label for="tech-rate-period">Extra technician fee period</label><select id="tech-rate-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
       <div class="field"><label for="addon-endpoint">Required add-ons / endpoint <span class="sub">Security, backup, or required modules</span></label><input id="addon-endpoint" type="number" min="0" step="0.01" value="0" inputmode="decimal" /></div>
       <div class="field"><label for="addon-flat">Other required monthly fees</label><input id="addon-flat" type="number" min="0" step="0.01" value="0" inputmode="decimal" /></div>
       <div class="field"><label for="discount">Contract discount (%)</label><input id="discount" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal" /></div>
@@ -187,9 +189,9 @@
 <footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
-  "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "minimum": 0,
+  "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "base-period": "month", "minimum": 0,
   "included-endpoints": 0, "endpoint-rate": 2.5, "endpoint-rate-period": "month", "minimum-paid-endpoints": 0,
-  "included-techs": 1, "tech-rate": 25, "addon-endpoint": 0, "addon-flat": 0,
+  "included-techs": 1, "tech-rate": 25, "tech-rate-period": "month", "addon-endpoint": 0, "addon-flat": 0,
   "discount": 0, "term": 12, "one-time": 500,
 };
 const endpointMinimumExample = {
@@ -217,9 +219,18 @@ const oneWorkspaceExample = {
   ...workspaceComparisonExamples.get("core-2-technicians"),
   "endpoints": 40,
 };
+const yearlyCoreWorkspaceExample = {
+  ...oneWorkspaceExample,
+  "base": 590,
+  "base-period": "year",
+  "tech-rate": 100,
+  "tech-rate-period": "year",
+};
 const workspaceOwnershipExamples = new Map([
   ["core-one-workspace", oneWorkspaceExample],
   ["core-two-workspaces", { ...oneWorkspaceExample, "addon-flat": 69 }],
+  ["core-one-workspace-yearly", yearlyCoreWorkspaceExample],
+  ["core-two-workspaces-yearly", { ...yearlyCoreWorkspaceExample, "addon-flat": 57.5 }],
 ]);
 const intuneBudgetBase = {
   ...workspaceComparisonExamples.get("core-2-technicians"),
@@ -318,7 +329,7 @@ const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
-const secondWorkspaceNote = exampleName === "core-two-workspaces"
+const secondWorkspaceNote = ["core-two-workspaces", "core-two-workspaces-yearly"].includes(exampleName)
   ? " The flat recurring fee represents the second separately billed workspace, including its technician charges. Record each subscription on its own row for purchasing."
   : "";
 const isIntuneBudgetExample = intuneBudgetExamples.has(exampleName);
@@ -397,31 +408,37 @@ function calculate(){
  }
  const currency = supportedCurrency(currencyField.value);
  const money = new Intl.NumberFormat("en-US", { style: "currency", currency });
- const techs=value("technicians"),base=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),techRate=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
+ const techs=value("technicians"),baseFee=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),extraTechnicianFee=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
  const endpointRatePeriod=document.getElementById("endpoint-rate-period").value === "year" ? "year" : "month";
  const monthlyEndpointRate = endpointRatePeriod === "year" ? endpointRate / 12 : endpointRate;
+ const basePeriod = document.getElementById("base-period").value === "year" ? "year" : "month";
+ const techRatePeriod = document.getElementById("tech-rate-period").value === "year" ? "year" : "month";
+ const base = basePeriod === "year" ? baseFee / 12 : baseFee;
+ const techRate = techRatePeriod === "year" ? extraTechnicianFee / 12 : extraTechnicianFee;
+ const billedYearly = basePeriod === "year" || techRatePeriod === "year";
  const protectedDevices = isSuiteBackupExample ? Math.floor(value("protected-devices")) : 0;
  const protectedDeviceCharge = Math.max(0, protectedDevices - 5) * 1.5;
  const techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
- const cashCostLabel=term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
- const cashCostNote=term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
+ const cashCostLabel=billedYearly ? (term < 12 ? `Modeled cost (${term} mo.)` : "Modeled first-year cost") : term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
+ const cashCostNote=billedYearly ? "Yearly fees are normalized for comparison. Confirm when annual charges are due" : term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
+ const quotedRates = billedYearly ? ` Base fee ${money.format(baseFee)} per ${basePeriod}. Extra technician fee ${money.format(extraTechnicianFee)} per ${techRatePeriod}.` : "";
  const backupAssumptions = `Suite Backup: ${protectedDevices} protected Windows devices, ${money.format(protectedDeviceCharge)} in additional device charges per month. Assumes usage within the 1 TB storage pool.`;
  worksheetRow = {
    currency,
    billing_basis: "Monthly equivalents for comparison",
    contract_term_months: term,
    minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency}; ${minimumPaidEndpoints} minimum paid endpoints`,
-   base_platform_fee: base.toFixed(2),
+   base_platform_fee: base.toFixed(basePeriod === "year" ? 8 : 2),
    included_technicians: includedTechs,
    included_endpoints: unlimitedEndpoints ? "Unlimited" : includedEndpoints,
-   additional_technician_fee: techRate.toFixed(2),
+   additional_technician_fee: techRate.toFixed(techRatePeriod === "year" ? 8 : 2),
    additional_endpoint_fee: unlimitedEndpoints ? "0.00" : monthlyEndpointRate.toFixed(endpointRatePeriod === "year" ? 8 : 2),
    mandatory_addons_monthly: addonCharge.toFixed(2),
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
+   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
@@ -432,7 +449,7 @@ function calculate(){
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
  document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\nRecurring monthly: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\nTotal ${term}-month contract: ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: base ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\nRecurring monthly: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\nTotal ${term}-month contract: ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
