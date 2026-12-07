@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-05",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-07",
   "version": "1.59.0",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -67,14 +67,24 @@
   <p>If the agreement lists service targets without a clear way to measure them, agree on a 30-day reporting window and ask the provider to export the source records. Record the target and how you measured it in the QBR. Track any change to the signed service scope separately.</p>
   <ul>
     <li><strong>Ticket response.</strong> In an illustrative sample of 50 eligible tickets, 42 met the acknowledgement target, six missed it, and two lacked usable timestamps. Report 42 of 48 measurable tickets (87.5%) alongside the two unknowns. Ask the service desk owner to reconcile the missing records. Use the <a href="msp-sla-response-time-template.html">SLA response-time template</a> to keep acknowledgement separate from restoration.</li>
-    <li><strong>Proactive coverage.</strong> Compare the approved device roster to the monitoring export. Report current, stale, and missing records. Ask the MSP to show one recent disk alert from trigger to assigned ticket and one patch exception with its owner and next action. Keep unverified devices in scope.</li>
+    <li><strong>Proactive coverage.</strong> Compare the approved device roster to the monitoring export. Report current, stale, and missing records. Ask the MSP to <a href="#qbr-disk-alert-coverage">trace one recent disk alert to an owned ticket</a> and show one patch exception with its owner and next action. Keep unverified devices in scope.</li>
     <li><strong>Escalation and ownership.</strong> Agree who covers urgent tickets when the assigned technician is away. <a href="msp-service-desk-diagnostic-handoff-checklist.html#test-urgent-ticket-backup-coverage">Run a timed backup-coverage test</a> with both teams. For co-managed devices, name which team owns app deployment, endpoint health, and escalation. Record one owner, deadline, and evidence item for each gap.</li>
   </ul>
+</section>
+<section class="note" aria-labelledby="qbr-disk-alert-coverage">
+  <h2 id="qbr-disk-alert-coverage">Prove disk monitoring coverage and ticket follow-through</h2>
+  <p>Take an inventory export and a monitoring export at the same agreed cutoff. Match devices using stable IDs and the approved volume scope. In this example, 100 endpoints are in scope. Of those, 94 have current readings from every required volume, four have stale readings, and two have no matching monitor record. Report <strong>94 of 100 verified for disk monitoring</strong>. Carry the six gaps with a named owner and a due date.</p>
+  <ol>
+    <li><strong>Read the policy.</strong> Record the agreed free-space threshold, unit, duration, maintenance exclusions, and routing rule. Distinguish a stale sample from a current sample above the threshold.</li>
+    <li><strong>Trace a real alert.</strong> Use a past alert or a sanctioned lab replay. Follow the device and volume ID, sample timestamp, threshold crossing, alert ID, linked ticket, named responder, and next update. For example, a sample at 09:12, an alert at 09:18, and a ticket at 09:19 show three separate events. Use the timestamp specified by the service agreement when measuring acknowledgement.</li>
+    <li><strong>Verify closure.</strong> End with a current reading above the agreed recovery threshold and evidence of the remedy. An old reading or a suppressed duplicate leaves the original coverage or recovery question open.</li>
+  </ol>
+  <p>If the alert exists but the ticket is missing, use the <a data-trial-campaign href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=qbr_disk_coverage&amp;utm_content=missing_ticket">alert-to-ticket troubleshooting checklist</a> to locate the broken handoff.</p>
 </section>
 <aside class="note"><strong>Safe use:</strong><p>The checklist is an operational planning aid, not a promise of service levels, security, compliance, availability, recovery, or business outcomes. Replace every example definition with terms that match the signed agreement, supported tooling, authoritative source records, and approved risk process.</p></aside>
 <aside class="note"><strong>Reporting boundary:</strong><p>An RMM can contribute endpoint, alert, patch, automation, remote-support, and reporting evidence. Ticketing, satisfaction, projects, backup and restore, security findings, commercial scope, and business decisions may come from separate systems. Do not imply that one console proves every QBR item.</p></aside>
 <aside class="note"><strong>Relationship disclosure:</strong><p>Nizlo, a Windows-first RMM and IT-management platform, maintains this template. The CSV is designed for use with any RMM, PSA, service desk, backup platform, security tool, or managed-services agreement and does not claim that Nizlo or another vendor supplies every source record.</p></aside>
 <section class="faq" aria-label="MSP QBR questions"><h2>MSP QBR template questions</h2><article><h2>What belongs in an MSP quarterly business review?</h2><p>Use agreed scope, source-backed service and risk metrics, prior-action status, endpoint and security evidence, project and lifecycle decisions, and a named next-quarter action register.</p></article><article><h2>How should SLA performance be reported?</h2><p>Keep acknowledgement, restoration, and resolution separate. Preserve clock pauses, exclusions, breaches, and unmeasurable records so the result can be reproduced.</p></article><article><h2>Should stale endpoints stay in patch reporting?</h2><p>Yes, while they remain authorized and in scope. Show failed, pending-restart, excepted, and unknown or stale states separately.</p></article><article><h2>Is the template tied to one platform?</h2><p>No. Populate it from the systems and approved registers that actually hold the evidence.</p></article></section></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.59.0">Version 1.59.0</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.59.0">Version 1.59.0</a></span></footer>
 <script src="assets/trial-campaign.js"></script>
 </body></html>

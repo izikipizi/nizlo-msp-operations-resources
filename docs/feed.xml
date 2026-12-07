@@ -6,12 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T00:45:16Z</updated>
+  <updated>2026-12-07T01:28:00Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP QBR agenda and client report checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_service_baseline&amp;utm_content=worked_example#qbr-30-day-baseline" />
+    <link rel="related" title="Work through two patch decisions at the QBR" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_patch_decisions&amp;utm_content=worked_example#qbr-patch-decisions" />
+    <link rel="related" title="Verify disk monitoring coverage and trace one alert to a ticket" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_disk_coverage&amp;utm_content=worked_example#qbr-disk-alert-coverage" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-qbr-agenda-client-report-checklist.csv" />
+    <updated>2026-12-07T01:28:00Z</updated>
+    <category term="service-delivery" /><category term="client-reporting" /><category term="template" />
+    <summary>Build a 30-day MSP service baseline before renewal. See a worked ticket-response example with missing timestamps, reconcile endpoint coverage, and test an escalation handoff. Use the existing CSV to assign a next action, owner, and evidence to each gap.</summary>
+  </entry>
   <entry>
     <title>Pilot Windows updates in a shared school lab</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -424,16 +435,6 @@
     <category term="template" />
     <category term="rmm-pilot" />
     <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot.</summary>
-  </entry>
-  <entry>
-    <title>MSP QBR agenda and client report checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_service_baseline&amp;utm_content=worked_example#qbr-30-day-baseline" />
-    <link rel="related" title="Work through two patch decisions at the QBR" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=qbr_patch_decisions&amp;utm_content=worked_example#qbr-patch-decisions" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-qbr-agenda-client-report-checklist.csv" />
-    <updated>2026-12-05T17:55:55Z</updated>
-    <category term="service-delivery" /><category term="client-reporting" /><category term="template" />
-    <summary>Build a 30-day MSP service baseline before renewal. See a worked ticket-response example with missing timestamps, reconcile endpoint coverage, and test an escalation handoff. Use the existing CSV to assign a next action, owner, and evidence to each gap.</summary>
   </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
