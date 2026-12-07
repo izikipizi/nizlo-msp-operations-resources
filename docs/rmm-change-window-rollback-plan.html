@@ -140,7 +140,7 @@
         <h2 id="latest-safe-rollback">Set the latest safe rollback time before a migration wave</h2>
         <p>Work backward from the earlier of the customer maintenance deadline and the end of authorized access to the outgoing RMM. Subtract the measured time to restore the prior monitoring and alert route, the time to verify one fresh check-in and one test ticket, and a buffer. Confirm that the person restoring those services will still have permission at the planned time.</p>
         <p><strong>Worked example in UTC.</strong> The customer window ends at 22:00, but access to the outgoing console ends at 21:30. In the rehearsal, restoring the approved prior setup took 15 minutes and validating it took five. With a five-minute buffer, the latest safe rollback start is <strong>21:05</strong> (21:30 minus 25 minutes).</p>
-        <p>If a controlled alert has reached the wrong queue at 21:02 and the fix cannot be proved by 21:05, stop the next wave and have the named owner start the authorized rollback by 21:05. Confirm that the old route receives exactly one test ticket and the endpoint checks in before closing the record. If access ends earlier than planned, use the customer-approved fallback and leave affected devices on the exception list.</p>
+        <p>If a controlled alert has reached the wrong queue at 21:02 and the fix cannot be proved by 21:05, stop the next wave and have the named owner start the authorized rollback by 21:05. Confirm that the old route receives exactly one test ticket and the endpoint checks in before closing the record. If access ends earlier than planned, use the customer-approved fallback and leave affected devices on the exception list. Before a live wave, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#first-day-evidence">first-day pilot evidence checklist</a> to make sure the new team can prove a check-in and show the results to the rollback owner.</p>
       </section>
 
       <section>
@@ -178,6 +178,7 @@
         <p>This template is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform for MSPs and IT teams. The worksheet is deliberately vendor-neutral and does not claim that Nizlo or any other vendor passes its controls.</p>
       </section>
     </main>
-    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=rmm_change_management_template">Nizlo</a> · Updated November 9, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=rmm_change_management_template">Nizlo</a> · Updated December 7, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <script src="assets/trial-campaign.js" defer></script>
   </body>
 </html>
