@@ -53,7 +53,7 @@
         "headline":"RMM Remote Access Session Authorization Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, conducting, auditing, revoking, and reviewing RMM remote-access sessions.",
         "datePublished":"2026-11-04",
-        "dateModified":"2026-12-06",
+        "dateModified":"2026-12-07",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html",
@@ -185,7 +185,7 @@ Session closure, temporary access revocation and follow-up owner</pre>
           <li><strong>Site B should stay out of scope.</strong> Use the ordinary console with the test account. If the endpoint is hidden, record that result. If the product intentionally shows inventory across sites, confirm the remote-support action is unavailable or denied before a session starts. Record the visible outcome for the reviewer.</li>
           <li><strong>Retest after removal.</strong> Remove the temporary Site A permission, open a fresh console session as the test technician, and check that Site A no longer permits a new remote session. Keep the approval and removal times with the pilot record.</li>
         </ol>
-        <p>Move to a broader pilot only after the positive and negative results match the approved scope and a second technician can review the evidence.</p>
+        <p>Move to a broader pilot only after the positive and negative results match the approved scope and a second technician can review the evidence. If the Site A test still fails while the endpoint is checking in, use the <a data-trial-campaign href="rmm-remote-access-not-connecting-troubleshooting-checklist.html#one-technician-cannot-connect">same-endpoint technician comparison</a> to isolate the role, scope, or viewer difference before changing access.</p>
       </section>
       <section class="use" aria-labelledby="after-hours-alert-to-session">
         <h2 id="after-hours-alert-to-session">Test 24/7 monitoring and the after-hours response separately</h2>
@@ -206,7 +206,7 @@ Session closure, temporary access revocation and follow-up owner</pre>
       <aside class="disclosure"><strong>Dental-practice remote-support boundary:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-dental-practices?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_dental_practices&amp;utm_content=remote_access_authorization">RMM for dental practices guide</a> to identify authorized support paths for ordinary Windows reception, billing, office, and practice-management endpoints, then require the exact practice and device, approved reason, authorized approver, technician or vendor scope, session mode, evidence, and safe closure. Do not infer authorization or product suitability for imaging, diagnostic, treatment, or other clinical equipment; follow the device manufacturer, practice governance, contracts, and applicable requirements.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 6, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 7, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
