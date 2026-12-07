@@ -104,7 +104,7 @@
 <li>When both security checks show complete, select <strong>Continue to agent setup</strong>. You can also <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">open first-endpoint setup</a> on the authorized computer you want to manage. If sign-in brings you to the Enrollment list, select <strong>Install agent</strong>.</li>
 <li>Confirm the intended customer, site and operating system before downloading. Use <strong>Internal devices</strong> if this is your own pilot computer and that customer is selected. If the installer was already saved on this computer, <a href="#resume-prepared-installer">continue from the saved file</a>.</li>
 </ol>
-<p>If both security checks show complete and you still cannot access Enrollment, ask the workspace owner to check your installation permissions. Keep verification links, authenticator codes and private installer links out of support messages.</p>
+<p>If both security checks show complete and you still cannot access Enrollment, ask the workspace owner to check your installation permissions. If you still need help, <a href="#setup-report-before-download">report the last step you could reach</a>. Keep verification links, authenticator codes and private installer links out of the report.</p>
 </article>
 <article aria-labelledby="authenticator-before-download">
 <h2 id="authenticator-before-download">Complete authenticator setup before your first download</h2>
@@ -295,15 +295,20 @@
 </article>
 <article aria-labelledby="first-endpoint-support-ticket">
   <h2 id="first-endpoint-support-ticket">8. Send a first-endpoint support ticket</h2>
-  <p>Copy the template into your vendor’s private support form and fill in what you observed. Use “unknown” if you cannot verify a step. Start with the browser Downloads list on the device you intended to manage.</p>
+  <p>Copy the template into your vendor’s private support form. Record the last confirmed step and the message or result you saw. Use “unknown” when a value cannot be verified.</p>
+  <h3 id="setup-report-before-download">If you never reached the download</h3>
+  <p>Fill in the first part with the step you reached, such as verifying email, setting up two-factor authentication, opening Agent deployment, or choosing the device platform. Mark the later steps “not reached.” A report can start before a device ID or an installer exists.</p>
   <pre id="setup-report-template" style="white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;border:1px solid var(--line);border-radius:.72rem;background:var(--bg)">Subject: First endpoint missing after [last confirmed step]
 
 Workspace and expected customer/site:
 Endpoint ID (if one exists):
 Attempt date, time and time zone:
-Target operating system, architecture and installer version:
+Target operating system and architecture (if known):
+Last confirmed step:
+What appeared at that step (short message or observed result):
 
-Browser download on the target device: [Saved / interrupted / blocked / unknown]
+Browser download on the target device: [Not reached / saved / interrupted / blocked / unknown]
+Installer version (if known):
 Installer opened: [Yes / no / unknown]
 Installer result or exact error:
 Agent service: [Running / stopped / missing / unknown]
@@ -330,7 +335,7 @@ One relevant, redacted error line (if available):</pre>
 </section>
 <section aria-labelledby="primary-sources"><h2 id="primary-sources">Primary command references</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query">Microsoft Learn: <code>sc.exe query</code></a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">Microsoft Learn: <code>Test-NetConnection</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp">Microsoft Learn: <code>netsh winhttp</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings">Microsoft Learn: Windows Time service tools and settings</a></li></ul></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. The tracked trial link above points to Nizlo. No vendor is assumed to pass these checks.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script>
 const copySetupReport = document.getElementById("copy-setup-report");
 const setupReportCopyStatus = document.getElementById("setup-report-copy-status");
