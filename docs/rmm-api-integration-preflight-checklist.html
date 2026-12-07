@@ -58,6 +58,9 @@
     <li><strong>Check coverage.</strong> Use enough approved pilot devices to cross a page boundary. Reconcile unique device IDs against the expected inventory. Flag a scan that changes mid-run for review before sending the report.</li>
     <li><strong>Check customer grouping.</strong> Include two test customers with the same display name and group by stable customer ID. Preserve only the fields the reviewer needs.</li>
   </ul>
+  <h3 id="stale-device-paging-drift">Catch a duplicate across pages before reporting</h3>
+  <p>In a synthetic test with four expected devices and a page size of two, page 1 returns A and B. Page 2 returns B and D after the inventory changes. Both pages still report a total of four, but only three distinct IDs were collected and C is missing. Mark the scan incomplete. Retest against the approved inventory roster before publishing a stale-device count, and retain the scan time and the duplicate or missing IDs. An unchanged total alone does not establish completeness.</p>
+  <p>The <a href="https://github.com/WYRE-AI/msp-claude-plugins/pull/258">merged WYRE design review</a> documents this reporting boundary for Nizlo’s proposed read-only integration. The example can be used to test a report independently of any marketplace package.</p>
 </section>
 
 <section class="decision" id="customer-alert-coverage">
