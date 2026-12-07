@@ -6,12 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T18:32:03Z</updated>
+  <updated>2026-12-07T18:41:39Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Breeze Cloud pricing for a 50-device site</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#breeze-cloud-billable-devices</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=breeze_cloud_pricing&amp;utm_content=worked_example#breeze-cloud-billable-devices" />
+    <updated>2026-12-07T18:41:39Z</updated>
+    <category term="pricing" />
+    <summary>Use the published Breeze Cloud minimum and the prior 30-day agent average to price a 50-device site. Compare the invoice subtotal with per-technician licensing and any tools you would keep separately.</summary>
+  </entry>
   <entry>
     <title>MSP QBR agenda and client report checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html</id>
