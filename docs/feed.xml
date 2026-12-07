@@ -212,6 +212,7 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
     <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
+    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
     <updated>2026-12-07T08:24:28Z</updated>
     <category term="patch-management" />

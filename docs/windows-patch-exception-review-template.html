@@ -51,6 +51,11 @@
 </ul>
 <p>Count each endpoint once. When a device reconnects and reports a failed install, move it from the check-in group to the failure group. Keep the denominator at 100 unless the customer approves and documents a change to the original scope. Record the report timestamp so a later update does not overwrite what was known on Monday.</p>
 </section>
+<section class="note" aria-labelledby="reopened-patch-exposure">
+<h2 id="reopened-patch-exposure">Reopen a patch exception after a restore</h2>
+<p>Continue the 100-laptop example. Two of Monday's 86 verified devices return from an older backup, and fresh scans confirm the fixed build is no longer present. Assuming no other changes, the current report now shows 84 of 100 verified and 16 open. The restore reopened two of the 86 previously verified devices, about 2.3% of that closed group.</p>
+<p>Keep the original closure and its timestamp. Record the restore time, the new observed build, the owner and the next approved update window in a new linked exception. If a restored device has no fresh scan yet, mark it awaiting evidence. Record a new closure only after the expected build and any required restart or service check are verified.</p>
+</section>
 <section class="note" aria-labelledby="patch-exception-client-review">
 <h2 id="patch-exception-client-review">Bring unresolved exceptions to the client review</h2>
 <p>Group the open rows by the decision needed. For a pending restart, name who can approve the window. For a stale device, name who will confirm its inventory status and collect a fresh check-in. A stale device stays in scope until the inventory owner confirms its disposition.</p>
