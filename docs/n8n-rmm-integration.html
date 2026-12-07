@@ -95,8 +95,19 @@
 cd ~/.n8n/nodes
 npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre>
         <p>Restart n8n and search for <strong>Nizlo</strong> in the node picker before adding a credential. If you only want to try a read-only request, start with the <a href="#built-in-http-template">built-in HTTP Request example</a>, which works without a community-node install.</p>
-        <p>Review the <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">n8n installation and management guidance</a> before adding third-party code to production.</p>
+        <p>Review the <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">n8n installation and management guidance</a> before adding third-party code to production. If you run workers, <a href="#queue-worker-install-check">check the queued execution separately</a>.</p>
       </div>
+    </section>
+
+    <section aria-labelledby="queue-worker-install-check">
+      <h2 id="queue-worker-install-check">Check the Nizlo node on n8n queue workers</h2>
+      <p>In <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode">n8n queue mode</a>, the main instance receives triggers and workers run queued executions. Seeing Nizlo in the editor only confirms that the editor can load the node. Before scheduling a workflow, verify that the same pinned package is available in the n8n data directory used by the main instance and every worker that can run it. Follow <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management/manual-installation">n8n’s manual installation guidance</a> for your deployment.</p>
+      <ol>
+        <li>In a test instance, use a workflow with one read-only Nizlo operation. Run it through the same queue path you intend to use in production and check which worker executed it.</li>
+        <li>If the worker reports an unknown node, check the installed version and persistent data directory on that worker. If it reports a credential error, check the worker’s n8n credential configuration and the Nizlo token scope separately. Keep credential values out of logs and tickets.</li>
+        <li>Compare the result with the <a href="#built-in-http-template">built-in HTTP Request example</a> using equivalent permissions. Leave recurring triggers off until the worker returns the expected data.</li>
+      </ol>
+      <p>Repeat the check with a newly started worker before rolling the package out to the entire pool.</p>
     </section>
 
     <section aria-labelledby="built-in-http-template">

@@ -6,12 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-06T23:58:42Z</updated>
+  <updated>2026-12-07T00:01:14Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>n8n RMM integration: read-only MSP workflows</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=built_in_workflow#built-in-http-template" />
+    <link rel="related" type="text/html" href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation" />
+    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json" />
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=offline_windows#built-in-offline-windows-template" />
+    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json" />
+    <link rel="related" title="Install the optional self-hosted community node" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=community_node_install#install-community-node" />
+    <link rel="related" type="text/html" title="Verify customer sites before CMDB import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=cmdb_site_scope#customer-site-reconciliation" />
+    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-reconciliation.json" />
+    <link rel="related" title="Verify the node on n8n queue workers" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=queue_worker_check#queue-worker-install-check" />
+    <updated>2026-12-07T00:01:14Z</updated>
+    <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
+    <summary>Run built-in n8n HTTP workflows to read critical alerts, find offline Windows endpoints, and check customer sites before preparing a CMDB import. The CMDB workflow checks customer scope and pagination and leaves the destination untouched. The guide includes local credential setup and installation of the optional GitHub-tagged community node.</summary>
+  </entry>
   <entry>
     <title>Keep your RMM or bundle backup? A worked quote comparison</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -168,21 +184,6 @@
     <category term="vendor-exit" />
     <category term="template" />
     <summary>Use the vendor exit register and a worked pilot plan when the outgoing RMM console is unavailable. Reconcile inventory independently, separate workstation and server tests, and assign one owner for patching and reboots.</summary>
-  </entry>
-  <entry>
-    <title>n8n RMM integration: read-only MSP workflows</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=built_in_workflow#built-in-http-template" />
-    <link rel="related" type="text/html" href="https://nizlo.com/guides/n8n-rmm-automation?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=n8n_rmm_automation" />
-    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json" />
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=offline_windows#built-in-offline-windows-template" />
-    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json" />
-    <link rel="related" title="Install the optional self-hosted community node" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=community_node_install#install-community-node" />
-    <link rel="related" type="text/html" title="Verify customer sites before CMDB import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n8n_trial_pilot&amp;utm_content=cmdb_site_scope#customer-site-reconciliation" />
-    <link rel="enclosure" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-reconciliation.json" />
-    <updated>2026-12-06T18:23:51Z</updated>
-    <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
-    <summary>Run built-in n8n HTTP workflows to read critical alerts, find offline Windows endpoints, and check customer sites before preparing a CMDB import. The CMDB workflow checks customer scope and pagination and leaves the destination untouched. The guide includes local credential setup and installation of the optional GitHub-tagged community node.</summary>
   </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>
