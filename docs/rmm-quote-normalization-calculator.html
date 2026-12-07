@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Free RMM Quote Normalization Calculator | Nizlo</title>
-<meta name="description" content="Compare monthly and first-year RMM costs in USD, EUR or GBP. Model device minimums, paid seats, add-ons, and setup fees. Export a worksheet row." />
+<meta name="description" content="Compare monthly and yearly RMM quotes in USD, EUR or GBP. Model device minimums, technician fees, and setup costs. Export a CSV worksheet row." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html" />
 <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
@@ -88,10 +88,10 @@
     <h2>Normalized cost</h2><p class="hint">Taxes, usage beyond the entered quantities, price increases, and optional services are excluded.</p>
     <p id="quote-rate-missing" class="hint" hidden>Enter the quoted endpoint rate before calculating or exporting a total.</p>
     <div class="results" id="quote-results">
-      <div class="result positive"><span>Recurring monthly cost</span><strong id="monthly">$0</strong><small>After minimum and discount</small></div>
+      <div class="result positive"><span id="monthly-label">Recurring monthly cost</span><strong id="monthly">$0</strong><small id="monthly-note">After minimum and discount</small></div>
       <div class="result"><span>Annualized recurring cost</span><strong id="annual">$0</strong><small>12 months at the quoted rate</small></div>
       <div class="result"><span id="first-year-label">First-year cash cost</span><strong id="first-year">$0</strong><small id="first-year-note">12 months plus one-time fees</small></div>
-      <div class="result"><span>Total contract cost</span><strong id="contract">$0</strong><small id="contract-note"></small></div>
+      <div class="result"><span id="contract-label">Total contract cost</span><strong id="contract">$0</strong><small id="contract-note"></small></div>
       <div class="result"><span>Effective monthly cost</span><strong id="effective">$0</strong><small>Includes one-time fees across the term</small></div>
       <div class="result"><span>Effective cost / endpoint</span><strong id="per-endpoint">—</strong><small>Effective monthly cost ÷ endpoints</small></div>
       <div class="result" id="per-managed-user-result" hidden><span>Recurring cost / managed user</span><strong id="per-managed-user">—</strong><small>Monthly subscription ÷ managed users</small></div>
@@ -415,13 +415,19 @@ function calculate(){
  const techRatePeriod = document.getElementById("tech-rate-period").value === "year" ? "year" : "month";
  const base = basePeriod === "year" ? baseFee / 12 : baseFee;
  const techRate = techRatePeriod === "year" ? extraTechnicianFee / 12 : extraTechnicianFee;
- const billedYearly = basePeriod === "year" || techRatePeriod === "year";
+ const billedYearly = basePeriod === "year" || techRatePeriod === "year" ||
+   (!unlimitedEndpoints && endpointUnits > 0 && endpointRatePeriod === "year");
  const protectedDevices = isSuiteBackupExample ? Math.floor(value("protected-devices")) : 0;
  const protectedDeviceCharge = Math.max(0, protectedDevices - 5) * 1.5;
  const techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
  const cashCostLabel=billedYearly ? (term < 12 ? `Modeled cost (${term} mo.)` : "Modeled first-year cost") : term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
- const cashCostNote=billedYearly ? "Yearly fees are normalized for comparison. Confirm when annual charges are due" : term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
+ const monthlyLabel = billedYearly ? "Monthly equivalent" : "Recurring monthly cost";
+ const contractLabel = billedYearly ? "Modeled contract cost" : "Total quoted contract cost";
+ const yearlyCostNote = term < 12
+   ? "Prorated comparison. Confirm whether you owe the full yearly fee upfront"
+   : "Yearly fees are normalized for comparison. Confirm when annual charges are due";
+ const cashCostNote=billedYearly ? yearlyCostNote : term<12?`Quote covers ${term} of 12 months, plus one-time fees`:"12 months plus one-time fees";
  const quotedRates = billedYearly ? ` Base fee ${money.format(baseFee)} per ${basePeriod}. Extra technician fee ${money.format(extraTechnicianFee)} per ${techRatePeriod}.` : "";
  const backupAssumptions = `Suite Backup: ${protectedDevices} protected Windows devices, ${money.format(protectedDeviceCharge)} in additional device charges per month. Assumes usage within the 1 TB storage pool.`;
  worksheetRow = {
@@ -438,7 +444,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
+   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
@@ -446,10 +452,13 @@ function calculate(){
  document.getElementById("per-managed-user-result").hidden = !hasManagedUsers;
  document.getElementById("per-managed-user").textContent = recurringPerUser ?? "—";
  document.getElementById("monthly").textContent=money.format(monthly);document.getElementById("annual").textContent=money.format(annual);document.getElementById("first-year").textContent=money.format(firstYear);document.getElementById("contract").textContent=money.format(contract);document.getElementById("contract-note").textContent=`${term}-month term including one-time fees`;document.getElementById("effective").textContent=money.format(effective);document.getElementById("per-endpoint").textContent=perEndpoint===null?"—":money.format(perEndpoint);
+ document.getElementById("monthly-label").textContent=monthlyLabel;
+ document.getElementById("monthly-note").textContent=billedYearly ? "Annual fees spread across 12 months" : "After minimum and discount";
+ document.getElementById("contract-label").textContent=contractLabel;
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
  document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\nRecurring monthly: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\nTotal ${term}-month contract: ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
