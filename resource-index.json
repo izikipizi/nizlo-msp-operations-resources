@@ -21,6 +21,7 @@
     },
     {
       "id": "citation",
+      "last_modified": "2026-12-07",
       "title": "Cite Nizlo MSP Operations Resources",
       "category": "reference",
       "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html",
@@ -229,7 +230,7 @@
       "category": "deployment",
       "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
       "diagnostic_commands": 5,
-      "last_modified": "2026-11-21",
+      "last_modified": "2026-12-07",
       "audience": [
         "MSP",
         "IT team"
@@ -1432,6 +1433,7 @@
     },
     {
       "id": "rmm-checkout-billing-readiness-checklist",
+      "last_modified": "2026-12-07",
       "title": "RMM checkout and billing readiness checklist",
       "category": "evaluation",
       "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html",
