@@ -49,6 +49,7 @@
     <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
+    <p id="syncro-solo-example-context" class="hint" hidden>These USD examples start with one technician and 50 endpoints. Compare the annualized recurring totals over 12 months. The month-to-month example shows a one-month commitment and projects a full year at the same rate. The annual example assumes twelve monthly invoices. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-msp-monthly-invoice-vs-annual-term">Review the billing terms and source</a>.</p>
     <p id="mixed-fleet-example-context" class="hint" hidden>These USD examples compare Level's monthly peak device pricing with two monthly Syncro Core seats. Include servers in the managed count. Add the cost of any tools you would keep and compare the resulting totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even">See the published rates and assumptions</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. The yearly examples use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">Review the 50- and 51-device rates</a>.</p>
@@ -236,6 +237,10 @@ const goreloSeatExamples = new Map([
   ["gorelo-full-monthly", { ...fiftyDeviceExample, "technicians": 2, "base": 149, "tech-rate": 149 }],
   ["gorelo-full-yearly", { ...fiftyDeviceExample, "technicians": 2, "base": 99, "tech-rate": 99 }],
 ]);
+const syncroSoloExamples = new Map([
+  ["syncro-core-solo-annual", { ...fiftyDeviceExample, "base": 129, "tech-rate": 129, "term": 12 }],
+  ["syncro-core-solo-monthly", { ...fiftyDeviceExample, "base": 159, "tech-rate": 159, "term": 1 }],
+]);
 const mixedFleetExamples = new Map([
   ["level-150-devices", { ...fiftyDeviceExample, "endpoints": 150, "technicians": 2, "endpoint-rate": 2, "term": 1 }],
   ["level-165-devices", { ...fiftyDeviceExample, "endpoints": 165, "technicians": 2, "endpoint-rate": 2, "term": 1 }],
@@ -249,6 +254,7 @@ const examples = new Map([
   ...intuneBudgetExamples,
   ...heliosTierExamples,
   ...mixedFleetExamples,
+  ...syncroSoloExamples,
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["suite-backup-8", {
     ...fiftyDeviceExample,
@@ -295,6 +301,7 @@ const examples = new Map([
 const query = new URLSearchParams(window.location.search);
 const exampleName = query.get("example");
 const defaults = examples.get(exampleName) ?? standardExample;
+const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
@@ -314,9 +321,9 @@ const goreloBillingNote = isGoreloRoleExample
     : "Monthly billing example. The 12-month total assumes the same seat mix and rates."
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "syncro-core-2-seats", ...intuneBudgetExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "syncro-core-2-seats", ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
-const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample;
+const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
 const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
 
 function resetExample() {
@@ -342,6 +349,7 @@ document.getElementById("backup-example-context").hidden = !isStandaloneBackupEx
 document.getElementById("suite-backup-context").hidden = !isSuiteBackupExample;
 document.getElementById("suite-backup-field").hidden = !isSuiteBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
+document.getElementById("syncro-solo-example-context").hidden = !isSyncroSoloExample;
 document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExample;
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
