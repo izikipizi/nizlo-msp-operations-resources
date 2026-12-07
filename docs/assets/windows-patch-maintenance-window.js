@@ -1,0 +1,166 @@
+const inputIds = [
+  "endpoints", "batch", "concurrency", "window", "download", "install",
+  "reboot", "validation", "failure", "retry", "reserve",
+];
+const inputs = Object.fromEntries(
+  inputIds.map((id) => [id, document.getElementById(id)]),
+);
+const endpointLimit = Number.MAX_SAFE_INTEGER;
+let latest;
+
+function numberInput(id) {
+  const value = Number.parseFloat(inputs[id].value);
+  return Number.isFinite(value) ? Math.max(0, value) : 0;
+}
+
+function countInput(id) {
+  return Math.min(endpointLimit, Math.max(1, Math.floor(numberInput(id))));
+}
+
+function format(value, digits = 0) {
+  return new Intl.NumberFormat("en-US", {
+    maximumFractionDigits: digits,
+  }).format(value);
+}
+
+function duration(minutes) {
+  return format(minutes) + " min (" + format(minutes / 60, 1) + " hr)";
+}
+
+function model(endpointCount, settings) {
+  const { batch, concurrency, cycle, failure, retryCycle, reserve } = settings;
+  const fullBatches = Math.floor(endpointCount / batch);
+  const partialBatch = endpointCount % batch;
+  const batches = fullBatches + Number(partialBatch > 0);
+  const waves =
+    fullBatches * Math.ceil(batch / concurrency) +
+    Math.ceil(partialBatch / concurrency);
+  const retryEndpoints = Math.ceil(endpointCount * failure);
+  const retryWaves = Math.ceil(retryEndpoints / concurrency);
+  const base = waves * cycle;
+  const retries = retryWaves === 0 ? 0 : retryWaves * retryCycle;
+  return {
+    endpointCount,
+    batches,
+    waves,
+    retryEndpoints,
+    base,
+    retries,
+    total: base + retries + reserve,
+  };
+}
+
+function maxEndpoints(endpointCount, windowMinutes, settings) {
+  if (settings.reserve > windowMinutes) return 0;
+  if (settings.cycle === 0 && (settings.failure === 0 || settings.retryCycle === 0)) {
+    return null;
+  }
+
+  let low = 0;
+  let high = Math.max(endpointCount, 100);
+  while (high < endpointLimit && model(high, settings).total <= windowMinutes) {
+    low = high;
+    high = Math.min(endpointLimit, high * 2);
+  }
+
+  while (low < high) {
+    const middle = low + Math.ceil((high - low) / 2);
+    if (model(middle, settings).total <= windowMinutes) {
+      low = middle;
+    } else {
+      high = middle - 1;
+    }
+  }
+  return low;
+}
+
+function maximumLabel(maximum) {
+  if (maximum === null) return "No time-based limit in this model";
+  if (maximum === 0) return "No capacity in this window";
+  const prefix = maximum === endpointLimit ? "At least " : "";
+  return prefix + format(maximum) + " endpoints";
+}
+
+function update() {
+  const endpointCount = countInput("endpoints");
+  const windowMinutes = Math.max(1, numberInput("window"));
+  const validation = numberInput("validation");
+  const settings = {
+    batch: countInput("batch"),
+    concurrency: countInput("concurrency"),
+    cycle: numberInput("download") + numberInput("install") +
+      numberInput("reboot") + validation,
+    failure: Math.min(100, numberInput("failure")) / 100,
+    retryCycle: numberInput("retry") + validation,
+    reserve: numberInput("reserve"),
+  };
+  const result = model(endpointCount, settings);
+  const balance = windowMinutes - result.total;
+  const maximum = maxEndpoints(endpointCount, windowMinutes, settings);
+  const fit = balance >= 0;
+  const retryLabel = result.retryEndpoints === 1 ? " endpoint" : " endpoints";
+
+  latest = { ...result, ...settings, balance, windowMinutes, fit, maximum };
+  document.getElementById("batches").textContent = format(result.batches);
+  document.getElementById("waves").textContent = format(result.waves);
+  document.getElementById("base").textContent = duration(result.base);
+  document.getElementById("retries").textContent =
+    duration(result.retries) + " · " + format(result.retryEndpoints) + retryLabel;
+  document.getElementById("total").textContent = duration(result.total);
+  document.getElementById("fit").textContent = fit ? "Fits modeled window" : "Modeled overrun";
+  document.getElementById("fitCard").className = "result " + (fit ? "good" : "warn");
+  document.getElementById("balance").textContent =
+    (fit ? "Remaining " : "Over by ") + duration(Math.abs(balance));
+  document.getElementById("maximum").textContent = maximumLabel(maximum);
+}
+
+function summary() {
+  const result = latest;
+  return [
+    "Windows patch maintenance-window model",
+    "Endpoints: " + format(result.endpointCount),
+    "Batch size: " + format(result.batch),
+    "Concurrency: " + format(result.concurrency),
+    "Administrative batches: " + format(result.batches),
+    "Concurrency waves: " + format(result.waves),
+    "Base deployment time: " + duration(result.base),
+    "Retry allowance: " + duration(result.retries) +
+      " for " + format(result.retryEndpoints) + " modeled retry " +
+      (result.retryEndpoints === 1 ? "endpoint" : "endpoints"),
+    "Safety reserve: " + duration(result.reserve),
+    "Total modeled duration: " + duration(result.total),
+    "Available window: " + duration(result.windowMinutes),
+    "Window fit: " + (result.fit ? "fits" : "modeled overrun"),
+    "Modeled maximum: " + maximumLabel(result.maximum),
+    "Planning estimate only. Validate timing, concurrency, failure rate, rollback, and stop conditions on representative systems.",
+  ].join("\n");
+}
+
+for (const input of Object.values(inputs)) {
+  input.addEventListener("input", update);
+}
+
+document.getElementById("copy").addEventListener("click", async () => {
+  const status = document.getElementById("status");
+  try {
+    await navigator.clipboard.writeText(summary());
+    status.textContent = "Maintenance summary copied.";
+  } catch {
+    status.textContent = "Copy was blocked. Select and copy the visible results instead.";
+  }
+});
+
+document.getElementById("load-intune-kiosk-pilot").addEventListener("click", () => {
+  const example = {
+    endpoints: 10, batch: 10, concurrency: 10, window: 120,
+    download: 0, install: 16, reboot: 12, validation: 9,
+    failure: 10, retry: 15, reserve: 10,
+  };
+  for (const [field, value] of Object.entries(example)) {
+    inputs[field].value = String(value);
+  }
+  update();
+  document.getElementById("result-heading").focus();
+});
+
+update();
