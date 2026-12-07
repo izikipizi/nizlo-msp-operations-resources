@@ -5,8 +5,32 @@
     "url": "https://nizlo.com/",
     "resources_url": "https://nizlo.com/tools"
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "resources": [
+    {
+      "id": "rmm-calculators",
+      "title": "RMM pricing calculators and free cost tools",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html",
+      "canonical_guide": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html",
+      "format": "text/html",
+      "audience": ["MSP", "IT team"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Nizlo sells RMM software and maintains these public calculators."
+    },
+    {
+      "id": "citation",
+      "title": "Cite Nizlo MSP Operations Resources",
+      "category": "reference",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html",
+      "canonical_guide": "https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html",
+      "format": "text/html",
+      "audience": ["MSP", "IT team", "editor", "researcher"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Nizlo publishes and maintains this citation and version reference."
+    },
     {
       "id": "nizlo-rmm-preise-de",
       "title": "Nizlo RMM Preise in USD und Testphase",

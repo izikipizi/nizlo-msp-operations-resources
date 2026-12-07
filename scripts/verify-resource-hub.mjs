@@ -115,14 +115,25 @@ if (!isDeepStrictEqual(repositoryIndex, hostedIndex)) {
 const publishedPaths = new Set(
   Array.from(publishedUrls, (url) => new URL(url).pathname),
 );
+const indexedLandingPaths = new Set();
 for (const group of ["resources", "templates", "datasets"]) {
   for (const { id, ...fields } of repositoryIndex[group]) {
     for (const [field, value] of Object.entries(fields)) {
       if (typeof value !== "string" || !value.startsWith(siteOrigin)) continue;
-      if (!publishedPaths.has(new URL(value).pathname)) {
+      const path = new URL(value).pathname;
+      if (!publishedPaths.has(path)) {
         errors.push(`resource-index.json: ${id} has a missing local ${field}: ${value}`);
       }
+      if (field === "landing_page" || field === "url") {
+        indexedLandingPaths.add(path);
+      }
     }
+  }
+}
+for (const file of htmlFiles) {
+  const path = new URL(localUrlFor(file)).pathname;
+  if (path.endsWith(".html") && !indexedLandingPaths.has(path)) {
+    errors.push(`resource-index.json: published resource is missing a landing entry: ${path}`);
   }
 }
 
