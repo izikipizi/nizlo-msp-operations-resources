@@ -84,14 +84,19 @@ function maximumLabel(maximum) {
 function update() {
   const endpointCount = countInput("endpoints");
   const windowMinutes = Math.max(1, numberInput("window"));
-  const validation = numberInput("validation");
+  const timings = {
+    download: numberInput("download"),
+    install: numberInput("install"),
+    reboot: numberInput("reboot"),
+    validation: numberInput("validation"),
+    retry: numberInput("retry"),
+  };
   const settings = {
     batch: countInput("batch"),
     concurrency: countInput("concurrency"),
-    cycle: numberInput("download") + numberInput("install") +
-      numberInput("reboot") + validation,
+    cycle: timings.download + timings.install + timings.reboot + timings.validation,
     failure: Math.min(100, numberInput("failure")) / 100,
-    retryCycle: numberInput("retry") + validation,
+    retryCycle: timings.retry + timings.validation,
     reserve: numberInput("reserve"),
   };
   const result = model(endpointCount, settings);
@@ -100,7 +105,7 @@ function update() {
   const fit = balance >= 0;
   const retryLabel = result.retryEndpoints === 1 ? " endpoint" : " endpoints";
 
-  latest = { ...result, ...settings, balance, windowMinutes, fit, maximum };
+  latest = { ...result, ...settings, timings, balance, windowMinutes, fit, maximum };
   document.getElementById("batches").textContent = format(result.batches);
   document.getElementById("waves").textContent = format(result.waves);
   document.getElementById("base").textContent = duration(result.base);
@@ -123,6 +128,12 @@ function summary() {
     "Concurrency: " + format(result.concurrency),
     "Administrative batches: " + format(result.batches),
     "Concurrency waves: " + format(result.waves),
+    "Pilot timing per wave: download " + format(result.timings.download, 2) +
+      " min, install " + format(result.timings.install, 2) +
+      " min, reboot and recovery " + format(result.timings.reboot, 2) +
+      " min, validation " + format(result.timings.validation, 2) + " min",
+    "Retry assumptions: " + format(result.failure * 100, 2) +
+      "% of endpoints, " + format(result.timings.retry, 2) + " min remediation plus validation",
     "Base deployment time: " + duration(result.base),
     "Retry allowance: " + duration(result.retries) +
       " for " + format(result.retryEndpoints) + " modeled retry " +
@@ -132,6 +143,12 @@ function summary() {
     "Available window: " + duration(result.windowMinutes),
     "Window fit: " + (result.fit ? "fits" : "modeled overrun"),
     "Modeled maximum: " + maximumLabel(result.maximum),
+    "",
+    "Fill in before approving the change:",
+    "Site, time zone, and approved window:",
+    "Latest start time for the next wave:",
+    "Stop condition and decision owner:",
+    "Application check and recovery owner:",
     "Planning estimate only. Validate timing, concurrency, failure rate, rollback, and stop conditions on representative systems.",
   ].join("\n");
 }
