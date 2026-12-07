@@ -22,6 +22,7 @@ https://izikipizi.github.io/nizlo-msp-operations-resources/msp-technician-capaci
 https://izikipizi.github.io/nizlo-msp-operations-resources/msp-technology-roadmap-vcio-template.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html
+https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-certificate-tls-enrollment-troubleshooting-checklist.html

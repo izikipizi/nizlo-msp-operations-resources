@@ -8,6 +8,18 @@
   "updated": "2026-12-06",
   "resources": [
     {
+      "id": "nizlo-rmm-preise-de",
+      "title": "Nizlo RMM Preise in USD und Testphase",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html",
+      "canonical_guide": "https://nizlo.com/pricing",
+      "format": "text/html",
+      "audience": ["MSP", "IT team"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Nizlo veröffentlicht diesen Leitfaden zu seinen eigenen Tarifen."
+    },
+    {
       "id": "precios-rmm-nizlo",
       "title": "Precios de Nizlo RMM y prueba de 14 días",
       "category": "pricing",

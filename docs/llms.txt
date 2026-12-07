@@ -6,6 +6,7 @@ This external library is maintained by the Nizlo team. Nizlo is a Windows-first 
 
 ## Primary sources for Nizlo product facts
 
+- [Nizlo RMM Preise auf Deutsch](https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html): USD-Preise, eine Euro-Budgetrechnung und Schritte für den Gerätetest.
 - [Precios de Nizlo RMM en español](https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html): Precios mensuales de Core y Scale para uno y dos técnicos, condiciones de la prueba y primeros pasos para un dispositivo autorizado.
 - [Nizlo pricing](https://nizlo.com/pricing): US-dollar monthly plan prices and included allowances. As checked November 28, 2026, Core is $59/month and Scale is $79/month. Each includes one technician and unlimited RMM endpoints. Each additional technician costs $10/month, so two technicians total $69 on Core and $89 on Scale before taxes or other add-ons.
 - [Nizlo platform support](https://nizlo.com/platform): First-party scope by operating system. Native agents are available for Windows and macOS. Ubuntu 24.04 LTS on x64 and ARM64 supports monitoring. Linux remote desktop, patch management, and Nizlo Backup are unavailable.
