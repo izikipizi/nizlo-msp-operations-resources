@@ -3578,8 +3578,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 4333,
-      "hash": "sha256:8342a0c332e4da24385788e533928a156b321457edffd338f6126a627e248dee",
+      "bytes": 4359,
+      "hash": "sha256:0c36b59635390657ef726f5f2b53167c693e4d88d3209eb93f621e013ea60014",
       "schema": {
         "fields": [
           { "name": "gate_id", "type": "string" },
