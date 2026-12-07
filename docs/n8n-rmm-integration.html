@@ -26,7 +26,7 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-12-06",
+    "dateModified":"2026-12-07",
     "inLanguage":"en",
     "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n active customer sites workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
@@ -95,7 +95,7 @@
 cd ~/.n8n/nodes
 npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre>
         <p>Restart n8n and search for <strong>Nizlo</strong> in the node picker before adding a credential. If you only want to try a read-only request, start with the <a href="#built-in-http-template">built-in HTTP Request example</a>, which works without a community-node install.</p>
-        <p>Review the <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">n8n installation and management guidance</a> before adding third-party code to production. If you run workers, <a href="#queue-worker-install-check">check the queued execution separately</a>.</p>
+        <p>Review the <a href="https://docs.n8n.io/integrations/community-nodes/installation-and-management">n8n installation and management guidance</a> before adding third-party code to production. Use the <a data-trial-campaign href="rmm-extension-integration-security-review.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=n8n_integration&amp;utm_content=extension_review">extension review checklist</a> to record the package source, permissions, owners and removal plan for the pilot. If you run workers, <a href="#queue-worker-install-check">check the queued execution separately</a>.</p>
       </div>
     </section>
 
