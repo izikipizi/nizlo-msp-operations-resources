@@ -28,7 +28,7 @@
         "description": "A vendor-neutral CSV with 38 controls for planning an RMM implementation, choosing Group Policy, Intune, UEM, existing-RMM or manual deployment, defining silent-install behavior, piloting, rolling back, verifying coverage, and closing the rollout.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-11-27",
+        "dateModified": "2026-12-07",
         "isAccessibleForFree": true,
         "inLanguage": "en",
         "keywords": ["RMM implementation checklist", "RMM implementation plan", "RMM deployment checklist", "RMM deployment plan", "RMM deployment methods", "RMM agent deployment", "deploy RMM agent through Group Policy", "Intune RMM agent deployment", "silent RMM install", "RMM agent installation failed", "RMM agent enrollment troubleshooting", "deployment readiness", "MSP rollout plan", "endpoint management", "RMM pilot"],
@@ -223,6 +223,14 @@
         <p>Before adding a second site, confirm that the endpoint appears under the right location, a test alert reaches the assigned owner, and a scheduled job displays the expected local execution time. If any check fails, hold the next site and record which site setting or handoff needs correction. The <a href="rmm-migration-workbook-template.html#two-site-cutover">worked two-site cutover decision</a> shows how to document a hold. If you’re evaluating Nizlo, use the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-for-multi-location-businesses?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=multi_location_pilot&amp;utm_content=deployment_readiness#next-site-decision">site-by-site evaluation guide</a> to plan those checks.</p>
       </section>
 
+      <section class="note" aria-labelledby="first-rmm-with-google-workspace">
+        <h2 id="first-rmm-with-google-workspace">Plan a first RMM pilot with Google Workspace</h2>
+        <p>If Windows users sign in with Google Credential Provider for Windows (GCPW), check device management separately. Google documents that automatic enrollment depends on your edition and enrollment settings. Confirm that one authorized, noncritical Windows PC appears as enrolled in Google Admin before relying on it for delivery. See <a href="https://knowledge.workspace.google.com/admin/devices/install-google-credential-provider-for-windows">Google's GCPW deployment guidance</a> and <a href="https://knowledge.workspace.google.com/admin/devices/enable-windows-device-management">Windows device management requirements</a>.</p>
+        <p>Agree on the delivery method with your Windows and RMM vendors. Use the approved, signed package and test the same method on the pilot PC. Save separate evidence for policy delivery, local installation, and a fresh RMM check-in with the intended device and site. A successful sign-in or policy update leaves the other checks open.</p>
+        <p><strong>Example.</strong> Google Admin shows the pilot PC as enrolled and reports the policy update at 14:05 UTC. The installer result is still unknown and the device is absent from the RMM. Hold the next group and have the device owner confirm the installer result on that PC. Where a device is outside the existing management channel, agree on a separate, authorized technician-assisted pilot and record that exception before expanding.</p>
+        <p>Record the owner and stop condition in the <a href="templates/rmm-deployment-readiness.csv" download>deployment worksheet</a>. Use the <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=google_workspace_first_rmm&amp;utm_content=deployment_readiness#first-check-in-evidence">first check-in acceptance test</a> to confirm the result before expanding the rollout.</p>
+      </section>
+
       <section>
         <h2>Nizlo trial deployment example</h2>
         <p>Review the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-free-trial?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_free_trial&amp;utm_content=deployment_readiness">14-day no-card RMM trial plan</a>, then define authority, one noncritical pilot endpoint, prerequisites, acceptance evidence, stop conditions, rollback, removal, and feedback ownership before installing an agent. Nizlo is not permanently free, and the trial does not automatically convert to a paid subscription.</p>
@@ -266,7 +274,7 @@
         <p>Nizlo, a Windows-first RMM and IT-management platform, maintains this public template. It is designed for use with any RMM and does not claim that Nizlo or another vendor passes the controls.</p>
       </section>
     </main>
-    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated November 27, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 7, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
     <script src="assets/trial-campaign.js" defer></script>
   </body>
 </html>
