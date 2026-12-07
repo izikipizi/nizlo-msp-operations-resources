@@ -27,7 +27,7 @@
             "headline": "RMM vs PSA Software: Differences, Integration, and Buyer Checks",
             "description": "A vendor-neutral guide to the different operating centers of RMM and PSA software and the integration evidence MSPs should test before buying.",
             "datePublished": "2026-11-07",
-            "dateModified": "2026-12-06",
+            "dateModified": "2026-12-07",
             "author": { "@type": "Person", "name": "Kip Ecklund" },
             "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
             "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html",
@@ -133,6 +133,17 @@
         <p>Use the <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html">RMM and PSA stack cost calculator</a> to compare quotes with different included technician counts, retained PSA subscriptions, and monthly integration labor.</p>
       </section>
 
+      <section aria-labelledby="psa-included-in-rmm-quote">
+        <h2 id="psa-included-in-rmm-quote">What does &ldquo;PSA included&rdquo; cover in an RMM quote?</h2>
+        <p>Use the vendor's product page to verify that a PSA exists, then use the written quote to verify your access. For example, <a href="https://www.ninjaone.com/msp/psa/">NinjaOne documents its own MSP PSA</a> with ticketing, billing, documentation, and asset management. Its <a href="https://www.ninjaone.com/msp/pricing/">MSP pricing page</a> says PSA and PSA integrations are included. Ask the vendor to identify the exact package, user roles and accounting integration that the quote covers.</p>
+        <p>For a two-person MSP, give the dispatcher a named account that can route tickets and the service owner a separate account that can review charges. In an authorized pilot, confirm that these two roles can:</p>
+        <ul>
+          <li>Take an endpoint alert into the right customer queue and apply that customer's service agreement.</li>
+          <li>Record one billable task and one task covered by the agreement, then review the draft invoice lines.</li>
+          <li>Send or export the draft to the intended accounting destination and reconcile the customer and amounts without duplicate entries.</li>
+        </ul>
+        <p>Record who needs a paid seat and which steps require a separate subscription or a manual handoff. Put any retained PSA, accounting connector and staff time on the same <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-quote-request-template">quote worksheet</a>. Vendor sources checked December 7, 2026.</p>
+      </section>
       <section aria-labelledby="month-end-close-test">
         <h2 id="month-end-close-test">Test one month-end close before consolidating RMM and PSA</h2>
         <p>Use an anonymized customer agreement, a closed month, and a sandbox. Let the service lead pick the report that takes the most manual work. Have billing calculate the expected subtotal independently before testing either stack.</p>
@@ -188,7 +199,7 @@
       <aside class="note"><strong>Repair-shop workflow boundary:</strong> use the <a href="https://nizlo.com/guides/repair-shop-software-vs-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=repair_shop_software_vs_rmm&amp;utm_content=rmm_psa_comparison">repair-shop software vs RMM guide</a> to identify which intake, estimate, parts, invoice, ticket, asset, monitoring, patching, automation, and remote-support records need a repair platform, PSA, RMM, or an explicit integration.</aside>
       <aside class="note"><strong>Relationship disclosure:</strong> this vendor-neutral guide is maintained by the Nizlo team. Nizlo develops RMM and IT-management software; it does not claim to replace every PSA workflow or pass every control above. Product scope changes, so verify current capabilities directly and test with authorized non-critical records.</aside>
     </main>
-    <footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="templates/rmm-psa-all-in-one-decision-matrix.csv">All-in-one matrix</a> · <a href="rmm-api-integration-preflight-checklist.html">Integration checklist</a> · <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM scorecard</a> · <a href="./">Resource library</a></span></footer>
+    <footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="templates/rmm-psa-all-in-one-decision-matrix.csv">All-in-one matrix</a> · <a href="rmm-api-integration-preflight-checklist.html">Integration checklist</a> · <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM scorecard</a> · <a href="./">Resource library</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
