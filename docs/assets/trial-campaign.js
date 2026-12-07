@@ -15,6 +15,11 @@
   if (publisher && campaignFields.every((field) => !referral.has(field))) {
     values = [publisher[2], "referral", publisher[3]];
   }
+  // AppAgg’s published developer note passes this exact legacy marker.
+  if (placement === "first-day-trial-plan" &&
+      referral.size === 1 && referral.get("src") === "AppAgg.com") {
+    values = ["appagg", "referral", "ios_field_triage"];
+  }
   // Identify the directory only when the browser reports its origin.
   const feedSource = [
     ["https://rss.mobi/", "rss_mobi"],
