@@ -272,6 +272,14 @@
           <li><strong>Platform fields.</strong> List the web console and Android and iPhone companion apps under technician access. List native agents for Windows, macOS, and supported Ubuntu under managed endpoints. An app-store listing describes the technician app. See the <a data-trial-campaign href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=directory_platform_fields">agent and technician download guide</a> for the current roles.</li>
           <li id="directory-windows-pilot-availability"><strong>Windows pilot availability.</strong> Before recommending a Windows pilot, check that an approved installer is available. If Nizlo reports <code>WINDOWS_INSTALLER_SECURITY_REVIEW</code>, tell readers to wait for the approved installer before starting a Windows pilot. The <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=windows_pilot_availability">self-serve product tour</a> can be explored while downloads are paused. For readers who already have a workspace, link to the <a href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">installer review and resumption guidance</a>. Check installer availability again before publication.</li>
         </ul>
+        <h3 id="verify-current-rmm-price">Verify a price from an older search result or directory page</h3>
+        <p>Checked December 7, 2026. Compare the <a href="https://nizlo.com/pricing#plans">live RMM plan table</a> with the <a href="https://app.nizlo.com/api/v1/billing/plans">public billing catalog</a> before citing a current price. Use the response’s currency and the amount for the selected billing period. A search excerpt can keep displaying a previous page after the live price changes.</p>
+        <ul>
+          <li><strong>One technician.</strong> Core starts at $59 per month. The current Core catalog entry has <code>monthlyPriceCents</code> of <code>5900</code> and <code>includedTechnicians</code> of <code>1</code>.</li>
+          <li><strong>Two technicians.</strong> Add one seat at $10 and quote $69 per month for that workspace. Include the seat count when reporting the total.</li>
+          <li><strong>Annual billing.</strong> The Core workspace and one extra seat cost $690 paid yearly. Its $57.50 monthly equivalent assumes the full yearly payment.</li>
+        </ul>
+        <p>When correcting a listing, check the headline, comparison table, and calculator separately. Record the source URL, observation date, billing period and technician count so a later reader can reproduce the figure.</p>
         <p>
           The <a href="https://www.msp-navigator.com/best/rmm-software">MSP Navigator RMM comparison</a>
           shows Nizlo’s $59 monthly starting rate. Compare that base price with
