@@ -284,6 +284,7 @@ if (intuneMatrixSubmissionAlias !== intuneMatrixCanonical) {
   );
 }
 
+const pageLinks = new Map();
 for (const path of htmlFiles) {
   const relativePath = relative(repositoryRoot, path).replaceAll("\\", "/");
   const source = await readFile(path, "utf8");
@@ -315,6 +316,15 @@ for (const path of htmlFiles) {
     if (!sitemapUrls.has(canonical)) {
       throw new Error(`${relativePath}: canonical is absent from sitemap.xml`);
     }
+    const links = [];
+    for (const [, , href] of source.matchAll(/<a\b[^>]*?\shref\s*=\s*(["'])(.*?)\1/gi)) {
+      const destination = new URL(href.replaceAll("&amp;", "&"), canonical);
+      if (!destination.href.startsWith(siteOrigin)) continue;
+      destination.search = "";
+      destination.hash = "";
+      links.push(destination.href.replace(/\/index\.html$/, "/"));
+    }
+    pageLinks.set(canonical, links);
     for (const [meta] of source.matchAll(/<meta\b[^>]*>/gi)) {
       if (!/\sname\s*=\s*(["'])(?:robots|googlebot)\1/i.test(meta)) continue;
       const content = meta.match(/\scontent\s*=\s*(["'])(.*?)\1/i)?.[2] ?? "";
@@ -457,6 +467,18 @@ for (const path of htmlFiles) {
   }
 }
 
+const reachablePages = new Set([siteOrigin]);
+for (const url of reachablePages) {
+  for (const destination of pageLinks.get(url) ?? []) {
+    if (pageLinks.has(destination)) reachablePages.add(destination);
+  }
+}
+for (const url of pageLinks.keys()) {
+  if (!reachablePages.has(url)) {
+    errors.push(`No HTML link path from the resource hub homepage: ${url}`);
+  }
+}
+
 const hostedFiles = new Map(allFiles.map((path) => [localUrlFor(path), path]));
 let feedLinksChecked = 0;
 for (const feed of ["feed.xml", "intune-feed.xml"]) {
@@ -517,6 +539,6 @@ if (errors.length > 0) {
   process.exitCode = 1;
 } else {
   console.log(
-    `Verified ${htmlFiles.length} HTML pages, ${sitemapUrls.size} sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, and internal links.`,
+    `Verified ${htmlFiles.length} reachable HTML pages, ${sitemapUrls.size} sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, and internal links.`,
   );
 }
