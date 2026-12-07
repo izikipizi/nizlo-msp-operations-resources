@@ -55,6 +55,7 @@
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. The yearly examples use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">Review the 50- and 51-device rates</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
+    <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR or GBP and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
     <p id="manageengine-example-context" class="hint" hidden>This example starts with ManageEngine’s published USD base plan and add-on for 50 endpoints and one technician. The 10-month estimate assumes you can stop monthly billing after 10 months. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#manageengine-billing-term-example">Review the source and annual comparison</a>.</p>
@@ -212,6 +213,14 @@ const workspaceComparisonExamples = new Map([
   ["scale-2-technicians", { ...billingUnitExamples.get("nizlo-scale-50"), "technicians": 2 }],
   ["per-device-2-technicians", { ...fiftyDeviceExample, "technicians": 2, "included-techs": 2, "endpoint-rate": 2.5 }],
 ]);
+const oneWorkspaceExample = {
+  ...workspaceComparisonExamples.get("core-2-technicians"),
+  "endpoints": 40,
+};
+const workspaceOwnershipExamples = new Map([
+  ["core-one-workspace", oneWorkspaceExample],
+  ["core-two-workspaces", { ...oneWorkspaceExample, "addon-flat": 69 }],
+]);
 const intuneBudgetBase = {
   ...workspaceComparisonExamples.get("core-2-technicians"),
   "managed-users": 40,
@@ -252,6 +261,7 @@ const examples = new Map([
   ...billingUnitExamples,
   ...retainedToolExamples,
   ...workspaceComparisonExamples,
+  ...workspaceOwnershipExamples,
   ...intuneBudgetExamples,
   ...heliosTierExamples,
   ...mixedFleetExamples,
@@ -307,6 +317,10 @@ const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
+const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
+const secondWorkspaceNote = exampleName === "core-two-workspaces"
+  ? " The flat recurring fee represents the second separately billed workspace, including its technician charges. Record each subscription on its own row for purchasing."
+  : "";
 const isIntuneBudgetExample = intuneBudgetExamples.has(exampleName);
 const isRetainedToolExample = retainedToolExamples.has(exampleName);
 const isLicensedStaffExample = exampleName === "core-with-licensed-staff-tool";
@@ -323,9 +337,9 @@ const goreloBillingNote = isGoreloRoleExample
     : "Monthly billing example. The 12-month total assumes the same seat mix and rates."
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "syncro-core-2-seats", ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "syncro-core-2-seats", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
-const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
+const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
 const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
 
 function resetExample() {
@@ -346,6 +360,7 @@ document.getElementById("billing-unit-example-context").hidden = !isBillingUnitE
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
 document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
 document.getElementById("workspace-comparison-context").hidden = !isWorkspaceComparison;
+document.getElementById("workspace-ownership-context").hidden = !isWorkspaceOwnershipExample;
 document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample;
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
 document.getElementById("suite-backup-context").hidden = !isSuiteBackupExample;
@@ -406,7 +421,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}`,
+   notes: `${cashCostNote}. Total quoted contract: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
