@@ -308,6 +308,7 @@
   <p>Copy the template into your vendor’s private support form. Record the last confirmed step and the message or result you saw. Use “unknown” when a value cannot be verified.</p>
   <h3 id="setup-report-before-download">If you never reached the download</h3>
   <p>Fill in the first part with the step you reached, such as verifying email, setting up two-factor authentication, opening Agent deployment, or choosing the device platform. Mark the later steps “not reached.” A report can start before a device ID or an installer exists.</p>
+  <p><strong>Example report:</strong> I selected Windows x64 in Enrollment at 14:05 UTC. The browser showed a network error and no completed file. I downloaded on the same PC I intend to manage. I did not reach the installer or first check-in. If you saw a review message instead, copy its exact wording into the observed result.</p>
   <pre id="setup-report-template" style="white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;border:1px solid var(--line);border-radius:.72rem;background:var(--bg)">Subject: First endpoint missing after [last confirmed step]
 
 Workspace and expected customer/site:
@@ -317,6 +318,8 @@ Target operating system and architecture (if known):
 Last confirmed step:
 What appeared at that step (short message or observed result):
 
+Installer source: [Workspace Enrollment / vendor download page / unknown]
+Download attempted on: [Target device / technician device / unknown]
 Browser download on the target device: [Not reached / saved / interrupted / blocked / unknown]
 Installer version (if known):
 Installer opened: [Yes / no / unknown]
