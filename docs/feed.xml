@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T12:21:59Z</updated>
+  <updated>2026-12-07T13:00:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Beste RMM voor een MSP: Nederlandse evaluatiematrix</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/beste-rmm-voor-msp-evaluatiematrix.csv" />
+    <updated>2026-12-07T13:00:30Z</updated>
+    <link rel="related" hreflang="nl" title="RMM-kosten voor twee technici" href="https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nl_rmm_keuzehulp&amp;utm_content=twee_technici#rmm-twee-technici-usd-eur" />
+    <link rel="related" type="text/html" hreflang="nl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=nl_rmm_keuzehulp&amp;utm_content=jaarkosten_voorbeeld#jaarkosten-voorbeeld" />
+    <link rel="related" type="text/html" hreflang="nl" href="https://nizlo.com/nl/gidsen/beste-rmm-voor-msps?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=nl_rmm_keuzehulp" />
+    <category term="beste RMM voor MSP" /><category term="RMM evaluatiematrix" /><category term="Nederlands" />
+    <summary>Vergelijk RMM-platformen met twintig gewogen criteria en een rekenvoorbeeld in euro’s. Gebruik dezelfde vloot en looptijd voor elke offerte en reken door wanneer minimumafname en implementatiekosten bij verlenging het verschil maken.</summary>
+  </entry>
   <entry>
     <title>RMM migration plan template and checklist workbook</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
@@ -761,17 +773,6 @@
     <category term="SLA" />
     <category term="template" />
     <summary>Read a worked German-language example of an after-hours alert handoff. Check whether the backup responder takes over, then measure acknowledgement, restoration and resolution separately.</summary>
-  </entry>
-  <entry>
-    <title>Beste RMM voor een MSP: Nederlandse evaluatiematrix</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/beste-rmm-voor-msp-evaluatiematrix.csv" />
-    <updated>2026-11-27T01:08:55Z</updated>
-    <link rel="related" type="text/html" hreflang="nl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/beste-rmm-voor-msp-evaluatiematrix.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=nl_rmm_keuzehulp&amp;utm_content=jaarkosten_voorbeeld#jaarkosten-voorbeeld" />
-    <link rel="related" type="text/html" hreflang="nl" href="https://nizlo.com/nl/gidsen/beste-rmm-voor-msps?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=nl_rmm_keuzehulp" />
-    <category term="beste RMM voor MSP" /><category term="RMM evaluatiematrix" /><category term="Nederlands" />
-    <summary>Vergelijk RMM-platformen met twintig gewogen criteria en een rekenvoorbeeld in euro’s. Gebruik dezelfde vloot en looptijd voor elke offerte en reken door wanneer minimumafname en implementatiekosten bij verlenging het verschil maken.</summary>
   </entry>
   <entry>
     <title>MSP tool consolidation savings calculator</title>
