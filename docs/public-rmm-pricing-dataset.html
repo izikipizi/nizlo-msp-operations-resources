@@ -204,12 +204,20 @@ print(f&quot;Verified {sum(1 for row in reader)} rows, {len(reader.fieldnames)} 
 </code></pre>
         </details>
         <p>The November 26 file has 14 records, 12 columns, and 4,335 bytes. This check matches the file to the manifest. Recheck each vendor source before relying on a pricing figure. See the <a href="https://datapackage.org/standard/data-resource/">Data Resource specification</a> for the descriptor fields.</p>
-        <h3>Compare this release with an earlier snapshot</h3>
-        <p>The November 26 release updates the Fathom row from the earlier Free/Core disclosure to the published Solo plan. The other 13 records retain their original prices and observation dates.</p>
-        <ul>
-          <li><a href="data/public-rmm-pricing-comparison-2026-11-26.csv" download>November 26 CSV</a> · latest release</li>
-          <li><a href="data/public-rmm-pricing-comparison-2026-11-02.csv" download>November 2 CSV</a> · previous release for reproducing earlier estimates</li>
-        </ul>
+        <h3 id="pricing-snapshot-archive">Choose the snapshot that matches your citation</h3>
+        <p>Use the date of the CSV release to identify the file, and the <code>fact_checked</code> date to identify when each vendor's price was observed. A 14-product citation based on observations through November 2 refers to the November 2 snapshot. The November 26 release updates the Fathom row from its earlier Free/Core disclosure to Solo. The other 13 rows retain their original observations.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Published pricing snapshots and their observation dates</caption>
+            <thead><tr><th scope="col">CSV release</th><th scope="col">Product rows</th><th scope="col">Observation period</th><th scope="col">Version note</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="data/public-rmm-pricing-comparison-2026-11-26.csv" download>November 26, 2026</a></th><td>14</td><td>October 30–November 26</td><td>Latest versioned release, with Fathom Solo</td></tr>
+              <tr><th scope="row"><a href="data/public-rmm-pricing-comparison-2026-11-02.csv" download>November 2, 2026</a></th><td>14</td><td>October 30–November 2</td><td>Earlier cross-section, with Fathom Free / Core</td></tr>
+              <tr><th scope="row"><a href="data/public-rmm-pricing-comparison-2026-10-30.csv" download>October 30, 2026</a></th><td>6</td><td>October 30</td><td>Initial subset with an earlier column layout</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Use the verification example above for either 14-row release by changing the resource name. For the six-row archive, the CSV is 1,639 bytes and has SHA-256 <code style="overflow-wrap:anywhere">eec44fefd50f1ea794739bf08c8a9cee8478b6b64e09f532f7de197b93767624</code>.</p>
         <p>Two independently maintained catalogs list this dataset and describe its scope. Their entries point here for the methodology and underlying vendor sources.</p>
         <ul>
           <li><a href="https://github.com/okhosting/awesome-open-data">Awesome Open Data</a></li>
