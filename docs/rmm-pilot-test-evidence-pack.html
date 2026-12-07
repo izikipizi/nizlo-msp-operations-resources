@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-05","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-07","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -94,6 +94,16 @@
   <h2 id="offline-queue-example">Check what runs when an offline device reconnects</h2>
   <p>On one authorized lab endpoint, use a harmless task that only records a test marker. Write down the documented queue expiry and the maintenance-window end time. With the device offline, queue the task and record its ID and status. Reconnect after the applicable expiry or cutoff and check the job history and endpoint for the marker.</p>
   <p>Record the outcome under <strong>PILOT-022</strong>. If the task runs after an expiry or cutoff that should prevent execution, hold the rollout. If the product offers no way to enforce the cutoff, record that limitation and agree on a cancellation or rescheduling process before approving production use.</p>
+</aside>
+<aside class="note" aria-labelledby="multi-customer-hybrid-pilot">
+  <h2 id="multi-customer-hybrid-pilot">Pilot remote endpoints across two customers</h2>
+  <p>Before moving a mixed office and remote fleet, use one authorized lab device for each of two test customers. Give both devices similar display names and record their distinct device IDs and sites. Assign one test technician to only the first customer, using the vendor’s documented role controls.</p>
+  <ol>
+    <li>With the limited technician, locate the first device by customer and site. Confirm that the other customer’s device is outside the technician’s visible scope and targeting options.</li>
+    <li>Reconnect the first device from an approved offsite network. Record the last check-in before and after reconnecting and confirm that the same device ID stays with the intended customer and site.</li>
+    <li>Run one approved support session on the first device. Record the customer, device ID, named technician, consent behavior and end time. Stop the pilot if the second device appears in the technician’s scope or the session cannot be traced to the right device.</li>
+  </ol>
+  <p>Keep the two outcomes separate in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. Use the <a href="rmm-quote-comparison-worksheet.html#hybrid-100-endpoint-example">100-endpoint quote example</a> to price any separate support or patching tools the pilot shows you still need.</p>
 </aside>
 <section class="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">RMM proof of concept questions</h2>
