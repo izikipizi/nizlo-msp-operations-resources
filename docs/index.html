@@ -1050,6 +1050,34 @@
         color: var(--muted);
       }
 
+      .library-search {
+        max-width: 36rem;
+        margin-bottom: 1.5rem;
+      }
+      .library-search label {
+        display: block;
+        margin-bottom: 0.4rem;
+        font-weight: 700;
+      }
+      .library-search input {
+        width: 100%;
+        min-height: 2.75rem;
+        padding: 0.6rem 0.8rem;
+        border: 1px solid var(--line);
+        border-radius: 0.55rem;
+        background: var(--panel);
+        color: var(--text);
+        font: inherit;
+      }
+      .library-search input:focus-visible {
+        outline: 2px solid var(--teal-soft);
+        outline-offset: 2px;
+      }
+      .library-search p {
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+      }
+
       .grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1403,7 +1431,13 @@
           </p>
         </div>
 
-        <div class="grid">
+        <div class="library-search" role="search" aria-label="Resource library" hidden>
+          <label for="resource-search">Search the resource library</label>
+          <input id="resource-search" type="search" autocomplete="off" aria-controls="resource-cards" />
+          <p id="resource-search-status" role="status"></p>
+        </div>
+
+        <div class="grid" id="resource-cards">
           <article class="card">
             <p class="kicker">Compare complete stack cost</p>
             <h3>RMM and ticketing stack calculator</h3>
@@ -2833,7 +2867,7 @@
     </main>
 
     <footer class="wrap">
-      <span>Maintained by Nizlo · Updated November 30, 2026</span>
+      <span>Maintained by Nizlo · Updated December 7, 2026</span>
       <span
         ><a
           href="https://nizlo.com/?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=remote_monitoring_management"
@@ -2858,5 +2892,6 @@
       >
     </footer>
   <script src="assets/trial-campaign.js" defer></script>
+  <script src="assets/resource-library-search.js" defer></script>
 </body>
 </html>
