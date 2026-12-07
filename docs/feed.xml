@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T01:48:52Z</updated>
+  <updated>2026-12-07T02:03:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM evaluation scorecard and comparison template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
+    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
+    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
+    <updated>2026-12-07T02:03:31Z</updated>
+    <category term="selection" />
+    <category term="evaluation" />
+    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
+    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested.</summary>
+  </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
@@ -482,17 +494,6 @@
     <category term="calculator" />
     <category term="reporting" />
     <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
-  </entry>
-  <entry>
-    <title>RMM evaluation scorecard and comparison template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
-    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
-    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
-    <updated>2026-12-05T08:50:44Z</updated>
-    <category term="selection" />
-    <category term="evaluation" />
-    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains.</summary>
   </entry>
 
   <entry>
