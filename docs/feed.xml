@@ -6,27 +6,12 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T02:30:19Z</updated>
+  <updated>2026-12-07T02:38:03Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
-  <entry>
-    <title>RMM trial-to-paid rollout decision checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html" />
-    <link rel="related" title="Keep an installer outage from becoming rollout approval" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=installer_review#installer-review-decision" />
-    <updated>2026-12-07T02:30:19Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html#billing-connected-trial" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html#continue-unfinished-checkout" />
-    <category term="evaluation" />
-    <category term="pilot" />
-    <category term="decision" />
-    <category term="activation" />
-    <link rel="related" title="When renewal notice is due before the RMM trial ends" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_renewal_notice#trial-renewal-notice" />
-    <summary>Decide when to approve an RMM rollout and compare Core and Scale on a proven workflow. If Nizlo billing is connected during the trial, verify the scheduled start and first invoice in the existing workspace. A worked timeline covers an incumbent renewal notice due before the RMM trial ends.</summary>
-  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -45,13 +30,29 @@
     <link rel="related" title="First endpoint enrolled and went offline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#enrolled-then-offline" />
     <link rel="related" title="Report an unexpected Nizlo trial email" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#unexpected-trial-email" />
     <link rel="related" title="Keep your evaluation moving during installer review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=windows_review_trial_timing#windows-review-trial-timing" />
-    <updated>2026-12-07T02:25:14Z</updated>
+    <link rel="related" title="Complete two-factor setup before the first download" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=authenticator_before_download#authenticator-before-download" />
+    <updated>2026-12-07T02:38:03Z</updated>
     <link rel="related" title="Find installer help inside Enrollment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-help-in-enrollment" />
     <link rel="related" title="Copy a first-endpoint setup report template" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#first-endpoint-support-ticket" />
     <category term="deployment" />
     <category term="troubleshooting" />
     <category term="activation" />
     <summary>Find the last setup step you can verify before downloading again. Check the saved file, the Windows Installer result, the agent service and the console check-in. If setup is still blocked, copy the report template and send the verified details through your vendor’s private support form.</summary>
+  </entry>
+  <entry>
+    <title>RMM trial-to-paid rollout decision checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html" />
+    <link rel="related" title="Keep an installer outage from becoming rollout approval" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=installer_review#installer-review-decision" />
+    <updated>2026-12-07T02:30:19Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html#billing-connected-trial" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html#continue-unfinished-checkout" />
+    <category term="evaluation" />
+    <category term="pilot" />
+    <category term="decision" />
+    <category term="activation" />
+    <link rel="related" title="When renewal notice is due before the RMM trial ends" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_renewal_notice#trial-renewal-notice" />
+    <summary>Decide when to approve an RMM rollout and compare Core and Scale on a proven workflow. If Nizlo billing is connected during the trial, verify the scheduled start and first invoice in the existing workspace. A worked timeline covers an incumbent renewal notice due before the RMM trial ends.</summary>
   </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>

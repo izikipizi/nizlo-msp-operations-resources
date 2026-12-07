@@ -45,6 +45,7 @@
 <li><a href="#verification-inbox-unavailable">I cannot open the sign-up inbox</a></li>
 <li><a href="#unexpected-trial-email">I received a Nizlo trial email I did not request</a></li>
 <li><a href="#verified-no-installer">I verified my email but have no installer</a></li>
+<li><a href="#authenticator-before-download">My email is verified, but two-factor setup is incomplete</a></li>
 <li><a href="#installer-help-in-enrollment">I can sign in and need help with the installer</a></li>
 <li><a href="#browser-console-or-agent">A browser shortcut opened the console</a></li>
 <li><a href="#agent-or-technician-app">Nizlo Remote opened, but the device is missing</a></li>
@@ -103,6 +104,15 @@
 <li>Confirm the intended customer, site and operating system before downloading. Use <strong>Internal devices</strong> if this is your own pilot computer and that customer is selected. If the installer was already saved on this computer, <a href="#resume-prepared-installer">continue from the saved file</a>.</li>
 </ol>
 <p>If both security checks show complete and you still cannot access Enrollment, ask the workspace owner to check your installation permissions. Keep verification links, authenticator codes and private installer links out of support messages.</p>
+</article>
+<article aria-labelledby="authenticator-before-download">
+<h2 id="authenticator-before-download">Complete authenticator setup before your first download</h2>
+<ol>
+<li>In <a href="https://app.nizlo.com/admin/security">Account security</a>, confirm the workspace shows <strong>Email verified</strong>. If you verified it in another tab, use <strong>Refresh status</strong>.</li>
+<li>Open <strong>Set up authenticator MFA</strong>. If prompted, confirm your current password in Nizlo. Enter the <strong>Manual setup key</strong> in your authenticator app, then enter the six-digit code from that app in Nizlo and select <strong>Verify and enable</strong>.</li>
+<li>Store the recovery codes in a secure place before closing the dialog. Once Account security shows that two-factor authentication is enabled, choose <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">Continue to agent setup</a> and confirm the customer, site and device platform.</li>
+</ol>
+<p>Keep the setup key and recovery codes private. If setup does not complete, send support the message shown on screen and the approximate time, without credentials. If Windows downloads are paused, follow the <a href="#windows-installer-security-review">installer review guidance</a> before downloading or running a saved package.</p>
 </article>
 <article aria-labelledby="installer-help-in-enrollment">
 <h2 id="installer-help-in-enrollment">Find installer help inside Enrollment</h2>
