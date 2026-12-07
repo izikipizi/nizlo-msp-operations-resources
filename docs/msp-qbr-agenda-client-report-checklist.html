@@ -81,6 +81,17 @@
   </ol>
   <p>If the alert exists but the ticket is missing, use the <a data-trial-campaign href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=qbr_disk_coverage&amp;utm_content=missing_ticket">alert-to-ticket troubleshooting checklist</a> to locate the broken handoff.</p>
 </section>
+<section class="note" aria-labelledby="qbr-spare-laptop-stock">
+  <h2 id="qbr-spare-laptop-stock">Verify how many spare laptops are ready to issue</h2>
+  <p>Ask the MSP for a dated stock count from the location that holds your laptops. Compare that list with your purchasing or asset register by serial number or asset tag. The <a href="https://learn.microsoft.com/en-us/mem/intune/remote-actions/device-inventory">Intune device details</a> can confirm identity on managed devices. Shelf stock needs its own count and custody record, including laptops that have never enrolled.</p>
+  <p>In this fictional QBR, the client register lists 12 laptops held at the MSP office. Four are confirmed ready, four are reserved for named onboarding tickets, two are awaiting repair, and two have no recent count or custody record. Report <strong>4 laptops ready to issue</strong> and carry the two unverified devices as exceptions.</p>
+  <ol>
+    <li>Define ready before counting it. Require physical presence, the correct client allocation, no open reservation, and the preparation checks your team needs before issue.</li>
+    <li>Pair each reserved device with its ticket and expected issue date. Ask the stock owner to confirm the two unverified devices against the handoff log or a fresh count before promising them to users.</li>
+    <li>Give purchasing one figure for current availability and one decision to make. Record the count date, the person who owns the count, and when purchasing needs the next update.</li>
+  </ol>
+  <p>Keep device serials in the approved asset register and use totals in the client report. Use the <a data-trial-campaign href="endpoint-inventory-cmdb-template.html#cmdb-import-readiness">inventory import checks</a> before joining asset and device-management exports.</p>
+</section>
 <aside class="note"><strong>Safe use:</strong><p>The checklist is an operational planning aid, not a promise of service levels, security, compliance, availability, recovery, or business outcomes. Replace every example definition with terms that match the signed agreement, supported tooling, authoritative source records, and approved risk process.</p></aside>
 <aside class="note"><strong>Reporting boundary:</strong><p>An RMM can contribute endpoint, alert, patch, automation, remote-support, and reporting evidence. Ticketing, satisfaction, projects, backup and restore, security findings, commercial scope, and business decisions may come from separate systems. Do not imply that one console proves every QBR item.</p></aside>
 <aside class="note"><strong>Relationship disclosure:</strong><p>Nizlo, a Windows-first RMM and IT-management platform, maintains this template. The CSV is designed for use with any RMM, PSA, service desk, backup platform, security tool, or managed-services agreement and does not claim that Nizlo or another vendor supplies every source record.</p></aside>
