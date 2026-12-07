@@ -1580,6 +1580,58 @@
     },
     {
       "profile": "tabular-data-resource",
+      "name": "cmdb-import-test-results",
+      "title": "CMDB import-test results sheet",
+      "description": "Expected and observed results for a synthetic device rename, stale observation, and ownership conflict, with replay checks.",
+      "path": "templates/cmdb-import-test-results.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 997,
+      "hash": "sha256:efde487943803a01082e5e667ef9a85cc1a41b0a37f3ac2b43980ce46611165a",
+      "schema": {
+        "fields": [
+          {
+            "name": "case_id",
+            "type": "string"
+          },
+          {
+            "name": "pass",
+            "type": "string"
+          },
+          {
+            "name": "source_change",
+            "type": "string"
+          },
+          {
+            "name": "expected_result",
+            "type": "string"
+          },
+          {
+            "name": "observed_target_record_id",
+            "type": "string"
+          },
+          {
+            "name": "observed_result",
+            "type": "string"
+          },
+          {
+            "name": "evidence_reference",
+            "type": "string"
+          },
+          {
+            "name": "decision",
+            "type": "string"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
       "name": "endpoint-inventory-cmdb-readiness",
       "title": "Endpoint inventory template and CMDB spreadsheet",
       "description": "Twenty-three fields for durable endpoint identity, ownership, lifecycle, management state, source provenance, freshness, and exception handling.",

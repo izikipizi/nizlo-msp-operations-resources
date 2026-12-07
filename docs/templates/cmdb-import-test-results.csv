@@ -1,0 +1,7 @@
+case_id,pass,source_change,expected_result,observed_target_record_id,observed_result,evidence_reference,decision,owner
+CMDB-01,1,"Rename synthetic device while record ID and hardware identity remain constant","One target record keeps its existing ID and displays the new name",,,,,
+CMDB-01,2,"Replay the identical rename file","Same target ID and name with no duplicate record",,,,,
+CMDB-02,1,"Send an older observation and last check-in than the target holds","Newer target timestamps survive the import or the stale row is held by the tested filter",,,,,
+CMDB-02,2,"Replay the identical stale file","Same newer target timestamps with no state regression",,,,,
+CMDB-03,1,"Send a collector owner that differs from the approved asset-register owner","Approved owner remains and the exception records its owner and review date",,,,,
+CMDB-03,2,"Send an empty collector owner then replay the original conflict","Approved owner remains and the same open exception is retained without a duplicate",,,,,
