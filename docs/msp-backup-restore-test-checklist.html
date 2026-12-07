@@ -50,7 +50,7 @@
         "headline":"Backup Restore Test Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist and public CSV for planning, executing, evidencing, and closing a managed backup restore test.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-11-30",
+        "dateModified":"2026-12-07",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html",
@@ -148,6 +148,12 @@
         </ol></section>
       </div>
       <section class="use"><h2>Definition of a successful restore test</h2><p>A restore test succeeds when an authorized recovery point produces the expected usable data in a safe destination; integrity, permissions, dependencies, recovery timing, and data-loss timing are measured against defined targets; production remains protected; and every exception has an owner and a retest path. A green backup-job status alone is not proof of recoverability.</p></section>
+      <section class="use" aria-labelledby="separate-folder-restore">
+        <h2 id="separate-folder-restore">Verify a Windows file restore without replacing the current file</h2>
+        <p>In an authorized test folder, save a synthetic file with the text “version one” and record its SHA-256 checksum. Capture a recovery point, then change the test file to “version two” and record the new checksum separately.</p>
+        <p>Restore the first recovery point to an empty recovery folder. The restored file should open and match the version-one checksum. The file in the original folder should still match the version-two checksum. Record the selected recovery point, both file paths, the checksums and the time the restored file became usable. If either check fails, record the discrepancy before expanding the pilot.</p>
+        <p><a href="https://nizlo.com/backup?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=backup_restore_pilot&amp;utm_content=separate_folder_restore">Nizlo Backup documents separate-folder recovery</a> for Windows files. This check establishes which file version was restored and whether the original stayed intact. Use a separate test for recovery objectives covering a full workload or device.</p>
+      </section>
       <section class="use" aria-labelledby="recovering-the-rmm">
         <h2 id="recovering-the-rmm">Test recovery of the RMM separately</h2>
         <p>Record separate results for restoring customer data and recovering the RMM used to manage the affected endpoints. For the RMM drill, name the person who escalates the outage, confirm what configuration can be recovered, and time how long it takes for an isolated pilot endpoint to report in. If restores depend on the RMM, test how a technician can start a restore while the console is unavailable.</p>
