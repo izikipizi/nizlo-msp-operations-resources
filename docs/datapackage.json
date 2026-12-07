@@ -3654,6 +3654,62 @@
         ],
         "primaryKey": "Control domain"
       }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "windows-patch-restore-worked-example",
+      "title": "Worked Windows patch restore exception",
+      "description": "Five fictional worksheet rows preserving a verified closure and tracking two endpoints through restore, renewed exposure, and retest.",
+      "path": "templates/windows-patch-restore-worked-example.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1625,
+      "hash": "sha256:8b3e2be30db2845ddd84d4923e2494d062d4e020b69da1491f76be896dc10188",
+      "schema": {
+        "fields": [
+          {
+            "name": "phase",
+            "type": "string"
+          },
+          {
+            "name": "control_id",
+            "type": "string"
+          },
+          {
+            "name": "control",
+            "type": "string"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "evidence",
+            "type": "string"
+          },
+          {
+            "name": "exception_owner",
+            "type": "string"
+          },
+          {
+            "name": "due_date",
+            "type": "date"
+          },
+          {
+            "name": "risk",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
     }
   ]
 }
