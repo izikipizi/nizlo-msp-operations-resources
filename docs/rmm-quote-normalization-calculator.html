@@ -45,6 +45,7 @@
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
+    <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
@@ -216,6 +217,7 @@ const intuneBudgetExamples = new Map([
 ]);
 const retainedToolExamples = new Map([
   ["naverisk-starting-price", { ...fiftyDeviceExample, "technicians": 2, "base": 110 }],
+  ["core-with-licensed-staff-tool", { ...workspaceComparisonExamples.get("core-2-technicians"), "managed-users": 40, "addon-flat": 51.60 }],
   ["nizlo-core-retained-tools", { ...billingUnitExamples.get("nizlo-core-50"), "technicians": 2, "addon-flat": 41 }],
 ]);
 const heliosTierExamples = new Map([
@@ -281,13 +283,14 @@ const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isIntuneBudgetExample = intuneBudgetExamples.has(exampleName);
 const isRetainedToolExample = retainedToolExamples.has(exampleName);
+const isLicensedStaffExample = exampleName === "core-with-licensed-staff-tool";
 const isStandaloneBackupExample = exampleName === "standalone-backup-8";
 const isSuiteBackupExample = exampleName === "suite-backup-8";
 const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum";
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", ...intuneBudgetExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const usesSourceUsd = isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample;
 const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
@@ -307,7 +310,8 @@ currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"))
 currencyField.disabled = isSuiteBackupExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
-document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample;
+document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
+document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
 document.getElementById("workspace-comparison-context").hidden = !isWorkspaceComparison;
 document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample;
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
