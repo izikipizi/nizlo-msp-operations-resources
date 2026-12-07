@@ -19,7 +19,12 @@
     ["alert-escalation-matrix", "https://shiftctl.com/", "shiftctl", "rmm_alert_management"],
     ["alert-escalation-matrix", "https://github.com/", "github", "alert_ownership_matrix"],
     ["rmm-pricing-dataset", "https://github.com/", datasetPublisher ?? "github", "rmm_pricing_dataset"],
-  ].find(([name, origin]) => name === placement && document.referrer.startsWith(origin));
+    ["windows-patch-failure-triage", "https://github.com/unixorn/sysadmin-reading-list", "sysadmin_reading_list", "windows_patch_failure_triage"],
+    ["rmm-vendor-due-diligence", "https://github.com/traztech-inc/awesome-soc2", "awesome_soc2", "rmm_vendor_due_diligence"],
+  ].find(([name, origin]) => {
+    const prefix = origin.endsWith("/") ? origin : origin + "/";
+    return name === placement && (referrerPath === origin || referrerPath.startsWith(prefix));
+  });
   if (publisher && campaignFields.every((field) => !referral.has(field))) {
     values = [publisher[2], "referral", publisher[3]];
   }
