@@ -82,15 +82,32 @@ const sitemapEntries = Array.from(
   ([, url]) => url,
 );
 const sitemapUrls = new Set(sitemapEntries);
+const textSitemap = await readFile(join(docsRoot, "sitemap-pages.txt"), "utf8");
+const textSitemapEntries = textSitemap.trim().split(/\r?\n/);
+const textSitemapUrls = new Set(textSitemapEntries);
 
 const errors = [];
 const publishedUrls = new Set(allFiles.map(localUrlFor));
+const publishedHtmlUrls = new Set(htmlFiles.map(localUrlFor));
 if (sitemapUrls.size !== sitemapEntries.length) {
   errors.push("docs/sitemap.xml: duplicate URLs");
 }
 for (const url of sitemapUrls) {
   if (!publishedUrls.has(url)) {
     errors.push(`docs/sitemap.xml: URL has no published canonical file: ${url}`);
+  }
+}
+if (textSitemapUrls.size !== textSitemapEntries.length) {
+  errors.push("docs/sitemap-pages.txt: duplicate URLs");
+}
+for (const url of publishedHtmlUrls) {
+  if (!textSitemapUrls.has(url)) {
+    errors.push(`docs/sitemap-pages.txt: missing published HTML URL: ${url}`);
+  }
+}
+for (const url of textSitemapUrls) {
+  if (!publishedHtmlUrls.has(url)) {
+    errors.push(`docs/sitemap-pages.txt: URL has no published canonical HTML file: ${url}`);
   }
 }
 
@@ -539,6 +556,6 @@ if (errors.length > 0) {
   process.exitCode = 1;
 } else {
   console.log(
-    `Verified ${htmlFiles.length} reachable HTML pages, ${sitemapUrls.size} sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, and internal links.`,
+    `Verified ${htmlFiles.length} reachable HTML pages, ${sitemapUrls.size} XML sitemap URLs, ${textSitemapUrls.size} text sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, and internal links.`,
   );
 }
