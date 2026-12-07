@@ -123,6 +123,7 @@
 <h2 id="resume-prepared-installer">Prepared an installer? Resume on the device you want to manage</h2>
 <p>Preparing or downloading the installer leaves the device list unchanged until the agent runs on the target computer and checks in.</p>
 <h3 id="check-before-downloading-again">Check the first attempt before downloading again</h3>
+<p><strong>Check for a Windows installer review notice first.</strong> If one is displayed, <a href="#windows-installer-security-review">pause and contact support from your existing workspace</a> before opening a saved installer or trying another download. Use the retry steps below for an interrupted install only when an approved installer is available.</p>
 <ol>
 <li><strong>Setup never opened.</strong> In the browser’s Downloads list on the target computer, find the completed package and open its folder. If you chose the ZIP, extract it before opening the MSI. If Windows blocked the file, <a href="#installer-warning-evidence">record the warning</a> before continuing.</li>
 <li><strong>Setup opened and stopped.</strong> Record the exact message and local time. <a href="#windows-msi-event-evidence">Check the Windows installer event</a> from that attempt and <a href="#windows-msi-retry-decision">use the return code to decide whether to retry</a> so a retry does not hide the original failure.</li>
@@ -179,6 +180,7 @@
 <h3 id="windows-installer-security-review">If Windows installer downloads are paused for security review</h3>
 <p>If Nizlo displays <code>WINDOWS_INSTALLER_SECURITY_REVIEW</code> or says Windows installer downloads are paused for code-signing review, pause the first Windows installation. Keep your workspace and leave endpoint protections enabled. A different browser, a ZIP download, or an older copy is not a workaround for this message.</p>
 <p>Record the exact message and approximate time, then contact <a href="mailto:support@nizlo.com">Nizlo Support</a> from your workspace email address. Leave out private download links, enrollment credentials, and setup files. While waiting, finish account verification and two-factor setup and confirm the intended customer and site. Resume from the same workspace when Nizlo Support confirms that an approved Windows package is available.</p>
+<p id="windows-review-trial-timing">If your trial will end before you can test, include the date shown in your account and say which Windows workflow you still need to evaluate. Ask support what options are available for your existing workspace. You can explore the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=windows_review_trial_timing">product tour with sample data</a> while you wait. Leave the first check-in and any live patch or remote-support tests pending until you can verify them on your approved test device.</p>
 <h3 id="windows-installer-download-error">If the signed installer could not be downloaded</h3>
 <p>Open the browser's Downloads list on the Windows computer that requested the file. Match the status to one of these cases.</p>
 <ul>
