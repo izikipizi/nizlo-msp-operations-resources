@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T20:02:00Z</updated>
+  <updated>2026-12-07T20:10:26Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM vendor due-diligence evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_report_scope#soc2-rmm-report-scope" />
+    <updated>2026-12-07T20:10:26Z</updated>
+    <category term="vendor-risk" />
+    <category term="due-diligence" />
+    <category term="template" />
+    <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
+  </entry>
   <entry>
     <title>Endpoint inventory template and CMDB spreadsheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
@@ -1087,16 +1097,6 @@
     <category term="alerting" />
     <category term="checklist" />
     <summary>Reduce RMM alert noise with 24 vendor-neutral checks for baselines, thresholds, confirmation, deduplication, routing, suppression, ownership, evidence, and measured tuning outcomes, linked to the public baseline worksheet.</summary>
-  </entry>
-  <entry>
-    <title>RMM vendor due-diligence evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html" />
-    <updated>2026-11-06T00:00:00Z</updated>
-    <category term="vendor-risk" />
-    <category term="due-diligence" />
-    <category term="template" />
-    <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
   </entry>
   <entry>
     <title>MSP daily, weekly, monthly, and quarterly maintenance checklist</title>
