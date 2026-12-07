@@ -6,12 +6,65 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T11:46:06Z</updated>
+  <updated>2026-12-07T12:21:59Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM migration plan template and checklist workbook</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
+    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
+    <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
+    <updated>2026-12-07T12:21:59Z</updated>
+    <category term="migration" />
+    <category term="change-management" />
+    <summary>Time alert and script imports and rebuilds in one office. Use the worked example to count reusable work once, estimate site-specific checks separately, and validate ticket routing before switching.</summary>
+  </entry>
+  <entry>
+    <title>RMM change-window and rollback-plan template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html" />
+    <link rel="related" title="Worked migration rollback deadline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=rollback_plan#latest-safe-rollback" />
+    <updated>2026-12-07T12:21:59Z</updated>
+    <category term="change-management" />
+    <summary>Plan staged RMM changes with signed-package checks, canary stop gates, rollback authorization, post-rollback binary proof, endpoint reconciliation, and rollout-boundary evidence.</summary>
+  </entry>
+  <entry>
+    <title>Pilot Windows updates in a shared school lab</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=shared_lab_patch_pilot#school-lab-patch-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#app-patch-evidence-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#nizlo-first-device" />
+    <link rel="related" title="Test Windows restart deadlines when users postpone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#intune-restart-deadline-example" />
+    <link rel="related" title="Verify Microsoft 365 companion app removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=m365_companion_retirement&amp;utm_content=removal_check#m365-companion-retirement" />
+    <link rel="related" title="Check app patching fit before a Windows trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_pilot_before_signup#app-pilot-before-signup" />
+    <link rel="related" title="Test catch-up after a missed patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=missed_window_catch_up#missed-window-catch-up-test" />
+    <updated>2026-12-07T12:18:16Z</updated>
+    <category term="patch-management" />
+    <category term="policy" />
+    <category term="checklist" />
+    <summary>Check device readiness, run a small update pilot outside class, and rehearse student sign-in, required apps, and local recovery before updating the rest of the lab. Includes a Windows 11 restart-deadline example and a Microsoft 365 companion app retirement check.</summary>
+  </entry>
+  <entry>
+    <title>RMM endpoint disappeared: first 15 minutes and repair-or-reinstall checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=site_heartbeat_triage&amp;utm_content=outage_example#site-heartbeat-triage" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-agent-offline-troubleshooting-checklist.csv" />
+    <link rel="related" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-agent-repair-reinstall-decision-matrix.csv" title="Offline RMM agent repair or reinstall decision matrix" />
+    <link rel="related" title="Read-only offline Windows endpoint inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_offline_inventory_triage#readonly-offline-inventory" />
+    <link rel="related" title="Windows sleep and wake checks for a missed heartbeat" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_windows_sleep_wake#windows-sleep-wake-triage" />
+    <updated>2026-12-07T12:18:16Z</updated>
+    <category term="operations" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>When 12 endpoints at one site stop checking in together, compare an affected device with one still reporting and record the evidence before changing anything. Verify the original devices after the shared fix and assign any remaining exceptions. The checklist includes the single-device repair decision, Windows sleep checks, and a read-only offline inventory example.</summary>
+  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -179,21 +232,6 @@
     <category term="template" />
     <link rel="related" title="Compare cash due at cutover with the first-year total" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_prepayment#annual-prepayment-cash" />
     <summary>Compare full-year technician seats, seasonal add-ons, and a monthly seat minimum across the same year. The worksheet includes a worked example for an MSP with nine full-time technicians and four people on temporary assignments. The annual prepayment example separates cash due at cutover from the first-year total.</summary>
-  </entry>
-  <entry>
-    <title>Pilot Windows updates in a shared school lab</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=shared_lab_patch_pilot#school-lab-patch-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#app-patch-evidence-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#nizlo-first-device" />
-    <link rel="related" title="Test Windows restart deadlines when users postpone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#intune-restart-deadline-example" />
-    <link rel="related" title="Verify Microsoft 365 companion app removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=m365_companion_retirement&amp;utm_content=removal_check#m365-companion-retirement" />
-    <link rel="related" title="Check app patching fit before a Windows trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_pilot_before_signup#app-pilot-before-signup" />
-    <updated>2026-12-07T07:36:36Z</updated>
-    <category term="patch-management" />
-    <category term="policy" />
-    <category term="checklist" />
-    <summary>Check device readiness, run a small update pilot outside class, and rehearse student sign-in, required apps, and local recovery before updating the rest of the lab. Includes a Windows 11 restart-deadline example and a Microsoft 365 companion app retirement check.</summary>
   </entry>
   <entry>
     <title>RMM agent high CPU or memory troubleshooting checklist</title>
@@ -581,18 +619,6 @@
     <summary>Send sixteen discovery questions before the client call. The 30-minute kickoff agenda helps confirm scope, record change approval and blackout dates, identify the first pilot device and assign evidence owners.</summary>
   </entry>
   <entry>
-    <title>RMM endpoint disappeared: first 15 minutes and repair-or-reinstall checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=site_heartbeat_triage&amp;utm_content=outage_example#site-heartbeat-triage" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-agent-offline-troubleshooting-checklist.csv" />
-    <link rel="related" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-agent-repair-reinstall-decision-matrix.csv" title="Offline RMM agent repair or reinstall decision matrix" />
-    <link rel="related" title="Read-only offline Windows endpoint inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_offline_inventory_triage#readonly-offline-inventory" />
-    <link rel="related" title="Windows sleep and wake checks for a missed heartbeat" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-offline-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_windows_sleep_wake#windows-sleep-wake-triage" />
-    <updated>2026-11-30T04:07:45Z</updated>
-    <category term="operations" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>When 12 endpoints at one site stop checking in together, compare an affected device with one still reporting and record the evidence before changing anything. Verify the original devices after the shared fix and assign any remaining exceptions. The checklist includes the single-device repair decision, Windows sleep checks, and a read-only offline inventory example.</summary>
-  </entry>
-  <entry>
     <title>Did alert noise fall or did the monitored fleet shrink?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fleet_change&amp;utm_content=baseline_worksheet#alert-rate-fleet-change" />
@@ -612,21 +638,6 @@
     <updated>2026-11-29T23:48:58Z</updated>
     <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
     <summary>After a .NET update job succeeds on seven Windows endpoints, a fresh scan clears four, still finds the old runtime on two, and cannot reach one. Use the worked handoff to assign the next scan and keep every device accounted for. The register also includes a two-customer pilot for checking findings, exports, and approvals.</summary>
-  </entry>
-  <entry>
-    <title>RMM migration plan template and checklist workbook</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
-    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
-    <updated>2026-11-29T21:45:37Z</updated>
-    <category term="migration" />
-    <category term="change-management" />
-    <summary>Time alert and script imports and rebuilds in one office. Use the worked example to count reusable work once, estimate site-specific checks separately, and validate ticket routing before switching.</summary>
   </entry>
 
   <entry>
@@ -1217,14 +1228,6 @@
     <category term="deployment" />
     <category term="change-management" />
     <summary>Download vendor-neutral CSV templates for Windows Update log evidence, RMM evaluation, RMM agent troubleshooting and repair decisions, alert-to-ticket routing, allowlisting, macOS RMM evaluation, Atera-to-Syncro migration, backup restore testing, QBRs, API integrations, requirements, security and audit evidence, vendor exits, quote comparison, alert measurement, SLA response, pilots, access review, client onboarding and offboarding, recurring maintenance, endpoint inventory, deployment, controlled change, and incident response.</summary>
-  </entry>
-  <entry>
-    <title>RMM change-window and rollback-plan template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html" />
-    <updated>2026-11-09T00:00:00Z</updated>
-    <category term="change-management" />
-    <summary>Plan staged RMM changes with signed-package checks, canary stop gates, rollback authorization, post-rollback binary proof, endpoint reconciliation, and rollout-boundary evidence.</summary>
   </entry>
   <entry>
     <title>RMM evaluation checklist</title>
