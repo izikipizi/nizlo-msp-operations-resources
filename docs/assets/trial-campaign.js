@@ -7,14 +7,18 @@
   // Attribute clean publisher links only on the resource they point to,
   // and only when the browser supplies the corresponding referrer.
   const placement = document.documentElement.dataset.referralPlacement;
-  const openDataRepository = "https://github.com/okhosting/awesome-open-data";
-  const openDataReferrer = document.referrer === openDataRepository ||
-    document.referrer.startsWith(openDataRepository + "/");
+  const referrerPath = document.referrer.toLowerCase().split(/[?#]/, 1)[0];
+  const datasetPublisher = [
+    ["https://github.com/okhosting/awesome-open-data", "awesome_open_data"],
+    ["https://github.com/jovanipink/awesome-economic-data", "awesome_economic_data"],
+  ].find(([repository]) =>
+    referrerPath === repository || referrerPath.startsWith(repository + "/"),
+  )?.[1];
   const publisher = [
     ["apple-community-bookmarks", "https://cbookmarks.github.io/", "apple_community_bookmarks", "macos_rmm_pilot_matrix"],
     ["alert-escalation-matrix", "https://shiftctl.com/", "shiftctl", "rmm_alert_management"],
     ["alert-escalation-matrix", "https://github.com/", "github", "alert_ownership_matrix"],
-    ["rmm-pricing-dataset", "https://github.com/", openDataReferrer ? "awesome_open_data" : "github", "rmm_pricing_dataset"],
+    ["rmm-pricing-dataset", "https://github.com/", datasetPublisher ?? "github", "rmm_pricing_dataset"],
   ].find(([name, origin]) => name === placement && document.referrer.startsWith(origin));
   if (publisher && campaignFields.every((field) => !referral.has(field))) {
     values = [publisher[2], "referral", publisher[3]];
