@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-06",
+        "dateModified":"2026-12-07",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -187,6 +187,9 @@
         <p>For example, target the same app update on 12 pilot devices. Eight run the approved version and pass the smoke test. Two have an install receipt and still need an app restart before you can check the running version. One installation failed and one device is offline. Report <strong>8 of 12 verified updates</strong> and keep the four open outcomes separate. Assign an owner and a next check to each, then use the <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">fleet coverage example</a> when reporting the broader rollout.</p>
         <p><a href="templates/third-party-app-patch-pilot.csv" download>Download the 12-device app patch pilot worksheet (CSV)</a>. Replace the example rows with your own devices and use one row per application and pilot device.</p>
         <p>If your existing tool will keep deploying third-party updates, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_first_device#nizlo-first-device">first-day Nizlo pilot plan</a> to test inventory, Windows Update, and endpoint check-in on that same device before expanding.</p>
+        <h3 id="app-pilot-before-signup">Check fit before starting a Windows trial</h3>
+        <p>Nizlo inventories installed applications and deploys updates through its Windows Update workflow. If deploying updates from a third-party catalog is a requirement, keep the existing app patching tool in the pilot. Give its operator responsibility for the app version and give the RMM operator responsibility for inventory freshness and Windows Update evidence.</p>
+        <p>When Windows installer downloads are paused, use the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=app_pilot_before_signup#product-tour">sample tour</a> to see how devices and update posture are presented. Record hands-on checks as pending and use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">Windows pilot resumption guide</a> before scheduling the test.</p>
       </section>
       <section class="use" aria-labelledby="m365-companion-retirement">
         <h2 id="m365-companion-retirement">Verify Microsoft 365 companion app removal before December 16, 2026</h2>
@@ -217,7 +220,7 @@
       <aside class="disclosure"><strong>Restaurant patching example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-restaurants?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_restaurants&amp;utm_content=patch_policy">RMM for restaurants guide</a> to separate point-of-sale, kitchen, office, manager, and shared Windows systems, then verify pilot rings, meal-service and event blackouts, restart notices, offline-device handling, vendor dependencies, exceptions, rollback, and per-device evidence before broader deployment.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 6, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 7, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
