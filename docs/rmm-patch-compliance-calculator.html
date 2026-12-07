@@ -42,7 +42,7 @@
   <a data-trial-campaign class="button" href="https://nizlo.com/guides/windows-patch-management-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=patch_compliance_calculator">Open the patch checklist</a>
 </div>
 <section class="panel" id="calculator" aria-labelledby="calculator-title"><h2 id="calculator-title">Patch-compliance evidence model</h2>
-<p><button type="button" class="button" id="load-fleet-example">Load the 1,400-device example</button></p>
+<p><button type="button" class="button" id="load-fleet-example">Load the 1,400-device example</button> <button type="button" class="button" id="load-intune-example">Load the 20-device Intune reconciliation</button></p>
 <p>The <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">worked pilot</a> uses 1,200 devices with confirmed applicability. This calculator also counts the 80 unknown devices in scope, giving 1,280. The 25 approved deferrals remain applicable and outstanding.</p>
 <div class="grid">
 <div class="field"><label for="managed">Managed endpoints</label><small>Every endpoint expected in the reporting population.</small><input id="managed" type="number" min="0" step="1" value="100" /></div>
@@ -73,7 +73,7 @@
 <li>Compare each device's evidence time and state. If a user restarted outside the RMM prompt, check fresh endpoint evidence for the target update or build and a restart after installation. If the endpoint and console still disagree, retain both values and record which source is stale. Before moving update ownership, <a href="windows-patch-failure-triage-checklist.html#compare-restart-after-deferral">test both restart paths after a deferral</a> so you can separate delayed reporting from an update that has yet to finish.</li>
 <li>Keep devices without fresh evidence in the denominator as unknown. Assign the failed, pending, and unknown rows an owner and a next check time.</li>
 </ol>
-<p>For Intune feature updates, <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-feature-updates">Microsoft documents separate service and client reporting delays</a>. Check last event and last scan times before comparing that report with a newer endpoint observation.</p>
+<p>For Intune feature updates, <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-feature-updates">Microsoft documents separate service and client reporting delays</a>. Check last event and last scan times before comparing that report with a newer endpoint observation. <a data-trial-campaign href="?example=intune-reconciliation#calculator">Run the example</a> using the approved roster as the denominator. Enter counts from your reconciled exports. The calculator uses the counts you enter and requires no tenant connection.</p>
 </aside>
 </section>
 <section class="notes"><aside class="note"><strong>Formula:</strong> <code>verified installed ÷ (managed endpoints − approved exclusions)</code>. The outcome-state total must equal the denominator before the percentage is reportable.</aside><aside class="note"><strong>Reusable report:</strong> the <a href="templates/rmm-patch-compliance-report-template.csv" download>20-field CSV</a> keeps one row per customer, business unit, site, or endpoint group for a named baseline and timestamp. Its three rows are examples only and must be replaced with verified evidence.</aside><aside class="note"><strong>Independent field context:</strong> Christian Bautista's current <a href="https://allegianceitadvisory.com/blog/msp-patch-compliance/">MSP patch-compliance guide</a> explains why inventory scope, baseline, stale evidence, failed or pending states, exception age, ownership, next action, and later verification belong in a useful client report. This CSV turns those concepts into a portable record; Allegiance IT Advisory did not create, review, or endorse it.</aside><aside class="note"><strong>Reporting boundary:</strong> record the customer/site, required update baseline, reporting timestamp, maximum evidence age, approved exclusions, source system, report owner, and next action beside the result.</aside><aside class="note"><strong>Do not reward missing data:</strong> an offline, stale, or disappeared endpoint stays unresolved until it is reconnected, formally retired, or moved through an approved exception process. See how to <a href="windows-patch-exception-review-template.html#patch-window-fleet-reconciliation">reconcile a 100-laptop patch window</a> before reporting the verified percentage.</aside><aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this calculator and template. They are vendor-created, not independent research, and do not claim that any product produces complete evidence automatically.</aside></section>
@@ -124,16 +124,22 @@
     }
   }
 
-  function loadFleetExample() {
-    const counts = [1400, 120, 1050, 90, 35, 25, 80];
+  const examples = new Map([
+    ["fleet-coverage", [1400, 120, 1050, 90, 35, 25, 80]],
+    ["intune-reconciliation", [20, 0, 16, 1, 1, 0, 2]],
+  ]);
+  function loadExample(name) {
+    const counts = examples.get(name);
     ids.forEach((id, index) => { fields[id].value = counts[index]; });
     calculate();
   }
 
   ids.forEach(id => fields[id].addEventListener("input", calculate));
-  document.getElementById("load-fleet-example").addEventListener("click", loadFleetExample);
-  if (new URLSearchParams(window.location.search).get("example") === "fleet-coverage") {
-    loadFleetExample();
+  document.getElementById("load-fleet-example").addEventListener("click", () => loadExample("fleet-coverage"));
+  document.getElementById("load-intune-example").addEventListener("click", () => loadExample("intune-reconciliation"));
+  const initialExample = new URLSearchParams(window.location.search).get("example");
+  if (examples.has(initialExample)) {
+    loadExample(initialExample);
   } else {
     calculate();
   }
