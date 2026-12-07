@@ -161,7 +161,8 @@ try {
     <li><strong>Repeat run:</strong> Rename the mapped site and run the import again. Verify that the existing device updates under the same client and the unmapped device stays out. Stop the pilot if a device moves clients or a repeat creates a duplicate.</li>
   </ul>
   <p>For a Nizlo pilot in n8n, use the <a data-trial-campaign href="n8n-rmm-integration.html#customer-site-reconciliation">read-only customer-site reconciliation workflow</a> to review one customer’s active sites before assigning destination IDs. Resolve any customer mismatch and finish reviewing all pages before using the list to map device records.</p>
-  <p>For a Nizlo evaluation, the public <a href="https://nizlo.com/openapi.json">OpenAPI contract</a> documents the customer, site and device reads. The device list provides <code>agentPlatform</code> and <code>lastSeenAt</code>. Use a permission-limited technician token for the test.</p>
+  <p>Choose a test stage. The synthetic JSON lets you verify the mapping and repeat-run logic without a workspace or credentials. When those checks pass, use one authorized test workspace and the <a href="https://nizlo.com/openapi.json">public OpenAPI contract</a> to confirm the customer, site and device reads. The device list provides <code>agentPlatform</code> and <code>lastSeenAt</code>. Use a permission-limited technician token for the live read.</p>
+  <p>Need a workspace for the live test? <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=inventory_mapping#trial-plan-choices">Choose a trial and prepare one authorized endpoint</a>. Keep the synthetic result separate from the result you verify in the workspace.</p>
 </section>
 <section class="phase" aria-labelledby="rewst-first-inventory-read">
   <h2 id="rewst-first-inventory-read">Run a read-only RMM inventory pilot in Rewst</h2>
