@@ -48,6 +48,13 @@
 <h3 id="check-in-after-install">Check that the device reported after setup</h3>
 <p>Record the time the local agent started and compare it with the console's device check-in time. Convert both to the same time zone. An existing row can match the serial number and still only show telemetry from before the current setup attempt.</p>
 <p><strong>Worked example.</strong> On December 7, a lab PC's agent starts at 09:15 EST (14:15 UTC). The console shows the right serial number and site, but its last check-in is 14:12 UTC. Keep identity and placement pending. At 14:18 UTC the same record reports again, and inventory now matches the device. Record the verified check-in and its three-minute interval from agent start. If a second row appears, reconcile the duplicate with the workspace owner before counting either record or running a job.</p>
+<h3 id="first-check-in-go-hold">Three decisions from the same pilot</h3>
+<p>In this example the approved site is <strong>Lab / Office</strong>, and setup starts at 14:15 UTC. Check both the timestamp and the site before recording the result.</p>
+<ul>
+  <li><strong>14:12 UTC, Lab / Office.</strong> Keep the gate pending. This check-in predates setup. Ask the technician to check again after the agent starts.</li>
+  <li><strong>14:18 UTC, Lab / Staging.</strong> Hold. The device is reporting, but the site falls outside the pilot scope. The workspace owner checks why the device landed there and confirms which policy applies before the technician tries again.</li>
+  <li><strong>14:18 UTC, Lab / Office, matching asset and policy.</strong> Pass identity and placement if there is one matching device record. The service lead still needs evidence for the remaining gates before expanding the rollout.</li>
+</ul>
 <p><a href="templates/rmm-first-endpoint-acceptance.csv" download>Download the five-gate acceptance worksheet (CSV)</a> and record the evidence and owner for each gate.</p>
 <p><strong>Already have a workspace?</strong> <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">Open first-endpoint setup in Nizlo</a> and use the intended customer and site. If the installer is already on the device or the download started without a check-in, <a href="#downloaded-but-no-check-in">continue from the last confirmed step</a>.</p>
 <p><strong>Still planning your pilot?</strong> <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#trial-plan-choices">Choose a 14-day trial for an authorized test device</a>. If Windows downloads are paused, <a href="#windows-pilot-deferred">keep installation pending and record what you can verify</a>. Bring the first check-in record back to the worksheet before approving rollout.</p>

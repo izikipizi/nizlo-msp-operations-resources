@@ -6,12 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-07T21:39:42Z</updated>
+  <updated>2026-12-07T21:52:12Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM first-endpoint pilot acceptance checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
+    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
+    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
+    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
+    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
+    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
+    <link rel="related" title="Three first check-in decisions from one pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_go_hold#first-check-in-go-hold" />
+    <updated>2026-12-07T21:52:12Z</updated>
+    <category term="selection" />
+    <category term="template" />
+    <category term="rmm-pilot" />
+    <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot.</summary>
+  </entry>
   <entry>
     <title>RMM vs MDM: differences, ownership, and buyer map</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
@@ -69,21 +85,6 @@
     <category term="template" />
     <link rel="related" title="Compare cash due at cutover with the first-year total" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_prepayment#annual-prepayment-cash" />
     <summary>Compare full-year technician seats, seasonal add-ons, and a monthly seat minimum across the same year. The worksheet includes a worked example for an MSP with nine full-time technicians and four people on temporary assignments. The annual prepayment example separates cash due at cutover from the first-year total.</summary>
-  </entry>
-  <entry>
-    <title>RMM first-endpoint pilot acceptance checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
-    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
-    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
-    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
-    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
-    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
-    <updated>2026-12-07T21:01:26Z</updated>
-    <category term="selection" />
-    <category term="template" />
-    <category term="rmm-pilot" />
-    <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot.</summary>
   </entry>
   <entry>
     <title>RMM vendor due-diligence evidence register</title>
