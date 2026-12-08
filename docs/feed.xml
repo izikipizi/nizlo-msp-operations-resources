@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T20:19:05Z</updated>
+  <updated>2026-12-08T20:27:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch maintenance window calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html" />
+    <updated>2026-12-08T20:27:33Z</updated>
+    <category term="patching" /><category term="maintenance-window" /><category term="calculator" />
+    <link rel="related" title="Load the Intune kiosk patch window example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window#intune-kiosk-pilot" />
+    <link rel="related" title="Size a 45-minute client patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=client_patch_window#client-45-minute-window" />
+    <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
+    <summary>Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
+    <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -152,17 +164,6 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
     <link rel="related" title="Compare two incomplete RMM pilots" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=incomplete_pilot_comparison#compare-partially-tested-rmm-pilots" />
     <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested. The scorecard now shows the share of assigned weight you have evidence for while the overall result remains pending.</summary>
-  </entry>
-  <entry>
-    <title>Windows patch maintenance window calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html" />
-    <updated>2026-12-08T15:10:29Z</updated>
-    <category term="patching" /><category term="maintenance-window" /><category term="calculator" />
-    <link rel="related" title="Load the Intune kiosk patch window example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window#intune-kiosk-pilot" />
-    <link rel="related" title="Size a 45-minute client patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=client_patch_window#client-45-minute-window" />
-    <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
-    <summary>Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
   </entry>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
   <entry>
