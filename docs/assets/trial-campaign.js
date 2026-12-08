@@ -30,6 +30,13 @@
   if (publisher && campaignFields.every((field) => !referral.has(field))) {
     values = [publisher[2], "referral", publisher[3]];
   }
+  if (
+    placement === "windows-patch-maintenance-window" &&
+    referral.size === 0 &&
+    referrerPath.startsWith("https://fmhy.net/")
+  ) {
+    values = ["fmhy", "referral", "patch_maintenance_window_calculator"];
+  }
   // AppAgg’s published developer note passes this exact legacy marker.
   if (placement === "first-day-trial-plan" &&
       referral.size === 1 && referral.get("src") === "AppAgg.com") {
