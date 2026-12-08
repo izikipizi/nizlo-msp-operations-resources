@@ -6,12 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T13:19:25Z</updated>
+  <updated>2026-12-08T13:30:51Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM vs MDM: differences, ownership, and buyer map</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#mobile-console-vs-mdm" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#cross-platform-patch-evidence" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-device-offboarding" />
+    <link rel="related" title="Verify work-only retirement on a personal Android phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#personal-android-retirement" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-vs-compliant" />
+    <link rel="related" title="Google Workspace mixed-fleet pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-mixed-fleet-pilot" />
+    <link rel="related" title="Test work-account suspension and device sign-in separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-local-sign-in-test" />
+    <updated>2026-12-08T13:30:51Z</updated>
+    <category term="selection" />
+    <category term="endpoint-management" />
+    <category term="comparison" />
+    <summary>Compare RMM, remote support, MDM, and endpoint management. Test device sign-in separately from work-account suspension in a mixed Windows and Mac Google Workspace pilot.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -457,22 +474,6 @@
     <updated>2026-12-07T22:21:15Z</updated>
     <category term="deployment" />
     <summary>Use 38 controls to plan, verify and close an RMM rollout. A branch-pilot example covers the local maintenance window, endpoint location and after-hours alert ownership.</summary>
-  </entry>
-  <entry>
-    <title>RMM vs MDM: differences, ownership, and buyer map</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#mobile-console-vs-mdm" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#cross-platform-patch-evidence" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-device-offboarding" />
-    <link rel="related" title="Verify work-only retirement on a personal Android phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#personal-android-retirement" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-vs-compliant" />
-    <link rel="related" title="Google Workspace mixed-fleet pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-mixed-fleet-pilot" />
-    <updated>2026-12-07T21:39:42Z</updated>
-    <category term="selection" />
-    <category term="endpoint-management" />
-    <category term="comparison" />
-    <summary>Compare RMM, remote support, MDM, and endpoint management. Test who owns patch deployment and who verifies the resulting state across Windows, macOS, and Linux.</summary>
   </entry>
   <entry>
     <title>Why the 11th Level agent can install and still be pending</title>
