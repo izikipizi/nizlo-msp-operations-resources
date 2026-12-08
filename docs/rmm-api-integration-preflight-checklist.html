@@ -147,6 +147,17 @@ try {
 <label class="check"><input type="checkbox" /><span><h3>Make writes idempotent or safely detectable</h3><p>Use vendor idempotency controls when available. Otherwise read before retrying and reconcile the final state so a timeout cannot create duplicate tickets, devices, actions, or charges.</p><span class="evidence">Evidence: duplicate-write test and reconciliation record.</span></span></label>
 </div></section>
 
+<section class="decision" aria-labelledby="http-429-inventory-checkpoint">
+  <h2 id="http-429-inventory-checkpoint">Resume an inventory read after HTTP 429</h2>
+  <p>Test this against a mock response while the workflow reads a paginated, approved inventory. <a href="https://www.rfc-editor.org/rfc/rfc6585.html#section-4">HTTP 429</a> can carry a <code>Retry-After</code> header. The <a href="https://www.rfc-editor.org/rfc/rfc9110.html#section-10.2.3">header can give a delay in seconds or an HTTP date</a>. Record the earliest retry time and the last fully saved page separately.</p>
+  <ol>
+    <li><strong>Define the test.</strong> At 10:00:00 UTC, a mock response for page four returns 429 with <code>Retry-After: 180</code>. The worker can remain active for two more minutes. Leave pages one through three staged and record 10:03:00 UTC as the earliest retry time.</li>
+    <li><strong>Defer the incomplete read.</strong> End this run and mark its inventory snapshot incomplete. Keep the previous complete report with its original timestamp. Prevent the next scheduled run from starting another request for the same scope during the wait.</li>
+    <li><strong>Resume under the API’s pagination rules.</strong> After the wait, resume from the documented checkpoint if the API guarantees it is still valid. If the cursor expired or offset pages can shift as inventory changes, restart the read and reconcile unique device IDs. Publish only a complete result.</li>
+  </ol>
+  <p>For a second mock case, omit the header. Follow the vendor’s rate-limit guidance and verify the workflow backs off with jitter within the job budget. Save the 429 timestamp, retry decision, checkpoint and final row count in the evidence worksheet.</p>
+</section>
+
 <section class="phase"><h2>4. Events, audit, and operations</h2><div class="checklist">
 <label class="check"><input type="checkbox" /><span><h3>Verify webhook authenticity and replay handling</h3><p>Validate signatures using the raw payload, reject stale timestamps and duplicates, rotate webhook secrets, and use an allowlisted event catalogue.</p><span class="evidence">Evidence: valid, invalid-signature, stale, and replay tests.</span></span></label>
 <label class="check"><input type="checkbox" /><span><h3>Log decisions without logging secrets</h3><p>Record request purpose, tenant/site scope, endpoint, result, latency, correlation ID, retry count, and operator or job identity. Redact tokens, credentials, and restricted response data.</p><span class="evidence">Evidence: sanitized success and failure log samples.</span></span></label>
