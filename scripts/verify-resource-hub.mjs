@@ -318,6 +318,22 @@ for (const path of htmlFiles) {
       );
     }
 
+    const shareImage = matchOne(
+      source,
+      /<meta\s+property="og:image"\s+content="(https:\/\/[^"]+)"\s*\/?>/s,
+      "Open Graph image",
+      relativePath,
+    );
+    const xImage = matchOne(
+      source,
+      /<meta\s+name="twitter:image"\s+content="(https:\/\/[^"]+)"\s*\/?>/s,
+      "X card image",
+      relativePath,
+    );
+    if (xImage !== shareImage) {
+      throw new Error(`${relativePath}: share card image URLs must match`);
+    }
+
     const canonical = matchOne(
       source,
       /<link\s+rel="canonical"\s+href="([^"]+)"\s*\/?>/s,
