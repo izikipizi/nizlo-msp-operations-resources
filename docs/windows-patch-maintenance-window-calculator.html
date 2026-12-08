@@ -33,6 +33,18 @@
     <p><button class="button" type="button" id="load-last-wave-normal">Letzte Welle mit 50 Minuten Restzeit berechnen</button> <button class="button" type="button" id="load-last-wave-delayed">Verzögerten Dienststart berechnen</button></p>
     <p>Die erste Rechnung ergibt 45 Minuten einschließlich Reserve. Bei verzögertem Dienststart ergeben sich 53 Minuten. Die Wartezeit für einen weiteren Versuch wäre zusätzlich einzurechnen.</p>
     <p>Prüfen Sie beim Zurückstellen der Welle auch die wirksame Updatefrist. Eine abgelaufene Frist kann laut Microsoft dazu führen, dass Windows Update Aktionen außerhalb des Wartungsfensters ausführt. Die Entscheidung der Schicht, ihren Auftrag anzuhalten, ändert die Windows-Richtlinie nicht. Halten Sie beides im Übergabeprotokoll getrennt fest.</p>
+    <h4 id="uebergabe-zurueckgestellte-updatewelle">Übergabe einer zurückgestellten Updatewelle</h4>
+    <p>Übernehmen Sie die folgenden Felder in das Änderungsticket. Der ausgefüllte Eintrag bezieht sich auf den fiktiven Standort oben.</p>
+    <dl>
+      <dt><strong>Entscheidung und Zeit</strong></dt>
+      <dd>05:10 Uhr Ortszeit. Welle 3 mit vier Geräten zurückgestellt. 50 Minuten verbleiben, 53 Minuten sind einschließlich Reserve erforderlich. Spätester Start war 05:07 Uhr.</dd>
+      <dt><strong>Laufende Prüfung</strong></dt>
+      <dd>Die verantwortliche Person der laufenden Schicht prüft den Dienst und den vereinbarten Lesevorgang auf dem betroffenen Gerät aus Welle 2. Ergebnis und Zeitstempel gehören ins Ticket.</dd>
+      <dt><strong>Richtlinie und Wiederholung</strong></dt>
+      <dd>Die Zurückstellung gilt für den eigenen Auftrag. Der Update-Verantwortliche prüft separat die wirksame Windows-Updatefrist und ob das eingesetzte Werkzeug Welle 3 automatisch erneut einplant.</dd>
+      <dt><strong>Nächster Termin</strong></dt>
+      <dd>Die nächste Schicht prüft um 08:30 Uhr die offenen Nachweise. Der Anwendungsverantwortliche bestätigt das Ersatzfenster vor der nächsten Startfreigabe.</dd>
+    </dl>
   </div>
   <p>On supported Windows 11 devices using Microsoft's native maintenance-window policy, selected automatic actions can continue beyond the scheduled end once they start. If you select restart only, downloads and installations can still follow other settings. Confirm the device's local time and which actions the policy controls before applying your cutoff across sites. <a href="https://learn.microsoft.com/en-us/windows/deployment/update/enforce-update-compliance-maintenance-windows">Microsoft guidance on Windows Update maintenance windows</a>.</p>
   <p>Before you widen the rollout, <a data-trial-campaign href="windows-patch-policy-review-checklist.html#intune-maintenance-window-pilot">verify the policy and actual restart behavior on two pilot devices</a>. If your rollout also replaces the RMM, <a data-trial-campaign href="rmm-change-window-rollback-plan.html#latest-safe-rollback">set a separate deadline for restoring the old monitoring and alert route</a>. Put both deadlines in the change ticket so the operator knows when to defer a new wave and when to start a rollback.</p>
