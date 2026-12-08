@@ -197,4 +197,11 @@ document.getElementById("load-last-wave-delayed").addEventListener("click", () =
   loadExample({ ...lastWave, reboot: 20 });
 });
 
+document.getElementById("load-client-patch-window").addEventListener("click", () => {
+  loadExample({
+    endpoints: 10, batch: 5, concurrency: 5, window: 45,
+    download: 4, install: 8, reboot: 6, validation: 4,
+    failure: 10, retry: 8, reserve: 10,
+  });
+});
 update();
