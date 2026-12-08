@@ -6,12 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T14:49:42Z</updated>
+  <updated>2026-12-08T14:52:47Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>Easy RMM setup and technician training plan</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff#mobile-technician-handoff" />
+    <link rel="related" title="Practice two devices with the same name" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_technician_training#ambiguous-endpoint-exercise" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-technician-onboarding-training-plan.csv" />
+    <link rel="related" title="Set up a trial from the mobile handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=mobile_trial_setup#trial-plan-choices" />
+    <link rel="related" title="Set up the Android technician console and remote viewer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=android_first_use#android-first-use" />
+    <updated>2026-12-08T14:52:47Z</updated>
+    <category term="easy RMM setup" /><category term="RMM training" /><category term="technician onboarding" /><category term="MSP operations" />
+    <link rel="related" title="Get started with Nizlo on iPhone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=iphone_first_use#iphone-first-use" />
+    <summary>Preview device health and alerts on Android in a sample workspace, or use the iPhone app demo. For a live handoff, verify the workspace, test device, and access permissions before opening a remote session.</summary>
+    <link rel="related" title="If the iPhone app is unavailable in your region" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=iphone_storefront#iphone-storefront-availability" />
+  </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
@@ -365,19 +379,6 @@
     <category term="rmm-pilot" />
     <summary>Before installing a remote management agent, confirm an unexpected request through your known IT support channel. Verify which device is in scope, the destination workspace, the access the agent will enable, and the approved installer source. Use the first-endpoint checklist to record identity, access, and removal evidence for the authorized pilot. Copy the first check-in note into your pilot ticket.</summary>
     <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
-  </entry>
-  <entry>
-    <title>Easy RMM setup and technician training plan</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff#mobile-technician-handoff" />
-    <link rel="related" title="Practice two devices with the same name" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_technician_training#ambiguous-endpoint-exercise" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-technician-onboarding-training-plan.csv" />
-    <link rel="related" title="Set up a trial from the mobile handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=mobile_trial_setup#trial-plan-choices" />
-    <link rel="related" title="Set up the Android technician console and remote viewer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=android_first_use#android-first-use" />
-    <updated>2026-12-08T07:52:21Z</updated>
-    <category term="easy RMM setup" /><category term="RMM training" /><category term="technician onboarding" /><category term="MSP operations" />
-    <link rel="related" title="Get started with Nizlo on iPhone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=iphone_first_use#iphone-first-use" />
-    <summary>Preview device health and alerts on Android in a sample workspace, or use the iPhone app demo. For a live handoff, verify the workspace, test device, and access permissions before opening a remote session.</summary>
   </entry>
   <entry>
     <title>RMM ROI, migration cost, and payback calculator</title>
