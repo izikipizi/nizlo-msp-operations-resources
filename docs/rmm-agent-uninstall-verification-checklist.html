@@ -50,7 +50,7 @@
         "headline":"RMM Agent Uninstall Verification Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, executing, evidencing, and verifying RMM agent removal.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-07",
+        "dateModified":"2026-12-08",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-uninstall-verification-checklist.html",
@@ -114,6 +114,12 @@
       </div>
 
       <section class="use"><h2>Definition of removed</h2><p>An RMM agent is removed when the authorized target no longer runs or checks in, management and remote-access credentials are revoked, residual components are understood, replacement controls remain healthy, retained records satisfy the handoff requirement, and every unreachable or failed device has an owned exception. A successful uninstall exit code alone is not closure evidence; record the result, exception owner, and final acceptance in the <a data-trial-campaign href="rmm-vendor-exit-plan-checklist.html">RMM vendor exit plan</a>.</p></section>
+      <section class="use" aria-labelledby="retire-old-rmm-approval">
+        <h2 id="retire-old-rmm-approval">Retire temporary approval for the old RMM</h2>
+        <p>During a migration, record which remote tools the security team approved on each endpoint group, who approved the overlap, and when it ends. The <a href="https://www.nsa.gov/serve-from-netstorage/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3277084/nsa-cisa-and-ms-isac-release-guidance-for-securing-remote-monitoring-and-manage/index.html">joint NSA, CISA, and MS-ISAC guidance</a> recommends permitting only authorized RMM software.</p>
+        <p>For example, after a 20-device pilot, 19 endpoints may have verified removal and one laptop may be offline. Have the security owner review the retired groups for obsolete application approvals, network exceptions, and installer assignments. If the offline laptop still needs a temporary exception under company policy, document its device scope, owner, and expiry. After the change, verify the replacement still checks in and record any remaining old-agent alerts in the <a data-trial-campaign href="rmm-vendor-exit-plan-checklist.html#offline-agent-removal-at-exit">exit plan</a>.</p>
+      </section>
+
       <section class="use" aria-labelledby="offline-uninstall-evidence">
         <h2 id="offline-uninstall-evidence">What a missing device in the old RMM console proves</h2>
         <p>Keep the endpoint open in the removal register until a technician verifies what happened on the device. Two vendor examples show why a console disappearance is an incomplete signal:</p>
