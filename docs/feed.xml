@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T23:32:06Z</updated>
+  <updated>2026-12-08T23:44:24Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vendor exit plan checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=tabletop_exercise#rmm-cutover-tabletop" />
+    <link rel="related" title="Plan an exit when the old console is unavailable" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=pilot_plan#outgoing-console-unavailable" />
+    <link rel="related" title="Decide who owns a queued reboot during a console lockout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=patch_owner#patch-owner-during-console-lockout" />
+    <link rel="related" title="Verify archived approval evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=archive_evidence#verify-archived-record-links" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
+    <updated>2026-12-08T23:44:24Z</updated>
+    <category term="migration" />
+    <category term="vendor-exit" />
+    <category term="template" />
+    <summary>Run a fictional 40-device RMM cutover. Reconcile 38 check-ins, identify the wrong-site device, and assign evidence and ownership for three open exceptions. The exercise includes a worked answer and links to the downloadable exit-plan CSV.</summary>
+  </entry>
   <entry>
     <title>RMM vs PSA software: differences, integration, and buyer checks</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
@@ -494,19 +508,6 @@
     <category term="inventory" />
     <category term="cmdb" />
     <summary>Download a free 23-field endpoint inventory CSV. A worked reimage example shows how to check whether two agent records refer to the same device, preserve the stable asset ID, and assign an owner when evidence conflicts. A second example shows how to handle a retired asset that still checks in. The companion article by Kip Ecklund at ITSM.tools explains how to test inventory against everyday service-desk decisions.</summary>
-  </entry>
-  <entry>
-    <title>RMM vendor exit plan checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=tabletop_exercise#rmm-cutover-tabletop" />
-    <link rel="related" title="Plan an exit when the old console is unavailable" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=pilot_plan#outgoing-console-unavailable" />
-    <link rel="related" title="Decide who owns a queued reboot during a console lockout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=patch_owner#patch-owner-during-console-lockout" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
-    <updated>2026-12-08T06:16:49Z</updated>
-    <category term="migration" />
-    <category term="vendor-exit" />
-    <category term="template" />
-    <summary>Run a fictional 40-device RMM cutover. Reconcile 38 check-ins, identify the wrong-site device, and assign evidence and ownership for three open exceptions. The exercise includes a worked answer and links to the downloadable exit-plan CSV.</summary>
   </entry>
   <entry>
     <title>RMM alert fatigue cost calculator</title>
