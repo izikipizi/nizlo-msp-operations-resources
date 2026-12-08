@@ -65,6 +65,11 @@
     <li><strong>Assign one patch and reboot owner.</strong> If the old agent might still execute local schedules, leave replacement automation, patch jobs, and reboot schedules off. Reconcile any queued work when the console returns. Hold the cutover if you cannot determine which tool owns a change.</li>
     <li><strong>Compare quotes against the same fleet.</strong> Confirm whether a count of 150 endpoints includes 15 servers. If those are separate counts, quote 165 managed devices. Ask each vendor to show server charges, technician seats, term, add-ons, and export availability in writing.</li>
   </ol>
+  <details id="patch-owner-during-console-lockout">
+    <summary>Worked decision when the old agent has a queued reboot</summary>
+    <p>A noncritical pilot workstation checks into the replacement RMM at 14:05. The service desk has an approved 19:00 maintenance window, but the locally observed old-agent schedule still shows a 17:00 reboot. Keep the replacement in monitoring-only mode and mark the patch and reboot handoff as held. Assign the service owner to confirm the disposition of the 17:00 job with authorized vendor support. Keep the client's usual change notification active.</p>
+    <p>Before the approved window, have a technician record the old job outcome or supported cancellation, verify the device's current reboot state, and identify the one tool authorized to schedule the next change. If the old job status is still unknown at 19:00, defer the replacement patch and record who will verify it at the next window. A healthy check-in gives the team useful monitoring evidence while the change remains on hold.</p>
+  </details>
   <p>Save the pilot results with your exit register. Stop before expanding if you cannot verify device identity, alert routing, patch ownership, or rollback. Use the <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html#first-check-in-evidence">first-endpoint evidence checklist</a> to record the first pass.</p>
 </section>
 <aside class="note" aria-labelledby="normalize-replacement-quotes">
@@ -105,5 +110,5 @@
   </details>
 </section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral template. It may be used when leaving Nizlo or another RMM. It is operational guidance, not legal advice, certification, or proof that a migration is safe without current evidence and authorized testing.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script></body></html>
