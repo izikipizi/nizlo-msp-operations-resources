@@ -6,12 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T08:57:04Z</updated>
+  <updated>2026-12-08T09:28:23Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM checkout and billing readiness checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=yearly_first_invoice#yearly-first-invoice" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-checkout-billing-readiness-checklist.csv" />
+    <link rel="related" title="Check the 48-hour cutoff for trial-end billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=trial_billing_cutoff#trial-billing-cutoff-example" />
+    <updated>2026-12-08T09:28:23Z</updated>
+    <category term="RMM checkout" /><category term="RMM billing" /><category term="trial conversion" />
+    <summary>Compare the actual monthly and yearly checkout charges for a two-technician workspace. Use the 16-gate CSV to record the billing interval, amount due today, billing owner, and renewal date before approving payment.</summary>
+  </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
@@ -575,15 +585,6 @@
     <category term="template" />
     <link rel="related" title="Use a repair-bench pilot example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_bench_pilot#repair-bench-to-managed-pilot" />
     <summary>When a restore fails during onboarding, keep that service with the prior provider while you decide whether workstations can transfer separately. The filled worksheet records six readiness gates, a blocked restore, the pending handoff, and who owns the next checks. A second example shows how to record a fresh RMM check-in alongside stale Intune evidence. It also shows how to document a one-device pilot separately from a one-time repair.</summary>
-  </entry>
-  <entry>
-    <title>RMM checkout and billing readiness checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=yearly_first_invoice#yearly-first-invoice" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-checkout-billing-readiness-checklist.csv" />
-    <updated>2026-12-07T06:29:20Z</updated>
-    <category term="RMM checkout" /><category term="RMM billing" /><category term="trial conversion" />
-    <summary>Compare the actual monthly and yearly checkout charges for a two-technician workspace. Use the 16-gate CSV to record the billing interval, amount due today, billing owner, and renewal date before approving payment.</summary>
   </entry>
   <entry>
     <title>MSP professional standards evidence readiness checklist</title>
