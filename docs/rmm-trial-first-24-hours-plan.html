@@ -22,7 +22,7 @@
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
 "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-"datePublished":"2026-11-21","dateModified":"2026-12-08T04:59:29Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
+"datePublished":"2026-11-21","dateModified":"2026-12-08T08:57:04Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the first-day outcome","text":"Name the owner, authorized endpoint, completion deadline, expected platform state, and evidence location before installing anything."},
@@ -75,6 +75,9 @@
 <li><strong>File saved, setup hasn’t run.</strong> For Nizlo, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#resume-prepared-installer">resume with the saved installer on the target computer</a>.</li>
 <li><strong>Setup finished, device missing.</strong> <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#agent-installed-no-check-in">Check the agent service and first check-in</a> before downloading again. For Nizlo on macOS, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#mac-agent-service-after-install">check whether the Mac agent is running</a>.</li>
 </ul>
+<h3 id="installer-to-endpoint-handoff">Hand off a saved installer to the person doing setup</h3>
+<p>If one person requests the installer and someone else runs setup, record the last step actually verified and assign the next step in the pilot ticket. Include the authorized target device, intended customer and site, the installer status, and who will verify check-in. Share the checklist rather than the private installer URL or enrollment token.</p>
+<p><strong>Example handoff:</strong> At 14:00 UTC, the browser on the approved pilot PC showed the package had finished saving. Setup was still pending. The assigned technician will check the package and current installer availability, then run setup on that PC during the approved window. The workspace owner will verify the device appears under the expected site and record the first check-in. If setup reports an error, the technician will attach the exact warning and its time before requesting another package.</p>
 <p>Record the installer source, package version, signature or checksum when published, execution identity, local and UTC timestamp, exit code, service name, and first log location. Confirm enrollment and a fresh check-in separately from installer completion.</p>
 </article>
 <aside class="note"><strong>Have a security reviewer sign off on the first device?</strong> Use the <a data-trial-campaign href="rmm-security-evidence-checklist.html#first-30-minutes">first 30 minutes evidence log</a> to record the installer source, signature or hash, assigned customer and site, and any warning before trying again. Keep enrollment tokens and private installer links out of the shared log.</aside>
