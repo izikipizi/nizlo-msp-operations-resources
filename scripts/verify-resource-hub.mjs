@@ -302,6 +302,7 @@ if (intuneMatrixSubmissionAlias !== intuneMatrixCanonical) {
 }
 
 const pageLinks = new Map();
+const languageAlternates = new Map();
 const hostedFiles = new Map(allFiles.map((path) => [localUrlFor(path), path]));
 for (const path of htmlFiles) {
   const relativePath = relative(repositoryRoot, path).replaceAll("\\", "/");
@@ -349,6 +350,32 @@ for (const path of htmlFiles) {
     }
     if (!sitemapUrls.has(canonical)) {
       throw new Error(`${relativePath}: canonical is absent from sitemap.xml`);
+    }
+    const head = source.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? "";
+    const alternates = new Map();
+    for (const [tag] of head.matchAll(/<link\b[^>]*>/gi)) {
+      const attributes = Object.fromEntries(
+        [...tag.matchAll(/\s([\w-]+)\s*=\s*(["'])(.*?)\2/g)]
+          .map(([, key, , value]) => [key.toLowerCase(), value]),
+      );
+      if (attributes.rel?.toLowerCase() !== "alternate" || !attributes.hreflang) continue;
+      const language = attributes.hreflang.toLowerCase();
+      const target = URL.parse(attributes.href);
+      if (!target || !["http:", "https:"].includes(target.protocol) || target.search || target.hash) {
+        throw new Error(`${relativePath}: hreflang ${language} must target a full canonical page URL`);
+      }
+      if (alternates.has(language)) {
+        throw new Error(`${relativePath}: duplicate hreflang ${language}`);
+      }
+      alternates.set(language, target.href);
+    }
+    if (alternates.size) {
+      const language = matchOne(source, /<html\b[^>]*\slang=["']([^"']+)["']/i, "HTML language", relativePath)
+        .toLowerCase();
+      if (alternates.get(language) !== canonical) {
+        throw new Error(`${relativePath}: hreflang ${language} must reference its own canonical URL`);
+      }
+      languageAlternates.set(canonical, { language, alternates });
     }
     const links = [];
     for (const [, , href] of source.matchAll(/<a\b[^>]*?\shref\s*=\s*(["'])(.*?)\1/gi)) {
@@ -559,11 +586,21 @@ else {
   }
 }
 
+for (const [canonical, { language, alternates }] of languageAlternates) {
+  for (const [alternateLanguage, target] of alternates) {
+    if (!target.startsWith(siteOrigin) || alternateLanguage === "x-default") continue;
+    const other = languageAlternates.get(target);
+    if (other?.language !== alternateLanguage || other.alternates.get(language) !== canonical) {
+      errors.push(`${canonical}: missing matching hreflang ${alternateLanguage} and return link on ${target}`);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(errors.join("\n"));
   process.exitCode = 1;
 } else {
   console.log(
-    `Verified ${htmlFiles.length} reachable HTML pages, ${sitemapUrls.size} XML sitemap URLs, ${textSitemapUrls.size} text sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, and internal links.`,
+    `Verified ${htmlFiles.length} reachable HTML pages, ${sitemapUrls.size} XML sitemap URLs, ${textSitemapUrls.size} text sitemap URLs, ${feedLinksChecked} local Atom links, JSON-LD, canonicals, metadata, headings, reciprocal language links, and internal links.`,
   );
 }
