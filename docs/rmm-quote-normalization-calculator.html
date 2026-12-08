@@ -16,10 +16,10 @@
 <meta name="twitter:image:alt" content="Free RMM quote normalization calculator from Nizlo" /><meta name="theme-color" content="#07171d" />
 <script type="application/ld+json">{
   "@context":"https://schema.org","@type":"WebApplication","name":"RMM Quote Normalization Calculator",
-  "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR or GBP.",
+  "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-08","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-08T05:06:19Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -57,10 +57,11 @@
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
     <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
-    <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR or GBP and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
+    <p id="inr-example-context" class="hint" hidden>This example estimates two Core technicians at an illustrative ₹85 per USD. It uses ₹5,015 for the $59 base and ₹850 for the $10 extra technician. This is a budgeting example before taxes and fees. Nizlo bills in USD. <a data-trial-campaign href="citation.html#local-currency-rmm-listings">Check the original price and billing period</a>.</p>
+    <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR, GBP or INR and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
     <p id="manageengine-example-context" class="hint" hidden>This example starts with ManageEngine’s published USD base plan and add-on for 50 endpoints and one technician. The 10-month estimate assumes you can stop monthly billing after 10 months. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#manageengine-billing-term-example">Review the source and annual comparison</a>.</p>
     <div class="fields">
-      <div class="field"><label for="currency">Quote currency</label><select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
+      <div class="field"><label for="currency">Quote currency</label><select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option><option value="INR">INR</option></select></div>
       <div class="field"><label for="endpoints">Managed endpoints</label><input id="endpoints" type="number" min="0" step="1" value="100" inputmode="numeric" /></div>
       <div id="suite-backup-field" class="field" hidden><label for="protected-devices">Protected Windows devices <span class="sub">$1.50/month per device above five</span></label><input id="protected-devices" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
       <div class="field"><label for="managed-users">Managed users <span class="sub">Optional, for monthly cost per user</span></label><input id="managed-users" type="number" min="1" step="1" inputmode="numeric" /></div>
@@ -201,7 +202,7 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "base-period": "month", "minimum": 0,
@@ -296,6 +297,9 @@ const examples = new Map([
   ...heliosTierExamples,
   ...mixedFleetExamples,
   ...syncroSoloExamples,
+  ["core-two-technicians-inr", {
+    ...fiftyDeviceExample, "technicians": 2, "base": 5015, "tech-rate": 850, "term": 1,
+  }],
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["first-year-quote-retained-support-50", { ...fiftyDeviceExample, "base": 140, "addon-flat": 40, "one-time": 300 }],
   ["suite-backup-8", {
@@ -343,6 +347,7 @@ const examples = new Map([
 const query = new URLSearchParams(window.location.search);
 const exampleName = query.get("example");
 const defaults = examples.get(exampleName) ?? standardExample;
+const isInrExample = exampleName === "core-two-technicians-inr";
 const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
@@ -367,10 +372,10 @@ const goreloBillingNote = isGoreloRoleExample
     : "Monthly billing example. The 12-month total assumes the same seat mix and rates."
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
-const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
+const sourceCurrency = isInrExample ? "INR" : isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
 
 function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
@@ -385,6 +390,7 @@ const supportedCurrencies = new Set(Array.from(currencyField.options, option => 
 const supportedCurrency = (currency) => supportedCurrencies.has(currency) ? currency : "USD";
 currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"));
 currencyField.disabled = isSuiteBackupExample;
+document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
@@ -426,7 +432,7 @@ function calculate(){
    return;
  }
  const currency = supportedCurrency(currencyField.value);
- const money = new Intl.NumberFormat("en-US", { style: "currency", currency });
+ const money = new Intl.NumberFormat(currency === "INR" ? "en-IN" : "en-US", { style: "currency", currency });
  const techs=value("technicians"),baseFee=value("base"),minimum=value("minimum"),includedEndpoints=value("included-endpoints"),endpointRate=value("endpoint-rate"),includedTechs=value("included-techs"),extraTechnicianFee=value("tech-rate"),addonEndpoint=value("addon-endpoint"),addonFlat=value("addon-flat"),discount=Math.min(100,value("discount")),term=Math.max(1,Math.round(value("term"))),oneTime=value("one-time");
  const endpointRatePeriod=document.getElementById("endpoint-rate-period").value === "year" ? "year" : "month";
  const monthlyEndpointRate = endpointRatePeriod === "year" ? endpointRate / 12 : endpointRate;
