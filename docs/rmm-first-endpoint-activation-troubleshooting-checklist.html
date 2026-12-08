@@ -53,7 +53,7 @@
 <li><a href="#windows-installer-security-review">Nizlo says Windows downloads are paused for security review</a></li>
 <li><a href="#windows-installer-signing">Nizlo is still preparing the Windows installer</a></li>
 <li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
-<li><a href="#installer-warning-evidence">Chrome or Windows showed a warning</a></li>
+<li><a href="#installer-warning-evidence">The browser or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#prepared-installer-no-file">I prepared an installer, but there’s no file in Downloads</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
@@ -228,10 +228,11 @@
 <p>If preparation still stalls, contact <a href="https://nizlo.com/support?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=installer_signing_wait">Nizlo Support</a> with the displayed status and the approximate time. Keep private setup files, links, and enrollment tokens out of the message. If the browser or Windows actually blocked a file, follow the <a href="#installer-warning-evidence">warning evidence steps</a> with protections enabled.</p>
 </article>
 <article aria-labelledby="installer-warning-evidence">
-<h2 id="installer-warning-evidence">When Chrome or Windows blocks the installer</h2>
+<h2 id="installer-warning-evidence">When the browser or Windows warns about the installer</h2>
 <p>Pause the installation and keep the protection enabled. Record where the warning appeared and where you obtained the file. If someone sent you an installer link or attachment outside your approved deployment process, leave it unopened and report the source to your IT team.</p>
 <ul>
 <li><strong>Chrome blocks the download.</strong> Open Chrome's Downloads list and capture the exact warning and filename if shown. Include your Chrome version. <a href="https://support.google.com/chrome/answer/6261569?hl=en">Chrome download warnings</a></li>
+<li id="edge-uncommon-installer-warning"><strong>Microsoft Edge says the file isn’t commonly downloaded.</strong> Record the exact wording in Edge’s Downloads panel, the browser version, the approximate time, and whether the file was saved. SmartScreen evaluates download reputation alongside signals such as the signature. A signed file can still trigger a reputation warning. Leave the installer unopened and ask your IT team or Nizlo Support to verify the specific package through a known support channel. If Windows Security also reports a detection, record it separately. <a href="https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-smartscreen">Microsoft’s Edge SmartScreen documentation</a></li>
 <li><strong>Windows displays SmartScreen after you open the file.</strong> Record the exact warning, publisher if shown, and your Windows version. <a href="https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app">Windows app and browser control</a></li>
 <li><strong>Microsoft Defender flags or quarantines the file.</strong> If authorized, look in Windows Security &gt; Protection history for the detection name, action, and time. Leave quarantined files in place. <a href="https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app">Windows Protection history</a></li>
 </ul>
