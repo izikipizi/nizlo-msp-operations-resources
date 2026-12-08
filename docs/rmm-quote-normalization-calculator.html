@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-08T05:06:19Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-08T05:09:12Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -53,7 +53,7 @@
     <p id="mixed-fleet-example-context" class="hint" hidden>These USD examples compare Level's monthly peak device pricing with two monthly Syncro Core seats. Include servers in the managed count. Add the cost of any tools you would keep and compare the resulting totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even">See the published rates and assumptions</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
-    <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. The yearly examples use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">Review the 50- and 51-device rates</a>.</p>
+    <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
     <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
@@ -267,8 +267,10 @@ const retainedToolExamples = new Map([
   ["nizlo-core-retained-tools", { ...billingUnitExamples.get("nizlo-core-50"), "technicians": 2, "addon-flat": 41 }],
 ]);
 const heliosTierExamples = new Map([
-  ["helios-starter-monthly", { ...fiftyDeviceExample, "included-endpoints": 50, "base": 79 }],
-  ["helios-growth-monthly", { ...fiftyDeviceExample, "endpoints": 51, "included-endpoints": 250, "base": 159 }],
+  ["helios-launch-25", { ...fiftyDeviceExample, "endpoints": 25, "endpoint-rate": 3, "minimum": 15, "term": 1 }],
+  ["helios-starter-26", { ...fiftyDeviceExample, "endpoints": 26, "included-endpoints": 50, "base": 79, "term": 1 }],
+  ["helios-starter-monthly", { ...fiftyDeviceExample, "included-endpoints": 50, "base": 79, "term": 1 }],
+  ["helios-growth-monthly", { ...fiftyDeviceExample, "endpoints": 51, "included-endpoints": 250, "base": 159, "term": 1 }],
   ["helios-starter-yearly", { ...fiftyDeviceExample, "included-endpoints": 50, "base": 65 }],
   ["helios-growth-yearly", { ...fiftyDeviceExample, "endpoints": 51, "included-endpoints": 250, "base": 129 }],
 ]);
