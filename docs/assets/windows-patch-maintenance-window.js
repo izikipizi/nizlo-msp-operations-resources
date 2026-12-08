@@ -167,6 +167,22 @@ document.getElementById("copy").addEventListener("click", async () => {
   }
 });
 
+const handoffCopy = document.getElementById("copy-deferred-wave-handoff");
+if (handoffCopy && navigator.clipboard?.writeText) {
+  const handoff = document.getElementById("deferred-wave-handoff");
+  const status = document.getElementById("deferred-wave-copy-status");
+  handoffCopy.hidden = false;
+  handoffCopy.addEventListener("click", async () => {
+    const note = Array.from(handoff.children, (line) => line.textContent.trim()).join("\n");
+    try {
+      await navigator.clipboard.writeText(note);
+      status.textContent = "Übergabevermerk kopiert.";
+    } catch {
+      status.textContent = "Kopieren fehlgeschlagen. Markieren und kopieren Sie den Vermerk oben.";
+    }
+  });
+}
+
 function loadExample(example) {
   for (const [field, value] of Object.entries(example)) {
     inputs[field].value = String(value);
