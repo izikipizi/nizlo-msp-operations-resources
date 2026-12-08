@@ -47,7 +47,8 @@
   <p><a href="#installer-to-endpoint-handoff">Hand off a saved installer and assign first check-in</a>.</p>
   <p><a href="#return-to-existing-workspace">Get help signing back in</a> if you cannot open your workspace. Once you’re in, continue from the last step you can verify.</p>
   <ul>
-    <li><strong>No finished download:</strong> If you haven’t requested setup yet, use the account checks below. If the download began, <a href="#downloaded-installer-next-step">check the target computer’s Downloads list</a> and confirm whether the file finished saving.</li>
+    <li><strong>Haven’t started installer setup:</strong> Use the account checks below, then open guided setup on the pilot computer.</li>
+    <li><strong>Started preparing the installer, but have no completed file:</strong> <a href="#prepared-without-download">Check the first download attempt before preparing another installer</a>.</li>
     <li><strong>Installer saved, device missing:</strong> <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html#downloaded-but-no-check-in">Check where setup ran and whether it finished</a> before downloading again.</li>
     <li><strong>Device listed but offline:</strong> <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#enrolled-then-offline">Check the existing device record</a> and verify whether its last check-in advances.</li>
     <li><strong>Check-in is advancing but inventory is blank:</strong> <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#online-inventory-empty">Verify which inventory fields have arrived</a> on the existing device record before retrying setup.</li>
@@ -61,6 +62,15 @@
   </ol>
   <p>If you opened Nizlo Remote while looking for the first endpoint, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#agent-or-technician-app">check which app is running on the managed device</a> before downloading another installer.</p>
   <p>If setup stops before any file is offered, use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#setup-report-before-download">setup report template</a> to tell support where you stopped.</p>
+</section>
+<section class="note" aria-labelledby="prepared-without-download">
+  <h2 id="prepared-without-download">Started setup but have no completed installer download?</h2>
+  <p>Check the browser’s Downloads list on the computer where you requested the package. An enrollment token or a preparation screen only records that setup began. Use the result on that computer to pick the next step.</p>
+  <ul>
+    <li><strong>Windows shows a security-review notice:</strong> <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">Keep the existing workspace and wait for the approved package</a>. Leave saved Windows copies unopened during the review.</li>
+    <li><strong>The file finished saving:</strong> <a href="#downloaded-installer-next-step">Confirm the saved package belongs to the intended setup</a> and use the current instructions for that device.</li>
+    <li><strong>No file saved:</strong> With downloads available for your platform, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#check-before-downloading-again">retry the current setup if it is still open</a>. If it has expired or you closed it, <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">reopen guided setup in your existing workspace</a> and prepare one fresh package.</li>
+  </ul>
 </section>
 <section class="note" aria-labelledby="choose-customer-before-download">
   <h2 id="choose-customer-before-download">Choose the customer and site before downloading</h2>
