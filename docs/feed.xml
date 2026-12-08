@@ -15,7 +15,8 @@
   <entry>
     <title>RMM alert fatigue cost calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fatigue_cost_calculator&amp;utm_content=worked_example#review-cost-example" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fatigue_cost_calculator&amp;utm_content=worked_example#review-cost-example" />
     <updated>2026-12-08T02:11:45Z</updated>
     <category term="monitoring" />
     <category term="alerts" />
