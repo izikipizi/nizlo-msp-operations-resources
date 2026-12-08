@@ -55,7 +55,7 @@
           ]
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-08T12:07:04Z",
+        "dateModified": "2026-12-08T12:32:47Z",
         "version": "1.108.0",
         "isAccessibleForFree": true,
         "inLanguage": "en",
@@ -308,6 +308,12 @@
         <h3 id="verify-directory-website-link">Verify a directory’s Visit Website button</h3>
         <p>Open the published profile while signed out and follow its website button. Check that it reaches an official product page and that any intended campaign parameters remain in the final URL. A profile can load successfully even when its button points back to the directory or has no destination.</p>
         <p>The <a href="https://www.tinylaunch.com/launch/31033-nizlo">public Nizlo launch listing</a> is an example of a website button that points to the official homepage with publisher-specific tracking. For a listing that offers a separate demo field, use the <a href="https://nizlo.com/demo#product-tour">browser product tour</a>. For a trial field, use the <a href="https://nizlo.com/solutions/rmm-free-trial">trial terms and setup guide</a>. Keep the product and trial links distinct when installers are under review.</p>
+        <h4 id="verify-directory-trial-handoff">Check the link through to the trial form</h4>
+        <ol>
+          <li>Follow the published website button and record the source, medium, campaign, and content labels on the landing URL. Use a signed-out browser window, so an earlier visit does not supply attribution.</li>
+          <li>From the landing page, open the Core and Scale trial links. Test a regular click and a new-tab click on each. On the final form, verify the selected plan and compare the four attribution labels with the landing URL. Stop at the form.</li>
+          <li>If the label is present on the landing page but missing at the form, record the exact step where it drops. Keep that traffic out of publisher-level conversion comparisons until the handoff is fixed. A zero in the report can include referrals that could not be matched.</li>
+        </ol>
         <h3 id="verify-current-rmm-price">Verify a price from an older search result or directory page</h3>
         <p>Checked December 7, 2026. Compare the <a href="https://nizlo.com/pricing#plans">live RMM plan table</a> with the <a href="https://app.nizlo.com/api/v1/billing/plans">public billing catalog</a> before citing a current price. Use the response’s currency and the amount for the selected billing period. A search excerpt can keep displaying a previous page after the live price changes.</p>
         <ul>
@@ -315,7 +321,7 @@
           <li><strong>Two technicians.</strong> Add one seat at $10 and quote $69 per month for that workspace. Include the seat count when reporting the total.</li>
           <li><strong>Annual billing.</strong> The Core workspace and one extra seat cost $690 paid yearly. Its $57.50 monthly equivalent assumes the full yearly payment.</li>
         </ul>
-        <p>When correcting a listing, check the headline, comparison table, and calculator separately. Record the source URL, observation date, billing period and technician count so a later reader can reproduce the figure.</p>
+        <p>When correcting a listing, check the headline, comparison table, and calculator separately. Record the source URL, observation date, billing period and technician count so a later reader can reproduce the figure. Use the current plan names Core, Scale, and Suite. If a profile calls the $79 plan Pro, update the name to Scale in its overview, pricing card, and any downloadable listing data.</p>
         <h3 id="local-currency-rmm-listings">Display RMM prices in a local currency</h3>
         <p>The billing catalog reports <code>currency</code> as <code>USD</code>. For the one-technician Core RMM plan, use $59 as the monthly source amount and $590 as the separate yearly invoice amount. If your directory also shows an INR estimate, use the exchange rate on the date you checked it and label the result as an estimate.</p>
         <p>At an illustrative rate of ₹85 per US dollar, the same conversion gives these distinct starting prices. Keep the original USD amount and billing period beside every estimate.</p>
