@@ -82,6 +82,7 @@ https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.h
 https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/six-week-msp-onboarding-project-plan.html
+https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/templates/
 https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html
 https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html

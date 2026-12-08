@@ -33,6 +33,18 @@
       "relationship_disclosure": "Nizlo publishes and maintains this citation and version reference."
     },
     {
+      "id": "tarifs-rmm-nizlo",
+      "title": "Tarifs Nizlo RMM en dollars et essai de 14 jours",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html",
+      "canonical_guide": "https://nizlo.com/pricing",
+      "format": "text/html",
+      "audience": ["MSP", "IT team"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Ce guide est publié par Nizlo."
+    },
+    {
       "id": "nizlo-rmm-preise-de",
       "title": "Nizlo RMM Preise in USD und Testphase",
       "category": "pricing",
