@@ -6,11 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T23:29:32Z</updated>
+  <updated>2026-12-08T23:32:06Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
+    <link rel="related" title="Test the backup month-end approver" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=backup_approver#month-end-backup-approver" />
+    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
+    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
+    <updated>2026-12-08T23:32:06Z</updated>
+    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
+    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
+    <summary>Rehearse one month-end close before consolidating RMM and PSA. Check prorated additions, customer reporting and whether a late invoice correction creates exactly one credit.</summary>
+  </entry>
   <entry>
     <title>Windows patch failure triage checklist for MSPs</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
@@ -293,18 +306,6 @@
     <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
     <summary>Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
-    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
-    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
-    <updated>2026-12-08T16:59:24Z</updated>
-    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
-    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
-    <summary>Rehearse one month-end close before consolidating RMM and PSA. Check prorated additions, customer reporting and whether a late invoice correction creates exactly one credit.</summary>
   </entry>
   <entry>
     <title>RMM vs MDM: differences, ownership, and buyer map</title>
