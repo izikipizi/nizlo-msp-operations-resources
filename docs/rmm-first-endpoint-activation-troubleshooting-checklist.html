@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T13:39:07Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -55,6 +55,7 @@
 <li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
 <li><a href="#installer-warning-evidence">Chrome or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
+<li><a href="#prepared-installer-no-file">I prepared an installer, but there’s no file in Downloads</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
 <li><a href="#windows-installer-copied-to-another-pc">I downloaded the Windows installer on a different PC</a></li>
 <li><a href="#check-before-downloading-again">I already downloaded twice and still have no endpoint</a></li>
@@ -138,6 +139,10 @@
 <article aria-labelledby="resume-prepared-installer">
 <h2 id="resume-prepared-installer">Prepared an installer? Resume on the device you want to manage</h2>
 <p>Preparing or downloading the installer leaves the device list unchanged until the agent runs on the target computer and checks in.</p>
+<h3 id="prepared-installer-no-file">Installer prepared, but there’s no file in Downloads</h3>
+<p>Check the browser’s Downloads list on the authorized computer where setup will run. If there’s no entry for this attempt, record <strong>installer prepared, file not saved</strong> in the pilot ticket.</p>
+<p>If the setup screen is still open on that computer and shows an approved package, use its download button. If setup is closed, open <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">first-endpoint setup</a>, sign in to the original workspace, and confirm the customer, site, and platform. Select <strong>Install agent</strong> if you land on the Enrollment list. Prepare a fresh package if the earlier link expired. Share the ticket with the assigned technician and keep the private link and enrollment credential out of it.</p>
+<p>If Windows downloads are paused for security review, <a href="#windows-installer-security-review">record the notice and contact support from the existing workspace</a>. Leave installation and first check-in pending.</p>
 <h3 id="check-before-downloading-again">Check the first attempt before downloading again</h3>
 <p><strong>Check for a Windows installer review notice first.</strong> If one is displayed, <a href="#windows-installer-security-review">pause and contact support from your existing workspace</a> before opening a saved installer or trying another download. Use the retry steps below for an interrupted install only when an approved installer is available.</p>
 <ol>
