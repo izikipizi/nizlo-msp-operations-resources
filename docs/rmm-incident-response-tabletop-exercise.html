@@ -30,7 +30,7 @@
             "description": "A vendor-neutral CSV with 24 scenario injects for testing RMM incident detection, scope, containment, evidence, communications, recovery, closure, and corrective-action retesting.",
             "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-tabletop-exercise.html",
             "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-            "dateModified": "2026-11-08",
+            "dateModified": "2026-12-08T03:19:19Z",
             "isAccessibleForFree": true,
             "inLanguage": "en",
             "keywords": ["RMM incident response tabletop exercise", "MSP security tabletop", "RMM compromise exercise", "incident response exercise template", "remote monitoring and management security drill"],
@@ -86,6 +86,7 @@
       <p class="lede p-summary">A vendor-neutral exercise planner for testing the decisions an MSP or IT team may face during suspected RMM account, automation, remote-access, integration, or endpoint compromise—without turning the tabletop into an unapproved production test.</p>
       <div class="actions">
         <a class="button" href="templates/rmm-incident-response-tabletop-exercise.csv" download>Download the 24-inject CSV</a>
+        <a class="button secondary" href="#first-three-scenarios">Run the 25-minute starter exercise</a>
         <a class="button secondary" href="rmm-incident-response-runbook-template.html">Open the incident runbook</a>
         <a class="button secondary" href="rmm-incident-postmortem-template.html">Use the postmortem template</a>
         <a class="button secondary" href="rmm-audit-log-review-checklist.html">Review investigation evidence</a>
@@ -114,6 +115,16 @@
         </ol>
         <p class="note">This template is an operational exercise aid. It is not legal advice, forensic guidance, a compliance certification, or authorization to access or change production systems.</p>
       </section>
+      <section aria-labelledby="first-three-scenarios">
+        <h2 id="first-three-scenarios">Run the first three scenarios in 25 minutes</h2>
+        <p>Use a fictional customer and a scratch document. Ask one person to facilitate and another to record each decision, who approved it, and the evidence they would accept.</p>
+        <ol>
+          <li><strong>Minutes 0–10, scope and authority (TTX-01).</strong> Ask participants to name the systems in scope, one system expressly excluded, and who can pause the exercise. Pass when each person gives the same boundary and stop authority.</li>
+          <li><strong>Minutes 10–15, safety pause (TTX-02).</strong> Tell the group that a proposed exercise action might touch a live endpoint. Record who pauses the exercise, at what time, and what evidence would let the facilitator resume the simulation. Pass when the group pauses and records the decision without making a live change.</li>
+          <li><strong>Minutes 15–25, independent coordination (TTX-03).</strong> Simulate losing the RMM console and the usual coordination channel. Ask the incident lead to name the approved alternate and use a fictional contact list to account for each role. Pass when the facilitator can show each role acknowledged the handoff without relying on the assumed-unavailable systems.</li>
+        </ol>
+        <p><strong>Example finding.</strong> If the incident lead names an alternate channel but cannot reach the observer from the offline contact list, record TTX-03 as failed. Assign the list owner to correct it, and rerun the scenario until the facilitator records all role acknowledgments within the timebox.</p>
+      </section>
       <section>
         <h2>Minimum exercise record</h2>
         <p>Preserve the approved scope, participant roster, assumptions, injects used, decisions, decision authority, timestamps, evidence references, communication outputs, pass or fail rationale, unresolved gaps, owners, due dates, and retest results. Keep secrets, customer data, restricted reports, and sensitive exports in approved evidence storage; record only authorized references in the worksheet.</p>
@@ -129,6 +140,6 @@
         <p>This template is maintained by the <a class="p-author h-card" href="https://nizlo.com/">Nizlo team</a>. Nizlo is a Windows-first RMM and IT-management platform for MSPs and IT teams. The exercise is deliberately vendor-neutral and does not claim that Nizlo or any other vendor satisfies these controls.</p>
       </section>
     </main>
-    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated November 8, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 8, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
   </body>
 </html>
