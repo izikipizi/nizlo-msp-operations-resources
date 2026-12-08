@@ -17,7 +17,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"RMM first-endpoint pilot acceptance checklist",
 "description":"A vendor-neutral CSV with five evidence gates for accepting the first endpoint in an RMM pilot: identity, controlled alerting, authorized action receipts, patch reconciliation, and clean removal.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T05:20:02Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T08:02:05Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM pilot checklist","RMM proof of concept","first endpoint","RMM acceptance criteria","MSP software evaluation"],
 "variableMeasured":["Acceptance gate","Success criterion","Evidence","Stop condition","Owner","Status"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-endpoint-acceptance.csv","encodingFormat":"text/csv"},
@@ -55,6 +55,16 @@
   <li><strong>14:18 UTC, Lab / Staging.</strong> Hold. The device is reporting, but the site falls outside the pilot scope. The workspace owner checks why the device landed there and confirms which policy applies before the technician tries again.</li>
   <li><strong>14:18 UTC, Lab / Office, matching asset and policy.</strong> Pass identity and placement if there is one matching device record. The service lead still needs evidence for the remaining gates before expanding the rollout.</li>
 </ul>
+<h4 id="first-check-in-ticket">Copy a first check-in note into your pilot ticket</h4>
+<p id="first-check-in-ticket-help">Fill this in within your approved ticketing system. For a hold or pending result, name who owns the next check and when they will run it. Keep enrollment links, passwords, and tokens out of the note.</p>
+<textarea id="first-check-in-ticket-template" aria-labelledby="first-check-in-ticket" aria-describedby="first-check-in-ticket-help" rows="7" readonly spellcheck="false" style="display:block;width:100%;max-width:44rem;resize:vertical;padding:.7rem;color:inherit;background:var(--bg);border:1px solid var(--line)">Pilot device: [asset reference]
+Expected workspace, customer, site and policy: [approved placement]
+Agent started: [UTC or named time zone]
+Last check-in and observed placement: [time and record]
+Identity and placement: [pass / pending / hold]
+Evidence: [approved record or ticket reference]
+Next check: [owner, action and due time]</textarea>
+<p><button type="button" id="copy-first-check-in-ticket" hidden>Copy ticket note</button> <span id="first-check-in-copy-status" role="status"></span></p>
 <p><a href="templates/rmm-first-endpoint-acceptance.csv" download>Download the five-gate acceptance worksheet (CSV)</a> and record the evidence and owner for each gate.</p>
 <p><strong>Already have a workspace?</strong> <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">Open first-endpoint setup in Nizlo</a> and use the intended customer and site. If the installer is already on the device or the download started without a check-in, <a href="#downloaded-but-no-check-in">continue from the last confirmed step</a>.</p>
 <p><strong>Still planning your pilot?</strong> <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#trial-plan-choices">Choose a 14-day trial for an authorized test device</a>. If Windows downloads are paused, <a href="#windows-pilot-deferred">keep installation pending and record what you can verify</a>. Bring the first check-in record back to the worksheet before approving rollout.</p>
@@ -116,4 +126,22 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this checklist. It is designed for evaluating any RMM and does not claim that Nizlo or another vendor passes its gates.</aside></main>
 <footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
+<script>
+  if (navigator.clipboard?.writeText) {
+    const template = document.getElementById("first-check-in-ticket-template");
+    const button = document.getElementById("copy-first-check-in-ticket");
+    const status = document.getElementById("first-check-in-copy-status");
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(template.value);
+        status.textContent = "Ticket note copied.";
+      } catch {
+        template.focus();
+        template.select();
+        status.textContent = "Copy unavailable. Use your keyboard to copy the selected note.";
+      }
+    });
+  }
+</script>
 </body></html>
