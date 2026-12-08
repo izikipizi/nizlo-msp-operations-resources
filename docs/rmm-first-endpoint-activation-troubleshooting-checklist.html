@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-07","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -112,7 +112,7 @@
 <h2 id="authenticator-before-download">Complete authenticator setup before your first download</h2>
 <ol>
 <li>In <a href="https://app.nizlo.com/admin/security">Account security</a>, confirm the workspace shows <strong>Email verified</strong>. If you verified it in another tab, use <strong>Refresh status</strong>.</li>
-<li>Open <strong>Set up authenticator MFA</strong>. If prompted, confirm your current password in Nizlo. Enter the <strong>Manual setup key</strong> in your authenticator app, then enter the six-digit code from that app in Nizlo and select <strong>Verify and enable</strong>.</li>
+<li>Select <strong>Set up MFA</strong> in Account security. In the <strong>Set up authenticator MFA</strong> dialog, enter your current Nizlo password and select <strong>Continue</strong> to generate the setup key. Add the <strong>Manual setup key</strong> to your authenticator app. Enter its six-digit code in Nizlo and select <strong>Verify and enable</strong>.</li>
 <li>Store the recovery codes in a secure place before closing the dialog. Once Account security shows that two-factor authentication is enabled, choose <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">Continue to agent setup</a> and confirm the customer, site and device platform.</li>
 </ol>
 <p>Keep the setup key and recovery codes private. If setup does not complete, send support the message shown on screen and the approximate time, without credentials. If Windows downloads are paused, follow the <a href="#windows-installer-security-review">installer review guidance</a> before downloading or running a saved package.</p>
