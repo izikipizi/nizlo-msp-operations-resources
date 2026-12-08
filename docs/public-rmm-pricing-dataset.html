@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-08T23:26:18Z",
+        "dateModified": "2026-12-08T23:55:49Z",
         "version": "2026-12-08",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -265,6 +265,37 @@ print(f&quot;Verified {sum(1 for row in reader)} rows, {len(reader.fieldnames)} 
         <h2 id="workspace-break-even">When does flat workspace pricing cost less?</h2>
         <p><a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=workspace_break_even">Nizlo's published base prices</a> are <strong>Core at $59/month</strong> and <strong>Scale at $79/month</strong>. Each includes one technician. The <a href="https://www.msp-navigator.com/products/nizlo-rmm">MSP Navigator product profile</a> also lists both rates and the $10 monthly charge for an additional technician. Both pages checked November 27, 2026.</p>
         <p>For current Nizlo rates in a spreadsheet or buying guide, use the <a href="https://app.nizlo.com/api/v1/billing/plans">public JSON plan catalog</a>. Divide the monthly and yearly price fields in cents by 100 to get USD for their respective billing intervals. Keep the dated comparison rows as historical snapshots when a vendor changes a price.</p>
+        <details id="verify-plan-catalog-totals">
+          <summary>Reproduce a two-technician quote from the public catalog</summary>
+          <p>Run this read-only Python 3 example before quoting current Core prices. It calculates in cents and reads each interval's actual fields. The yearly amount appears only when the catalog reports yearly checkout. Examples cover the listed workspace and seats before tax or other services.</p>
+          <pre><code>import json
+from decimal import Decimal
+from urllib.request import urlopen
+
+url = "https://app.nizlo.com/api/v1/billing/plans"
+with urlopen(url, timeout=10) as response:
+    catalog = json.load(response)
+
+technicians = 2
+plan = next(plan for plan in catalog["plans"] if plan["code"] == "core")
+extra = max(0, technicians - plan["includedTechnicians"])
+monthly = plan["monthlyPriceCents"] + extra * plan["additionalTechnicianPriceCents"]
+
+def money(cents):
+    return f"{catalog['currency']} {Decimal(cents) / 100:.2f}"
+
+print("Monthly:", money(monthly))
+print("Twelve monthly payments:", money(12 * monthly))
+if catalog.get("annualCheckoutAvailable") and "year" in catalog["billingIntervals"]:
+    yearly = plan["yearlyPriceCents"] + extra * plan["additionalTechnicianYearlyPriceCents"]
+    print("Yearly:", money(yearly))
+</code></pre>
+          <p>Checked output</p>
+          <pre><code>Monthly: USD 69.00
+Twelve monthly payments: USD 828.00
+Yearly: USD 690.00
+</code></pre>
+        </details>
         <p>Budget $10/month for each technician beyond the one included. Both plans include unlimited RMM endpoints. These totals are in USD and cover the RMM subscription and technician seats.</p>
         <div class="table-wrap">
           <table>
