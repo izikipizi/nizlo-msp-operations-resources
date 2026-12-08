@@ -64,11 +64,28 @@
   }
   if (!values.every(Boolean)) return;
 
-  // Leave the destination's plan and link placement intact.
+  // On these homepage pilot paths, the signup content records the guide
+  // selected by the reader. It does not identify the eventual device OS.
+  const inboundContent = referral.get("utm_content");
+  const guideByContent = {
+    companion_installer_readiness: "rmm-trial-first-24-hours-plan.html",
+    companion_ubuntu_pilot: "rmm-trial-first-24-hours-plan.html",
+    companion_mac_pilot: "macos-rmm-pilot-evaluation-matrix.html",
+  };
+  const homepagePilot = source === "github_pages" && medium === "resource_hub" &&
+    campaign === "published_articles" && referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    Object.hasOwn(guideByContent, inboundContent) &&
+    window.location.pathname.endsWith("/" + guideByContent[inboundContent]);
+
+  // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
     for (const [index, field] of campaignFields.entries()) {
       destination.searchParams.set(field, values[index]);
+    }
+    if (homepagePilot && destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
+      destination.searchParams.set("utm_content", inboundContent);
     }
     link.href = destination.href;
   }
