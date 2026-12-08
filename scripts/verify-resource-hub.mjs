@@ -1,4 +1,4 @@
-import { readFile, readdir, stat, writeFile } from "node:fs/promises";
+import { readFile, readdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { isDeepStrictEqual } from "node:util";
 import { dirname, join, relative, resolve } from "node:path";
@@ -302,6 +302,7 @@ if (intuneMatrixSubmissionAlias !== intuneMatrixCanonical) {
 }
 
 const pageLinks = new Map();
+const hostedFiles = new Map(allFiles.map((path) => [localUrlFor(path), path]));
 for (const path of htmlFiles) {
   const relativePath = relative(repositoryRoot, path).replaceAll("\\", "/");
   const source = await readFile(path, "utf8");
@@ -472,24 +473,16 @@ for (const path of htmlFiles) {
       }
     }
 
-    for (const match of source.matchAll(/href="([^"]+)"/g)) {
-      const href = match[1];
-      if (/^(?:https?:|mailto:|tel:|data:|javascript:)/.test(href)) continue;
-      const cleanHref = href.split(/[?#]/, 1)[0];
-      let target = cleanHref ? resolve(dirname(path), cleanHref) : path;
-      if (cleanHref.endsWith("/")) target = join(target, "index.html");
-      if (target !== path) {
-        try {
-          if (!(await stat(target)).isFile()) throw new Error();
-        } catch {
-          throw new Error(`${relativePath}: broken internal link ${href}`);
-        }
-      }
+    for (const [, , href] of source.matchAll(/\shref\s*=\s*(["'])(.*?)\1/gi)) {
+      const url = new URL(href.replaceAll("&amp;", "&"), canonical);
+      const publicPath = `${url.origin}${decodeURIComponent(url.pathname)}`;
+      if (!publicPath.startsWith(siteOrigin)) continue;
 
-      const hashStart = href.indexOf("#");
-      if (hashStart < 0 || hashStart === href.length - 1 || !target.endsWith(".html"))
-        continue;
-      const fragment = decodeURIComponent(href.slice(hashStart + 1));
+      const target = hostedFiles.get(publicPath.replace(/\/index\.html$/, "/"));
+      if (!target) throw new Error(`${relativePath}: broken internal link ${href}`);
+      if (!url.hash || !target.endsWith(".html")) continue;
+
+      const fragment = decodeURIComponent(url.hash.slice(1));
       const targetSource = target === path ? source : await readFile(target, "utf8");
       if (!hasHtmlAnchor(targetSource, fragment)) {
         throw new Error(`${relativePath}: missing internal anchor ${href}`);
@@ -512,7 +505,6 @@ for (const url of pageLinks.keys()) {
   }
 }
 
-const hostedFiles = new Map(allFiles.map((path) => [localUrlFor(path), path]));
 let feedLinksChecked = 0;
 for (const feed of ["feed.xml", "intune-feed.xml"]) {
   const atom = await readFile(join(docsRoot, feed), "utf8");
