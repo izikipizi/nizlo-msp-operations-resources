@@ -37,6 +37,9 @@
 </script>
 <style>:root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(980px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:870px;margin:.65rem 0 1rem;font-size:clamp(2.6rem,7vw,5.3rem);line-height:.96;letter-spacing:-.055em}.lede{max-width:790px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3rem}.button{display:inline-flex;padding:.8rem 1.05rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}article{padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}h2{margin:.2rem 0 .6rem;font-size:1.45rem}article p{margin:0;color:var(--muted)}.note{margin-top:2rem;padding:1.35rem 1.5rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:700px){main{padding-top:3.5rem}.grid{grid-template-columns:1fr}footer{flex-direction:column}}</style>
 <style>
+  #copy-rmm-quote-request[hidden] { display: none; }
+  #copy-rmm-quote-request { font-family: inherit; }
+  #copy-rmm-quote-request:focus-visible { outline: 3px solid #8be7e4; outline-offset: 4px; }
   .table-wrap { overflow-x: auto; }
   .table-wrap:focus-visible { outline: 3px solid #8be7e4; outline-offset: 4px; }
   .table-wrap table { width: 100%; min-width: 35rem; border-collapse: collapse; text-align: left; }
@@ -143,7 +146,7 @@
   <p><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=first-year-quote-ceiling-50#calculator-form">Load the $162.50 monthly budget and $300 setup fee</a> to see the first-year total. Replace those inputs with your quoted subtotal and setup fee to check where your proposal lands.</p>
   <h3 id="retained-support-first-year">Check whether retained remote support changes the result</h3>
   <p><a href="https://www.connectwise.com/screenconnect-and-rmm">ConnectWise distinguishes Remote Access for managed endpoints from Remote Support for attended sessions and unmanaged devices</a>. Its current public description lists Remote Support as an add-on. <a href="https://www.ninjaone.com/remote/quick-connect/">NinjaOne describes Quick Connect for one-off support of devices without a preinstalled agent</a>. Ask each vendor to mark that workflow as included or separately priced in your written quote.</p>
-  <p>For example, a team might monitor 50 managed workstations and need one attended session on a new starter’s unmanaged laptop. Put the 50 managed devices and the unmanaged support requirement on separate lines. If the quote covers both, use its total. If you will keep a separate tool for the attended session, add its actual cost once.</p>
+  <p>For example, a team might monitor 50 managed workstations and need one attended session on a new starter’s unmanaged laptop. Put the 50 managed devices and the unmanaged support requirement on separate lines in the <a href="#rmm-quote-request-template">copyable quote request</a>. If the quote covers both, use its total. If you will keep a separate tool for the attended session, add its actual cost once.</p>
   <p>For illustration, a <strong>$140/month platform quote</strong> with a <strong>$40/month retained support tool</strong> and <strong>$300 setup</strong> costs <strong>$2,460 in year one</strong>. That is $210 above the $2,250 subscription benchmark. If setup is paid once and both monthly prices hold, recurring cost in a later year is <strong>$2,160</strong>, or $90 below the same benchmark. The example is hypothetical and excludes tax and any fees still owed to the outgoing vendor.</p>
   <p><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=first-year-quote-retained-support-50#calculator-form">Load the platform, retained support and setup amounts</a>. Replace each figure with your own quote and record whether the retained tool can be cancelled at renewal.</p>
   <h3 id="retained-support-two-year-ceiling">Calculate the renewal price that would close the first-year gap</h3>
@@ -155,11 +158,14 @@
   <p>Before dropping a retained support tool, test the busiest expected shift on authorized lab devices. Have two distinct technicians connect at the same time, and check whether one technician can keep the required sessions open while the other starts a separate session. Record the plan, identities, session counts and observed limit in the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#second-technician-proof">second-technician pilot handoff</a>.</p>
   <h3 id="rmm-quote-request-template">Copy this RMM vendor quote request</h3>
   <p>Replace the bracketed fields and use the same request for each vendor.</p>
-  <blockquote>
-    <p>Please send a dated quote in [currency] for [workstation count] workstations, [server count] servers, and [technician count] technicians across [customer or site count]. We need [required workflows, such as Windows patching, scripting, and unattended remote support].</p>
-    <p>Show the package, billing unit, minimum quantity or spend, and any required add-ons. Say whether we can reduce licensed device or technician counts before renewal and how midterm additions are billed. List setup, migration, training, and support fees separately. Where remote support is priced separately, specify how many technicians can connect at once and how many sessions each can keep open. Provide the first 12 months’ total, the invoice schedule, and any taxes excluded from the quote.</p>
+  <blockquote id="rmm-quote-request-text">
+    <p>Please send a dated quote in [currency] for [workstation count] workstations, [server count] servers, and [technician count] technicians across [customer or site count]. We need [required workflows, such as Windows patching and scripting].</p>
+    <p>Show the package, billing unit, minimum quantity or spend, and any required add-ons. Say whether we can reduce licensed device or technician counts before renewal and how midterm additions are billed. List setup, migration, training, and support fees separately. Provide the first 12 months’ total, the invoice schedule, and any taxes excluded from the quote.</p>
+    <p>For remote support, quote [unattended access to managed devices] and [attended support for unmanaged devices] on separate lines as applicable. For each, say whether it is included or separately priced, whether a persistent agent is required, how many technicians can connect at once, and how many sessions each technician can keep open.</p>
     <p>Please include the initial commitment, renewal price or uplift cap, notice deadline, cancellation terms, and any data export or agent-removal fees. State which requirements need a separate product and when this quote expires.</p>
   </blockquote>
+  <button id="copy-rmm-quote-request" class="button primary" type="button" hidden>Copy quote request</button>
+  <span id="rmm-quote-request-copy-status" role="status"></span>
   <p>If a vendor offers hosted and self-hosted deployment, request a separate total for each and confirm who runs and updates the server. See <a href="https://nizlo.com/compare/n-central-alternative#monthly-rmm-cost">Nizlo’s N-central comparison</a> for how to set a three-technician budget before you have a written quote.</p>
 </section>
 <section class="note" aria-labelledby="helios-50-device-threshold">
@@ -610,6 +616,23 @@
   if (inputsFromLink.every(({ usable }) => usable)) {
     for (const { input, number } of inputsFromLink) input.valueAsNumber = number;
     showHostingComparison();
+  }
+</script>
+<script>
+  const copyQuoteRequest = document.getElementById("copy-rmm-quote-request");
+  const quoteCopyStatus = document.getElementById("rmm-quote-request-copy-status");
+  if (navigator.clipboard?.writeText) {
+    copyQuoteRequest.hidden = false;
+    copyQuoteRequest.addEventListener("click", async () => {
+      const paragraphs = document.querySelectorAll("#rmm-quote-request-text p");
+      const quoteRequest = Array.from(paragraphs, (paragraph) => paragraph.textContent.trim()).join("\n\n");
+      try {
+        await navigator.clipboard.writeText(quoteRequest);
+        quoteCopyStatus.textContent = "Quote request copied.";
+      } catch {
+        quoteCopyStatus.textContent = "Select and copy the quote request above.";
+      }
+    });
   }
 </script>
 <script src="assets/trial-campaign.js" defer></script>
