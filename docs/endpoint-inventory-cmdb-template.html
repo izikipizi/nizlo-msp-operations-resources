@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-08",
   "version": "2026-11-17",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -112,6 +112,16 @@
 <li>Close the exception after the offboarding owner records the approved removal or transfer and confirms the resulting management state. For a reopened retirement decision, record the approved lifecycle change separately and link its evidence before the next sync.</li>
 </ol>
 <p>Use the <a href="msp-client-offboarding-evidence-register.html">client offboarding evidence register</a> to track the person responsible, approval, and closure evidence.</p>
+</section>
+<section class="note" aria-labelledby="duplicate-asset-label-example">
+<h2 id="duplicate-asset-label-example">Worked example: Two law-firm laptops share one asset label</h2>
+<p>A fictional firm discovers that an office laptop and a courtroom spare both carry label <code>LEGAL-014</code>. Inventory lists both under the firm, but the serial numbers and recent check-ins identify two physical devices. A lookup by the printed label alone could send a support action to the wrong laptop.</p>
+<ol>
+<li>Pause the merge and any device action requested by label alone. Record each observed serial, source and observation time in its existing record. Have the on-site custodian match each physical serial and role to the hardware register.</li>
+<li>When the evidence confirms two devices, retain their separate stable <code>record_id</code> values. Assign a replacement label through the asset register, record the correction ticket and label history, and apply the label to the matched physical device.</li>
+<li>Re-export both records. Verify that a search returns two distinct IDs, serials, locations and roles, and that a new import updates the same records without creating a third one. Keep the conflict assigned to an inventory owner until the review passes.</li>
+</ol>
+<p>Use synthetic identifiers in the test. For a wider pilot, map each device role to authorized monitoring and support in the <a href="https://nizlo.com/solutions/rmm-for-law-firms?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_law_firms&amp;utm_content=endpoint_inventory">law-firm RMM planning guide</a>.</p>
 </section>
 <section class="note" aria-labelledby="cmdb-import-readiness">
 <h2 id="cmdb-import-readiness">Run a three-record CMDB import test</h2>
