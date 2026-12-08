@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-08T21:13:03Z",
+        "dateModified":"2026-12-08T23:29:32Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -255,6 +255,20 @@
       <section class="use" aria-labelledby="patch-ring-business-transaction"><h2 id="patch-ring-business-transaction">Test one business transaction before releasing the next ring</h2><p>If a patched application opens but its normal workflow fails, pause the next ring. Ask the application owner to name one representative transaction, define the expected result, and run the same test on an affected pilot device and a comparable unaffected device. Record the update, device cohort, result, and who can authorize resuming. See <a href="https://cybersecurityunderpressure.com/analysis-when-to-pause-next-update-ring">When to Pause the Next Update Ring</a>, written by Nizlo founder Kip Ecklund and published by Cybersecurity Under Pressure. Use the <a data-trial-campaign href="windows-patch-maintenance-window-calculator.html">patch maintenance-window calculator</a> to reserve time for that validation before scheduling the next wave.</p>
 <p><strong>Fictional pilot.</strong> An order-entry app opens on every pilot PC, but three patched PCs cannot save a draft order. Have a standard test user open the same seeded customer record and save an identical test order on an affected pilot and a healthy comparison PC. Use a test environment that cannot add a real order or send a customer notification. Record which step fails, the expected confirmation, the actual result, and the app build on each PC.</p>
 <p>If the healthy PC can save and the affected PC still fails, keep the next ring paused, keep one affected device unchanged for evidence, and have the application owner and change owner review the results. If both PCs fail, check the shared application or test environment before attributing the failure to the update. To authorize resuming, repeat the same test after recovery under the same user role.</p>
+<h3 id="patch-ring-decision-record">Record who can release the next ring</h3>
+<div class="table-wrap">
+  <table>
+    <caption>Worked handoff for the fictional order-entry pilot</caption>
+    <thead><tr><th scope="col">Decision field</th><th scope="col">Example record</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Expected result</th><td>Test user saves a draft in the test environment and sees its confirmation. No order is sent.</td></tr>
+      <tr><th scope="row">Evidence at 22:15 UTC</th><td>Three of ten pilot PCs failed the save. One affected pilot and a comparable healthy PC repeated the same test. Only the affected pilot failed.</td></tr>
+      <tr><th scope="row">Decision for the next wave</th><td>Hold. Keep the current ring under observation and keep one affected pilot unchanged for diagnosis.</td></tr>
+      <tr><th scope="row">Release authority</th><td>The application owner validates recovery and the change owner approves resuming. Repeat the save on each affected test device that is cleared to resume and record the new results before approving the next wave.</td></tr>
+      <tr><th scope="row">Next checkpoint</th><td>22:45 UTC. If the required evidence is still missing, keep the hold and assign another review time.</td></tr>
+    </tbody>
+  </table>
+</div>
 </section>
       <aside class="disclosure"><strong>Windows RMM patch-failure example:</strong> use the <a data-trial-campaign href="https://nizlo.com/solutions/windows-rmm?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=windows_rmm_guide">Windows RMM guide</a> to define the expected patching and reporting workflow, then verify current scan state, failure cause, affected scope, safe remediation, reboot and service health, post-action reconciliation, evidence, and any time-bounded exception.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the <a class="p-author h-card u-url" rel="author" href="https://nizlo.com/"><span class="p-name">Nizlo team</span></a>. Nizlo offers Windows-first RMM and patch-management capabilities. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—automatically diagnoses or resolves every Windows update failure.</aside>

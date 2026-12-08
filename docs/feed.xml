@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T23:26:18Z</updated>
+  <updated>2026-12-08T23:29:32Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch failure triage checklist for MSPs</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-update-log-evidence-worksheet.csv" />
+    <updated>2026-12-08T23:29:32Z</updated>
+    <link rel="related" title="Record who can release the next update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction&amp;utm_content=patch_ring_decision_record#patch-ring-decision-record" />
+    <link rel="related" title="Reconcile patch rollout, restart and exposure reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#reconcile-patch-reports" />
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=restart_evidence#verify-post-update-restart" />
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=fleet_coverage#patch-coverage-example" />
+    <category term="patch-management" />
+    <category term="troubleshooting" />
+    <category term="checklist" />
+    <link rel="related" title="Test a business transaction before expanding a patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction#patch-ring-business-transaction" />
+    <summary>Compare verified Windows patch coverage across a fictional 1,400-device fleet. Reconcile unknown devices, pending reboots, confirmed installs, failures and deferrals before releasing the next ring. Includes the existing 24-check triage guide and evidence worksheet. Verify whether a Windows endpoint restarted after an update with a read-only PowerShell check and a worked UTC timeline.</summary>
+  </entry>
   <entry>
     <title>What a second technician does to a first-year RMM quote</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -433,21 +449,6 @@
     <category term="checklist" />
     <link rel="related" title="Test a declined remote support request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_consent#attended-consent-declined" />
     <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
-  </entry>
-  <entry>
-    <title>Windows patch failure triage checklist for MSPs</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-update-log-evidence-worksheet.csv" />
-    <updated>2026-12-08T08:32:19Z</updated>
-    <link rel="related" title="Reconcile patch rollout, restart and exposure reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#reconcile-patch-reports" />
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=restart_evidence#verify-post-update-restart" />
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=fleet_coverage#patch-coverage-example" />
-    <category term="patch-management" />
-    <category term="troubleshooting" />
-    <category term="checklist" />
-    <link rel="related" title="Test a business transaction before expanding a patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction#patch-ring-business-transaction" />
-    <summary>Compare verified Windows patch coverage across a fictional 1,400-device fleet. Reconcile unknown devices, pending reboots, confirmed installs, failures and deferrals before releasing the next ring. Includes the existing 24-check triage guide and evidence worksheet. Verify whether a Windows endpoint restarted after an update with a read-only PowerShell check and a worked UTC timeline.</summary>
   </entry>
   <entry>
     <title>RMM ROI, migration cost, and payback calculator</title>
