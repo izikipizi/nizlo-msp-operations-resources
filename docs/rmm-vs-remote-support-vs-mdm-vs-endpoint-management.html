@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-08","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-08T18:50:21Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -90,6 +90,16 @@
   <h2 id="intune-update-ring-owner">Who owns Windows updates when you use Intune and RMM?</h2>
   <p>Say Intune assigns the Windows update ring for a pilot laptop. The Intune owner manages the update deadline and restart policy. The RMM technician checks endpoint health and records whether the expected Windows build is visible after the maintenance window. Assign both checks to the same device and name the person who follows up if the update is overdue.</p>
   <p>For this pilot, keep the RMM installation and restart schedule out of scope for that same update. If the device still reports the old build, compare the assigned ring, update target, device identity, and latest check-in before changing either policy. Record who can approve an exception and what evidence closes it. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-update-rings">Microsoft's update ring documentation</a> explains the policy settings. The <a data-trial-campaign href="windows-patch-policy-review-checklist.html#autopatch-and-rmm">Windows patch ownership checklist</a> gives the team a place to record the test.</p>
+</aside>
+<aside class="note" aria-labelledby="windows-365-cloud-pc-pilot">
+  <h2 id="windows-365-cloud-pc-pilot">Pilot RMM on a Windows 365 Business Cloud PC</h2>
+  <p>Decide whether you need automated provisioning or just ongoing monitoring of a Cloud PC. <a href="https://learn.microsoft.com/en-us/windows-365/business/rmm-integration">Microsoft lists NinjaOne RMM and Datto RMM</a> for its Windows 365 Business integration. That list is specific to the documented Business deployment path. For any other tool or deployment method, ask the vendor to confirm support for the exact service plan and provisioning workflow before you buy.</p>
+  <ol>
+    <li>Choose one authorized Business Cloud PC and one local laptop used to connect to it. Give each its own expected record and customer assignment. A check-in from the laptop leaves the Cloud PC test open.</li>
+    <li>For a native integration, ask the customer’s Microsoft 365 administrator to approve and own the provisioning path. Record which service creates the Cloud PC, which deploys the agent and which receives the first check-in. Use your agreed permissions review before enabling a connector.</li>
+    <li>Confirm a fresh check-in and the expected Windows build on the Cloud PC. Test an ordinary reconnect and ask who removes the old RMM record if the Cloud PC is later reprovisioned. Keep any existing policy owner for Windows updates during the pilot.</li>
+  </ol>
+  <p>Use the <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html#first-check-in-evidence">first-check-in evidence checklist</a> to record both results before expanding the pilot.</p>
 </aside>
 <aside class="note" aria-labelledby="cross-platform-patch-evidence">
   <h2 id="cross-platform-patch-evidence">Compare patch coverage on Windows, Mac, and Linux</h2>
