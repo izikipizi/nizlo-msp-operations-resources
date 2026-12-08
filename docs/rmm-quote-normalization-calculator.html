@@ -182,7 +182,15 @@
   <p>If Windows agent downloads are paused, wait until an approved installer is available before starting a Windows trial. Use the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=external_calculator&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=product_tour_after_quote">self-guided product tour</a> to review the workflow with sample data. If you already have a workspace, check the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">Windows installer guidance</a>.</p>
   <p>When you have a technician and an authorized test endpoint ready, <a data-trial-campaign href="https://app.nizlo.com/signup?plan=core&amp;utm_source=github_pages&amp;utm_medium=external_calculator&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=core_trial_after_quote">start a Core trial</a> to test monitoring, patching and remote support, or <a data-trial-campaign href="https://app.nizlo.com/signup?plan=scale&amp;utm_source=github_pages&amp;utm_medium=external_calculator&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=start_trial_after_quote">start a Scale trial</a> to evaluate advanced automation and reporting.</p>
   <p>For the paid quote, Core is $59/month and Scale is $79/month per workspace. Both include one technician and unlimited RMM endpoints. An additional technician costs $10/month, so a two-technician team should enter $69/month for Core or $89/month for Scale before tax and any separate services.</p>
-  <p>Compare monthly and annual billing in the Nizlo pricing guides. <a data-trial-campaign href="nizlo-rmm-preise-de.html#jahreszahlung" hreflang="de" lang="de">Deutsch</a> · <a data-trial-campaign href="precios-rmm-nizlo.html#facturacion-anual" hreflang="es" lang="es">Español</a></p>
+  <table id="nizlo-two-technician-billing">
+    <caption>One Nizlo workspace with two technicians, in USD before tax</caption>
+    <thead><tr><th scope="col">Plan</th><th scope="col">12 monthly payments</th><th scope="col">One annual payment</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Core</th><td><a data-trial-campaign href="?example=core-2-technicians#calculator-form">$828 on monthly Core</a></td><td><a data-trial-campaign href="?example=core-one-workspace-yearly#calculator-form">$690 on annual Core</a></td></tr>
+      <tr><th scope="row">Scale</th><td><a data-trial-campaign href="?example=scale-2-technicians#calculator-form">$1,068 on monthly Scale</a></td><td><a data-trial-campaign href="?example=scale-one-workspace-yearly#calculator-form">$890 on annual Scale</a></td></tr>
+    </tbody>
+  </table>
+  <p>Annual pricing assumes both technicians are needed for the full year. Verify the amount due at checkout and the renewal date before paying upfront. Pricing guides are also available in <a data-trial-campaign href="nizlo-rmm-preise-de.html#jahreszahlung" hreflang="de" lang="de">Deutsch</a> and <a data-trial-campaign href="precios-rmm-nizlo.html#facturacion-anual" hreflang="es" lang="es">Español</a>.</p>
 </aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
@@ -214,6 +222,10 @@ const billingUnitExamples = new Map([
 const workspaceComparisonExamples = new Map([
   ["core-2-technicians", { ...billingUnitExamples.get("nizlo-core-50"), "technicians": 2 }],
   ["scale-2-technicians", { ...billingUnitExamples.get("nizlo-scale-50"), "technicians": 2 }],
+  ["scale-one-workspace-yearly", {
+    ...billingUnitExamples.get("nizlo-scale-50"), "technicians": 2,
+    "base": 790, "base-period": "year", "tech-rate": 100, "tech-rate-period": "year",
+  }],
   ["per-device-2-technicians", { ...fiftyDeviceExample, "technicians": 2, "included-techs": 2, "endpoint-rate": 2.5 }],
 ]);
 const oneWorkspaceExample = {
@@ -349,7 +361,7 @@ const goreloBillingNote = isGoreloRoleExample
     : "Monthly billing example. The 12-month total assumes the same seat mix and rates."
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "syncro-core-2-seats", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const usesSourceUsd = isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
 const sourceCurrency = isHeliosTierExample ? "GBP" : usesSourceUsd ? "USD" : null;
