@@ -326,6 +326,12 @@ for (const path of htmlFiles) {
       "Open Graph image",
       relativePath,
     );
+    matchOne(
+      source,
+      /<meta\s+property="og:image:alt"\s+content="([^"]*[^\s"][^"]*)"\s*\/?>/s,
+      "Open Graph image text alternative",
+      relativePath,
+    );
     const xImage = matchOne(
       source,
       /<meta\s+name="twitter:image"\s+content="(https:\/\/[^"]+)"\s*\/?>/s,
