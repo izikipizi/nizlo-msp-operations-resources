@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Free RMM Quote Normalization Calculator | Nizlo</title>
-<meta name="description" content="Compare monthly and yearly RMM quotes in USD, EUR or GBP. Model device minimums, technician fees, and setup costs. Export a CSV worksheet row." />
+<meta name="description" content="Compare monthly and yearly RMM quotes in USD, EUR or GBP. Model device and spending minimums, discounts, technician fees, and setup costs. Export a CSV worksheet row." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html" />
 <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
@@ -67,7 +67,8 @@
       <div class="field"><label for="technicians">Technicians</label><input id="technicians" type="number" min="0" step="1" value="2" inputmode="numeric" /></div>
       <div class="field"><label for="base">Base fee <span class="sub">Before variable usage</span></label><input id="base" type="number" min="0" step="0.01" value="99" inputmode="decimal" /></div>
       <div class="field"><label for="base-period">Base fee period</label><select id="base-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
-      <div class="field"><label for="minimum">Minimum monthly spend <span class="sub">Applied before discount</span></label><input id="minimum" type="number" min="0" step="0.01" value="0" inputmode="decimal" /></div>
+      <div class="field"><label for="minimum">Minimum monthly spend</label><input id="minimum" type="number" min="0" step="0.01" value="0" inputmode="decimal" /></div>
+      <div class="field"><label for="minimum-order">When the spending minimum applies</label><select id="minimum-order"><option value="before" selected>Before discount</option><option value="after">After discount</option></select></div>
       <label class="field-wide coverage-toggle"><input id="unlimited-endpoints" type="checkbox" /> Unlimited endpoints in base fee</label>
       <div class="field"><label for="included-endpoints">Included endpoints</label><input id="included-endpoints" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
       <div class="field"><label for="endpoint-rate">Price per endpoint</label><input id="endpoint-rate" type="number" min="0" step="0.01" value="2.5" inputmode="decimal" /></div>
@@ -118,6 +119,11 @@
   <p><a data-trial-campaign href="?example=endpoint-minimum#calculator-form">Load the 100-device minimum quote</a></p>
   <p>For a price quoted per device per year, see the <a data-trial-campaign href="beste-rmm-voor-msp-evaluatiematrix.html#jaarkosten-voorbeeld" hreflang="nl">worked annual-price and renewal example in euros (Dutch)</a>. It shows how a 100-device floor and setup fee can change which offer costs less over two years.</p>
 </aside>
+<aside class="note" aria-labelledby="minimum-after-discount">
+  <h2 id="minimum-after-discount">Check whether the discount can reduce the bill below the minimum</h2>
+  <p>In an illustrative 12-month quote with $100 in monthly charges, a $120 minimum, and a 20% discount, applying the minimum first produces $96 per month. If the contract requires at least $120 after applying the discount, the same quote costs $120 per month. The difference is $288 over 12 months.</p>
+  <p>Use the order stated in the written quote. The calculator applies the percentage to all recurring charges. If the discount covers only selected items, enter those rates after discount and set the calculator’s discount to zero.</p>
+</aside>
 <aside class="note" aria-labelledby="addon-billing-basis">
   <h2 id="addon-billing-basis">Check whether required add-ons use the same device minimum</h2>
   <p>Two illustrative quotes each cover 60 managed devices with a 100-device minimum and a base license rate of $2.50 per device. The required add-on costs $0.60 per device. Ask whether that add-on uses the 60 managed endpoints or the 100-device commitment.</p>
@@ -166,7 +172,7 @@
   <p>For example, Level’s published rate is $2 per device for the whole fleet starting at 11 devices. If the month peaks at 15 devices and ends at 12, enter 15 for the endpoint count to reproduce the $30 subscription. The calculator’s per-endpoint result in this case also uses 15. If you want the cost per device still managed at month end, divide $30 by 12 separately.</p>
   <p><a data-trial-campaign href="public-rmm-pricing-dataset.html#free-tier-billing-thresholds">See the sourced Level and Action1 examples</a>.</p>
 </aside>
-<aside class="formula"><strong>Transparent formulas</strong><p>Select unlimited endpoints when the base plan includes them. The endpoint overage is then zero. Required per-device add-ons still use the managed count.</p><ul><li><code>endpoint charge = max(minimum paid endpoints, endpoints − included endpoints) × monthly endpoint rate (annual rate ÷ 12)</code></li><li><code>technician charge = max(0, technicians − included technicians) × extra-technician rate</code></li><li><code>add-ons = endpoints × required add-on rate + other required monthly fees</code></li><li><code>pre-discount monthly = max(monthly minimum, base + endpoint charge + technician charge + add-ons)</code></li><li><code>recurring monthly = pre-discount monthly × (1 − discount %)</code></li><li><code>contract cost = recurring monthly × contract months + one-time fees</code></li><li><code>effective monthly = contract cost ÷ contract months</code></li></ul></aside>
+<aside class="formula"><strong>Transparent formulas</strong><p>Select unlimited endpoints when the base plan includes them. The endpoint overage is then zero. Required per-device add-ons still use the managed count.</p><ul><li><code>endpoint charge = max(minimum paid endpoints, endpoints − included endpoints) × monthly endpoint rate (annual rate ÷ 12)</code></li><li><code>technician charge = max(0, technicians − included technicians) × extra-technician rate</code></li><li><code>add-ons = endpoints × required add-on rate + other required monthly fees</code></li><li><code>subtotal = base + endpoint charge + technician charge + add-ons</code></li><li><code>minimum before discount: recurring monthly = max(monthly minimum, subtotal) * (1 - discount %)</code></li><li><code>minimum after discount: recurring monthly = max(monthly minimum, subtotal * (1 - discount %))</code></li><li><code>contract cost = recurring monthly × contract months + one-time fees</code></li><li><code>effective monthly = contract cost ÷ contract months</code></li></ul></aside>
 <section class="faq" aria-labelledby="faq-title"><h2 id="faq-title">RMM quote-normalization questions</h2><h3>How do you normalize an RMM quote?</h3><p>Separate the base fee, included quantities, overage rates, add-ons, minimum, discount, one-time fees, and term. Compare the resulting recurring, first-year, contract, and per-endpoint costs.</p><h3>Should implementation fees be included?</h3><p>Keep one-time fees visible and allocate them across the term only as a comparison aid. Do not disguise them as recurring subscription cost.</p><h3>Does the lowest normalized quote win?</h3><p>No. Verify operating-system coverage, security, integrations, support, retained tools, export, migration, and pilot evidence before selecting a platform.</p></section>
 <section aria-labelledby="verify-checkout">
   <h2 id="verify-checkout">Check the actual charge before approving checkout</h2>
@@ -201,7 +207,7 @@ const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "base-period": "month", "minimum": 0,
   "included-endpoints": 0, "endpoint-rate": 2.5, "endpoint-rate-period": "month", "minimum-paid-endpoints": 0,
   "included-techs": 1, "tech-rate": 25, "tech-rate-period": "month", "addon-endpoint": 0, "addon-flat": 0,
-  "discount": 0, "term": 12, "one-time": 500,
+  "discount": 0, "minimum-order": "before", "term": 12, "one-time": 500,
 };
 const endpointMinimumExample = {
   ...standardExample,
@@ -432,7 +438,13 @@ function calculate(){
    (!unlimitedEndpoints && endpointUnits > 0 && endpointRatePeriod === "year");
  const protectedDevices = isSuiteBackupExample ? Math.floor(value("protected-devices")) : 0;
  const protectedDeviceCharge = Math.max(0, protectedDevices - 5) * 1.5;
- const techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge,preDiscount=Math.max(minimum,subtotal),monthly=preDiscount*(1-discount/100),annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
+ const techUnits=Math.max(0,techs-includedTechs),endpointCharge=endpointUnits*monthlyEndpointRate,techCharge=techUnits*techRate,addonCharge=endpoints*addonEndpoint+addonFlat+protectedDeviceCharge,subtotal=base+endpointCharge+techCharge+addonCharge;
+ const minimumAfterDiscount = document.getElementById("minimum-order").value === "after";
+ const minimumOrder = minimumAfterDiscount ? "after discount" : "before discount";
+ const preDiscount = minimumAfterDiscount ? subtotal : Math.max(minimum, subtotal);
+ const discounted = preDiscount * (1 - discount / 100);
+ const monthly = minimumAfterDiscount ? Math.max(minimum, discounted) : discounted;
+ const annual=monthly*12,firstYear=monthly*Math.min(12,term)+oneTime,contract=monthly*term+oneTime,effective=contract/term,perEndpoint=endpoints>0?effective/endpoints:null;
  const endpointRateDescription = unlimitedEndpoints ? "unlimited endpoints in base fee" : `${endpointRate.toFixed(2)} ${currency} per endpoint per ${endpointRatePeriod}`;
  const cashCostLabel=billedYearly ? (term < 12 ? `Modeled cost (${term} mo.)` : "Modeled first-year cost") : term<12?`Quoted cash cost (${term} mo.)`:"First-year cash cost";
  const monthlyLabel = billedYearly ? "Monthly equivalent" : "Recurring monthly cost";
@@ -447,7 +459,7 @@ function calculate(){
    currency,
    billing_basis: "Monthly equivalents for comparison",
    contract_term_months: term,
-   minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency}; ${minimumPaidEndpoints} minimum paid endpoints`,
+   minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency} ${minimumOrder}; ${minimumPaidEndpoints} minimum paid endpoints`,
    base_platform_fee: base.toFixed(basePeriod === "year" ? 8 : 2),
    included_technicians: includedTechs,
    included_endpoints: unlimitedEndpoints ? "Unlimited" : includedEndpoints,
@@ -470,8 +482,8 @@ function calculate(){
  document.getElementById("contract-label").textContent=contractLabel;
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
- document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>Monthly minimum ${minimumOrder}: <strong>${money.format(minimum)}</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
