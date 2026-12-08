@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-08",
   "version": "1.57.9",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -74,9 +74,16 @@
     <li><strong>Decision.</strong> Stop expanding access if Customer B is visible. Record the role, surface, approver and remediation owner, then repeat both cases after the role changes.</li>
   </ol>
   <p>Use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_boundary_register&amp;utm_content=customer_scope_pilot#nizlo-first-device">first-device pilot plan</a> to record enrollment and customer assignment before running the access test.</p>
+  <h3 id="technician-reassignment-test">Verify access after technician reassignment</h3>
+  <p>Start with the two authorized lab records above. Record that the technician can view Customer A and cannot view Customer B. Have the test administrator move the technician from A to B and record the effective time, approver, and role-change event.</p>
+  <ol>
+    <li><strong>Check the new scope.</strong> In a fresh sign-in, verify that the technician can view B and cannot open A. Record the observed result for each customer and confirm that it fits the new assignment.</li>
+    <li><strong>Check access already in use.</strong> In the original browser session, reopen the saved A record and check whether its data can still be retrieved. If the pilot includes a remote session to an approved lab endpoint, record separately whether that session ends or an administrator must terminate it. Compare both results with the agreed access removal deadline.</li>
+    <li><strong>Decide whether to expand.</strong> Record time, test identity, supported access surface, expected and observed outcomes, and an approved evidence reference. If access lasts longer than agreed, hold the rollout until an owner documents the required termination step and completes a retest. Record unavailable audit events or untested surfaces as evidence gaps.</li>
+  </ol>
   <p>Kip Ecklund walks through a full example in <a href="https://msp-channel.com/blogs/24996-the-rmm-boundary-register-every-msp-should-keep">The RMM boundary register every MSP should keep</a>, published by MSP Channel Insights.</p>
 </section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any RMM or privileged-access workflow and does not claim that every product exposes every listed permission.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body></html>
