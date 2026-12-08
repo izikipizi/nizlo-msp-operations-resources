@@ -177,6 +177,16 @@
         <p>For Intune policy settings, see <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings">Microsoft's update ring reference</a>.</p>
         <p>Follow the <a href="intune-feed.xml" type="application/atom+xml">Intune and RMM field notes</a> in a feed reader for more checks on shared policy ownership.</p>
       </section>
+      <section class="use" aria-labelledby="selected-kb-pilot">
+        <h2 id="selected-kb-pilot">Test a selected Windows update on one device and then on a group</h2>
+        <p>Ask each vendor to show the exact operation you need in the proposed edition. Approving an update for a policy, running a scan, and dispatching a selected install can be separate actions. A successful one-device demonstration leaves the small-group workflow untested.</p>
+        <ol>
+          <li><strong>Capture the update before approval.</strong> Use authorized noncritical lab devices. Record the KB, OS build, architecture, update title, and patch ID if the tool exposes it. Choose an applicable update and note a second applicable update that should stay unselected. Make one tool responsible for installs during the test.</li>
+          <li><strong>Run the single-device case.</strong> On the first device, record whether the operator approves an item, assigns a policy, or starts the install directly. Save the exact target scope and the device's update and restart results.</li>
+          <li><strong>Repeat with a small separate group.</strong> Use a second set of comparable devices that still need the target update. Reconcile the intended and actual device counts before dispatch. Compare results on the group with a separate lab device outside the target. Verify whether the unselected update stayed untouched, and explain any superseding update or unexpected install before expanding.</li>
+        </ol>
+        <p><a href="https://www.ninjaone.com/docs/patch-management/windows-patch-explained/">NinjaOne documents approvals by KB or by Patch ID</a>, including device and policy scope. One KB can refer to multiple patch IDs. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft says an Intune expedite policy can install a newer applicable update</a> in some cases. Ask the vendor to show the actual install and evidence for your workflow. For the Nizlo workflow, see <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=patch_checklist">Windows Update scan, approval, and installation receipts</a>.</p>
+      </section>
       <section class="use" aria-labelledby="missed-window-catch-up-test">
         <h2 id="missed-window-catch-up-test">Test Windows patch catch-up after a missed maintenance window</h2>
         <p>Use two authorized noncritical test devices. Keep one Windows laptop offline through the sample window. Use a separate test server to observe a known pending restart. Agree on each device&#39;s update owner, next allowed restart window and evidence before the test. If another management tool also applies updates, record which policy actually governs each device.</p>
