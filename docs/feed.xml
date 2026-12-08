@@ -6,11 +6,41 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T22:40:42Z</updated>
+  <updated>2026-12-08T22:48:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM trial first 24 hours plan</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=existing_trial#resume-existing-trial" />
+    <link rel="related" title="Sign back in to the existing trial workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=return_to_existing_workspace#return-to-existing-workspace" />
+    <link rel="related" title="Test support response during a trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_support_evidence&amp;utm_content=trial_support_response#trial-support-response" />
+    <link rel="related" title="Resume after saving the installer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=saved_installer_next_step#downloaded-installer-next-step" />
+    <link rel="related" title="Verify the device checked in at the intended site" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment#first-endpoint-identity" />
+    <link rel="related" title="Choose the first pilot device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection#choose-first-device" />
+    <link rel="related" title="Match the first pilot device to the intended workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=pilot_platform_fit#pilot-platform-fit" />
+    <link rel="related" title="Choose a Windows device that can receive the update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_servicing#windows-update-eligible-pilot" />
+    <link rel="related" title="Review a first-device handoff in a one-technician trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=single_seat_handoff#single-seat-trial-handoff" />
+    <link rel="related" title="Hand off the saved installer to the pilot technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=installer_handoff#installer-to-endpoint-handoff" />
+    <link rel="related" title="Choose the customer and site before downloading" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment&amp;utm_content=before_download#choose-customer-before-download" />
+    <link rel="related" title="Resume when an installer was prepared but no file saved" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#prepared-installer-no-file" />
+    <link rel="related" title="Verify a remote support session after first check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#first-endpoint-remote-support" />
+    <link rel="related" title="Compare RMM trials with different endpoint limits" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_matched_pilot&amp;utm_content=unequal_trial_limits#compare-unequal-trial-limits" />
+    <updated>2026-12-08T22:48:56Z</updated>
+    <link rel="related" title="Check Windows x64 before running the Nizlo MSI" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_agent_system_type#windows-agent-system-type" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-warning-evidence" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#second-technician-proof" />
+    <link rel="related" title="Decide whether a second pilot device is needed" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_plan_decision#after-first-endpoint" />
+    <link rel="related" title="Resume first-device setup after starting on your phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=mobile_setup_recovery#mobile-first-device" />
+    <link rel="related" title="Resume first-device setup after signing in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=sign_in_recovery#resume-after-sign-in" />
+    <category term="evaluation" />
+    <category term="activation" />
+    <category term="first endpoint" />
+    <summary>Resume in your existing workspace. When one operator requests the installer and another runs setup, use the worked handoff to confirm the file reached the pilot device and assign the first check-in.</summary>
+    <link rel="related" title="Resume if no installer file saved" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=prepared_no_file#prepared-without-download" />
+  </entry>
   <entry>
     <title>RMM first-endpoint pilot acceptance checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
@@ -52,36 +82,6 @@
     <link rel="related" title="Test the ticket handoff while Atera and Syncro overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_alert_cutover#atera-syncro-alert-cutover" />
     <link rel="related" title="Prove Atera agent removal after Syncro takes over" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_agent_retirement#atera-agent-retirement" />
     <summary>Check whether imported Atera tickets can still be edited and routed after mapping required fields in Syncro. The worksheet includes an example with one known dispatch zone and one blank value, plus a separate note visibility test.</summary>
-  </entry>
-  <entry>
-    <title>RMM trial first 24 hours plan</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=existing_trial#resume-existing-trial" />
-    <link rel="related" title="Sign back in to the existing trial workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=return_to_existing_workspace#return-to-existing-workspace" />
-    <link rel="related" title="Test support response during a trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_support_evidence&amp;utm_content=trial_support_response#trial-support-response" />
-    <link rel="related" title="Resume after saving the installer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=saved_installer_next_step#downloaded-installer-next-step" />
-    <link rel="related" title="Verify the device checked in at the intended site" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment#first-endpoint-identity" />
-    <link rel="related" title="Choose the first pilot device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection#choose-first-device" />
-    <link rel="related" title="Match the first pilot device to the intended workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=pilot_platform_fit#pilot-platform-fit" />
-    <link rel="related" title="Choose a Windows device that can receive the update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_servicing#windows-update-eligible-pilot" />
-    <link rel="related" title="Review a first-device handoff in a one-technician trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=single_seat_handoff#single-seat-trial-handoff" />
-    <link rel="related" title="Hand off the saved installer to the pilot technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=installer_handoff#installer-to-endpoint-handoff" />
-    <link rel="related" title="Choose the customer and site before downloading" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment&amp;utm_content=before_download#choose-customer-before-download" />
-    <link rel="related" title="Resume when an installer was prepared but no file saved" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#prepared-installer-no-file" />
-    <link rel="related" title="Verify a remote support session after first check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#first-endpoint-remote-support" />
-    <link rel="related" title="Compare RMM trials with different endpoint limits" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_matched_pilot&amp;utm_content=unequal_trial_limits#compare-unequal-trial-limits" />
-    <updated>2026-12-08T21:35:03Z</updated>
-    <link rel="related" title="Check Windows x64 before running the Nizlo MSI" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_agent_system_type#windows-agent-system-type" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-warning-evidence" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#second-technician-proof" />
-    <link rel="related" title="Decide whether a second pilot device is needed" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_plan_decision#after-first-endpoint" />
-    <link rel="related" title="Resume first-device setup after starting on your phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=mobile_setup_recovery#mobile-first-device" />
-    <link rel="related" title="Resume first-device setup after signing in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=sign_in_recovery#resume-after-sign-in" />
-    <category term="evaluation" />
-    <category term="activation" />
-    <category term="first endpoint" />
-    <summary>Resume in your existing workspace. When one operator requests the installer and another runs setup, use the worked handoff to confirm the file reached the pilot device and assign the first check-in.</summary>
-    <link rel="related" title="Resume if no installer file saved" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=prepared_no_file#prepared-without-download" />
   </entry>
   <entry>
     <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
