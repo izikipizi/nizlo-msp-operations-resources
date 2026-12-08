@@ -100,6 +100,21 @@
       a {
         color: #70e2e6;
       }
+      .table-scroll {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      caption, th, td {
+        padding: 0.5rem;
+        text-align: left;
+        vertical-align: top;
+      }
+      th, td {
+        border-bottom: 1px solid var(--line);
+      }
       h1,
       h2 {
         line-height: 1.15;
@@ -288,7 +303,18 @@
         <p>When correcting a listing, check the headline, comparison table, and calculator separately. Record the source URL, observation date, billing period and technician count so a later reader can reproduce the figure.</p>
         <h3 id="local-currency-rmm-listings">Display RMM prices in a local currency</h3>
         <p>The billing catalog reports <code>currency</code> as <code>USD</code>. For the one-technician Core RMM plan, use $59 as the monthly source amount and $590 as the separate yearly invoice amount. If your directory also shows an INR estimate, use the exchange rate on the date you checked it and label the result as an estimate.</p>
-        <p>For example, at an illustrative rate of ₹85 per US dollar, $59/month displays as about ₹5,015/month and $590/year displays as about ₹50,150/year, before taxes and fees. Keep the USD amounts and billing intervals visible beside the estimates. The separate $25/month Windows Backup subscription belongs in its own product entry.</p>
+        <p>At an illustrative rate of ₹85 per US dollar, the same conversion gives these distinct starting prices. Keep the original USD amount and billing period beside every estimate.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="directory-local-price-caption">
+          <table id="directory-local-price-check">
+            <caption id="directory-local-price-caption">USD product prices and illustrative INR equivalents before taxes and fees</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">Published price</th><th scope="col">Illustrative INR</th><th scope="col">Trial field</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Core RMM</th><td>$59/month or $590/year</td><td>₹5,015/month or ₹50,150/year</td><td>14 days for up to 10 RMM endpoints</td></tr>
+              <tr><th scope="row">Standalone Windows Backup</th><td>$25/month</td><td>₹2,125/month</td><td>No free trial</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For an RMM listing, use the Core row to populate the starting price, local estimate, and trial field. Use the Backup row for a standalone backup listing. Verify both products against their own <a href="#directory-rmm-pricing">RMM</a> and <a href="#directory-backup-pricing">Backup</a> pricing sources before publishing.</p>
         <p>After an update, check the RMM profile, local pricing page, alternatives table and pricing index for the same starting plan. If the pricing page publishes an <code>AggregateOffer</code>, verify that its <code>lowPrice</code> and <code>priceCurrency</code> match the visible RMM estimate for the same billing period. Verify that the website button goes to the <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=local_currency_rmm#plans">official RMM pricing page</a>.</p>
         <p>
           The <a href="https://www.msp-navigator.com/best/rmm-software">MSP Navigator RMM comparison</a>
