@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T02:40:59Z</updated>
+  <updated>2026-12-08T04:29:53Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -15,15 +15,15 @@
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_support_evidence&amp;utm_content=trial_support_response#trial-support-response" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=existing_trial#resume-existing-trial" />
+    <link rel="related" title="Test support response during a trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_support_evidence&amp;utm_content=trial_support_response#trial-support-response" />
     <link rel="related" title="Resume after saving the installer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=saved_installer_next_step#downloaded-installer-next-step" />
     <link rel="related" title="Verify the device checked in at the intended site" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment#first-endpoint-identity" />
     <link rel="related" title="Choose the first pilot device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection#choose-first-device" />
     <link rel="related" title="Match the first pilot device to the intended workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=pilot_platform_fit#pilot-platform-fit" />
-    <link rel="related" title="Resume setup in your existing Nizlo trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=existing_trial#resume-existing-trial" />
     <link rel="related" title="Choose a Windows device that can receive the update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_servicing#windows-update-eligible-pilot" />
     <link rel="related" title="Review a first-device handoff in a one-technician trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=single_seat_handoff#single-seat-trial-handoff" />
-    <updated>2026-12-08T02:40:59Z</updated>
+    <updated>2026-12-08T04:29:53Z</updated>
     <link rel="related" title="Check Windows x64 before running the Nizlo MSI" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_agent_system_type#windows-agent-system-type" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-warning-evidence" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#second-technician-proof" />
@@ -33,7 +33,7 @@
     <category term="evaluation" />
     <category term="activation" />
     <category term="first endpoint" />
-    <summary>Use a one-technician trial to test whether a colleague can understand the first-device evidence. Record whether the colleague needs their own console access, and leave the role check pending until both technicians have authorized accounts. Use a real pilot support case to measure the time to a useful reply and to verified recovery.</summary>
+    <summary>Resume the trial in the workspace you already created. Start with Account security and guided setup if you have no installer. If you requested or downloaded a package, verify what happened on the intended device and check Windows installer availability before opening a saved copy.</summary>
   </entry>
   <entry>
     <title>RMM alert fatigue cost calculator</title>
