@@ -50,6 +50,7 @@
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
     <p id="syncro-solo-example-context" class="hint" hidden>These USD examples start with one technician and 150 endpoints. Change the count to 165 if fifteen servers are in addition to the 150, then compare monthly and annualized recurring costs. The month-to-month example shows a one-month commitment and projects a full year at the same rate. The annual example assumes twelve monthly invoices. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-msp-monthly-invoice-vs-annual-term">Review the billing terms and source</a>.</p>
+    <p id="nizlo-core-solo-annual-context" class="hint" hidden>This Nizlo Core quote starts with 150 managed devices and one technician. The $590 fee is paid annually upfront. The displayed monthly equivalent is for comparison. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-annual-rmm-invoice">Compare the first invoice and 12-month totals</a>.</p>
     <p id="mixed-fleet-example-context" class="hint" hidden>These USD examples compare Level's monthly peak device pricing with two monthly Syncro Core seats. Include servers in the managed count. Add the cost of any tools you would keep and compare the resulting totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even">See the published rates and assumptions</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
@@ -310,6 +311,7 @@ const examples = new Map([
   ["core-two-technicians-inr", {
     ...fiftyDeviceExample, "technicians": 2, "base": 5015, "tech-rate": 850, "term": 1,
   }],
+  ["nizlo-core-solo-annual", { ...yearlyCoreWorkspaceExample, "endpoints": 150, "technicians": 1 }],
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["first-year-quote-retained-support-50", { ...fiftyDeviceExample, "base": 140, "addon-flat": 40, "one-time": 300 }],
   ["first-year-quote-retained-deployment-50", { ...fiftyDeviceExample, "base": 155, "addon-flat": 35, "one-time": 300 }],
@@ -385,10 +387,11 @@ const goreloBillingNote = isGoreloRoleExample
     : "Monthly billing example. The 12-month total assumes the same seat mix and rates."
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
-const unlimitedEndpointExamples = new Set(["suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
+const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
+const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
-const usesSourceUsd = isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
+const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || (usesSourceUsd && "USD") || null;
@@ -419,6 +422,7 @@ document.getElementById("suite-backup-context").hidden = !isSuiteBackupExample;
 document.getElementById("suite-backup-field").hidden = !isSuiteBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
 document.getElementById("syncro-solo-example-context").hidden = !isSyncroSoloExample;
+document.getElementById("nizlo-core-solo-annual-context").hidden = !isNizloCoreSoloAnnual;
 document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExample;
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("retained-support-example-context").hidden = exampleName !== "first-year-quote-retained-support-50";
