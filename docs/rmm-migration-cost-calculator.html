@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that compares first-year RMM costs for staying and switching, then estimates recurring savings, ROI, and payback after cutover.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-08","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Migration labor estimate","Implementation fee estimate","Platform overlap estimate","Monthly cost delta","First-year cash comparison","12-month ROI after cutover","36-month net value","Payback estimate"]
 }</script>
@@ -41,7 +41,9 @@
   <form class="panel" id="calculator-form">
     <h2>Enter your assumptions</h2><p class="hint">Use complete platform costs. Count each subscription once. Add any fees and labor that apply to your move.</p>
     <p class="hint">If a quote is annual, divide the recurring total by 12 for the monthly input and record the amount due at signing separately. For example, $2,040 prepaid is $170 per month in this model and $2,040 due upfront. Use the <a data-trial-campaign href="rmm-vendor-exit-plan-checklist.html#normalize-replacement-quotes">worked workstation and server quote comparison</a> to include required add-ons first.</p>
+    <p class="hint"><a href="?example=retained-reporting#calculator-form">Load the retained reporting tool example</a>.</p>
     <p class="hint" id="scenario-note" hidden>Atera to Syncro example for two technicians and one paid month of overlap. The Atera input uses a dated price snapshot. Replace both subscription inputs with your actual quotes or invoices, then add labor, fees, and retained tools.</p>
+    <p class="hint" id="retained-reporting-note" hidden>Fictional example with a $50 monthly reporting tool that remains in use and two months of overlap. The new stack saves $70 per month after cutover, but switching costs $360 more over the first 12 months. Replace each figure with your approved quote or estimate.</p>
     <div class="fields">
       <div class="field"><label for="current">Current monthly platform cost <span class="sub">RMM plus required modules</span></label><input id="current" type="number" min="0" step="0.01" value="600" inputmode="decimal" /></div>
       <div class="field"><label for="target">Target monthly platform cost <span class="sub">Target RMM plus required modules</span></label><input id="target" type="number" min="0" step="0.01" value="350" inputmode="decimal" /></div>
@@ -96,10 +98,12 @@
 <script>
 (() => {
   const ids = ["current","target","retained","overlap","hours","rate","fees"];
-  const ateraToSyncro = new URLSearchParams(window.location.search).get("example") === "atera-syncro";
-  const defaults = ateraToSyncro
-    ? {current:278,target:318,retained:0,overlap:1,hours:0,rate:0,fees:0}
-    : {current:600,target:350,retained:75,overlap:1,hours:48,rate:65,fees:500};
+  const example = new URLSearchParams(window.location.search).get("example");
+  const examples = new Map([
+    ["atera-syncro", {current:278,target:318,retained:0,overlap:1,hours:0,rate:0,fees:0}],
+    ["retained-reporting", {current:300,target:180,retained:50,overlap:2,hours:6,rate:75,fees:150}],
+  ]);
+  const defaults = examples.get(example) ?? {current:600,target:350,retained:75,overlap:1,hours:48,rate:65,fees:500};
   const money = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
   const number = id => Math.max(0, Number(document.getElementById(id).value) || 0);
   let summary = "";
@@ -150,7 +154,8 @@
   }
   document.getElementById("reset").addEventListener("click",resetExample);
   document.getElementById("copy").addEventListener("click",async event=>{try{await navigator.clipboard.writeText(summary);event.currentTarget.textContent="Copied";setTimeout(()=>event.currentTarget.textContent="Copy summary",1400);}catch{event.currentTarget.textContent="Copy unavailable";}});
-  document.getElementById("scenario-note").hidden = !ateraToSyncro;
+  document.getElementById("scenario-note").hidden = example !== "atera-syncro";
+  document.getElementById("retained-reporting-note").hidden = example !== "retained-reporting";
   resetExample();
 })();
 </script><script src="assets/trial-campaign.js" defer></script></body></html>
