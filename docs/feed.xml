@@ -6,12 +6,50 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T00:25:44Z</updated>
+  <updated>2026-12-08T02:11:45Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM alert fatigue cost calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fatigue_cost_calculator&amp;utm_content=worked_example#review-cost-example" />
+    <updated>2026-12-08T02:11:45Z</updated>
+    <category term="monitoring" />
+    <category term="alerts" />
+    <category term="calculator" />
+    <summary>Load a 400-alert example, edit your review assumptions, and check the modeled hours and labor costs. Use the linked pilot evidence table before counting any reduction as recovered capacity.</summary>
+  </entry>
+  <entry>
+    <title>RMM evaluation scorecard and comparison template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
+    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
+    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
+    <updated>2026-12-08T02:11:45Z</updated>
+    <category term="selection" />
+    <category term="evaluation" />
+    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
+    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested. The scorecard now shows the share of assigned weight you have evidence for while the overall result remains pending.</summary>
+  </entry>
+  <entry>
+    <title>RMM security checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
+    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
+    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
+    <updated>2026-12-08T02:11:45Z</updated>
+    <category term="security" />
+    <category term="RMM" />
+    <category term="template" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
+    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. A worked example shows how to hold rollout when the test alert reaches the wrong queue, then verify the retest.</summary>
+  </entry>
   <entry>
     <title>RMM quote normalization calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
@@ -24,12 +62,13 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html#endpoint-growth-example" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#renewal-cap-example" />
     <link rel="related" title="Plan a live test after comparing quotes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=pilot_readiness#pilot-after-quote" />
-    <updated>2026-12-08T00:25:44Z</updated>
+    <updated>2026-12-08T02:11:45Z</updated>
     <category term="pricing" />
     <category term="quote" />
     <category term="calculator" />
     <link rel="related" title="Check whether required add-ons use the same device minimum" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_addon_billing_basis#addon-billing-basis" />
-    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced. Two presets compare add-ons charged on managed devices or the full device commitment.</summary>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=minimum_discount_order#minimum-after-discount" />
+    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced. Two presets compare add-ons charged on managed devices or the full device commitment. Choose whether the monthly spending minimum applies before or after a discount. The exported row records the order.</summary>
   </entry>
   <entry>
     <title>What a second technician does to a first-year RMM quote</title>
@@ -502,18 +541,6 @@
     <summary>Rehearse an iPhone technician handoff with the Nizlo app and its separate remote viewer. Verify the workspace, test device, and access permissions before opening a remote session.</summary>
   </entry>
   <entry>
-    <title>RMM evaluation scorecard and comparison template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
-    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
-    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
-    <updated>2026-12-07T02:03:31Z</updated>
-    <category term="selection" />
-    <category term="evaluation" />
-    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
-    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested.</summary>
-  </entry>
-  <entry>
     <title>Nizlo RMM Preise in USD und Testphase</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de#euro-budget" />
@@ -794,20 +821,6 @@
     <summary>Build an adjustable six-phase MSP client onboarding timeline that skips weekends and entered customer blackout dates. Export phase date ranges as CSV or calendar events and confirm the evidence and approvals before go-live.</summary>
   </entry>
   <entry>
-    <title>RMM security checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
-    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
-    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
-    <updated>2026-11-27T13:54:03Z</updated>
-    <category term="security" />
-    <category term="RMM" />
-    <category term="template" />
-    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist.</summary>
-  </entry>
-  <entry>
     <title>RMM contract renewal deadline calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html" />
@@ -918,16 +931,6 @@
     <category term="staffing" />
     <category term="calculator" />
     <summary>Model monthly MSP support demand, required technician FTE, capacity surplus or deficit, endpoints per technician, and an estimated next-hire threshold using local workload assumptions.</summary>
-  </entry>
-  <entry>
-    <title>RMM alert fatigue cost calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-fatigue-cost-calculator.html" />
-    <updated>2026-11-22T00:00:00Z</updated>
-    <category term="monitoring" />
-    <category term="alerts" />
-    <category term="calculator" />
-    <summary>Estimate RMM alert-review hours, labor cost, duplicate and non-actionable noise cost, actionable yield, and recoverable capacity from a bounded tuning target.</summary>
   </entry>
   <entry>
     <title>Minimum cybersecurity stack for small MSP clients</title>
