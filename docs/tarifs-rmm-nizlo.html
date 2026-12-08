@@ -63,6 +63,7 @@
     <h1>Tarifs Nizlo RMM en dollars et essai de 14 jours</h1>
     <p>Nizlo Core coûte <strong>59 USD par mois</strong> et Scale <strong>79 USD par mois</strong> par espace de travail. Chaque forfait RMM payant comprend un technicien et un nombre illimité de postes gérés. Chaque technicien supplémentaire coûte 10 USD par mois.</p>
     <p>Ce guide est publié par Nizlo. Vérifiez les montants et la devise sur la <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=pricing_reference" hreflang="en">page officielle des tarifs (en anglais)</a>, puis le total avant paiement.</p>
+    <p><a href="#budget-supervision-pme">Calculer le budget de supervision d’une PME</a> en tenant compte des outils que vous conservez.</p>
     <section aria-labelledby="budget-deux-techniciens">
       <h2 id="budget-deux-techniciens">Budget pour deux techniciens</h2>
       <p>Avec le paiement annuel, chaque technicien supplémentaire coûte 100 USD par an. La colonne annuelle indique la somme payée d’avance. Pour établir un budget en euros, appliquez le taux de conversion de votre moyen de paiement et ajoutez les frais et taxes applicables.</p>
@@ -77,6 +78,24 @@
         </table>
       </div>
       <p>Ouvrez un total sur douze mois dans le calculateur en anglais pour modifier le nombre de techniciens ou ajouter les coûts des outils que vous conservez.</p>
+    </section>
+    <section aria-labelledby="budget-supervision-pme">
+      <h2 id="budget-supervision-pme">Budget de supervision pour une PME Windows</h2>
+      <p>Pour comparer deux devis, séparez les fonctions et gardez le même périmètre. Dans cet exemple, deux techniciens gèrent les postes sous Windows avec un RMM. L’équipe conserve un outil pour le réseau et un autre pour centraliser les journaux. Les deux montants hors RMM sont des hypothèses à remplacer par vos factures.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="budget-supervision-pme">
+        <table>
+          <caption>Exemple de budget sur douze mois, en USD, hors taxes</caption>
+          <thead><tr><th scope="col">Poste de dépense</th><th scope="col">Par mois</th><th scope="col">Sur 12 mois</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Gestion des postes · Nizlo Core et deuxième technicien</th><td>69 USD</td><td>828 USD</td></tr>
+            <tr><th scope="row">Supervision des équipements réseau · hypothèse</th><td>24 USD</td><td>288 USD</td></tr>
+            <tr><th scope="row">Centralisation des journaux · hypothèse</th><td>18 USD</td><td>216 USD</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Total à périmètre constant</th><td>111 USD</td><td>1 332 USD</td></tr></tfoot>
+        </table>
+      </div>
+      <p>Avant de retirer une ligne de votre budget, testez le service qu’elle couvre. Faites remonter une alerte sur un poste Windows, vérifiez qu’une panne réseau atteint le bon destinataire, puis recherchez un événement dans les journaux sur la période de conservation requise. Assignez chaque alerte à un responsable. Ajoutez ensuite le temps d’exploitation, les frais de change et les taxes selon votre situation.</p>
+      <p><a href="#essai-rmm">Préparer le test sur un premier poste</a> ou <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html" hreflang="en">chiffrer les deux configurations dans le calculateur (en anglais)</a>.</p>
     </section>
     <section aria-labelledby="comparaison-medulla">
       <h2 id="comparaison-medulla">Comparer un devis Medulla pour 50 postes</h2>
