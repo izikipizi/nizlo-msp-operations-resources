@@ -6,11 +6,36 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T22:48:56Z</updated>
+  <updated>2026-12-08T22:59:02Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>What a second technician does to a first-year RMM quote</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=fathom_itsm_alternative&amp;utm_content=midyear_upgrade_quote#fathom-midyear-upgrade-quote" />
+    <link rel="related" title="Budget for a second technician on Fathom ITSM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=fathom_itsm_alternative&amp;utm_content=second_technician_cost#fathom-second-technician-cost" />
+    <link rel="related" title="Check MSP360 paid pricing and its volume threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_paid_pricing#msp360-paid-rmm-volume-pricing" />
+    <link rel="related" title="Check MSP360 Community Edition API access before budgeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_rmm_api_limit#msp360-free-rmm-api-limit" />
+    <link rel="related" title="Compare keeping RMM with bundling backup" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_backup_break_even&amp;utm_content=feed_entry#rmm-backup-break-even" />
+    <link rel="enclosure" type="text/csv" length="4335" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-11-26.csv" />
+    <link rel="related" type="text/html" href="https://github.com/izikipizi/nizlo-msp-operations-resources/releases/tag/rmm-pricing-2026-11-26" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#compare-two-vendor-quotes" />
+    <link rel="related" title="Check NinjaOne's published endpoint pricing benchmarks" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#ninjaone-pricing-examples" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_tier_limits#free-tier-billing-thresholds" />
+    <link rel="related" title="Compare peak-count invoices with month-end estimates" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_peak_invoice#migration-peak-invoice-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_alternative&amp;utm_content=two_technician_cost#atera-mixed-fleet-cost" />
+    <link rel="related" title="Compare workspace and per-endpoint quotes for 50 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workspace_break_even#workspace-break-even" />
+    <link rel="related" title="Compare hosted and self-hosted OpenFrame costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=openframe_quote_scope#openframe-hosted-vs-self-hosted-cost" />
+    <link rel="related" title="Confirm the billable fleet in a euro RMM quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_euro_quote_scope#mspcorex-free-threshold-quote" />
+    <link rel="related" title="Model a NetLock cloud switch with and without a credit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netlock_rmm_alternative&amp;utm_content=cloud_switch_budget#netlock-cloud-switch-budget" />
+    <link rel="related" title="Compare MSP360 paid trial terms and Community Edition" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#msp360-paid-trial-vs-community" />
+    <updated>2026-12-08T22:59:02Z</updated>
+    <category term="pricing" />
+    <category term="dataset" />
+    <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>
+  </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
@@ -249,30 +274,6 @@
     <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
     <summary>Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>What a second technician does to a first-year RMM quote</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=fathom_itsm_alternative&amp;utm_content=midyear_upgrade_quote#fathom-midyear-upgrade-quote" />
-    <link rel="related" title="Budget for a second technician on Fathom ITSM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=fathom_itsm_alternative&amp;utm_content=second_technician_cost#fathom-second-technician-cost" />
-    <link rel="related" title="Check MSP360 paid pricing and its volume threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_paid_pricing#msp360-paid-rmm-volume-pricing" />
-    <link rel="related" title="Check MSP360 Community Edition API access before budgeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_rmm_api_limit#msp360-free-rmm-api-limit" />
-    <link rel="related" title="Compare keeping RMM with bundling backup" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_backup_break_even&amp;utm_content=feed_entry#rmm-backup-break-even" />
-    <link rel="enclosure" type="text/csv" length="4335" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-11-26.csv" />
-    <link rel="related" type="text/html" href="https://github.com/izikipizi/nizlo-msp-operations-resources/releases/tag/rmm-pricing-2026-11-26" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#compare-two-vendor-quotes" />
-    <link rel="related" title="Check NinjaOne's published endpoint pricing benchmarks" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#ninjaone-pricing-examples" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_tier_limits#free-tier-billing-thresholds" />
-    <link rel="related" title="Compare peak-count invoices with month-end estimates" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_peak_invoice#migration-peak-invoice-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_alternative&amp;utm_content=two_technician_cost#atera-mixed-fleet-cost" />
-    <link rel="related" title="Compare workspace and per-endpoint quotes for 50 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workspace_break_even#workspace-break-even" />
-    <link rel="related" title="Compare hosted and self-hosted OpenFrame costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=openframe_quote_scope#openframe-hosted-vs-self-hosted-cost" />
-    <link rel="related" title="Confirm the billable fleet in a euro RMM quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_euro_quote_scope#mspcorex-free-threshold-quote" />
-    <link rel="related" title="Model a NetLock cloud switch with and without a credit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netlock_rmm_alternative&amp;utm_content=cloud_switch_budget#netlock-cloud-switch-budget" />
-    <updated>2026-12-08T17:02:27Z</updated>
-    <category term="pricing" />
-    <category term="dataset" />
-    <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>
   </entry>
   <entry>
     <title>RMM vs PSA software: differences, integration, and buyer checks</title>
