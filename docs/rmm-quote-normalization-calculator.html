@@ -55,6 +55,7 @@
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
     <p id="retained-deployment-example-context" class="hint" hidden>This hypothetical 50-endpoint quote uses a $155 monthly RMM fee, a $35 monthly deployment tool, and $300 one-time setup. If your pilot proves the RMM covers fresh installs, remove the deployment fee and compare the first-year totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#third-party-patching-quote-scope">Review the two-device test and quote assumptions</a>.</p>
+    <p id="n-sight-feature-example-context" class="hint" hidden>These fictional USD estimates use a $120 monthly RMM fee for 50 devices. Other required monthly fees contains the feature amount calculated on 20 charged units or 12 deployed units at $1.50 each. Edit that amount separately after reconciling the invoice. Project 12 months only if the charge is expected to stay the same. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#n-sight-invoice-feature-scope">Review the invoice and usage checks</a>.</p>
     <p id="suite-replacement-example-context" class="hint" hidden>These fictional USD quotes compare the whole stack for the same 50 devices. Enter the recurring total for all included and retained tools in Base platform fee. Put migration and any extra overlap charges in One-time fees. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#separate-rmm-from-suite">Review what to include in both quotes</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="medulla-example-context" class="hint" hidden>This example uses Medulla’s published monthly EUR rate before VAT. Edit the node count, then confirm coverage and any tools you need to retain. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#medulla-shared-vs-dedicated">Review the Shared and Dedicated quote assumptions</a>.</p>
@@ -315,6 +316,8 @@ const examples = new Map([
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["first-year-quote-retained-support-50", { ...fiftyDeviceExample, "base": 140, "addon-flat": 40, "one-time": 300 }],
   ["first-year-quote-retained-deployment-50", { ...fiftyDeviceExample, "base": 155, "addon-flat": 35, "one-time": 300 }],
+  ["n-sight-charged-feature-units", { ...fiftyDeviceExample, "base": 120, "addon-flat": 30 }],
+  ["n-sight-deployed-feature-units", { ...fiftyDeviceExample, "base": 120, "addon-flat": 18 }],
   ["selective-stack-replacement", { ...fiftyDeviceExample, "base": 540, "one-time": 180 }],
   ["full-stack-replacement", { ...fiftyDeviceExample, "base": 490, "one-time": 1200 }],
   ["suite-backup-8", {
@@ -391,7 +394,8 @@ const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
 const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
-const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample;
+const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
+const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || (usesSourceUsd && "USD") || null;
@@ -427,6 +431,7 @@ document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExa
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("retained-support-example-context").hidden = exampleName !== "first-year-quote-retained-support-50";
 document.getElementById("retained-deployment-example-context").hidden = exampleName !== "first-year-quote-retained-deployment-50";
+document.getElementById("n-sight-feature-example-context").hidden = !isNSightFeatureExample;
 document.getElementById("suite-replacement-example-context").hidden = !isSuiteReplacementExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 document.getElementById("medulla-example-context").hidden = !isMedullaExample;
