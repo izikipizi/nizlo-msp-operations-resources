@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-07",
+        "dateModified":"2026-12-08T13:52:57Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -199,6 +199,7 @@
         <p>A catalog match tells you that a package is listed. For the app you need, record the supported update channel and architecture, then collect separate evidence of detection, installation and the running version on an authorized pilot device.</p>
         <p>For example, target the same app update on 12 pilot devices. Eight run the approved version and pass the smoke test. Two have an install receipt and still need an app restart before you can check the running version. One installation failed and one device is offline. Report <strong>8 of 12 verified updates</strong> and keep the four open outcomes separate. Assign an owner and a next check to each, then use the <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">fleet coverage example</a> when reporting the broader rollout.</p>
         <p><a href="templates/third-party-app-patch-pilot.csv" download>Download the 12-device app patch pilot worksheet (CSV)</a>. Replace the example rows with your own devices and use one row per application and pilot device.</p>
+        <p>When you compare quotes, price fresh installation on a replacement device separately from updating a device that already has the app. If the pilot still needs a separate deployment tool, <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form">compare the first-year cost with and without that tool</a>. Use the cost of the tool you need to keep and include it once.</p>
         <p>If your existing tool will keep deploying third-party updates, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_first_device#nizlo-first-device">first-day Nizlo pilot plan</a> to test inventory, Windows Update, and endpoint check-in on that same device before expanding.</p>
         <h3 id="app-pilot-before-signup">Check fit before starting a Windows trial</h3>
         <p>Nizlo inventories installed applications and deploys updates through its Windows Update workflow. If deploying updates from a third-party catalog is a requirement, keep the existing app patching tool in the pilot. Give its operator responsibility for the app version and give the RMM operator responsibility for inventory freshness and Windows Update evidence.</p>
