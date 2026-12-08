@@ -6,33 +6,12 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T12:12:41Z</updated>
+  <updated>2026-12-08T13:19:25Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
-  <entry>
-    <title>MSP managed service margin calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
-    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
-    <updated>2026-12-08T12:12:41Z</updated>
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>Compare renewal quotes or model how many recurring customers a repair shop needs to cover its first RMM workspace. Load the two- and four-customer examples and replace the assumptions with your own costs.</summary>
-  </entry>
-  <entry>
-    <title xml:lang="fr">Budget de supervision informatique pour une PME Windows</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</id>
-    <link hreflang="fr" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=budget_supervision_pme#budget-supervision-pme" />
-    <link rel="related" hreflang="fr" title="Conditions de l’essai RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=essai_rmm#essai-rmm" />
-    <updated>2026-12-08T11:58:26Z</updated>
-    <category term="pricing" />
-    <summary xml:lang="fr">Un exemple sur douze mois distingue le prix du RMM pour deux techniciens, la supervision réseau et la centralisation des journaux. Les montants réseau et journaux sont des hypothèses à remplacer par vos factures.</summary>
-  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -71,13 +50,35 @@
     <link rel="related" title="Yearly Core estimate for two separately billed workspaces" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=core-two-workspaces-yearly&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization#calculator-form" />
     <link rel="related" title="Check agent mode against the billable device class" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=agent_mode_billing#agent-mode-billing-class" />
     <link rel="related" title="Reconcile N-sight add-on invoice quantities" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_quote_review&amp;utm_content=feature_commitment#n-sight-invoice-feature-scope" />
-    <updated>2026-12-08T11:36:02Z</updated>
+    <link rel="related" title="Quote third-party updates and fresh installs separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#third-party-patching-quote-scope" />
+    <updated>2026-12-08T13:19:25Z</updated>
     <category term="pricing" />
     <category term="selection" />
     <category term="template" />
     <link rel="related" title="Compare cash due at cutover with the first-year total" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_prepayment#annual-prepayment-cash" />
     <link rel="related" title="Compare the cost after an introductory RMM discount" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_intro_quote_renewal#intro-price-renewal-crossover" />
-    <summary>Check whether a workstation can be billed as a server after its agent mode changes. The worked example separates agent mode, device counts and the rate on the invoice. Compare that with the existing seasonal technician and annual cash-flow examples.</summary>
+    <summary>Check whether a workstation can be billed as a server after its agent mode changes. The worked example separates agent mode, device counts and the rate on the invoice. Check whether a required third-party application needs a retained deployment tool for fresh installation on replacement devices.</summary>
+  </entry>
+  <entry>
+    <title>MSP managed service margin calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
+    <updated>2026-12-08T12:12:41Z</updated>
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Compare renewal quotes or model how many recurring customers a repair shop needs to cover its first RMM workspace. Load the two- and four-customer examples and replace the assumptions with your own costs.</summary>
+  </entry>
+  <entry>
+    <title xml:lang="fr">Budget de supervision informatique pour une PME Windows</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</id>
+    <link hreflang="fr" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=budget_supervision_pme#budget-supervision-pme" />
+    <link rel="related" hreflang="fr" title="Conditions de l’essai RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=essai_rmm#essai-rmm" />
+    <updated>2026-12-08T11:58:26Z</updated>
+    <category term="pricing" />
+    <summary xml:lang="fr">Un exemple sur douze mois distingue le prix du RMM pour deux techniciens, la supervision réseau et la centralisation des journaux. Les montants réseau et journaux sont des hypothèses à remplacer par vos factures.</summary>
   </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
