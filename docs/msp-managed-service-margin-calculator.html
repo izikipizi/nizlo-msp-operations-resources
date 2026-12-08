@@ -51,6 +51,16 @@
     </div>
     <p class="hint">Using the example fills in the calculator below. You can change every input.</p>
   </section>
+  <section class="panel" aria-labelledby="repair-shop-workspace-break-even">
+    <h2 id="repair-shop-workspace-break-even">How many managed customers cover a repair shop’s first RMM workspace?</h2>
+    <p>Extend the first-customer example with the same ten authorized workstations per customer. Each customer pays $80 per month and adds $48 in recurring labor and separate tool costs. The $59 monthly Core subscription is a shared workspace cost. Use one workspace only where the arrangement and customer separation fit your service.</p>
+    <p>Two similar customers bring in <strong>$160 per month</strong> and cost <strong>$155</strong>, leaving $5 in modeled contribution, or 3.1%. At that volume, a 20% margin target requires at least <strong>$96.88 per customer per month</strong> if the service charges only a base fee. If the fee stays at $80, four similar customers bring in $320 and cost $251, leaving $69, or 21.6%.</p>
+    <p>These figures omit unmeasured costs. Recheck the time you spend on alerts, maintenance, and reporting after each onboarding. Include a second technician or a retained ticketing tool as soon as the service needs it.</p>
+    <div class="actions">
+      <button class="button" type="button" id="load-two-workspace-clients">Load two managed customers</button>
+      <button class="button" type="button" id="load-four-workspace-clients">Load four managed customers</button>
+    </div>
+  </section>
   <section class="panel" aria-labelledby="scope-heading"><h2 id="scope-heading">Service scope and revenue</h2><p class="hint">Use one representative service tier. Keep taxes and one-time project revenue out unless you deliberately want them in this model.</p><div class="fields">
     <div class="field"><label for="endpoints">Managed endpoints<span class="sub">Devices covered by the recurring service</span></label><input id="endpoints" type="number" min="1" step="1" value="100" /></div>
     <div class="field"><label for="clients">Managed clients<span class="sub">Customer organizations in this tier</span></label><input id="clients" type="number" min="1" step="1" value="10" /></div>
@@ -127,6 +137,21 @@ document.getElementById("load-first-client").addEventListener("click", () =>
 );
 document.getElementById("load-first-workspace").addEventListener("click", () =>
   loadExample({ ...firstClientExample, fixedCost: 59 })
+);
+function loadWorkspaceGrowthExample(clients) {
+  loadExample({
+    ...firstClientExample,
+    endpoints: clients * firstClientExample.endpoints,
+    clients,
+    fixedCost: 59,
+    targetMargin: 20,
+  });
+}
+document.getElementById("load-two-workspace-clients").addEventListener("click", () =>
+  loadWorkspaceGrowthExample(2)
+);
+document.getElementById("load-four-workspace-clients").addEventListener("click", () =>
+  loadWorkspaceGrowthExample(4)
 );
 document.getElementById("load-current-renewal").addEventListener("click", () =>
   loadExample(currentRenewalExample)
