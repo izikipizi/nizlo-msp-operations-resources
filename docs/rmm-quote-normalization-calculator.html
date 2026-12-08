@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-08T13:48:34Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-08T21:54:55Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -55,6 +55,7 @@
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
     <p id="screenconnect-concurrent-context" class="hint" hidden>These USD examples use ScreenConnect’s standalone annual support rates. Enter the peak number of simultaneous technicians in Total technicians. The annual technician fee is $564 on Standard or $684 on Premium. The monthly amount is an equivalent. The 50 endpoints are used to show cost per device and do not affect the license bill. Verify each technician’s session limit and any bundled price separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#remote-support-concurrent-technicians">Review the shift and session assumptions</a>.</p>
+    <p id="fathom-role-example-context" class="hint" hidden>These USD examples use annual Fathom Core billing at $1,308 per technician. The mixed example puts the collaborator’s $19 monthly equivalent in Other required monthly fees. Delete that fee and add a technician if the role requires endpoint management. The 50 endpoints are for comparison and do not affect the seat bill. <a data-trial-campaign href="public-rmm-pricing-dataset.html#fathom-collaborator-or-technician">Review the role limits and published rates</a>.</p>
     <p id="retained-deployment-example-context" class="hint" hidden>This hypothetical 50-endpoint quote uses a $155 monthly RMM fee, a $35 monthly deployment tool, and $300 one-time setup. If your pilot proves the RMM covers fresh installs, remove the deployment fee and compare the first-year totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#third-party-patching-quote-scope">Review the two-device test and quote assumptions</a>.</p>
     <p id="n-sight-feature-example-context" class="hint" hidden>These fictional USD estimates use a $120 monthly RMM fee for 50 devices. Other required monthly fees contains the feature amount calculated on 20 charged units or 12 deployed units at $1.50 each. Edit that amount separately after reconciling the invoice. Project 12 months only if the charge is expected to stay the same. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#n-sight-invoice-feature-scope">Review the invoice and usage checks</a>.</p>
     <p id="suite-replacement-example-context" class="hint" hidden>These fictional USD quotes compare the whole stack for the same 50 devices. Enter the recurring total for all included and retained tools in Base platform fee. Put migration and any extra overlap charges in One-time fees. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#separate-rmm-from-suite">Review what to include in both quotes</a>.</p>
@@ -299,7 +300,15 @@ const mixedFleetExamples = new Map([
   ["level-165-devices", { ...fiftyDeviceExample, "endpoints": 165, "technicians": 2, "endpoint-rate": 2, "term": 1 }],
   ["syncro-core-2-seats", { ...fiftyDeviceExample, "endpoints": 150, "technicians": 2, "base": 159, "tech-rate": 159, "term": 1 }],
 ]);
+const fathomCoreAnnual = {
+  ...fiftyDeviceExample, "included-techs": 0, "tech-rate": 1308, "tech-rate-period": "year",
+};
+const fathomRoleExamples = new Map([
+  ["fathom-core-tech-and-collaborator", { ...fathomCoreAnnual, "technicians": 1, "addon-flat": 19 }],
+  ["fathom-core-two-technicians", { ...fathomCoreAnnual, "technicians": 2 }],
+]);
 const examples = new Map([
+  ...fathomRoleExamples,
   ...goreloSeatExamples,
   ...billingUnitExamples,
   ...retainedToolExamples,
@@ -398,13 +407,17 @@ const goreloBillingNote = isGoreloRoleExample
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
-const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
 const isScreenConnectConcurrentExample = exampleName === "screenconnect-standard-concurrent" ||
   exampleName === "screenconnect-premium-concurrent";
+const isFathomRoleExample = fathomRoleExamples.has(exampleName);
+const fathomRoleNote = isFathomRoleExample
+  ? " Fathom Core annual example. The mixed preset enters collaborator cost as a monthly equivalent in required add-ons. Confirm the actual roles and billing terms."
+  : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
-const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample;
+const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || (usesSourceUsd && "USD") || null;
@@ -440,6 +453,7 @@ document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExa
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("retained-support-example-context").hidden = exampleName !== "first-year-quote-retained-support-50";
 document.getElementById("screenconnect-concurrent-context").hidden = !isScreenConnectConcurrentExample;
+document.getElementById("fathom-role-example-context").hidden = !isFathomRoleExample;
 document.getElementById("retained-deployment-example-context").hidden = exampleName !== "first-year-quote-retained-deployment-50";
 document.getElementById("n-sight-feature-example-context").hidden = !isNSightFeatureExample;
 document.getElementById("suite-replacement-example-context").hidden = !isSuiteReplacementExample;
@@ -513,7 +527,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}`,
+   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
