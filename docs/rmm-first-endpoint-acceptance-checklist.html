@@ -17,7 +17,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"RMM first-endpoint pilot acceptance checklist",
 "description":"A vendor-neutral CSV with five evidence gates for accepting the first endpoint in an RMM pilot: identity, controlled alerting, authorized action receipts, patch reconciliation, and clean removal.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T05:20:02Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM pilot checklist","RMM proof of concept","first endpoint","RMM acceptance criteria","MSP software evaluation"],
 "variableMeasured":["Acceptance gate","Success criterion","Evidence","Stop condition","Owner","Status"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-endpoint-acceptance.csv","encodingFormat":"text/csv"},
@@ -78,11 +78,11 @@
 </section>
 <section class="note" aria-labelledby="first-workflow-proof">
 <h2 id="first-workflow-proof">Prove the first read-only workflow</h2>
-<p>Start with an authorized Windows test device whose name, customer, and site you have already checked. In Nizlo, select <strong>Check Windows uptime</strong> in the script library. Confirm the target count is one before you run it.</p>
-<p>In Runs, open the same job and check that it completed successfully on the intended device and returned a boot timestamp. Save the job ID, target, completion time, and result in the pilot record. If the job stays queued, returns no timestamp, or ran on a different endpoint, hold the rollout until you can repeat the check successfully. See the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_workflow_proof#product-tour">Nizlo product walkthrough</a>.</p>
+<p>Start with an authorized Windows test device whose name, customer, and site you have already checked. In Nizlo, <a href="https://app.nizlo.com/devices?status=ONLINE">open Devices</a> and select that endpoint. Open <strong>More actions</strong>, choose <strong>Run saved script</strong>, and select <strong>Check Windows uptime</strong>. Check the device name in the review before queuing the script.</p>
+<p>In <strong>Device jobs</strong>, open the same job and check that it completed successfully on the intended device and returned a boot timestamp. Save the job ID, target, completion time, and result in the pilot record. If the job stays queued, returns no timestamp, or ran on a different endpoint, hold the rollout until you can repeat the check successfully. See the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_workflow_proof#product-tour">Nizlo product walkthrough</a>.</p>
 <h3 id="first-workflow-next-step">What to do when the first job is missing or incomplete</h3>
 <ul>
-<li><strong>No job in Runs.</strong> Confirm the workspace, target device and selected script. If nobody started the check, run the approved read-only task on that one device.</li>
+<li><strong>No job in Device jobs.</strong> Confirm the workspace, target device and selected script. If nobody started the check, run the approved read-only task on that one device.</li>
 <li><strong>Job is queued or running.</strong> Keep the original job ID and check whether the device has reported again since the job was created. Review its state before sending another run.</li>
 <li><strong>Job failed, timed out, or returned the wrong result.</strong> Save the first outcome and any error, then use the <a data-trial-campaign href="rmm-script-not-running-job-stuck-troubleshooting-checklist.html">job troubleshooting checklist</a> to check the target and execution context. Repeat the approved read-only task after correcting the specific issue.</li>
 </ul>
