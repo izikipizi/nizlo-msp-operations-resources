@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T04:29:53Z</updated>
+  <updated>2026-12-08T05:01:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -16,6 +16,7 @@
     <title>RMM trial first 24 hours plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=existing_trial#resume-existing-trial" />
+    <link rel="related" title="Sign back in to the existing trial workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_resume&amp;utm_content=return_to_existing_workspace#return-to-existing-workspace" />
     <link rel="related" title="Test support response during a trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_support_evidence&amp;utm_content=trial_support_response#trial-support-response" />
     <link rel="related" title="Resume after saving the installer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=saved_installer_next_step#downloaded-installer-next-step" />
     <link rel="related" title="Verify the device checked in at the intended site" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_site_assignment#first-endpoint-identity" />
@@ -23,7 +24,7 @@
     <link rel="related" title="Match the first pilot device to the intended workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=pilot_platform_fit#pilot-platform-fit" />
     <link rel="related" title="Choose a Windows device that can receive the update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_servicing#windows-update-eligible-pilot" />
     <link rel="related" title="Review a first-device handoff in a one-technician trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_first_24_hours&amp;utm_content=single_seat_handoff#single-seat-trial-handoff" />
-    <updated>2026-12-08T04:29:53Z</updated>
+    <updated>2026-12-08T05:01:30Z</updated>
     <link rel="related" title="Check Windows x64 before running the Nizlo MSI" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_device_selection&amp;utm_content=windows_agent_system_type#windows-agent-system-type" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#installer-warning-evidence" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html#second-technician-proof" />
@@ -33,7 +34,7 @@
     <category term="evaluation" />
     <category term="activation" />
     <category term="first endpoint" />
-    <summary>Resume the trial in the workspace you already created. Start with Account security and guided setup if you have no installer. If you requested or downloaded a package, verify what happened on the intended device and check Windows installer availability before opening a saved copy.</summary>
+    <summary>Resume the trial in the workspace you already created. Use the original sign-in method to return to it. Start with Account security and guided setup if you have no installer. If you requested or downloaded a package, verify what happened on the intended device and check Windows installer availability before opening a saved copy.</summary>
   </entry>
   <entry>
     <title>RMM alert fatigue cost calculator</title>
@@ -383,10 +384,11 @@
     <summary>Recover from an invalid code during first-time authenticator setup, then return to agent setup in the existing workspace. The checklist also covers missing downloads, installer failures and the first device check-in.</summary>
   </entry>
   <entry>
-    <title>Test an open-alert report against customer inventory</title>
+    <title>Set up your first read-only RMM device request</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
     <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=first_device_read_setup#first-device-read-setup" />
+    <link rel="related" title="Test an open-alert report against customer inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
     <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
     <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
     <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
@@ -395,11 +397,11 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
     <link rel="related" title="Check workspace and technician prices in the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog#public-plan-catalog-price-check" />
-    <updated>2026-12-07T11:23:18Z</updated>
+    <updated>2026-12-08T05:01:30Z</updated>
     <category term="integration" />
     <category term="security" />
     <category term="checklist" />
-    <summary>Verify the billing unit, interval and extra technician charge before quoting a Nizlo price. The public catalog example shows a two-technician workspace, with separate monthly and yearly totals. The checklist also covers authorized operational reads and synthetic reporting fixtures.</summary>
+    <summary>Use an approved trial workspace and a token limited to reading device inventory. Verify your first device result, then revoke the pilot token. The checklist also covers alert reports, client mapping, and plan pricing.</summary>
   </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
