@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T06:16:49Z</updated>
+  <updated>2026-12-08T06:49:26Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM vendor due-diligence evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_report_scope#soc2-rmm-report-scope" />
+    <link rel="related" title="Verify hosting region by RMM service and data type" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=hosting_region_evidence#rmm-hosting-region-evidence" />
+    <link rel="related" title="Check evidence for carved-out RMM recording storage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=recording_storage_evidence#soc2-subservice-storage-evidence" />
+    <updated>2026-12-08T06:49:26Z</updated>
+    <category term="vendor-risk" />
+    <category term="due-diligence" />
+    <category term="template" />
+    <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
+  </entry>
   <entry>
     <title>RMM vendor exit plan checklist and evidence register</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
@@ -130,17 +142,6 @@
     <category term="pricing" />
     <category term="dataset" />
     <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>
-  </entry>
-  <entry>
-    <title>RMM vendor due-diligence evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_report_scope#soc2-rmm-report-scope" />
-    <link rel="related" title="Verify hosting region by RMM service and data type" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=hosting_region_evidence#rmm-hosting-region-evidence" />
-    <updated>2026-12-07T22:37:23Z</updated>
-    <category term="vendor-risk" />
-    <category term="due-diligence" />
-    <category term="template" />
-    <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
   </entry>
   <entry>
     <title>RMM implementation checklist and rollout plan template</title>
