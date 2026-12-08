@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-07","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-08","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -63,6 +63,9 @@
     <li><strong>Check coverage.</strong> Use enough approved pilot devices to cross a page boundary. Reconcile unique device IDs against the expected inventory. Flag a scan that changes mid-run for review before sending the report.</li>
     <li><strong>Check customer grouping.</strong> Include two test customers with the same display name and group by stable customer ID. Preserve only the fields the reviewer needs.</li>
   </ul>
+  <h3 id="seven-day-check-in-cutoff">Reproduce a seven-day check-in cutoff</h3>
+  <p>Freeze a fictional report at 08:00 UTC on December 8. The seven-day cutoff is 08:00 UTC on December 1. A device seen at 08:01 on December 1 is newer than the cutoff. Devices seen at 08:00 or 07:59 meet the cutoff. Keep a device that has never checked in visible as a separate condition so the reviewer can distinguish it from an older check-in.</p>
+  <p>The <a href="https://github.com/Servosity/msp-skills/pull/520">proposed Servosity MSP Skills contribution</a> is an open pull request. Its offline example includes the two devices at or before the cutoff and the never-seen device. It retains the missing timestamp and keeps two identically named customers separate by ID. This example can be checked without a token. A real pilot still needs an authorized device read and inventory reconciliation.</p>
   <h3 id="stale-device-paging-drift">Catch a duplicate across pages before reporting</h3>
   <p>In a synthetic test with four expected devices and a page size of two, page 1 returns A and B. Page 2 returns B and D after the inventory changes. Both pages still report a total of four, but only three distinct IDs were collected and C is missing. Mark the scan incomplete. Retest against the approved inventory roster before publishing a stale-device count, and retain the scan time and the duplicate or missing IDs. An unchanged total alone does not establish completeness.</p>
   <p>The <a href="https://github.com/WYRE-AI/msp-claude-plugins/pull/258">merged WYRE design review</a> documents this reporting boundary for Nizlo’s proposed read-only integration. The example can be used to test a report independently of any marketplace package.</p>
