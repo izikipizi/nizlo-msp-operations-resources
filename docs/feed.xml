@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T23:09:16Z</updated>
+  <updated>2026-12-08T23:11:53Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -20,7 +20,7 @@
     <link rel="related" title="Check MSP360 paid pricing and its volume threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_paid_pricing#msp360-paid-rmm-volume-pricing" />
     <link rel="related" title="Check MSP360 Community Edition API access before budgeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_rmm_api_limit#msp360-free-rmm-api-limit" />
     <link rel="related" title="Compare keeping RMM with bundling backup" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_backup_break_even&amp;utm_content=feed_entry#rmm-backup-break-even" />
-    <link rel="enclosure" type="text/csv" length="4335" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-11-26.csv" />
+    <link rel="enclosure" type="text/csv" length="4631" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-12-08.csv" />
     <link rel="related" type="text/html" href="https://github.com/izikipizi/nizlo-msp-operations-resources/releases/tag/rmm-pricing-2026-11-26" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#compare-two-vendor-quotes" />
     <link rel="related" title="Check NinjaOne's published endpoint pricing benchmarks" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#ninjaone-pricing-examples" />
@@ -32,7 +32,7 @@
     <link rel="related" title="Confirm the billable fleet in a euro RMM quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_euro_quote_scope#mspcorex-free-threshold-quote" />
     <link rel="related" title="Model a NetLock cloud switch with and without a credit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netlock_rmm_alternative&amp;utm_content=cloud_switch_budget#netlock-cloud-switch-budget" />
     <link rel="related" title="Compare MSP360 paid trial terms and Community Edition" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#msp360-paid-trial-vs-community" />
-    <updated>2026-12-08T23:09:16Z</updated>
+    <updated>2026-12-08T23:11:53Z</updated>
     <category term="pricing" />
     <category term="dataset" />
     <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>

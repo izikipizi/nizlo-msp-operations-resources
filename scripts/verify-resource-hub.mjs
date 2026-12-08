@@ -182,6 +182,7 @@ const expectedPackagePaths = new Set(
 );
 expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-11-02.csv");
 expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-11-26.csv");
+expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-12-08.csv");
 for (const path of expectedPackagePaths) {
   if (!packagePaths.has(path))
     errors.push(`docs/datapackage.json: missing ${path}`);
