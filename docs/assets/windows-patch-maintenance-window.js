@@ -167,17 +167,34 @@ document.getElementById("copy").addEventListener("click", async () => {
   }
 });
 
-document.getElementById("load-intune-kiosk-pilot").addEventListener("click", () => {
-  const example = {
-    endpoints: 10, batch: 10, concurrency: 10, window: 120,
-    download: 0, install: 16, reboot: 12, validation: 9,
-    failure: 10, retry: 15, reserve: 10,
-  };
+function loadExample(example) {
   for (const [field, value] of Object.entries(example)) {
     inputs[field].value = String(value);
   }
   update();
   document.getElementById("result-heading").focus();
+}
+
+document.getElementById("load-intune-kiosk-pilot").addEventListener("click", () => {
+  loadExample({
+    endpoints: 10, batch: 10, concurrency: 10, window: 120,
+    download: 0, install: 16, reboot: 12, validation: 9,
+    failure: 10, retry: 15, reserve: 10,
+  });
+});
+
+const lastWave = {
+  endpoints: 4, batch: 4, concurrency: 4, window: 50,
+  download: 0, install: 15, validation: 8,
+  failure: 0, retry: 0, reserve: 10,
+};
+
+document.getElementById("load-last-wave-normal").addEventListener("click", () => {
+  loadExample({ ...lastWave, reboot: 12 });
+});
+
+document.getElementById("load-last-wave-delayed").addEventListener("click", () => {
+  loadExample({ ...lastWave, reboot: 20 });
 });
 
 update();
