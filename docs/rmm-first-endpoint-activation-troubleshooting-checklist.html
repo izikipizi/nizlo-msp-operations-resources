@@ -298,6 +298,9 @@
 <h2 id="online-inventory-empty">The first endpoint is online, but inventory is empty</h2>
 <p>In this example, the workstation's last check-in advances from 10:04 to 10:09 UTC, but its operating system and software inventory still show no data. Check that both views reference the same device ID in the intended customer and site. Record the two timestamps and which inventory fields are missing.</p>
 <p>Record check-in as passed and inventory verification as pending. Allow the vendor's documented initial collection interval, or ask support for the expected interval if it is unclear. If the data still has not appeared, send the current device ID, timestamps and missing fields to support before retrying the installation. Verify one harmless value, such as the OS build, against the workstation before accepting the pilot.</p>
+<h3 id="inventory-delay-support-example">Report an incomplete inventory after check-in</h3>
+<p>Use the <a href="#first-endpoint-support-ticket">private setup report</a> and include the local value for one missing field. A completed download, a fresh check-in, and an inventory result are three separate observations. Report the ones you verified.</p>
+<blockquote><p>Example: Device LAB-01 checked in at 10:04 and 10:09 UTC in the expected site. At 10:09 UTC the console still showed no OS build or software list, although the OS build was visible on the workstation. We kept the existing device record. What initial collection interval should we expect, and which inventory status should we check next?</p></blockquote>
 <p>Use the <a href="rmm-first-endpoint-acceptance-checklist.html">first-endpoint acceptance checklist</a> to record the retest. If several pilot devices are affected, <a href="msp-client-onboarding-evidence-register.html#pilot-reconciliation-heading">reconcile each device against the approved inventory</a> before expanding.</p>
 </article>
 <article aria-labelledby="unexpected-device-check-in">
