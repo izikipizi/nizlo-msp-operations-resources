@@ -17,6 +17,8 @@
   const publisher = [
     ["apple-community-bookmarks", "https://cbookmarks.github.io/", "apple_community_bookmarks", "macos_rmm_pilot_matrix"],
     ["alert-escalation-matrix", "https://shiftctl.com/", "shiftctl", "rmm_alert_management"],
+    ["alert-escalation-matrix", "https://github.com/adriannovegil/awesome-observability", "awesome_observability", "alert_ownership_matrix"],
+    ["network-device-monitoring", "https://github.com/adriannovegil/awesome-observability", "awesome_observability", "network_monitoring_acceptance"],
     ["alert-escalation-matrix", "https://github.com/", "github", "alert_ownership_matrix"],
     ["rmm-pricing-dataset", "https://github.com/", datasetPublisher ?? "github", "rmm_pricing_dataset"],
     ["windows-patch-failure-triage", "https://github.com/unixorn/sysadmin-reading-list", "sysadmin_reading_list", "windows_patch_failure_triage"],
