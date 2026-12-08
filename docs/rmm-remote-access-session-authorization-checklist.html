@@ -126,7 +126,7 @@
 
       <section class="use" aria-labelledby="background-tools-vs-screen-sharing">
         <h2 id="background-tools-vs-screen-sharing">How to evaluate background remote support and screen sharing</h2>
-        <p>Some support products give technicians a separate session or a set of background tools while the user stays in their desktop. A screen-sharing session shows the active desktop and may also allow control. ScreenConnect documents its own separate Windows session as <a href="https://www.screenconnect.com/features/backstage">Backstage</a>. Microsoft documents a user approval step for <a href="https://learn.microsoft.com/windows/client-management/quick-assist">Quick Assist screen sharing</a>. Labels, required permissions and audit detail vary by product.</p>
+        <p>Some support products give technicians a separate session or a set of background tools while the user stays in their desktop. A screen-sharing session shows the active desktop and may also allow control. ScreenConnect documents its own separate Windows session as <a href="https://www.screenconnect.com/features/backstage">Backstage</a>. Microsoft documents a user approval step for <a href="https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist">Quick Assist screen sharing</a>. Labels, required permissions and audit detail vary by product.</p>
         <ol>
           <li><strong>Background task.</strong> On an authorized test endpoint with a consenting test user, ask the vendor to show the status of a known service. Keep the test read-only and check whether the user can continue their work throughout the session.</li>
           <li><strong>Screen sharing.</strong> Use a test app with sample data. Confirm the user sees the expected notice, that view-only access behaves as configured, and that ending the session closes access.</li>
@@ -135,6 +135,16 @@
         <p>A separate session can reduce interruptions. Customer authorization and the agreed notification policy still apply. Use the <a href="#remote-support-ticket-template">session ticket template</a> to record what you verified in both modes.</p>
       </section>
 
+      <section class="use" aria-labelledby="attended-consent-declined">
+        <h2 id="attended-consent-declined">Test what happens when a user declines remote support</h2>
+        <p>Use one authorized lab device, a test user and a named technician. Agree that the device requires attended approval. Run three attempts with the same harmless test app and record what the technician and the user see.</p>
+        <ol>
+          <li><strong>Declined.</strong> Have the test user decline screen sharing. Confirm the technician sees no desktop. Record the request time and outcome if the product exposes them.</li>
+          <li><strong>No response.</strong> Leave a fresh request unanswered and let it expire under the vendor's documented policy. Confirm the expired request grants no access. Use the ticket to arrange a new attempt with the user.</li>
+          <li><strong>View approved, control declined.</strong> If the tool supports separate permissions, have the user approve viewing and decline control. Test one harmless input in the lab app. The operator should see the screen without being able to enter text or click. Close the session and confirm the viewer disconnects.</li>
+        </ol>
+        <p>Keep requested mode, actual mode and outcome separate in the <a href="#remote-support-ticket-template">session ticket</a>. If a product lacks a specific consent mode or event, record the gap and how the team will handle it before rollout. Microsoft documents separate screen sharing and control steps in <a href="https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist">Quick Assist</a>. Verify the behavior of each tool you evaluate.</p>
+      </section>
       <section class="use"><h2>Minimum session record</h2><p>A defensible record identifies the actor, approver, customer, endpoint, reason, ticket, access mode, start and end time, material actions, file transfers, outcome, evidence reference, and any exception or follow-up owner. A tool showing only “connected” and “disconnected” is not enough to prove authorization or explain what happened.</p></section>
       <section class="use" aria-labelledby="remote-support-ticket-template">
         <h2 id="remote-support-ticket-template">Remote support session ticket template</h2>

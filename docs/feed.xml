@@ -6,12 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T08:32:19Z</updated>
+  <updated>2026-12-08T08:42:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>RMM remote access session authorization checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
+    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
+    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
+    <link rel="related" title="Test background tools and screen sharing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_modes#background-tools-vs-screen-sharing" />
+    <updated>2026-12-08T08:42:56Z</updated>
+    <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
+    <category term="remote-access" />
+    <category term="security" />
+    <category term="checklist" />
+    <link rel="related" title="Test a declined remote support request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_consent#attended-consent-declined" />
+    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
+  </entry>
   <entry>
     <title>Windows patch failure triage checklist for MSPs</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
@@ -625,21 +641,6 @@
     <updated>2026-12-07T00:01:14Z</updated>
     <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
     <summary>Run built-in n8n HTTP workflows to read critical alerts, find offline Windows endpoints, and check customer sites before preparing a CMDB import. The CMDB workflow checks customer scope and pagination and leaves the destination untouched. The guide includes local credential setup and installation of the optional GitHub-tagged community node.</summary>
-  </entry>
-  <entry>
-    <title>RMM remote access session authorization checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
-    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
-    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
-    <link rel="related" title="Test background tools and screen sharing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_modes#background-tools-vs-screen-sharing" />
-    <updated>2026-12-06T23:47:28Z</updated>
-    <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
-    <category term="remote-access" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
   </entry>
   <entry>
     <title>MSP managed service margin calculator</title>
