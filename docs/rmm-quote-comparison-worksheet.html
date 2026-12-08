@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T05:09:12Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T08:19:19Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -252,6 +252,22 @@
     <li>At 5% above the $100 list rate, year two costs $1,260 ($105 per month), for <strong>$2,420 over two years</strong>.</li>
   </ul>
   <p>The two interpretations differ by $252 before tax. Ask the vendor to identify the baseline in writing and confirm whether add-ons and minimum commitments are covered by the cap. Record the confirmed rate and the notice deadline in the worksheet. Use the <a data-trial-campaign href="rmm-contract-renewal-checklist-nonrenewal-notice-template.html#checklist">RMM contract renewal checklist</a> to review renewal and exit terms alongside cost.</p>
+  <h3 id="intro-price-renewal-crossover">When does an introductory RMM discount stop saving money?</h3>
+  <p>Compare two fictional quotes for the same device count, technician seats and required tools. Quote A charges $100 per month for months 1–6, $180 per month for months 7–12, and $220 per month in year two. Quote B is $155 per month for both years. Assume both invoices start in month one, with no tax, setup fees or usage changes.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Cumulative subscription cost in USD</caption>
+      <thead><tr><th scope="col">Through</th><th scope="col">Quote A</th><th scope="col">Quote B</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Month 12</th><td>$1,680</td><td>$1,860</td></tr>
+        <tr><th scope="row">Month 14</th><td>$2,120</td><td>$2,170</td></tr>
+        <tr><th scope="row">Month 15</th><td>$2,340</td><td>$2,325</td></tr>
+        <tr><th scope="row">Month 24</th><td>$4,320</td><td>$3,720</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quote A saves $180 in year one. The $65 monthly difference at renewal uses up that saving during month 15. Over 24 months, Quote B costs $600 less. Ask for a dated invoice schedule, the first invoice at the undiscounted rate, the renewal subtotal and the last day to give notice. When a future rate is unconfirmed, label it as an assumption and compare several plausible rates before committing.</p>
+  <p><a data-trial-campaign href="https://nizlo.com/guides/rmm-pricing-models?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=intro_price_renewal#rmm-pricing-calculator">Compare the recurring RMM rates in the pricing calculator</a>, then put each distinct billing period on its own line in your worksheet.</p>
   <h3 id="renew-or-switch">Compare payback with the renewal deadline</h3>
   <p>Suppose a replacement would save $100 per month after cutover. Twenty hours of migration labor at $75 per hour plus $250 in extra overlap costs comes to $1,750. After 12 months at the lower rate, you've saved $1,200 and are still $550 short of recovering the switch cost. If the rates hold, payback takes 17.5 months after cutover.</p>
   <p>Record the notice deadline and the next date you can exit each agreement. If you need a pilot before deciding, use the <a data-trial-campaign href="rmm-contract-renewal-deadline-calculator.html#pilot-before-renewal">worked renewal and 14-day pilot timeline</a> to set a start date that leaves room to review the results. Add any cancellation fee or unavoidable overlap to the switching estimate, and count the monthly savings from when the new rate actually takes effect. Use the <a data-trial-campaign href="rmm-migration-cost-calculator.html">migration cost calculator</a> to test your own savings, labor, and overlap assumptions.</p>
