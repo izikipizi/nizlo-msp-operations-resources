@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T10:09:51Z</updated>
+  <updated>2026-12-08T10:12:27Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -27,7 +27,7 @@
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
     <link rel="related" title="Check workspace and technician prices in the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog#public-plan-catalog-price-check" />
     <link rel="related" title="Resume an inventory read after HTTP 429" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=rate_limit_checkpoint#http-429-inventory-checkpoint" />
-    <updated>2026-12-08T10:09:51Z</updated>
+    <updated>2026-12-08T10:12:27Z</updated>
     <category term="integration" />
     <category term="security" />
     <category term="checklist" />
@@ -45,7 +45,7 @@
     <link rel="related" title="Preserve custom asset fields" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_asset_fields#atera-syncro-custom-asset-fields" />
     <link rel="related" title="Verify ticket email recipients after importing Atera contacts" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_contact_notifications#atera-syncro-contact-notifications" />
     <link rel="related" title="Check who can see imported ticket notes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=note_visibility#atera-syncro-ticket-note-visibility" />
-    <updated>2026-12-08T10:09:51Z</updated>
+    <updated>2026-12-08T10:12:27Z</updated>
     <category term="Atera" />
     <category term="Syncro" />
     <category term="RMM migration" />
@@ -53,7 +53,7 @@
     <link rel="related" title="Catch tickets that change after the one-time Syncro import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets#atera-syncro-cutover-ticket-changes" />
     <link rel="related" title="Test the ticket handoff while Atera and Syncro overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_alert_cutover#atera-syncro-alert-cutover" />
     <link rel="related" title="Prove Atera agent removal after Syncro takes over" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_agent_retirement#atera-agent-retirement" />
-    <summary>Verify who receives ticket comments and invoices after importing Atera contacts into Syncro. The pilot example separates a ticket-only recipient from organization-wide notifications. Other checks cover ticket ownership, agent check-in and retirement.</summary>
+    <summary>Verify who can see imported Atera notes in Syncro with a fictional ticket, a test portal account, and a controlled mailbox. Separate customer-facing replies from internal notes before turning on portal access. The worksheet also covers invoice exports, agent check-in, and removal.</summary>
   </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>

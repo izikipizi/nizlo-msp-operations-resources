@@ -92,6 +92,7 @@
 
 <section class="decision" id="first-device-read-setup">
   <h2>Set up the first read-only device request</h2>
+  <p>Already reading inventory? <a href="#http-429-inventory-checkpoint">Test how a paginated report resumes after a rate limit</a> before putting it on a schedule.</p>
   <ol>
     <li><strong>Use the approved workspace.</strong> <a href="https://app.nizlo.com/admin/api-access">Open API access</a> in your test workspace. Sign in as the technician who will own the pilot. If you need a workspace or a device, <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=first_device_read_setup#nizlo-first-device">prepare one authorized endpoint in a trial</a>.</li>
     <li><strong>Issue only the permission the example needs.</strong> Choose <strong>Create token</strong>, give it a pilot-specific name, select only <code>devices.view</code>, then choose an expiry that fits the test. Complete the password prompt and provide an authenticator code if prompted. If the permission is unavailable, have the workspace owner confirm the intended role before continuing.</li>
