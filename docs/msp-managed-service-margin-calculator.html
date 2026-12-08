@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>MSP Managed Service Margin Calculator | Nizlo</title>
-<meta name="description" content="Calculate managed-service revenue, direct delivery cost, contribution margin, break-even price, and the per-endpoint price required for a target margin." />
+<meta name="description" content="Calculate managed-service break-even and contribution margin. Compare per-endpoint and customer base fees, and model the first recurring customers for a repair shop." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html" />
 <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for modeling managed-service revenue, direct delivery cost, contribution margin, break-even price, and target-margin endpoint pricing.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-08","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint service revenue","Client base fees","RMM and security tool cost","Delivery labor","Contribution margin","Break-even price","Target-margin price","Copyable results"]
 }</script>
@@ -82,6 +82,7 @@
   </div><div class="actions"><button class="button" type="button" id="copy">Copy pricing summary</button></div><p class="hint" id="status" role="status" aria-live="polite"></p></section>
   <section class="panel" aria-labelledby="rmm-repricing-example">
     <h2 id="rmm-repricing-example">A $50 RMM saving can disappear in 50 minutes</h2>
+    <p>Pricing a new service instead of renewing one? <a href="#repair-shop-workspace-break-even">Compare two and four managed customers on one repair-shop workspace</a>.</p>
     <p>In this fictional renewal, an MSP earns $2,400 each month from 50 endpoints. Shared monthly delivery costs are $1,550. The current RMM costs $140 per month and a comparable quote is $90. At a loaded labor rate of $60 an hour, the $50 difference covers 50 extra technician minutes per month.</p>
     <p>If the new workflow adds 90 minutes a month, it adds $90 in labor. Monthly contribution falls from <strong>$710 (29.6%)</strong> to <strong>$670 (27.9%)</strong>. The new workflow costs $40 more to deliver each month. Setup and migration costs are separate.</p>
     <p>Before promising a renewal price, use the same customer scope and time the same alert, patch follow-up, and reporting tasks in both pilots. Record hands-on technician time and how often each task repeats. Normalize the actual quote and retest your service price with that monthly estimate.</p>

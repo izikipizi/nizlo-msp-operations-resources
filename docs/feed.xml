@@ -6,12 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-08T11:58:26Z</updated>
+  <updated>2026-12-08T12:12:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
+  <entry>
+    <title>MSP managed service margin calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
+    <updated>2026-12-08T12:12:41Z</updated>
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Compare renewal quotes or model how many recurring customers a repair shop needs to cover its first RMM workspace. Load the two- and four-customer examples and replace the assumptions with your own costs.</summary>
+  </entry>
   <entry>
     <title xml:lang="fr">Budget de supervision informatique pour une PME Windows</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</id>
@@ -659,17 +671,6 @@
     <updated>2026-12-07T00:01:14Z</updated>
     <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
     <summary>Run built-in n8n HTTP workflows to read critical alerts, find offline Windows endpoints, and check customer sites before preparing a CMDB import. The CMDB workflow checks customer scope and pagination and leaves the destination untouched. The guide includes local credential setup and installation of the optional GitHub-tagged community node.</summary>
-  </entry>
-  <entry>
-    <title>MSP managed service margin calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
-    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <updated>2026-12-06T22:13:15Z</updated>
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>Compare two fictional RMM renewal quotes and see when added technician time consumes a $50 license saving. Load either example, edit the inputs, and keep migration costs separate.</summary>
   </entry>
   <entry>
     <title>RMM network device monitoring checklist: 24 acceptance tests</title>
