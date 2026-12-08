@@ -21,7 +21,7 @@
     <category term="migration" />
     <category term="pricing" />
     <category term="calculator" />
-    <summary>Compare the first twelve months of staying with the first twelve months of switching. See what concurrent RMM bills and labor do to the budget, then calculate how long it takes to recover the switching cost after cutover.</summary>
+    <summary>Load the retained reporting tool example to see why a switch can save $70 per month after cutover and still cost $360 more in year one. Replace the sample tool, overlap and labor figures with your own numbers.</summary>
     <link rel="related" title="Load the retained reporting tool example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=retained-reporting&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=retained_reporting_tool#calculator-form" />
   </entry>
   <entry>
@@ -34,7 +34,7 @@
     <category term="vendor-risk" />
     <category term="due-diligence" />
     <category term="template" />
-    <summary>Collect and review evidence across thirty RMM vendor controls, with explicit findings, risk ratings, remediation, exceptions, and renewal dates.</summary>
+    <summary>Review vendor evidence across 30 RMM controls. Test remote-tool inventory using an approved tool, a tool with no approval on file, and a removed tool still present in a stale report.</summary>
     <link rel="related" title="Test remote-tool findings on three lab devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=remote_tool_pilot#remote-tool-inventory-pilot" />
   </entry>
   <entry>
@@ -50,7 +50,7 @@
     <category term="decision" />
     <category term="activation" />
     <link rel="related" title="When renewal notice is due before the RMM trial ends" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_renewal_notice#trial-renewal-notice" />
-    <summary>Decide when to approve an RMM rollout and compare Core and Scale on a proven workflow. If Nizlo billing is connected during the trial, verify the scheduled start and first invoice in the existing workspace. A worked timeline covers an incumbent renewal notice due before the RMM trial ends.</summary>
+    <summary>Make a rollout decision on the evidence from your trial. If the billing owner will be away, use the worked timeline to schedule the review before the cutoff and keep the decision in the workspace you evaluated.</summary>
     <link rel="related" title="Schedule the billing handoff before the owner is away" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=billing_owner_availability#billing-owner-unavailable" />
   </entry>
   <entry>
