@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-09T12:42:00Z",
   "version": "1.87.4",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -84,6 +84,16 @@
     <li><strong>Review the next normal run.</strong> Use an authorized scheduler or delivery log to verify that the old route is disabled or skipped and that any replacement delivery reached only the approved destination. If the next run falls after handoff, leave a separate evidence row open with an owner and review date.</li>
   </ol>
   <p>Apply the same check to recurring CSV exports, scheduled report emails, integrations, and webhook subscriptions. The <a href="rmm-api-integration-preflight-checklist.html">RMM API integration preflight checklist</a> records who can disable a connector and what evidence confirms it stopped.</p>
+</section>
+<section class="note" aria-labelledby="verify-recovery-after-offboarding">
+  <h2 id="verify-recovery-after-offboarding">Verify that account recovery ends at offboarding</h2>
+  <p>In this example, the customer disables the departing MSP’s technician account at cutoff. A separately managed recovery contact still points to the outgoing provider. Record the account as disabled and keep the recovery contact as a separate open item for the customer’s identity owner.</p>
+  <ol>
+    <li><strong>Reconcile each recovery route.</strong> Check codes and factors tied to the departing identity, recovery contacts, and delegated reset rights. Remove or replace each remaining grant through the customer’s approved process. Revoke any surviving sessions separately.</li>
+    <li><strong>Verify from the customer side.</strong> Use the identity provider’s administrative state and audit log to confirm that the former provider no longer appears in the authorized recovery route. If a drill is required, use a customer-controlled test identity and confirm who receives the notification.</li>
+    <li><strong>Close with evidence.</strong> Record the owner, change timestamp, audit-event reference and verification result in the register. Give every unverified route an owner and due date. Keep recovery codes, replacement contact details and screenshots containing secrets out of the handoff record.</li>
+  </ol>
+  <p>Use the <a href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist/template.csv">24-control recovery-code worksheet</a> for the full drill. <a href="https://www.cybersecurity-insiders.com/treat-mfa-recovery-codes-as-privileged-break-glass-credentials/">Kip Ecklund’s Cybersecurity Insiders article</a> explains how to separate recovery authority from ordinary access.</p>
 </section>
 <section aria-labelledby="faq-heading" style="margin-top:2.5rem"><h2 id="faq-heading">MSP client offboarding FAQ</h2><div class="grid"><article><h2>What belongs in the checklist?</h2><p>Cover authority and dates, inventories, service and documentation handoff, every access path, RMM and remote-support removal, vendor transfers, data disposition, acceptance, exceptions, and post-exit monitoring.</p></article><article><h2>How is access revocation proved?</h2><p>Inventory interactive, service, API, delegated, VPN, vault, cloud, and vendor-portal access; revoke credentials, tokens, sessions, and trust; then capture independent evidence that access no longer works.</p></article><article><h2>How should RMM agents be removed?</h2><p>Freeze the starting inventory, remove in controlled waves, verify services and processes are gone, reconcile multiple inventory sources, and track failures through closure. Use the <a href="rmm-agent-uninstall-verification-checklist.html">agent uninstall verification checklist</a> for the detailed proof steps.</p></article><article><h2>When is offboarding complete?</h2><p>Only after handoff, access removal, agent removal, data disposition, exceptions, customer acceptance, and post-cutoff monitoring are all evidenced—not merely when a contract ends.</p></article></div></section>
 <aside class="note"><strong>Control basis:</strong> CISA’s MSP guidance tells customers to disable MSP accounts after the provider no longer manages infrastructure and recommends least privilege, account and infrastructure hygiene, logging, backup protection, and clear responsibility. NIST CSF 2.0 supports managed identities, revoked credentials, asset lifecycle control, and documented risk treatment. Adapt the register to contracts, law, insurance, and product-specific removal behavior.</aside>

@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T12:39:10Z</updated>
+  <updated>2026-12-09T12:42:00Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>MSP client offboarding checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html" />
+    <updated>2026-12-09T12:42:00Z</updated>
+    <category term="client-lifecycle" />
+    <category term="offboarding" />
+    <summary>Use a free 32-control MSP client offboarding checklist to coordinate transition authority, environment inventory, documentation and backup handoff, monitored overlap, access revocation, controlled RMM agent removal, acceptance, and post-exit verification.</summary>
+    <link rel="related" title="Verify recovery access after MSP offboarding" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html#verify-recovery-after-offboarding" />
+  </entry>
   <entry>
     <title>RMM pricing dataset: check the minimum billable device count</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -1332,15 +1342,6 @@
     <category term="onboarding" />
     <category term="project-plan" />
     <summary>Use 30 vendor-neutral milestones to structure a six-week MSP onboarding project from authority and discovery through one controlled pilot, NOC training, acceptance, and handoff.</summary>
-  </entry>
-  <entry>
-    <title>MSP client offboarding checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html" />
-    <updated>2026-12-06T00:00:00Z</updated>
-    <category term="client-lifecycle" />
-    <category term="offboarding" />
-    <summary>Use a free 32-control MSP client offboarding checklist to coordinate transition authority, environment inventory, documentation and backup handoff, monitored overlap, access revocation, controlled RMM agent removal, acceptance, and post-exit verification.</summary>
   </entry>
   <entry>
     <title>How to Test RMM Software Safely Before Production</title>
