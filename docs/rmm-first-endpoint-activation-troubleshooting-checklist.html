@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T06:38:34Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T08:17:57Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -249,7 +249,7 @@
 <li><strong>Microsoft Defender flags or quarantines the file.</strong> If authorized, look in Windows Security &gt; Protection history for the detection name, action, and time. Leave quarantined files in place. <a href="https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app">Windows Protection history</a></li>
 </ul>
 <p>Send the warning text, the approximate time and time zone, and the source of the installer to your vendor. Include the filename only after removing any workspace-specific enrollment details. Keep private download links and enrollment tokens out of messages and screenshots.</p>
-<p>If you prepared the file from Nizlo's Enrollment page, <a href="#first-endpoint-support-ticket">report the warning to Nizlo Support</a> before retrying. A filename or displayed publisher helps identify the package. Support can use it with the preparation time to check the specific file.</p>
+<p>If you prepared the file from Nizlo's Enrollment page, <a href="#first-endpoint-support-ticket">report the warning to Nizlo Support</a> before retrying. The package type, displayed publisher, and preparation time help Support identify the file. Leave out the filename if it contains an enrollment credential.</p>
 </article>
 <article><h2>3. Verify local agent state</h2><ul><li>Locate the documented service, process, installation directory, and log path.</li><li>Record whether the service is missing, stopped, repeatedly restarting, or stable.</li><li>Review the newest relevant log lines around the attempted installation and first start.</li><li>Check endpoint-security, application-control, quarantine, and operating-system event logs for a matching block.</li></ul><p><strong>Do not disable endpoint protection as a diagnostic shortcut.</strong> If evidence shows a block, use a narrow, time-bounded exception approved through your normal change process, then remove it after the test.</p></article>
 <article aria-labelledby="windows-msi-event-evidence">
@@ -341,6 +341,12 @@
   <h3 id="setup-report-before-download">If you never reached the download</h3>
   <p>Fill in the first part with the step you reached, such as verifying email, setting up two-factor authentication, opening Agent deployment, or choosing the device platform. Mark the later steps “not reached.” A report can start before a device ID or an installer exists.</p>
   <p><strong>Example report:</strong> In my existing workspace I prepared Windows x64 setup at 14:05 UTC. The preparation screen opened, but my browser shows no saved installer on the authorized test PC. Setup and first check-in were not reached. If the download showed an error or a review notice, include its exact wording. Leave private links, installer filenames containing enrollment credentials, and tokens out of the report.</p>
+  <h3 id="setup-report-after-download-starts">If the download started but the device is still missing</h3>
+  <p>Check Downloads on the computer that requested the file. Record whether the file saved and whether setup opened. Send the short status or error text. Leave out the download URL, the package itself, and any filename that contains an enrollment credential.</p>
+  <ul>
+    <li><strong>No completed file.</strong> For example, the download began at 14:06 UTC and the browser showed an interrupted transfer. Setup never opened. Use the <a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=download">download problem form</a> from the existing workspace.</li>
+    <li><strong>File saved and setup finished.</strong> For example, the file saved at 14:06 UTC and setup closed at 14:09 UTC, but the test PC never appeared. Include the setup result and any service state you verified in the <a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=check-in">missing first check-in form</a>.</li>
+  </ul>
   <pre id="setup-report-template" style="white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;border:1px solid var(--line);border-radius:.72rem;background:var(--bg)">Subject: First endpoint missing after [last confirmed step]
 
 Workspace and expected customer/site:
@@ -353,6 +359,7 @@ What appeared at that step (short message or observed result):
 Installer source: [Workspace Enrollment / vendor download page / unknown]
 Download attempted on: [Target device / technician device / unknown]
 Browser download on the target device: [Not reached / saved / interrupted / blocked / unknown]
+Time the browser last changed download status:
 Installer version (if known):
 Installer opened: [Yes / no / unknown]
 Installer result or exact error:
@@ -369,7 +376,7 @@ One relevant, redacted error line (if available):</pre>
     <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=check-in">Report a missing first check-in</a> if setup finished and the endpoint never appeared online. Include the installer result, agent service state and approximate install time.</li>
     <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker">Report another setup problem</a> if you reached a different blocker. Include the last screen you reached.</li>
   </ul>
-  <p>Confirm the setup stage in the form before sending. The support form sends your report to Nizlo. The <strong>Tickets</strong> menu is your service desk.</p>
+  <p>If the file saved but setup never opened, report that under <strong>another setup problem</strong> and include any operating system warning. Confirm the setup stage in the form before sending. The support form sends your report to Nizlo. The <strong>Tickets</strong> menu is your service desk.</p>
   <p>If you cannot sign in, <a href="mailto:support@nizlo.com?subject=First%20endpoint%20setup%20help">email Nizlo Support</a> from your workspace email address. Include the last setup step you could complete and the exact error text.</p>
 </article>
 </section>
