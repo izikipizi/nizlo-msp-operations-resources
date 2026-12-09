@@ -3,24 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>RMM Pricing: Per Endpoint vs Technician (14 Products)</title>
-    <meta name="description" content="Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints. See a $59 workspace example and a $100 per-device example at 50 endpoints." />
+    <title>RMM Pricing Comparison: 14 Products, 4 Fleet Sizes</title>
+    <meta name="description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html" />
     <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
     <link rel="alternate" type="application/ld+json" href="data/public-rmm-pricing-comparison-2026-12-08.jsonld" title="Dataset metadata" />
     <link rel="alternate" type="application/ld+json" href="data/public-rmm-pricing-comparison-2026-12-08-croissant.json" title="MLCommons Croissant metadata" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="RMM Pricing: Per Endpoint vs Technician" />
-    <meta property="og:description" content="Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints. See a $59 workspace example and a $100 per-device example at 50 endpoints." />
+    <meta property="og:title" content="RMM Pricing Comparison: 14 Products, 4 Fleet Sizes" />
+    <meta property="og:description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
     <meta property="og:url" content="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html" />
     <meta property="og:image" content="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="RMM pricing transparency findings across 14 products" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="RMM Pricing: Per Endpoint vs Technician" />
-    <meta name="twitter:description" content="Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints. See a $59 workspace example and a $100 per-device example at 50 endpoints." />
+    <meta name="twitter:title" content="RMM Pricing Comparison: 14 Products, 4 Fleet Sizes" />
+    <meta name="twitter:description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
     <meta name="twitter:image" content="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png" />
     <script type="application/ld+json">
       {
@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-08T23:55:49Z",
+        "dateModified": "2026-12-09T04:36:35Z",
         "version": "2026-12-08",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -122,13 +122,13 @@
   <body>
     <header><a class="brand" href="./">NIZLO · MSP OPERATIONS RESOURCES</a></header>
     <main>
-      <p class="eyebrow">Public dataset · November 26, 2026 release</p>
-      <h1>RMM pricing: per endpoint vs per technician</h1>
+      <p class="eyebrow" id="current-pricing-snapshot">Public dataset · Corrected December 8, 2026 snapshot</p>
+      <h1>RMM pricing comparison: per endpoint vs per technician</h1>
       <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. The dataset also includes an 800-endpoint break-even example.</p>
       <p id="rmm-pricing-at-50-endpoints"><strong>At 50 endpoints:</strong> The <a href="#level-billing-options">published Level per-device rate</a> comes to <strong>$100/month</strong> at a steady 50 devices. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=50_endpoint_example#plans">Nizlo Core</a> is <strong>$59/month</strong> for one technician. Compare what each subscription includes and price any tools you would keep separately.</p>
       <p>The comparison models paid subscriptions. For evaluation, <a href="#nizlo-paid-plan-and-trial">check Nizlo’s separate trial allowance and pilot options</a>.</p>
       <div class="actions">
-        <a class="button primary" href="data/public-rmm-pricing-comparison-2026-12-08.csv" download>Download the corrected CSV</a>
+        <a class="button primary" href="data/public-rmm-pricing-comparison-2026-12-08.csv" download>Download the December 8 CSV</a>
         <a data-trial-campaign class="button" href="https://nizlo.com/guides/rmm-pricing-models?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_pricing_models&amp;utm_content=public_pricing_dataset#rmm-pricing-calculator">Compare RMM pricing models</a>
         <a data-trial-campaign class="button" href="https://nizlo.com/guides/rmm-for-new-msps?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_new_msps&amp;utm_content=pricing_dataset">Use the new-MSP RMM guide</a>
         <a data-trial-campaign class="button" href="https://nizlo.com/guides/cheapest-rmm-for-small-msps?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=dataset_calculator_cta#rmm-public-price-calculator">Compare published rates at your device count</a>
@@ -416,7 +416,7 @@ Yearly: USD 690.00
             </tbody>
           </table>
         </div>
-        <p>Use the NetLock quote for the applicable deployment, device allowance, billing term and tax treatment. These EUR examples sit outside the versioned November 26 CSV and the USD table below. To compare a cloud plan with self-hosting, use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html">quote comparison worksheet</a> and record both quotes in the same currency with a dated conversion rate.</p>
+        <p>Use the NetLock quote for the applicable deployment, device allowance, billing term and tax treatment. These EUR examples sit outside the versioned USD snapshots and the comparison table below. To compare a cloud plan with self-hosting, use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html">quote comparison worksheet</a> and record both quotes in the same currency with a dated conversion rate.</p>
         <h3 id="netlock-cloud-switch-budget">Budget the first year with and without the cloud switch offer</h3>
         <p>NetLock’s pricing FAQ describes a switch offer tied to a current RMM contract. It says the offer extends the 14-day cloud trial to three months total for eligible monthly contracts. For an annual contract, it describes a credit for the remaining term of up to 12 months. Ask for written confirmation that the offer applies to your cloud tier, the exact dates, and the first invoice before using it in a budget.</p>
         <p><strong>Example for 1,500 devices:</strong> At the published €85 monthly formula, 12 paid months would total <strong>€1,020</strong>. If the approved switch period replaces three full monthly charges in the first 12 months, nine paid months would total <strong>€765</strong>, a €255 difference in the new subscription. Keep any charge from the outgoing vendor, migration labor, and other taxes or fees on separate rows. Compare renewal at the regular price. Confirm the after-trial and first-invoice dates on the written quote before counting the savings.</p>
