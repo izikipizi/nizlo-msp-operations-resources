@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-09T05:13:29Z","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-09T05:51:28Z","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -87,7 +87,7 @@
   <p>On an authorised, noncritical endpoint, trigger a reversible health warning that your test policy already monitors. Agree on the expected ticket queue, the timing limits and the signal that proves recovery. Match the same device, alert and ticket across logs and use one time zone.</p>
   <p><strong>Fictional online run.</strong> The endpoint shows the warning at 09:00. The RMM detects it at 09:02, the ticket reaches the right queue at 09:03, and the technician verifies recovery at 09:11. That is 2 minutes to detect, 1 minute from detection to routing, and 8 minutes from routing to verified recovery.</p>
   <p><strong>Fictional offline run.</strong> The warning starts at 10:00 while the device is offline. It reconnects at 10:06, the RMM detects the warning at 10:07, the ticket reaches the queue at 10:08, and recovery is verified at 10:14. Record both 7 minutes from fault to detection and 1 minute from reconnect to detection. Keep any separate offline alert out of the health-warning clock.</p>
-  <p>If the alert or ticket never appears, record it as missing. Record duplicates and wrong-queue tickets separately. Use the same warning and routing policy for each candidate. Measure vendor support response on its own clock.</p>
+  <p>If the alert or ticket never appears, record it as missing. Record duplicates and wrong-queue tickets separately. Use the same warning and routing policy for each candidate. <a href="#time-vendor-support-in-rmm-trial">Measure vendor support response</a> on its own clock.</p>
   <h3 id="alert-company-mapping">Prove the alert reaches the right PSA customer</h3>
   <p>Use two authorized lab devices with the same display name and different endpoint IDs. Assign each to a different test customer and map each RMM site to its own PSA company and queue. Record those identifiers and the expected ticket priority before the test.</p>
   <ol>
@@ -108,6 +108,13 @@
   </ol>
   <p><strong>Example decision.</strong> The console showed an installed update at 21:15 and a pending reboot. Windows recorded a manual restart at 21:32. The agreed console refresh was due by 21:47, but the pending flag remained at 22:00. Record the install as passed and reboot reconciliation as failed. Ask the vendor to explain and repeat the case before signing. Keep any untested workflow open in the scorecard.</p>
   <p>Save the timestamps and console evidence in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. Compare the operational results separately from the invoice schedule and annual commitment in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#annual-term-monthly-invoices">quote worksheet</a>.</p>
+</section>
+<section class="note" aria-labelledby="time-vendor-support-in-rmm-trial">
+  <h2 id="time-vendor-support-in-rmm-trial">Time how vendor support handles a real trial question</h2>
+  <p>If the pilot surfaces a question you cannot answer from the documentation, use the support channel included in the plan you are evaluating. Describe the actual issue, its business impact, the observed result and one safe way to reproduce it. Use the applicable severity. Keep credentials, customer records and private download links out of the ticket.</p>
+  <p>Record submission, automated acknowledgement, the first reply that answers the question or gives a concrete next step, and resolution verified by your pilot owner. Check the plan’s support schedule and time zone. Keep elapsed time and time within that schedule separate.</p>
+  <p><strong>Illustrative result.</strong> Support hours are 09:00–17:00 local time on weekdays. You submit Monday at 16:45, get an automated receipt at 16:46, receive an actionable reply Tuesday at 09:25, and verify resolution at 10:20. Record one minute to acknowledge, 16 hours 40 minutes elapsed and 40 supported minutes to the actionable reply, and 95 supported minutes to verified resolution.</p>
+  <p>Record the result and the support channel in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. For overnight incidents, compare the vendor’s published support coverage and your escalation options separately. One nonurgent ticket does not establish around-the-clock coverage.</p>
 </section>
 <aside class="note" aria-labelledby="offline-queue-example">
   <h2 id="offline-queue-example">Check what runs when an offline device reconnects</h2>
