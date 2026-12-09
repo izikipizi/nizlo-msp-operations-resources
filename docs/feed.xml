@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T09:06:50Z</updated>
+  <updated>2026-12-09T09:09:34Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Check the RMM renewal date when adding a technician seat</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
+    <link rel="related" title="Budget the cancellation notice period and overlapping invoices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=monthly_billing_notice_overlap#monthly-billing-notice-overlap" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
+    <link rel="related" title="Price the first renewal and the following term separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=first_renewal_discount#first-renewal-discount" />
+    <updated>2026-12-09T09:09:34Z</updated>
+    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
+    <category term="contract" />
+    <category term="renewal" />
+    <category term="vendor-management" />
+    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -216,20 +231,6 @@
     <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
     <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>Check the RMM renewal date when adding a technician seat</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
-    <link rel="related" title="Price the first renewal and the following term separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=first_renewal_discount#first-renewal-discount" />
-    <updated>2026-12-09T07:46:10Z</updated>
-    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
-    <category term="contract" />
-    <category term="renewal" />
-    <category term="vendor-management" />
-    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
   </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>
