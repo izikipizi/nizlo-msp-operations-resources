@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T13:55:10Z</updated>
+  <updated>2026-12-09T14:03:20Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM evaluation scorecard and comparison template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
+    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
+    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
+    <updated>2026-12-09T14:03:20Z</updated>
+    <category term="selection" />
+    <category term="evaluation" />
+    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
+    <link rel="related" title="Compare two incomplete RMM pilots" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=incomplete_pilot_comparison#compare-partially-tested-rmm-pilots" />
+    <link rel="related" title="Model the value of a measured pilot workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=measured_pilot_roi#measured-pilot-roi" />
+    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested. The scorecard now shows the share of assigned weight you have evidence for while the overall result remains pending. The new ROI example carries only measured workflow savings into the buying decision.</summary>
+  </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
@@ -701,20 +716,6 @@
     <category term="rmm-pilot" />
     <summary>Verify the first endpoint and record the result of one authorized job. If that job passes, use the example to choose the next required workflow and hand verified pilot evidence to the rollout approver.</summary>
     <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
-  </entry>
-  <entry>
-    <title>RMM evaluation scorecard and comparison template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
-    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
-    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
-    <updated>2026-12-08T15:28:59Z</updated>
-    <category term="selection" />
-    <category term="evaluation" />
-    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
-    <link rel="related" title="Compare two incomplete RMM pilots" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=incomplete_pilot_comparison#compare-partially-tested-rmm-pilots" />
-    <summary>Download the free nine-check CSV to rehearse a month-end close before replacing RMM or ticketing. Start with synthetic records for device eligibility, approved ticket time, invoice totals, SLA performance and patch reporting. Compare each candidate's results and record which manual work remains. The product-tour checklist helps you plan the trial and leave live controls unscored until tested. The scorecard now shows the share of assigned weight you have evidence for while the overall result remains pending.</summary>
   </entry>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
   <entry>
