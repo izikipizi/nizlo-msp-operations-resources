@@ -53,7 +53,7 @@
         "headline":"RMM Remote Access Session Authorization Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, conducting, auditing, revoking, and reviewing RMM remote-access sessions.",
         "datePublished":"2026-11-04",
-        "dateModified":"2026-12-08",
+        "dateModified":"2026-12-09",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html",
@@ -145,6 +145,17 @@
         </ol>
         <p>Keep requested mode, actual mode and outcome separate in the <a href="#remote-support-ticket-template">session ticket</a>. If a product lacks a specific consent mode or event, record the gap and how the team will handle it before rollout. Microsoft documents separate screen sharing and control steps in <a href="https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist">Quick Assist</a>. Verify the behavior of each tool you evaluate.</p>
       </section>
+      <section class="use" aria-labelledby="mac-to-windows-support-pilot">
+        <h2 id="mac-to-windows-support-pilot">Test remote support from a Mac to a Windows PC</h2>
+        <p>If your technician is moving to a Mac, check the help-giver operating system separately from the customer’s operating system. <a href="https://support.microsoft.com/en-gb/windows/apps/solve-pc-problems-remotely-using-quick-assist">Microsoft limits Quick Assist for macOS and its web app to interactions with Microsoft Support</a>. A small MSP should test its own approved help-giver workflow before replacing a Windows support laptop.</p>
+        <ol>
+          <li>Use the actual technician Mac and an authorized Windows lab PC. Record whether the tool requires an app for the technician and whether the customer needs a managed agent or can accept a one-time session.</li>
+          <li>Have a test user decline once, then accept a separate request. Check that refusal leaves the desktop private and that any approval for input is recorded separately where supported. On the approved session, test the keyboard shortcuts and permission prompts your help desk needs.</li>
+          <li>End the session from the Windows side. Verify who connected, what the user approved, and when access ended. Keep the existing support path until the Mac workflow passes all required checks.</li>
+        </ol>
+        <p>Nizlo’s <a data-trial-campaign href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=mac_to_windows_support_pilot&amp;utm_content=technician_downloads">technician downloads page</a> documents its Windows technician viewer and the companion included with the Mac agent. Use the approved pilot to check whether the available workflow fits your help desk.</p>
+      </section>
+
       <section class="use"><h2>Minimum session record</h2><p>A defensible record identifies the actor, approver, customer, endpoint, reason, ticket, access mode, start and end time, material actions, file transfers, outcome, evidence reference, and any exception or follow-up owner. A tool showing only “connected” and “disconnected” is not enough to prove authorization or explain what happened.</p></section>
       <section class="use" aria-labelledby="remote-support-ticket-template">
         <h2 id="remote-support-ticket-template">Remote support session ticket template</h2>
