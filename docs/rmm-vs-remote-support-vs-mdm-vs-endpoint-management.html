@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-08T18:50:21Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-09T04:58:30Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -148,8 +148,14 @@
   </ul>
   <p>Record the evidence source, timestamp, owner, and retest date for unresolved items before expanding the pilot. Use the <a href="templates/rmm-vs-mdm-responsibility-matrix.csv" download>RMM and MDM responsibility matrix</a> and the <a data-trial-campaign href="macos-rmm-pilot-evaluation-matrix.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=google_workspace_pilot">macOS RMM evaluation matrix</a>.</p>
   <p>If you are introducing your first Windows RMM, use the <a data-trial-campaign href="rmm-deployment-readiness-template.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=google_workspace_first_rmm&amp;utm_content=buyer_map#first-rmm-with-google-workspace">Google Workspace deployment pilot</a> to plan installer delivery and first check-in.</p>
+  <p>If a company-owned asset is missing from the device list, <a href="#google-workspace-inventory-import-proof">check what a serial import proves</a> before counting management coverage.</p>
   <p>If two records share a hostname, <a href="#windows-inventory-serial-check">check the local hardware identifier before counting or merging them</a>.</p>
   <p>Before signing a contract, <a href="#google-workspace-local-sign-in-test">test what happens to device sign-in when work access is revoked</a>.</p>
+</aside>
+<aside class="note" aria-labelledby="google-workspace-inventory-import-proof">
+  <h2 id="google-workspace-inventory-import-proof">Check Google Workspace inventory and device enrollment separately</h2>
+  <p>For the authorized pilot devices, confirm ownership in your asset roster and match a locally verified serial before using Google’s <a href="https://docs.cloud.google.com/endpoint-verification/docs/configuring-company-owned-devices">company-owned inventory import</a>. An asset tag can help you reconcile records. If the serial is absent from Google Admin, Google notes that <a href="https://knowledge.workspace.google.com/admin/devices/add-company-owned-devices-to-the-inventory">computers with fundamental management may omit the serial and assigned user</a>. Keep those rows unresolved until you can match the physical asset.</p>
+  <p><strong>Example:</strong> The missing Mac from the five-device pilot matches the purchasing roster, and Google Admin accepts the serial. Count five verified company assets. Keep that Mac’s enrollment and policy results pending until its live device record shows the expected management type and a required policy is verified on the Mac. Confirm its RMM check-in separately before counting it as monitored. Take the results into the <a href="#matrix-title">responsibility worksheet</a> and give each open check an owner.</p>
 </aside>
 <aside class="note" aria-labelledby="windows-inventory-serial-check">
   <h2 id="windows-inventory-serial-check">Check a Windows laptop's serial number without WMIC</h2>
@@ -170,6 +176,6 @@
 <aside class="note"><strong>Microsoft source check:</strong> Microsoft describes Intune as a cloud-based endpoint-management service for devices and applications. Its documentation also distinguishes lifecycle actions such as <a href="https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune">enrollment, application protection, and compliance</a>, <a href="https://learn.microsoft.com/en-us/intune/device-management/actions/retire?pivots=windows">retire</a>, and <a href="https://learn.microsoft.com/en-us/intune/device-management/actions/wipe">wipe</a>. Confirm current platform-specific behavior in Microsoft Learn during evaluation.</aside>
 <aside class="note"><strong>Safe evaluation:</strong> choose authorized, non-critical devices and test one category requirement at a time. Record expected evidence and a stop condition before granting privileged access, applying policy, running automation, or enabling unattended control.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this buyer map. It is vendor-created rather than independent research, and it does not claim that Nizlo or any other product provides every capability shown.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="citation.html">Citation</a> · <a href="intune-feed.xml">Intune field notes feed</a> · <a href="feed.xml">All resource updates</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="citation.html">Citation</a> · <a href="intune-feed.xml">Intune field notes feed</a> · <a href="feed.xml">All resource updates</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
