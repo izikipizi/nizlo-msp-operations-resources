@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-09T11:57:20Z",
+        "dateModified":"2026-12-09T12:28:35Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -193,6 +193,16 @@
           <li><strong>Repeat with a small separate group.</strong> Use a second set of comparable devices that still need the target update. Reconcile the intended and actual device counts before dispatch. Compare results on the group with a separate lab device outside the target. Verify whether the unselected update stayed untouched, and explain any superseding update or unexpected install before expanding.</li>
         </ol>
         <p><a href="https://www.ninjaone.com/docs/patch-management/windows-patch-explained/">NinjaOne documents approvals by KB or by Patch ID</a>, including device and policy scope. One KB can refer to multiple patch IDs. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft says an Intune expedite policy can install a newer applicable update</a> in some cases. Ask the vendor to show the actual install and evidence for your workflow. For the Nizlo workflow, see <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=patch_checklist">Windows Update scan, approval, and installation receipts</a>.</p>
+      </section>
+      <section class="use" aria-labelledby="windows-build-revision-five-digits">
+        <h2 id="windows-build-revision-five-digits">Check that patch reports accept five-digit Windows build revisions</h2>
+        <p>Microsoft’s December 2026 Windows 11 update shows five-digit revisions for 24H2, 25H2, and 26H2. For example, Windows 11 25H2 moved from <code>26200.9974</code> in the November security release to <code>26200.10248</code> in the December security release. A four-digit field can reject the newer build. A plain text comparison can put it before the older one.</p>
+        <ol>
+          <li>Put both versions into a test copy of the inventory filter, compliance report, export, and any script that decides eligibility. Keep <code>26200.10248</code> intact through storage and export.</li>
+          <li>Compare numeric version components within the same Windows release. For example, in PowerShell, <code>[version]'10.0.26200.10248' -gt [version]'10.0.26200.9974'</code> returns <code>True</code>. A matching five-digit pattern alone only validates the format.</li>
+          <li>Reconcile each pilot device’s current build and last restart with the applicable release notes. If the reporting logic rejects the new build, correct the filter and rerun the report before expanding the ring. If the device cannot start, use the <a href="windows-patch-failure-triage-checklist.html#windows-11-disc-driver-boot-fix">separate recovery checklist</a> for the documented disc-driver issue.</li>
+        </ol>
+        <p>Release references: <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-update">Microsoft’s November security update</a> and <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update">Microsoft’s December update and five-digit revision notice</a>.</p>
       </section>
       <section class="use" aria-labelledby="missed-window-catch-up-test">
         <h2 id="missed-window-catch-up-test">Test Windows patch catch-up after a missed maintenance window</h2>
