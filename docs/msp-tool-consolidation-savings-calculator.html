@@ -53,6 +53,7 @@
       <div class="field"><label for="proposedHours">Administration hours / month</label><input id="proposedHours" type="number" min="0" step="0.25" value="9" /></div>
       <div class="field"><label for="laborRate">Loaded labor rate / hour</label><input id="laborRate" type="number" min="0" step="0.01" value="55" /></div>
       <div class="field"><label for="overlapMonths">Subscription overlap months</label><input id="overlapMonths" type="number" min="0" step="0.25" value="2" /></div>
+      <div class="field"><label for="overlapMonthlyCost">Extra licenses during overlap / month</label><input id="overlapMonthlyCost" type="number" min="0" step="0.01" aria-describedby="overlap-cost-help" /><p class="hint" id="overlap-cost-help">Leave blank to estimate current licenses minus retained tools. Enter the actual monthly charge for licenses that will be retired but are still billed during the transition.</p></div>
       <div class="field"><label for="migrationHours">Migration and training hours</label><input id="migrationHours" type="number" min="0" step="0.25" value="80" /></div>
       <div class="field"><label for="externalFees">External implementation fees</label><input id="externalFees" type="number" min="0" step="0.01" value="2000" /></div>
     </div></section>
@@ -63,7 +64,7 @@
   <section class="formula"><h2>Published formulas</h2>
     <p><code>Current monthly cost = current licenses + (current admin hours × loaded labor rate)</code></p>
     <p><code>Proposed monthly cost = consolidated platform + retained tools + add-ons + (proposed admin hours × loaded labor rate)</code></p>
-    <p><code>Transition cost = (current recurring software × overlap months) + (migration hours × loaded labor rate) + external fees</code></p>
+    <p><code>Transition cost = (extra licenses during overlap × overlap months) + (migration hours × loaded labor rate) + external fees</code></p>
     <p><code>Payback months = transition cost ÷ positive monthly savings</code></p>
     <p><code>Net savings = (monthly savings × period) − transition cost</code></p>
   </section>
@@ -79,6 +80,7 @@
     <h2 id="add-to-existing-stack">Calculate the cost of adding RMM alongside your current tools</h2>
     <p>If your existing tools cost $300 per month and all stay, a new $60 subscription puts the proposed total at $360. <a data-trial-campaign href="?example=add-to-existing-stack#consolidation-result">Load this example with all current costs retained</a>. The modeled monthly result starts at −$60 until you have labor evidence.</p>
     <p>If a pilot shows the same recurring work dropping from 2.5 to 1 hour a month at a loaded rate of $60 per hour, enter those verified hours on the current and proposed sides. The $90 in modeled labor capacity offsets the $60 increase, leaving $30 per month before migration and overlap costs.</p>
+    <p>If all $300 of existing licenses stay in the proposed stack, they add $0 in temporary license charges. Enter an overlap charge only for an extra bill you will pay during the transition. For example, an old $120 monthly license that stays active for two months after its replacement starts adds $240.</p>
   </aside>
   <section class="related"><h2>Continue the evaluation with evidence</h2><div class="related-grid">
     <p><a href="rmm-ticketing-stack-cost-calculator.html">Compare two complete stacks</a><br />Normalize endpoint, technician, ticketing, add-on, labor, and implementation costs.</p>
@@ -93,6 +95,7 @@
 <script>
 const ids=["currentRmm","currentPsa","currentRemote","currentAutomation","currentOther","currentHours","proposedPlatform","retainedTools","proposedAddons","proposedHours","laborRate","overlapMonths","migrationHours","externalFees"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
+const overlapMonthlyCost = document.getElementById("overlapMonthlyCost");
 const number=id=>Math.max(0,Number.parseFloat(el[id].value)||0);
 const money=value=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(value);
 const months=value=>Number.isFinite(value)?`${value.toFixed(1)} months`:"No payback";
@@ -105,23 +108,27 @@ function calculate(){
   const proposedLabor=number("proposedHours")*rate;
   const currentMonthly=currentSoftware+currentLabor,proposedMonthly=proposedSoftware+proposedLabor;
   const monthlySavings=currentMonthly-proposedMonthly;
-  const transition=currentSoftware*number("overlapMonths")+number("migrationHours")*rate+number("externalFees");
+  const estimatedOverlapMonthly = Math.max(0, currentSoftware - number("retainedTools"));
+  const overlapMonthly = overlapMonthlyCost.value === "" ? estimatedOverlapMonthly : Math.max(0, Number(overlapMonthlyCost.value));
+  const overlap = overlapMonthly * number("overlapMonths");
+  const transition=overlap+number("migrationHours")*rate+number("externalFees");
   const payback=monthlySavings>0?transition/monthlySavings:Number.POSITIVE_INFINITY;
   const firstYear=monthlySavings*12-transition,threeYear=monthlySavings*36-transition;
-  return{currentSoftware,currentLabor,currentMonthly,proposedSoftware,proposedLabor,proposedMonthly,monthlySavings,transition,payback,firstYear,threeYear};
+  return{currentSoftware,currentLabor,currentMonthly,proposedSoftware,proposedLabor,proposedMonthly,monthlySavings,overlap,transition,payback,firstYear,threeYear};
 }
 function update(){latest=calculate();const rows=[
   ["Current monthly operating cost",money(latest.currentMonthly),""],
   ["Proposed monthly operating cost",money(latest.proposedMonthly),""],
   ["Monthly savings",money(latest.monthlySavings),latest.monthlySavings>=0?"good":"warn"],
+  ["Temporary subscription overlap",money(latest.overlap),""],
   ["One-time transition cost",money(latest.transition),""],
   ["Payback",months(latest.payback),Number.isFinite(latest.payback)?"good":"warn"],
   ["First-year net savings",money(latest.firstYear),latest.firstYear>=0?"good":"warn"],
   ["36-month net savings",money(latest.threeYear),latest.threeYear>=0?"good":"warn"],
   ["Monthly labor change",money(latest.currentLabor-latest.proposedLabor),latest.currentLabor>=latest.proposedLabor?"good":"warn"]
 ];document.getElementById("results").innerHTML=rows.map(([label,value,cls])=>`<div class="result"><span>${label}</span><strong class="${cls}">${value}</strong></div>`).join("");}
-function summary(){return `MSP tool-consolidation model\nCurrent monthly operating cost: ${money(latest.currentMonthly)}\nProposed monthly operating cost: ${money(latest.proposedMonthly)}\nMonthly savings: ${money(latest.monthlySavings)}\nTransition cost: ${money(latest.transition)}\nPayback: ${months(latest.payback)}\nFirst-year net savings: ${money(latest.firstYear)}\n36-month net savings: ${money(latest.threeYear)}\n\nArithmetic only; verify retained tools, feature scope, pilot evidence, implementation, and written terms.`;}
-function csv(){const rows=[["Metric","Value"],["Current recurring software monthly",latest.currentSoftware],["Current labor monthly",latest.currentLabor],["Current operating cost monthly",latest.currentMonthly],["Proposed recurring software monthly",latest.proposedSoftware],["Proposed labor monthly",latest.proposedLabor],["Proposed operating cost monthly",latest.proposedMonthly],["Monthly savings",latest.monthlySavings],["Transition cost",latest.transition],["Payback months",Number.isFinite(latest.payback)?latest.payback:"No payback"],["First-year net savings",latest.firstYear],["36-month net savings",latest.threeYear]];const text=rows.map(row=>row.map(value=>`"${String(value).replaceAll('"','""')}"`).join(",")).join("\n");const blob=new Blob([text],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="msp-tool-consolidation-savings.csv";a.click();URL.revokeObjectURL(url);}
+function summary(){return `MSP tool-consolidation model\nCurrent monthly operating cost: ${money(latest.currentMonthly)}\nProposed monthly operating cost: ${money(latest.proposedMonthly)}\nMonthly savings: ${money(latest.monthlySavings)}\nTemporary subscription overlap: ${money(latest.overlap)}\nTransition cost: ${money(latest.transition)}\nPayback: ${months(latest.payback)}\nFirst-year net savings: ${money(latest.firstYear)}\n36-month net savings: ${money(latest.threeYear)}\n\nArithmetic only; verify retained tools, feature scope, pilot evidence, implementation, and written terms.`;}
+function csv(){const rows=[["Metric","Value"],["Current recurring software monthly",latest.currentSoftware],["Current labor monthly",latest.currentLabor],["Current operating cost monthly",latest.currentMonthly],["Proposed recurring software monthly",latest.proposedSoftware],["Proposed labor monthly",latest.proposedLabor],["Proposed operating cost monthly",latest.proposedMonthly],["Monthly savings",latest.monthlySavings],["Temporary subscription overlap",latest.overlap],["Transition cost",latest.transition],["Payback months",Number.isFinite(latest.payback)?latest.payback:"No payback"],["First-year net savings",latest.firstYear],["36-month net savings",latest.threeYear]];const text=rows.map(row=>row.map(value=>`"${String(value).replaceAll('"','""')}"`).join(",")).join("\n");const blob=new Blob([text],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="msp-tool-consolidation-savings.csv";a.click();URL.revokeObjectURL(url);}
 const examples = new Map([
   ["retained-tools", { currentRmm: 600, proposedPlatform: 430, retainedTools: 200 }],
   ["add-to-existing-stack", { currentOther: 300, proposedPlatform: 60, retainedTools: 300, laborRate: 60 }],
@@ -130,7 +137,7 @@ const example = examples.get(new URLSearchParams(window.location.search).get("ex
 if (example) {
   for (const id of ids) el[id].value = example[id] ?? 0;
 }
-ids.forEach(id=>el[id].addEventListener("input",update));document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Summary copied."}catch{document.getElementById("status").textContent="Copy failed; select the visible results instead."}});document.getElementById("csv").addEventListener("click",csv);update();
+ids.forEach(id=>el[id].addEventListener("input",update));overlapMonthlyCost.addEventListener("input",update);document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Summary copied."}catch{document.getElementById("status").textContent="Copy failed; select the visible results instead."}});document.getElementById("csv").addEventListener("click",csv);update();
 </script>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
