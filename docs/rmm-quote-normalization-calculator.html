@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-09T05:19:14Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T06:23:49Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -46,6 +46,7 @@
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
+    <p id="genticflow-example-context" class="hint" hidden>These monthly USD examples compare 50 devices and two technicians. GenticFlow Smart starts at $55 before model fees. Put the separate provider cost in <strong>Other required monthly fees</strong>. The $14 preset is a break-even example. Enter a new vendor rate if the endpoint count changes because volume bands vary. Nizlo Core uses a $59 base and one $10 additional technician. Compare the <strong>Annualized recurring</strong> result for a 12-month projection at the same rates. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#genticflow-ai-usage-quote">Review the scope and published rates</a>.</p>
     <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
     <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
@@ -243,6 +244,15 @@ const workspaceComparisonExamples = new Map([
   }],
   ["per-device-2-technicians", { ...fiftyDeviceExample, "technicians": 2, "included-techs": 2, "endpoint-rate": 2.5 }],
 ]);
+const genticFlowSmart = {
+  ...fiftyDeviceExample, "technicians": 2, "included-techs": 2,
+  "endpoint-rate": 1.10, "minimum-paid-endpoints": 50, "term": 1,
+};
+const genticFlowQuoteExamples = new Map([
+  ["genticflow-smart-50", genticFlowSmart],
+  ["genticflow-smart-50-with-model-cost", { ...genticFlowSmart, "addon-flat": 14 }],
+  ["core-monthly-genticflow-comparison", { ...workspaceComparisonExamples.get("core-2-technicians"), "term": 1 }],
+]);
 const oneWorkspaceExample = {
   ...workspaceComparisonExamples.get("core-2-technicians"),
   "endpoints": 40,
@@ -315,6 +325,7 @@ const examples = new Map([
   ...billingUnitExamples,
   ...retainedToolExamples,
   ...workspaceComparisonExamples,
+  ...genticFlowQuoteExamples,
   ...workspaceOwnershipExamples,
   ...intuneBudgetExamples,
   ...heliosTierExamples,
@@ -388,6 +399,7 @@ const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
+const isGenticFlowQuoteExample = genticFlowQuoteExamples.has(exampleName);
 const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
 const isFortyEndpointComparison = ["per-device-40-comparison", "core-one-workspace", "core-one-workspace-yearly"].includes(exampleName);
 const secondWorkspaceNote = ["core-two-workspaces", "core-two-workspaces-yearly"].includes(exampleName)
@@ -410,7 +422,7 @@ const goreloBillingNote = isGoreloRoleExample
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
-const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
 const isScreenConnectConcurrentExample = exampleName === "screenconnect-standard-concurrent" ||
@@ -420,7 +432,7 @@ const fathomRoleNote = isFathomRoleExample
   ? " Fathom Core annual example. The mixed preset enters collaborator cost as a monthly equivalent in required add-ons. Confirm the actual roles and billing terms."
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
-const usesSourceUsd = isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const usesSourceUsd = isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || (usesSourceUsd && "USD") || null;
@@ -441,6 +453,7 @@ currencyField.disabled = isSuiteBackupExample;
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
+document.getElementById("genticflow-example-context").hidden = !isGenticFlowQuoteExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
 document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
 document.getElementById("workspace-comparison-context").hidden = !isWorkspaceComparison;
