@@ -1786,6 +1786,23 @@
       "relationship_disclosure": "Nizlo maintains the dataset and is one of the compared products.",
       "access": "public",
       "account_required": false
+    },
+    {
+      "id": "public-rmm-pricing-comparison-2026-12-09",
+      "title": "Public RMM pricing and price-visibility comparison for one-technician MSPs",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
+      "download_url": "https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-12-09.csv",
+      "metadata_url": "https://izikipizi.github.io/nizlo-msp-operations-resources/data/public-rmm-pricing-comparison-2026-12-09.jsonld",
+      "canonical_guide": "https://nizlo.com/guides/cheapest-rmm-for-small-msps",
+      "format": "text/csv",
+      "rows": 14,
+      "fact_checked": "2026-12-09",
+      "fact_check_notes": "Corrects the NinjaOne 10-managed-device model to use the 50-device minimum in section 3.2 of the published license agreement. The 10- and 50-managed-device estimates both use the vendor's public commercial, non-FedRAMP illustration at $3.75 per billable device. Confirm the actual order form. All other rows retain their earlier observations.",
+      "license": "CC-BY-4.0",
+      "relationship_disclosure": "Nizlo maintains the dataset and is one of the compared products.",
+      "access": "public",
+      "account_required": false
     }
   ]
 }
