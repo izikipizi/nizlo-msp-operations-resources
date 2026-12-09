@@ -57,7 +57,7 @@
 <li><a href="#installer-warning-evidence">The browser or Windows showed a warning</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#prepared-installer-no-file">I prepared an installer, but there’s no file in Downloads</a></li>
-<li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
+<li><a href="#download-started-no-check-in">The download started, but my first device is missing</a></li>
 <li><a href="#windows-installer-copied-to-another-pc">I downloaded the Windows installer on a different PC</a></li>
 <li><a href="#prepared-more-than-once">I prepared setup more than once and still have no file</a></li>
 <li><a href="#mac-setup-terminal">The Mac setup file is ready to run</a></li>
@@ -144,6 +144,12 @@
 <article aria-labelledby="resume-prepared-installer">
 <h2 id="resume-prepared-installer">Prepared an installer? Resume on the device you want to manage</h2>
 <p>Preparing or downloading the installer leaves the device list unchanged until the agent runs on the target computer and checks in.</p>
+<h3 id="download-started-no-check-in">The download started, but my first device is missing</h3>
+<ol>
+<li><strong>Check for a review notice.</strong> If Enrollment reports a Windows signing review, <a href="#windows-installer-security-review">pause in this workspace</a> and leave any saved Windows copy unopened.</li>
+<li><strong>Match the browser record to the attempt.</strong> Check Downloads in the browser profile that requested the installer. Use the approximate time and the authorized device. A completed entry on an admin laptop does not show that the installer reached the target PC. If the browser shows no matching completed file, use the <a href="#prepared-installer-no-file">prepared-but-not-saved steps</a>.</li>
+<li><strong>Identify the next observable step.</strong> If an approved file is present on the target device, check whether setup opened and finished. If setup already finished, go straight to the <a href="#agent-installed-no-check-in">enrollment and first check-in checks</a>. If still blocked, <a href="#first-endpoint-support-ticket">record the last confirmed step for support</a>.</li>
+</ol>
 <h3 id="prepared-installer-no-file">Installer prepared, but there’s no file in Downloads</h3>
 <p>Check the browser’s Downloads list on the authorized computer where setup will run. If there’s no entry for this attempt, record <strong>installer prepared, file not saved</strong> in the pilot ticket. If you received a short status response, <a href="#windows-signing-queue-or-expired">check the signing job state first</a>.</p>
 <p>If the setup screen is still open on that computer and shows an approved package, use its download button. If setup is closed, open <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">first-endpoint setup</a>, sign in to the original workspace, and confirm the customer, site, and platform. Select <strong>Install agent</strong> if you land on the Enrollment list. Prepare a fresh package if the earlier link expired. Share the ticket with the assigned technician and keep the private link and enrollment credential out of it.</p>
