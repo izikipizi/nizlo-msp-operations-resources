@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-09T12:10:36Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T12:15:00Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -47,6 +47,7 @@
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="sherpadesk-ninjaone-context" class="hint" hidden>This USD example uses three SherpaDesk High Camp agents, with two paid seats at $55 each. The $110 PSA charge is entered under other required monthly fees. NinjaOne is modeled at $3.75 per device under the published 50-device minimum. <a href="rmm-quote-comparison-worksheet.html#sherpadesk-ninjaone-small-fleet">Review the vendor sources, billing terms and assumptions</a>.</p>
+    <p id="manageengine-rmm-central-tier-context" class="hint" hidden>Each preset starts with 50 physical devices and one user. The 50-license scenario uses the 50-license tier. When 15 of those devices are servers registered for both management and monitoring, the 65-license scenario uses the next published tier of 100 licenses. Update the annual base fee from a current quote if the license count changes. <a href="rmm-quote-comparison-worksheet.html#manageengine-rmm-central-server-license-count">Check the licensing and price sources</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
     <p id="genticflow-example-context" class="hint" hidden>These monthly USD examples compare 50 devices and two technicians. GenticFlow Smart starts at $55 before model fees. Put the separate provider cost in <strong>Other required monthly fees</strong>. The $14 preset is a break-even example. Enter a new vendor rate if the endpoint count changes because volume bands vary. Nizlo Core uses a $59 base and one $10 additional technician. Compare the <strong>Annualized recurring</strong> result for a 12-month projection at the same rates. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#genticflow-ai-usage-quote">Review the scope and published rates</a>.</p>
     <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
@@ -237,7 +238,12 @@ const fiftyDeviceExample = {
   "endpoints": 50, "technicians": 1, "base": 0,
   "endpoint-rate": 0, "tech-rate": 0, "one-time": 0,
 };
+const rmmCentralExample = {
+  ...fiftyDeviceExample, "base-period": "year", "included-endpoints": 50, "endpoint-rate": "",
+};
 const billingUnitExamples = new Map([
+  ["manageengine-rmm-central-50-licenses", { ...rmmCentralExample, "base": 1195 }],
+  ["manageengine-rmm-central-65-licenses", { ...rmmCentralExample, "base": 2145 }],
   ["sherpadesk-ninjaone-25", { ...fiftyDeviceExample, "endpoints": 25, "technicians": 3, "included-techs": 3, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75, "addon-flat": 110 }],
   ["sherpadesk-ninjaone-50", { ...fiftyDeviceExample, "technicians": 3, "included-techs": 3, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75, "addon-flat": 110 }],
   ["ninjaone-50", { ...fiftyDeviceExample, "endpoint-rate": 3.75 }],
@@ -412,6 +418,11 @@ const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isSherpaDeskNinjaOneExample = exampleName === "sherpadesk-ninjaone-25" || exampleName === "sherpadesk-ninjaone-50";
+const rmmCentralTierNotes = new Map([
+  ["manageengine-rmm-central-50-licenses", "Starting scenario: 50 physical devices use 50 device licenses on the 50-license annual tier."],
+  ["manageengine-rmm-central-65-licenses", "Starting scenario: 35 PCs and 15 servers use 65 device licenses on the 100-license annual tier."],
+]);
+const rmmCentralTierNote = rmmCentralTierNotes.get(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isGenticFlowQuoteExample = genticFlowQuoteExamples.has(exampleName);
 const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
@@ -471,7 +482,8 @@ currencyField.disabled = isSuiteBackupExample;
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("sherpadesk-ninjaone-context").hidden = !isSherpaDeskNinjaOneExample;
-document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample || isSherpaDeskNinjaOneExample;
+document.getElementById("manageengine-rmm-central-tier-context").hidden = !rmmCentralTierNote;
+document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample || isSherpaDeskNinjaOneExample || Boolean(rmmCentralTierNote);
 document.getElementById("genticflow-example-context").hidden = !isGenticFlowQuoteExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
 document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
@@ -564,7 +576,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote + goreloRoleNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
+   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${rmmCentralTierNote ? " " + rmmCentralTierNote : ""}${goreloBillingNote ? " " + goreloBillingNote + goreloRoleNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
@@ -578,7 +590,7 @@ function calculate(){
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
  document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>Monthly minimum ${minimumOrder}: <strong>${money.format(minimum)}</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + goreloRoleNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${rmmCentralTierNote ? rmmCentralTierNote + "\n" : ""}${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + goreloRoleNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);

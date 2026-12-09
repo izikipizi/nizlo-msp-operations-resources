@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T11:31:25Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T12:15:00Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -378,11 +378,13 @@
   <p><a href="https://www.sherpadesk.com/blog/best-msp-software">SherpaDesk’s published example</a> prices three High Camp agents at $110 per month after the first free agent. It puts NinjaOne on a separate line at the published $3.75-per-device illustration. For a commercial purchase, apply the <a href="https://www.ninjaone.com/license-agreement/">50-device subscription minimum in NinjaOne’s standard agreement</a> before adding the two costs.</p>
   <p>For three technicians managing 25 endpoints, the RMM estimate is 50 billable devices × $3.75 = $187.50. Add $110 for High Camp and the modeled total is <strong>$297.50 per month before tax and extras</strong>. Using only the 25 managed endpoints would produce a $203.75 total. At 50 managed endpoints, the same model still gives $297.50.</p>
   <p><a href="https://www.ninjaone.com/pricing/">NinjaOne’s pricing page</a> says actual rates vary by region and product. Confirm the order form’s billable minimum, required modules, renewal and cancellation terms. Test the integration and identify who owns the PSA workflow before treating a separate stack and a bundle as equivalent.</p>
+  <p>Open the editable calculator for <a href="rmm-quote-normalization-calculator.html?example=sherpadesk-ninjaone-25#calculator-form">25 managed endpoints with a 50-device minimum</a> or <a href="rmm-quote-normalization-calculator.html?example=sherpadesk-ninjaone-50#calculator-form">50 managed endpoints</a>. Both start with three PSA agents.</p>
 </section>
 <section class="wrap" id="manageengine-rmm-central-server-license-count">
   <h2>Count server licenses before choosing a ManageEngine RMM Central tier</h2>
   <p>In ManageEngine RMM Central, a server registered for both management and monitoring uses two device licenses. For 35 managed PCs and 15 servers using both functions, enter <strong>65 device licenses for 50 physical devices</strong> in the quote worksheet. A server using one of those functions counts once in this example.</p>
   <p>For one user, the first published U.S. Enterprise annual tier that covers 65 licenses is <strong>100 devices at $2,145 per year</strong>. The published 50-device tier is $1,195 per year, a $950 difference before tax or add-ons. Ask for a dated quote that specifies how each device is counted and which tier, users and add-ons are included.</p>
+  <p>Open the editable calculator for <a href="rmm-quote-normalization-calculator.html?example=manageengine-rmm-central-50-licenses#calculator-form">50 physical devices using 50 licenses</a> or <a href="rmm-quote-normalization-calculator.html?example=manageengine-rmm-central-65-licenses#calculator-form">50 physical devices using 65 licenses</a>. Each scenario starts with the published annual base fee and one user.</p>
   <p>Sources: <a href="https://www.manageengine.com/remote-monitoring-management/faq-general.html">ManageEngine RMM Central licensing FAQ</a> and <a href="https://store.manageengine.com/remote-monitoring-management/">U.S. annual subscription store</a>.</p>
 </section>
 <section class="wrap" aria-labelledby="rmm-vs-backup-endpoint-cost">
