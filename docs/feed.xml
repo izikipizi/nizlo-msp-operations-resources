@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T09:09:34Z</updated>
+  <updated>2026-12-09T09:17:16Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM incident response runbook template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html</id>
+    <link rel="related" title="See the independent runbook listings" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=external_curation#external-curation" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html" />
+    <updated>2026-12-09T09:17:16Z</updated>
+    <category term="security" />
+    <category term="incident-response" />
+    <summary>Use 30 vendor-neutral controls to prepare for, detect, contain, investigate, recover from, and learn from a suspected RMM security incident.</summary>
+  </entry>
   <entry>
     <title>Check the RMM renewal date when adding a technician seat</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
@@ -1388,15 +1398,6 @@
     <category term="security" />
     <category term="incident-response" />
     <summary>Use an eight-stage workflow to prepare independent control paths, declare and scope an RMM incident, contain access, preserve evidence, recover safely, reconcile endpoints, and verify corrective action.</summary>
-  </entry>
-  <entry>
-    <title>RMM incident response runbook template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html" />
-    <updated>2026-11-10T00:00:00Z</updated>
-    <category term="security" />
-    <category term="incident-response" />
-    <summary>Use 30 vendor-neutral controls to prepare for, detect, contain, investigate, recover from, and learn from a suspected RMM security incident.</summary>
   </entry>
   <entry>
     <title>RMM incident response tabletop exercise template</title>
