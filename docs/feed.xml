@@ -6,11 +6,41 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T07:07:05Z</updated>
+  <updated>2026-12-09T07:09:47Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM patch-compliance report template and calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+    <updated>2026-12-09T07:09:47Z</updated>
+    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
+    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
+    <category term="patch-management" />
+    <category term="calculator" />
+    <category term="reporting" />
+    <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
+  </entry>
+  <entry>
+    <title>Windows patch exception review and closure template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
+    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
+    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+    <updated>2026-12-09T07:09:47Z</updated>
+    <category term="patch-management" />
+    <category term="template" />
+    <category term="exception-management" />
+    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
+  </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
@@ -741,22 +771,6 @@
     <summary>When 12 endpoints at one site stop checking in together, compare an affected device with one still reporting and record the evidence before changing anything. Verify the original devices after the shared fix and assign any remaining exceptions. The checklist includes the single-device repair decision, Windows sleep checks, and a read-only offline inventory example.</summary>
   </entry>
   <entry>
-    <title>Windows patch exception review and closure template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
-    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
-    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
-    <updated>2026-12-07T08:24:28Z</updated>
-    <category term="patch-management" />
-    <category term="template" />
-    <category term="exception-management" />
-    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
-  </entry>
-  <entry>
     <title>RMM agent high CPU or memory troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-high-cpu-memory-troubleshooting-checklist.html</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-high-cpu-memory-troubleshooting-checklist.html" />
@@ -874,18 +888,6 @@
     <category term="remote-desktop" />
     <category term="comparison" />
     <summary>Compare remote desktop and RMM, then use an in-browser calculator to separate named technicians, peak active technicians, and open sessions from a representative shift.</summary>
-  </entry>
-  <entry>
-    <title>RMM patch-compliance report template and calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
-    <updated>2026-12-05T13:58:36Z</updated>
-    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
-    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
-    <category term="patch-management" />
-    <category term="calculator" />
-    <category term="reporting" />
-    <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
   </entry>
 
   <entry>

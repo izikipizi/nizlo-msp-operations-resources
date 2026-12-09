@@ -19,7 +19,7 @@
   "identifier":"https://github.com/izikipizi/nizlo-msp-operations-resources/blob/2f9c32c71e7eadcf8c824c89f28f5034d551f594/docs/templates/rmm-patch-compliance-report-template.csv",
   "isAccessibleForFree":true,"version":"1.87.2","inLanguage":"en",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-06",
+  "datePublished":"2026-11-04","dateModified":"2026-12-09",
   "keywords":["RMM patch compliance report template","RMM patch compliance calculator","patch compliance percentage","Windows patch reporting","MSP patch report","patch compliance denominator"],
   "variableMeasured":["Managed endpoints","Approved exclusions","In-scope denominator","Verified installed","Pending reboot","Failed","Applicable not installed","Unknown or stale","Strict compliance percent","Open exception count"],
   "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-patch-compliance-report-template.csv","encodingFormat":"text/csv"},
@@ -76,6 +76,12 @@
 <p>For Intune feature updates, <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-feature-updates">Microsoft documents separate service and client reporting delays</a>. Check last event and last scan times before comparing that report with a newer endpoint observation. <a data-trial-campaign href="?example=intune-reconciliation#calculator">Run the example</a> using the approved roster as the denominator. Enter counts from your reconciled exports. The calculator uses the counts you enter and requires no tenant connection.</p>
 </aside>
 </section>
+<aside class="note" aria-labelledby="patch-scope-change">
+  <h2 id="patch-scope-change">Show when compliance rises because the fleet gets smaller</h2>
+  <p>Monday's signed roster had 100 laptops. There were 86 verified installs, three pending restarts, five failed installs and six devices without fresh evidence. On Tuesday, the asset owner confirmed that four of those six unknown devices had been retired. No additional device had a verified install.</p>
+  <p>Keep the historical report at <strong>86 of 100 verified (86.0%)</strong>. The new approved roster shows <strong>86 of 96 verified (89.6%)</strong>, with ten unresolved. Attribute the 3.6 percentage-point rise to the four approved retirements. Record their device IDs, retirement evidence, approval and effective time next to the new count. Keep any device with unconfirmed retirement in the unresolved group.</p>
+  <p><a href="?example=before-approved-retirements#calculator">Load the original 100-device roster</a> · <a href="?example=after-approved-retirements#calculator">Load the approved 96-device roster</a></p>
+</aside>
 <section class="notes"><aside class="note"><strong>Formula:</strong> <code>verified installed ÷ (managed endpoints − approved exclusions)</code>. The outcome-state total must equal the denominator before the percentage is reportable.</aside><aside class="note"><strong>Reusable report:</strong> the <a href="templates/rmm-patch-compliance-report-template.csv" download>20-field CSV</a> keeps one row per customer, business unit, site, or endpoint group for a named baseline and timestamp. Its three rows are examples only and must be replaced with verified evidence.</aside><aside class="note"><strong>Independent field context:</strong> Christian Bautista's current <a href="https://allegianceitadvisory.com/blog/msp-patch-compliance/">MSP patch-compliance guide</a> explains why inventory scope, baseline, stale evidence, failed or pending states, exception age, ownership, next action, and later verification belong in a useful client report. This CSV turns those concepts into a portable record; Allegiance IT Advisory did not create, review, or endorse it.</aside><aside class="note"><strong>Reporting boundary:</strong> record the customer/site, required update baseline, reporting timestamp, maximum evidence age, approved exclusions, source system, report owner, and next action beside the result.</aside><aside class="note"><strong>Do not reward missing data:</strong> an offline, stale, or disappeared endpoint stays unresolved until it is reconnected, formally retired, or moved through an approved exception process. See how to <a href="windows-patch-exception-review-template.html#patch-window-fleet-reconciliation">reconcile a 100-laptop patch window</a> before reporting the verified percentage.</aside><aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this calculator and template. They are vendor-created, not independent research, and do not claim that any product produces complete evidence automatically.</aside></section>
 <aside class="note" id="cite-patch-compliance-template"><strong>Cite this template:</strong> Kip Ecklund, Nizlo. <cite>RMM patch compliance report template and calculator.</cite> Version 1.87.2. Use the <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/blob/2f9c32c71e7eadcf8c824c89f28f5034d551f594/docs/templates/rmm-patch-compliance-report-template.csv">versioned CSV source</a> alongside this page when citing the template in a report.</aside>
 <section class="panel" aria-labelledby="patch-compliance-pilot">
@@ -85,7 +91,7 @@
 <p><a class="button" data-trial-campaign href="https://app.nizlo.com/signup?plan=core&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=patch_compliance_pilot">Start a 14-day Nizlo Core trial</a> for up to 10 endpoints, with no credit card.</p>
 <p>The trial covers up to 10 RMM endpoints and requires no card.</p>
 </section>
-</main><footer class="wrap"><span>Maintained by Nizlo · Updated December 6, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Atom feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.87.2">Version 1.87.2</a></span></footer>
+</main><footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Atom feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.87.2">Version 1.87.2</a></span></footer>
 <script>
 (() => {
   const ids = ["managed", "excluded", "installed", "reboot", "failed", "unpatched", "unknown"];
@@ -128,6 +134,8 @@
   const examples = new Map([
     ["fleet-coverage", [1400, 120, 1050, 90, 35, 25, 80]],
     ["intune-reconciliation", [20, 0, 16, 1, 1, 0, 2]],
+    ["before-approved-retirements", [100, 0, 86, 3, 5, 0, 6]],
+    ["after-approved-retirements", [96, 0, 86, 3, 5, 0, 2]],
   ]);
   function loadExample(name) {
     const counts = examples.get(name);
