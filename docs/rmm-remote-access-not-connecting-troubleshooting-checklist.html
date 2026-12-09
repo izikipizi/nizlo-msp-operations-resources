@@ -117,6 +117,12 @@
         </ul>
         <p><strong>Example.</strong> The device checks in at 14:02. The attended session is approved at 14:03 and shows black immediately. At 14:04 the on-site contact confirms the signed-in desktop works. Record the outcome as “session active, remote image unavailable” and hand it to the remote-support owner with the session reference. Close the ticket after an authorized retest shows the expected desktop and the session ends cleanly.</p>
       </section>
+      <section class="use" aria-labelledby="remote-screen-blank-during-elevation">
+        <h2 id="remote-screen-blank-during-elevation">The remote screen goes blank during a Windows admin prompt</h2>
+        <p>If the normal desktop was visible until a Windows admin action, record the time and ask the authorized person at the device whether a Windows elevation prompt is visible. <a href="https://learn.microsoft.com/en-us/windows/security/identity-protection/user-account-control/how-user-account-control-works">Microsoft documents the switch to the secure desktop for elevation</a>. Timing and the on-site observation help distinguish that case from a viewer that stays black after sign-in.</p>
+        <p>Have the authorized operator cancel the prompt locally if the change is unnecessary or outside the approved work. Record whether the normal desktop returns in the viewer. If it does, record ordinary viewing and approved administrative work as separate pilot results. Keep UAC and the secure desktop enabled. Route required admin work through the documented support workflow or an approved local operator. If the screen stays blank after the prompt closes, return to the <a href="#remote-session-black-screen">local and remote display checks</a>.</p>
+        <p>Use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=remote_access_recovery&amp;utm_content=windows_elevation_pilot#first-endpoint-remote-support">first-device remote-support pilot</a> to document session scope and closure before comparing tools.</p>
+      </section>
       <section class="use" aria-labelledby="attended-consent-timeout">
         <h2 id="attended-consent-timeout">When an attended session expires before anyone accepts it</h2>
         <p>Suppose an endpoint is online and its audit history shows the technician requested attended support at 10:02, then the request expired. Ask the user whether they saw the prompt. Record what the user saw alongside the session reference and audit timestamps.</p>
