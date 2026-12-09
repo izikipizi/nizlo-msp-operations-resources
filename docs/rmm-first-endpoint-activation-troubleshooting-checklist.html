@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T13:39:07Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T00:09:25Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -58,7 +58,7 @@
 <li><a href="#prepared-installer-no-file">I prepared an installer, but there’s no file in Downloads</a></li>
 <li><a href="#resume-prepared-installer">The download started or the file is ready</a></li>
 <li><a href="#windows-installer-copied-to-another-pc">I downloaded the Windows installer on a different PC</a></li>
-<li><a href="#check-before-downloading-again">I already downloaded twice and still have no endpoint</a></li>
+<li><a href="#prepared-more-than-once">I prepared setup more than once and still have no file</a></li>
 <li><a href="#mac-setup-terminal">The Mac setup file is ready to run</a></li>
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#mac-agent-service-after-install">Mac setup finished, but the device is missing</a></li>
@@ -151,6 +151,7 @@
 <li><strong>Setup finished, but no endpoint appeared.</strong> <a href="#windows-agent-service-after-install">Check whether the Nizlo agent service is present and running</a>. If it is running, check the intended workspace and first heartbeat before reinstalling.</li>
 </ol>
 <p>If a download started, open the target computer's browser downloads list and confirm the file finished saving before you try to run it. If it is incomplete and the installer setup is still open, choose <strong>Download MSI</strong> again for Windows or <strong>Download again</strong> for Mac or Linux. This retries the prepared package. If the setup is closed or the link has expired, return to Enrollment in the same workspace and prepare one fresh package. If a browser or Windows warning stopped it, <a href="#installer-warning-evidence">record the warning and verify the installer source</a> before retrying.</p>
+<p id="prepared-more-than-once"><strong>Prepared setup more than once and still have no file?</strong> Keep the current Enrollment tab open and check Downloads on the device that requested it. If Enrollment shows a signing review or the browser or Windows flagged the download, pause and <a href="#installer-warning-evidence">record the warning</a>. With an approved Windows download available and no security warning, use <strong>Download MSI</strong> in that same setup once. If no file appears, <a href="#setup-report-before-download">send Support the most recent attempt time and exact message</a>. Do not include deployment keys or private links.</p>
 <p id="several-installer-copies"><strong>If Downloads shows several copies.</strong> Match the time and device of the current Enrollment attempt to the browser's Downloads entry. For example, if the most recent entry is incomplete and the only completed copy came from a different customer setup, record the current attempt as incomplete. When an approved package is available, retry from the intended customer and site in the existing workspace. If you cannot match a saved copy to that setup, include the browser status and attempt time in the <a href="#first-endpoint-support-ticket">support ticket</a> before running it.</p>
 <ol>
 <li>Open <a href="https://app.nizlo.com/admin/enrollment">Nizlo Enrollment</a> in your existing workspace. Select <strong>Install agent</strong> and verify the customer, site, and platform for the authorized test computer.</li>
@@ -367,7 +368,7 @@ One relevant, redacted error line (if available):</pre>
 </section>
 <section aria-labelledby="primary-sources"><h2 id="primary-sources">Primary command references</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query">Microsoft Learn: <code>sc.exe query</code></a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">Microsoft Learn: <code>Test-NetConnection</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp">Microsoft Learn: <code>netsh winhttp</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings">Microsoft Learn: Windows Time service tools and settings</a></li></ul></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. The tracked trial link above points to Nizlo. No vendor is assumed to pass these checks.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 7, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script>
 const copySetupReport = document.getElementById("copy-setup-report");
 const setupReportCopyStatus = document.getElementById("setup-report-copy-status");
