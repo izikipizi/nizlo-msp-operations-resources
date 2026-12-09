@@ -33,6 +33,18 @@
       "relationship_disclosure": "Nizlo publishes and maintains this citation and version reference."
     },
     {
+      "id": "cennik-nizlo-rmm-pl",
+      "title": "Cennik Nizlo RMM w USD i przykład budżetu w PLN",
+      "category": "pricing",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html",
+      "canonical_guide": "https://nizlo.com/pricing",
+      "format": "text/html",
+      "audience": ["MSP", "IT team"],
+      "access": "public",
+      "account_required": false,
+      "relationship_disclosure": "Materiał przygotowany przez Nizlo."
+    },
+    {
       "id": "tarifs-rmm-nizlo",
       "title": "Tarifs Nizlo RMM en dollars et essai de 14 jours",
       "category": "pricing",
