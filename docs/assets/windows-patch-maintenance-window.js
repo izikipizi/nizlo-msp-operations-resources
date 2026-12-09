@@ -167,12 +167,13 @@ document.getElementById("copy").addEventListener("click", async () => {
   }
 });
 
-const handoffCopy = document.getElementById("copy-deferred-wave-handoff");
-if (handoffCopy && navigator.clipboard?.writeText) {
-  const handoff = document.getElementById("deferred-wave-handoff");
-  const status = document.getElementById("deferred-wave-copy-status");
-  handoffCopy.hidden = false;
-  handoffCopy.addEventListener("click", async () => {
+function enableHandoffCopy(buttonId, handoffId, statusId) {
+  const button = document.getElementById(buttonId);
+  const handoff = document.getElementById(handoffId);
+  const status = document.getElementById(statusId);
+  if (!button || !handoff || !status || !navigator.clipboard?.writeText) return;
+  button.hidden = false;
+  button.addEventListener("click", async () => {
     const note = Array.from(handoff.children, (line) => line.textContent.trim()).join("\n");
     try {
       await navigator.clipboard.writeText(note);
@@ -182,6 +183,13 @@ if (handoffCopy && navigator.clipboard?.writeText) {
     }
   });
 }
+
+enableHandoffCopy("copy-deferred-wave-handoff", "deferred-wave-handoff", "deferred-wave-copy-status");
+enableHandoffCopy(
+  "copy-deferred-wave-handoff-template",
+  "deferred-wave-handoff-template",
+  "deferred-wave-template-copy-status",
+);
 
 function loadExample(example) {
   for (const [field, value] of Object.entries(example)) {
