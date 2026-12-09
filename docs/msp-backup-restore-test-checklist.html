@@ -50,7 +50,7 @@
         "headline":"Backup Restore Test Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist and public CSV for planning, executing, evidencing, and closing a managed backup restore test.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-07",
+        "dateModified":"2026-12-09T11:36:26Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html",
@@ -158,6 +158,12 @@
         <h2 id="recovering-the-rmm">Test recovery of the RMM separately</h2>
         <p>Record separate results for restoring customer data and recovering the RMM used to manage the affected endpoints. For the RMM drill, name the person who escalates the outage, confirm what configuration can be recovered, and time how long it takes for an isolated pilot endpoint to report in. If restores depend on the RMM, test how a technician can start a restore while the console is unavailable.</p>
         <p>Use the <a href="rmm-vendor-due-diligence-evidence-register.html#rmm-recovery-ownership">RMM recovery questions for hosted and self-hosted tools</a> to record who owns each step and what evidence the provider or your team can produce.</p>
+      </section>
+      <section class="use" aria-labelledby="pooled-backup-storage-readiness">
+        <h2 id="pooled-backup-storage-readiness">Check pooled backup storage before adding endpoints</h2>
+        <p>Record the protected endpoint count and the storage used under your actual retention policy. Use the provider’s measured usage after the initial backups finish. Source folder size alone misses retained versions and any deduplication or compression. Track the storage pool separately from the number of devices you are licensed to protect.</p>
+        <p><strong>Worked example.</strong> Five endpoints use 70% of a shared allowance. A sixth endpoint’s intake is estimated to add 11 percentage points, bringing projected use to 81%. At recent growth of five percentage points per week, projected use is 101% after four weeks. Verify that estimate at the next usage reading and check the capacity and price before completing the rollout. Keep the required retention policy in place while reviewing options.</p>
+        <p>For <a href="https://nizlo.com/backup/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=pooled_storage">Nizlo Backup</a>, $25/month includes five protected Windows endpoints and a 1 TB pool. A sixth endpoint adds $1.50/month and shares that pool. The $26.50 estimate covers six devices within the allowance before tax. Confirm additional storage capacity and charges separately before exceeding the pool.</p>
       </section>
       <section class="use" aria-labelledby="faq-title"><h2 id="faq-title">Backup restore test questions</h2><h3>What should a restore test verify?</h3><p>Verify scope, recovery point, isolation, object counts, content integrity, permissions, application usability, RPO and RTO evidence, exceptions, cleanup, and approval.</p><h3>How often should an MSP test restores?</h3><p>Set the cadence from workload criticality, client commitments, recovery objectives, change frequency, prior failures, and risk, then schedule the next test at closure.</p><h3>Does a successful backup job prove recoverability?</h3><p>No. A green job does not prove that the data can be restored safely, opened, reconciled, timed, and accepted.</p><h3>Is the checklist free?</h3><p>Yes. The page and nine-field CSV are public and ungated and require no account or email address.</p></section>
       <aside class="disclosure"><strong>Evaluate the bundle, then test recovery:</strong> review <a href="https://nizlo.com/suite?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=nizlo_suite&amp;utm_content=backup_restore_test">Nizlo's published RMM and cloud-backup suite</a> for included endpoint and storage scope, then verify representative restores, RPO, RTO, permissions, integrity, and exceptions with this checklist.</aside>
