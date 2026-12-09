@@ -6,11 +6,40 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T11:14:41Z</updated>
+  <updated>2026-12-09T11:21:01Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Atera-to-Syncro export and migration validation worksheet</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
+    <link rel="related" title="Preserve an Atera serial number before retiring its linked device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=serial_before_retirement#atera-syncro-serial-before-retirement" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ai_handoff#ai-ticket-summary-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/atera-to-syncro-export-validation-worksheet.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#export-atera-device-inventory" />
+    <link rel="related" title="Export Atera invoices separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-invoices-after-syncro-import" />
+    <link rel="related" title="Preserve Atera ticket attachments" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-ticket-attachments" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#atera-syncro-overlap" />
+    <link rel="related" title="Preserve custom asset fields" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_asset_fields#atera-syncro-custom-asset-fields" />
+    <link rel="related" title="Verify ticket email recipients after importing Atera contacts" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_contact_notifications#atera-syncro-contact-notifications" />
+    <link rel="related" title="Check who can see imported ticket notes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=note_visibility#atera-syncro-ticket-note-visibility" />
+    <link rel="related" title="Resume an interrupted Atera source ticket export" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets&amp;utm_content=export_checkpoint#atera-ticket-export-checkpoint" />
+    <link rel="related" title="Check required ticket fields after the Atera import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-syncro-required-ticket-fields" />
+    <link rel="related" title="Verify the resolution SLA after the Atera import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=resolution_sla#atera-syncro-sla-timer" />
+    <link rel="related" title="Verify an effective monitoring policy after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_effective_policy#atera-syncro-effective-monitoring-policy" />
+    <updated>2026-12-09T11:21:01Z</updated>
+    <category term="Atera" />
+    <category term="Syncro" />
+    <category term="RMM migration" />
+    <category term="data export" />
+    <link rel="related" title="Catch tickets that change after the one-time Syncro import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets#atera-syncro-cutover-ticket-changes" />
+    <link rel="related" title="Test the ticket handoff while Atera and Syncro overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_alert_cutover#atera-syncro-alert-cutover" />
+    <link rel="related" title="Prove Atera agent removal after Syncro takes over" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_agent_retirement#atera-agent-retirement" />
+    <summary>Before removing an Atera device, preserve its linked asset serial number. The worked two-site example shows how to reconcile the same hostname across two customers and record an unresolved match.</summary>
+    <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
+    <link rel="related" title="Verify Splashtop after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_remote_handoff#atera-syncro-splashtop-handoff" />
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -180,34 +209,6 @@
     <link rel="related" title="Recover a repeated setup with no saved installer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=reuse_prepared_setup#prepared-more-than-once" />
     <link rel="related" title="Check the Windows signing queue or an expired job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_signing_queue#windows-signing-queue-or-expired" />
     <link rel="related" title="Resume an evaluation after a Windows installer review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-review-trial-already-ended" />
-  </entry>
-  <entry>
-    <title>Atera-to-Syncro export and migration validation worksheet</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
-    <link rel="related" title="Preserve an Atera serial number before retiring its linked device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=serial_before_retirement#atera-syncro-serial-before-retirement" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ai_handoff#ai-ticket-summary-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/atera-to-syncro-export-validation-worksheet.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#export-atera-device-inventory" />
-    <link rel="related" title="Export Atera invoices separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-invoices-after-syncro-import" />
-    <link rel="related" title="Preserve Atera ticket attachments" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-ticket-attachments" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#atera-syncro-overlap" />
-    <link rel="related" title="Preserve custom asset fields" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_asset_fields#atera-syncro-custom-asset-fields" />
-    <link rel="related" title="Verify ticket email recipients after importing Atera contacts" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_contact_notifications#atera-syncro-contact-notifications" />
-    <link rel="related" title="Check who can see imported ticket notes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=note_visibility#atera-syncro-ticket-note-visibility" />
-    <link rel="related" title="Resume an interrupted Atera source ticket export" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets&amp;utm_content=export_checkpoint#atera-ticket-export-checkpoint" />
-    <link rel="related" title="Check required ticket fields after the Atera import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html#atera-syncro-required-ticket-fields" />
-    <link rel="related" title="Verify the resolution SLA after the Atera import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=resolution_sla#atera-syncro-sla-timer" />
-    <link rel="related" title="Verify an effective monitoring policy after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_effective_policy#atera-syncro-effective-monitoring-policy" />
-    <updated>2026-12-09T10:01:28Z</updated>
-    <category term="Atera" />
-    <category term="Syncro" />
-    <category term="RMM migration" />
-    <category term="data export" />
-    <link rel="related" title="Catch tickets that change after the one-time Syncro import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_cutover_tickets#atera-syncro-cutover-ticket-changes" />
-    <link rel="related" title="Test the ticket handoff while Atera and Syncro overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_alert_cutover#atera-syncro-alert-cutover" />
-    <link rel="related" title="Prove Atera agent removal after Syncro takes over" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_agent_retirement#atera-agent-retirement" />
-    <summary>Before removing an Atera device, preserve its linked asset serial number. The worked two-site example shows how to reconcile the same hostname across two customers and record an unresolved match.</summary>
-    <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
   </entry>
   <entry>
     <title>Three first-device decisions for a Windows RMM pilot</title>
