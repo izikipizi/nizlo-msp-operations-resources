@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-09T08:44:07Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T10:08:53Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -128,6 +128,7 @@
   <p>For 60 managed devices with a 100-device minimum at $2.50 per device, enter 60 managed endpoints, 100 minimum paid endpoints, and a $2.50 endpoint rate. With other charges set to zero, the result is $250/month, or $4.17 per managed endpoint. Set minimum monthly spend only if the quote has a separate dollar minimum.</p>
   <p>Per-endpoint add-ons use the managed count. If a required add-on is also charged on the minimum, enter its full cost under other required monthly fees instead.</p>
   <p><a data-trial-campaign href="?example=endpoint-minimum#calculator-form">Load the 100-device minimum quote</a></p>
+  <p>For the published NinjaOne example, <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-25-managed-50-paid">see the pricing and license sources for the 50-device minimum</a>.</p>
   <p>For a price quoted per device per year, see the <a data-trial-campaign href="beste-rmm-voor-msp-evaluatiematrix.html#jaarkosten-voorbeeld" hreflang="nl">worked annual-price and renewal example in euros (Dutch)</a>. It shows how a 100-device floor and setup fee can change which offer costs less over two years.</p>
 </aside>
 <aside class="note" aria-labelledby="minimum-after-discount">
@@ -232,6 +233,7 @@ const fiftyDeviceExample = {
 };
 const billingUnitExamples = new Map([
   ["ninjaone-50", { ...fiftyDeviceExample, "endpoint-rate": 3.75 }],
+  ["ninjaone-25-managed-50-paid", { ...fiftyDeviceExample, "endpoints": 25, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75 }],
   ["manageengine-on-premises-50", { ...fiftyDeviceExample, "base": 795 / 12, "included-endpoints": 50 }],
   ["nizlo-core-50", { ...fiftyDeviceExample, "base": 59, "tech-rate": 10 }],
   ["nizlo-scale-50", { ...fiftyDeviceExample, "base": 79, "tech-rate": 10 }],
