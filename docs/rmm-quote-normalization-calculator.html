@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-08T21:54:55Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T01:38:09Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR and GBP amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -62,6 +62,7 @@
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="medulla-example-context" class="hint" hidden>This example uses Medulla’s published monthly EUR rate before VAT. Edit the node count, then confirm coverage and any tools you need to retain. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#medulla-shared-vs-dedicated">Review the Shared and Dedicated quote assumptions</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
+    <p id="forty-endpoint-comparison-context" class="hint" hidden>Compare the same 40 endpoints and two technicians from the <a href="https://nizlo.com/compare">RMM comparison</a>. Load the <a data-trial-campaign href="?example=per-device-40-comparison#calculator-form">illustrative per-device quote at $2.50 per month</a>, <a data-trial-campaign href="?example=core-one-workspace#calculator-form">Core paid monthly</a>, or <a data-trial-campaign href="?example=core-one-workspace-yearly#calculator-form">Core paid yearly upfront</a>. At the example rates, the first-year totals are $1,200, $828, and $690 respectively, before tax, setup, or tools needed to make the quotes comparable.</p>
     <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <p id="inr-example-context" class="hint" hidden>This example estimates two Core technicians at an illustrative ₹85 per USD. It uses ₹5,015 for the $59 base and ₹850 for the $10 extra technician. This is a budgeting example before taxes and fees. Nizlo bills in USD. <a data-trial-campaign href="citation.html#local-currency-rmm-listings">Check the original price and billing period</a>.</p>
@@ -308,6 +309,7 @@ const fathomRoleExamples = new Map([
   ["fathom-core-two-technicians", { ...fathomCoreAnnual, "technicians": 2 }],
 ]);
 const examples = new Map([
+  ["per-device-40-comparison", { ...workspaceComparisonExamples.get("per-device-2-technicians"), "endpoints": 40 }],
   ...fathomRoleExamples,
   ...goreloSeatExamples,
   ...billingUnitExamples,
@@ -387,6 +389,7 @@ const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
+const isFortyEndpointComparison = ["per-device-40-comparison", "core-one-workspace", "core-one-workspace-yearly"].includes(exampleName);
 const secondWorkspaceNote = ["core-two-workspaces", "core-two-workspaces-yearly"].includes(exampleName)
   ? " The flat recurring fee represents the second separately billed workspace, including its technician charges. Record each subscription on its own row for purchasing."
   : "";
@@ -417,7 +420,7 @@ const fathomRoleNote = isFathomRoleExample
   ? " Fathom Core annual example. The mixed preset enters collaborator cost as a monthly equivalent in required add-ons. Confirm the actual roles and billing terms."
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
-const usesSourceUsd = isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const usesSourceUsd = isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || (usesSourceUsd && "USD") || null;
@@ -441,6 +444,7 @@ document.getElementById("billing-unit-example-context").hidden = !isBillingUnitE
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
 document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
 document.getElementById("workspace-comparison-context").hidden = !isWorkspaceComparison;
+document.getElementById("forty-endpoint-comparison-context").hidden = !isFortyEndpointComparison;
 document.getElementById("workspace-ownership-context").hidden = !isWorkspaceOwnershipExample;
 document.getElementById("intune-budget-context").hidden = !isIntuneBudgetExample;
 document.getElementById("backup-example-context").hidden = !isStandaloneBackupExample;
