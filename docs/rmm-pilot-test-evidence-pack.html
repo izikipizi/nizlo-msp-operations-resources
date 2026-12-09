@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-07","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-09T05:13:29Z","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -98,6 +98,17 @@
   <p>Save the expected and actual PSA company and ticket IDs beside the RMM alert IDs. If the handoff is manual, record who owns it and test that procedure using the same cases.</p>
   <p><a href="templates/rmm-pilot-test-evidence-pack.csv" download>Download the pilot evidence CSV</a> to record timing limits, observed results and evidence links. Once both runs are recorded, use the <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM evaluation scorecard</a> to compare alerting and response across the tools on your shortlist.</p>
 </aside>
+<section class="note" aria-labelledby="verify-patching-before-annual-commitment">
+  <h2 id="verify-patching-before-annual-commitment">Verify Windows patching before signing an annual RMM agreement</h2>
+  <p>Ask each vendor for a trial or written pilot period long enough to run one scheduled update, one reboot deferral, and the next status refresh. Use comparable authorized lab devices on the same Windows build and test update. Assign update and reboot control to only one product per device during each run.</p>
+  <ol>
+    <li><strong>Scheduled install.</strong> Record the update identifier, the approved local maintenance window, and the product's expected completion time. Verify installation on the device, then compare its timestamp with the console result.</li>
+    <li><strong>Deferred reboot followed by a manual restart.</strong> Defer once when prompted, record the pending state, then restart normally during the agreed window. Capture the device's restart time and confirm that the console clears the pending state on its next expected refresh.</li>
+    <li><strong>Laptop returning after the window.</strong> Bring an offline lab laptop back after the window closes. Verify whether the documented policy waits for the next window or permits catch-up. Record the actual install and restart behavior separately.</li>
+  </ol>
+  <p><strong>Example decision.</strong> The console showed an installed update at 21:15 and a pending reboot. Windows recorded a manual restart at 21:32. The agreed console refresh was due by 21:47, but the pending flag remained at 22:00. Record the install as passed and reboot reconciliation as failed. Ask the vendor to explain and repeat the case before signing. Keep any untested workflow open in the scorecard.</p>
+  <p>Save the timestamps and console evidence in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. Compare the operational results separately from the invoice schedule and annual commitment in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#annual-term-monthly-invoices">quote worksheet</a>.</p>
+</section>
 <aside class="note" aria-labelledby="offline-queue-example">
   <h2 id="offline-queue-example">Check what runs when an offline device reconnects</h2>
   <p>On one authorized lab endpoint, use a harmless task that only records a test marker. Write down the documented queue expiry and the maintenance-window end time. With the device offline, queue the task and record its ID and status. Reconnect after the applicable expiry or cutoff and check the job history and endpoint for the marker.</p>
@@ -149,6 +160,6 @@
 <aside class="note"><strong>Evidence is part of the result:</strong> a pass without a reproducible observation, export, timestamp, or approval record is not decision-quality evidence. Keep secrets and regulated customer data in their approved systems of record.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral template. It does not claim that Nizlo or any other product passes every test, and it is not an audit opinion or security certification.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 5, 2026</span><span><a href="datapackage.json">Data Package</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.4">Version 1.57.4</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="datapackage.json">Data Package</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.4">Version 1.57.4</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
