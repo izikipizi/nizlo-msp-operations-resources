@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-09T05:51:28Z","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-09T08:20:31Z","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -98,6 +98,17 @@
   <p>Save the expected and actual PSA company and ticket IDs beside the RMM alert IDs. If the handoff is manual, record who owns it and test that procedure using the same cases.</p>
   <p><a href="templates/rmm-pilot-test-evidence-pack.csv" download>Download the pilot evidence CSV</a> to record timing limits, observed results and evidence links. Once both runs are recorded, use the <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM evaluation scorecard</a> to compare alerting and response across the tools on your shortlist.</p>
 </aside>
+<section class="sample" aria-labelledby="prove-role-based-automation-targets">
+  <h2 id="prove-role-based-automation-targets">Test dynamic automation groups before scheduling maintenance</h2>
+  <p>If your shortlist can target servers by role, check how it determines membership, when it refreshes the list, and which policy wins when assignments overlap. Use a read-only inventory or preview during the evaluation.</p>
+  <p><strong>Worked example.</strong> In a test customer, mark one approved lab server as a Remote Desktop Session Host and leave a second lab server without that role. Put an identically named lab device in a separate test customer. The intended target list contains exactly one device. Verify the customer and stable device ID alongside the hostname.</p>
+  <ol>
+    <li>Review the effective maintenance window on the selected device. If a parent policy and a site exception both apply, verify the actual window and time zone shown for that device.</li>
+    <li>Remove the test device from the qualifying group through the supported workflow. Wait for the next confirmed inventory refresh and preview the targets again. The list should be empty. If the device is offline or its inventory is stale, record the test as pending.</li>
+    <li>Ask when the scheduler resolves membership and whether a pending job can still reach an excluded device. Record the observed removal time and the first clean preview. Require an explicit answer about queued work before authorizing any restart or production schedule.</li>
+  </ol>
+  <p>Keep both target previews, the effective policy, and the refresh timestamps with the <a href="templates/rmm-pilot-test-evidence-pack.csv">pilot evidence worksheet</a>.</p>
+</section>
 <section class="note" aria-labelledby="verify-patching-before-annual-commitment">
   <h2 id="verify-patching-before-annual-commitment">Verify Windows patching before signing an annual RMM agreement</h2>
   <p>Ask each vendor for a trial or written pilot period long enough to run one scheduled update, one reboot deferral, and the next status refresh. Use comparable authorized lab devices on the same Windows build and test update. Assign update and reboot control to only one product per device during each run.</p>
