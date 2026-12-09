@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T02:11:05Z</updated>
+  <updated>2026-12-09T02:14:54Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM implementation checklist and rollout plan template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html" />
+    <link rel="related" title="First RMM pilot with Google Workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_first_rmm#first-rmm-with-google-workspace" />
+    <updated>2026-12-09T02:14:54Z</updated>
+    <category term="deployment" />
+    <summary>Use 38 controls to plan, verify and close an RMM rollout. A branch-pilot example covers the local maintenance window, endpoint location and after-hours alert ownership.</summary>
+    <link rel="related" title="Check the approved MSI package before assigning the pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_first_rmm&amp;utm_content=package_check#google-workspace-msi-package-check" />
+  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -562,15 +572,6 @@
     <category term="template" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
     <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. A worked example shows how to hold rollout when the test alert reaches the wrong queue, then verify the retest.</summary>
-  </entry>
-  <entry>
-    <title>RMM implementation checklist and rollout plan template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html" />
-    <link rel="related" title="First RMM pilot with Google Workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_first_rmm#first-rmm-with-google-workspace" />
-    <updated>2026-12-07T22:21:15Z</updated>
-    <category term="deployment" />
-    <summary>Use 38 controls to plan, verify and close an RMM rollout. A branch-pilot example covers the local maintenance window, endpoint location and after-hours alert ownership.</summary>
   </entry>
   <entry>
     <title>Why the 11th Level agent can install and still be pending</title>
