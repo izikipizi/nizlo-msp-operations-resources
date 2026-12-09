@@ -225,6 +225,14 @@ document.getElementById("load-spring-clock-change").addEventListener("click", ()
   loadExample({ ...lastWave, window: 45, reboot: 20 });
 });
 
+document.getElementById("load-fall-clock-change-early")?.addEventListener("click", () => {
+  loadExample({ ...lastWave, window: 30, reboot: 20 });
+});
+
+document.getElementById("load-fall-clock-change-late")?.addEventListener("click", () => {
+  loadExample({ ...lastWave, window: 90, reboot: 20 });
+});
+
 document.getElementById("load-client-patch-window").addEventListener("click", () => {
   loadExample({
     endpoints: 10, batch: 5, concurrency: 5, window: 45,
