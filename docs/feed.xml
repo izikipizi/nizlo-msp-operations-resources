@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T07:43:00Z</updated>
+  <updated>2026-12-09T07:46:10Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Check the RMM renewal date when adding a technician seat</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
+    <link rel="related" title="Price the first renewal and the following term separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=first_renewal_discount#first-renewal-discount" />
+    <updated>2026-12-09T07:46:10Z</updated>
+    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
+    <category term="contract" />
+    <category term="renewal" />
+    <category term="vendor-management" />
+    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -234,19 +248,6 @@
     <category term="dataset" />
     <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>
     <link rel="related" title="Reproduce the quote from the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=plan_catalog_example#verify-plan-catalog-totals" />
-  </entry>
-  <entry>
-    <title>Check the RMM renewal date when adding a technician seat</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
-    <updated>2026-12-09T06:46:47Z</updated>
-    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
-    <category term="contract" />
-    <category term="renewal" />
-    <category term="vendor-management" />
-    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
   </entry>
   <entry>
     <title>RMM ROI, migration cost, and payback calculator</title>
