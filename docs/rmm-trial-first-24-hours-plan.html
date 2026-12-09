@@ -22,7 +22,7 @@
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
 "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-"datePublished":"2026-11-21","dateModified":"2026-12-09T04:53:03Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
+"datePublished":"2026-11-21","dateModified":"2026-12-09T06:13:42Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the first-day outcome","text":"Name the owner, authorized endpoint, completion deadline, expected platform state, and evidence location before installing anything."},
@@ -192,6 +192,9 @@
   <h3 id="trial-endpoint-sample">Choose a small trial sample for a larger fleet</h3>
   <p>For a 150-device Windows fleet, you could start with one approved office workstation. Once it is reporting in the correct customer and site, add a roaming laptop, a workstation in a second customer or site, and a noncritical test server if server monitoring is required. Assign a distinct check to each device, such as patch and reboot evidence, recovery after going offline, correct site assignment, or visibility into a required service.</p>
   <p>That uses four of the 10 trial endpoints and leaves six for cases the first devices cannot cover. Hold the rest of the fleet until the team records results in the <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html#first-check-in-evidence">first-endpoint acceptance worksheet</a>. If Windows downloads are paused, <a href="#pilot-platform-fit">review platform readiness and the sample workspace</a> while keeping enrollment pending.</p>
+  <h4 id="replace-a-device-at-trial-limit">Can I replace a device after reaching the Nizlo trial limit?</h4>
+  <p>Nizlo counts archived endpoint records toward the 10-endpoint trial allowance. If 10 devices have enrolled and two are archived, there are eight active devices and no slots for new enrollments. Reserve one or two unused slots for a replacement or a workflow you discover during the pilot.</p>
+  <p>For an original device that you still need to test, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#nizlo-archived-endpoint">restore its existing endpoint record</a> before trying a new enrollment. To enroll a different computer after you reach the trial limit, record the blocked test and have the billing owner decide whether to add it on a paid plan in the same workspace.</p>
   <h4 id="compare-unequal-trial-limits">Compare RMM trials with different endpoint limits</h4>
   <p>If you planned a 25-device pilot but one trial allows only 10 endpoints, choose a common subset within the smaller limit. Use the same approved devices, pass conditions, and observation period for each comparison. Run the candidates in separate windows and confirm the previous tool no longer owns patching before starting the next test.</p>
   <div class="table-wrap"><table>
