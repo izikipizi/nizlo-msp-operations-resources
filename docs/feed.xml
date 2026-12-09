@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T04:10:37Z</updated>
+  <updated>2026-12-09T04:15:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vendor due-diligence evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_report_scope#soc2-rmm-report-scope" />
+    <link rel="related" title="Verify hosting region by RMM service and data type" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=hosting_region_evidence#rmm-hosting-region-evidence" />
+    <link rel="related" title="Check evidence for carved-out RMM recording storage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=recording_storage_evidence#soc2-subservice-storage-evidence" />
+    <updated>2026-12-09T04:15:41Z</updated>
+    <category term="vendor-risk" />
+    <category term="due-diligence" />
+    <category term="template" />
+    <summary>Review vendor evidence across 30 RMM controls. Test remote-tool inventory using an approved tool, a tool with no approval on file, and a removed tool still present in a stale report.</summary>
+    <link rel="related" title="Test remote-tool findings on three lab devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=remote_tool_pilot#remote-tool-inventory-pilot" />
+    <link rel="related" title="Assign and test a customer access control from an RMM SOC 2 report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_customer_access#soc2-customer-access-control-example" />
+    <link rel="related" title="Measure active enforcement coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=enforcement_coverage#remote-tool-enforcement-evidence" />
+    <link rel="related" title="Estimate enforcement exception labor" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_due_diligence&amp;utm_content=enforcement_exception_labor#enforcement-exception-labor" />
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -272,21 +288,6 @@
     <category term="dataset" />
     <summary>Compare one annual RMM plan with the monthly bills you would pay if you hired midway through the year. The worked example gives an upgrade threshold and asks for the actual fee, credits, and renewal date. The same dataset includes the backup bundle and other quote examples.</summary>
     <link rel="related" title="Reproduce the quote from the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=plan_catalog_example#verify-plan-catalog-totals" />
-  </entry>
-  <entry>
-    <title>RMM vendor due-diligence evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_report_scope#soc2-rmm-report-scope" />
-    <link rel="related" title="Verify hosting region by RMM service and data type" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=hosting_region_evidence#rmm-hosting-region-evidence" />
-    <link rel="related" title="Check evidence for carved-out RMM recording storage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=recording_storage_evidence#soc2-subservice-storage-evidence" />
-    <updated>2026-12-08T23:51:26Z</updated>
-    <category term="vendor-risk" />
-    <category term="due-diligence" />
-    <category term="template" />
-    <summary>Review vendor evidence across 30 RMM controls. Test remote-tool inventory using an approved tool, a tool with no approval on file, and a removed tool still present in a stale report.</summary>
-    <link rel="related" title="Test remote-tool findings on three lab devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=remote_tool_pilot#remote-tool-inventory-pilot" />
-    <link rel="related" title="Assign and test a customer access control from an RMM SOC 2 report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_customer_access#soc2-customer-access-control-example" />
-    <link rel="related" title="Measure active enforcement coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=enforcement_coverage#remote-tool-enforcement-evidence" />
   </entry>
   <entry>
     <title>RMM vendor exit plan checklist and evidence register</title>
