@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-09T06:23:49Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T08:44:07Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -43,6 +43,7 @@
 <section class="calculator" aria-label="RMM quote normalization calculator">
   <form class="panel" id="calculator-form">
     <p id="gorelo-role-example-context" class="hint" hidden>This example models Gorelo’s published seat prices in USD before tax. The base fee represents the first Full Platform seat. The flat add-on represents a PSA Only seat in the mixed-role quote. For yearly billing, the monthly figure is an equivalent and the 12-month total is the amount paid upfront. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#gorelo-technician-and-dispatcher">Review the role and billing assumptions</a>.</p>
+    <p id="gorelo-co-managed-context" class="hint" hidden>The quote includes one Full Platform owner and one Co-Managed technician who supports a single client and does not handle billing. The extra technician rate represents that seat. The yearly preset uses annual prices for both seats. The 50 devices are a comparison input. Confirm the device allowance for the quoted seat mix. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#gorelo-single-client-co-managed-seat">Review the role and access limits</a>.</p>
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
@@ -301,6 +302,8 @@ const goreloSeatExamples = new Map([
   ["gorelo-mixed-yearly", { ...fiftyDeviceExample, "base": 99, "addon-flat": 59 }],
   ["gorelo-full-monthly", { ...fiftyDeviceExample, "technicians": 2, "base": 149, "tech-rate": 149 }],
   ["gorelo-full-yearly", { ...fiftyDeviceExample, "technicians": 2, "base": 99, "tech-rate": 99 }],
+  ["gorelo-co-managed-monthly", { ...fiftyDeviceExample, "included-endpoints": 50, "technicians": 2, "base": 149, "tech-rate": 49, "term": 1 }],
+  ["gorelo-co-managed-yearly", { ...fiftyDeviceExample, "included-endpoints": 50, "technicians": 2, "base": 1188, "base-period": "year", "tech-rate": 468, "tech-rate-period": "year", "term": 12 }],
 ]);
 const syncroSoloExamples = new Map([
   ["syncro-core-solo-annual", { ...fiftyDeviceExample, "endpoints": 150, "base": 129, "tech-rate": 129, "term": 12 }],
@@ -415,6 +418,10 @@ const isMixedFleetExample = mixedFleetExamples.has(exampleName);
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const isGoreloRoleExample = goreloSeatExamples.has(exampleName);
+const isGoreloCoManagedExample = exampleName === "gorelo-co-managed-monthly" || exampleName === "gorelo-co-managed-yearly";
+const goreloRoleNote = isGoreloCoManagedExample
+  ? " One Full Platform owner and one Co-Managed technician for a single client. The Co-Managed seat excludes billing. Confirm the device allowance for the quote."
+  : "";
 const goreloBillingNote = isGoreloRoleExample
   ? exampleName.endsWith("-yearly")
     ? "Yearly billing example. Monthly figures are equivalents for comparison."
@@ -476,7 +483,8 @@ document.getElementById("n-sight-feature-example-context").hidden = !isNSightFea
 document.getElementById("suite-replacement-example-context").hidden = !isSuiteReplacementExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 document.getElementById("medulla-example-context").hidden = !isMedullaExample;
-document.getElementById("gorelo-role-example-context").hidden = !isGoreloRoleExample;
+document.getElementById("gorelo-role-example-context").hidden = !isGoreloRoleExample || isGoreloCoManagedExample;
+document.getElementById("gorelo-co-managed-context").hidden = !isGoreloCoManagedExample;
 const endpointRateField = document.getElementById("endpoint-rate");
 const value=id=>Math.max(0,Number(document.getElementById(id).value)||0);
 const worksheetColumns = "record_id,vendor,quote_date,currency,billing_basis,contract_term_months,service_start_date,renewal_or_end_date,nonrenewal_notice_days,automatic_renewal_term_months,minimum_spend_or_seats,base_platform_fee,included_technicians,included_endpoints,additional_technician_fee,additional_endpoint_fee,mandatory_addons_monthly,optional_addons_monthly,implementation_fee,training_fee,estimated_monthly_total,estimated_year_one_total,renewal_uplift_or_cap,early_termination_terms,data_export_or_exit_cost,source_or_quote_reference,assumptions,decision_owner,status,notes".split(",");
@@ -544,7 +552,7 @@ function calculate(){
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
    assumptions: `${endpoints} managed endpoints; ${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
-   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
+   notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${goreloBillingNote ? " " + goreloBillingNote + goreloRoleNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
  };
  const managedUsers = value("managed-users");
  const hasManagedUsers = Number.isSafeInteger(managedUsers) && managedUsers > 0;
@@ -558,7 +566,7 @@ function calculate(){
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
  document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${minimum>subtotal?" (minimum applied)":""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>Monthly minimum ${minimumOrder}: <strong>${money.format(minimum)}</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + goreloRoleNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
