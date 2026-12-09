@@ -28,7 +28,7 @@
         "description": "A vendor-neutral CSV with 30 operational controls for signed-package verification, canary rollout, stop conditions, rollback authorization, post-rollback proof, communication, and closure.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-11-09",
+        "dateModified": "2026-12-09",
         "isAccessibleForFree": true,
         "inLanguage": "en",
         "isBasedOn": "https://nizlo.com/guides/rmm-maintenance-window-template",
@@ -94,7 +94,7 @@
       footer { padding:2rem 0 3rem; border-top:1px solid var(--line); color:var(--muted); }
       @media(max-width:650px){ main{padding-top:3.5rem}.grid{grid-template-columns:1fr}section{padding:1.25rem} }
     </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html#webpage","url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html","name":"RMM change window and rollback plan","dateModified":"2026-12-07","inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html#webpage","url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html","name":"RMM change window and rollback plan","dateModified":"2026-12-09","inLanguage":"en"}</script>
 </head>
   <body>
     <header><nav class="wrap"><a href="./">Nizlo MSP resources</a><a href="https://github.com/izikipizi/nizlo-msp-operations-resources">GitHub repository</a></nav></header>
@@ -135,6 +135,17 @@
           <div class="card" id="canary-rollout-boundary"><strong>Rollout boundary</strong><span>Record the planned next-wave device count, how many actually started, and the pause timestamp. Compare the command receipt with the queue and device history. Use the <a href="rmm-script-not-running-job-stuck-troubleshooting-checklist.html#canary-go-no-go-record">worked canary decision</a> to record a hold after delayed validation.</span></div>
         </div>
         <p class="note">Primary-source context: <a href="https://csrc.nist.gov/pubs/sp/800/218/final">NIST SP 800-218, Secure Software Development Framework</a> and <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Microsoft Authenticode guidance</a>.</p>
+      </section>
+
+      <section aria-labelledby="verify-held-rollout">
+        <h2 id="verify-held-rollout">Verify an offline endpoint cannot pick up a held rollout</h2>
+        <p>Example. A pilot fails at 09:20 UTC. The next wave covers 12 endpoints, including three that are offline. The operator pauses the schedule. No next-wave endpoint has started, but the three offline devices still show pending work.</p>
+        <ol>
+          <li>Record the pause acknowledgement and original job IDs. Check separately whether the vendor’s pause stops future scheduling and what happens to work already queued, delivered or running.</li>
+          <li>Have the change owner cancel or expire the queued work through the supported control, where available. Keep any target without a terminal result on the exception list. A blank device history on an offline endpoint is insufficient evidence.</li>
+          <li>During an approved test window, replay the hold using a harmless read-only job on a lab endpoint. After it reconnects, verify the old job did not start and record the check-in and queue evidence. Reconcile the live targets independently before authorizing a new wave.</li>
+        </ol>
+        <p>Use the <a href="rmm-script-not-running-job-stuck-troubleshooting-checklist.html#canary-go-no-go-record">worked canary record</a> for the original stop decision and attach the per-device queue results to the change record.</p>
       </section>
 
       <section aria-labelledby="latest-safe-rollback">

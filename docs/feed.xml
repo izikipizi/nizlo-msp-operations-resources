@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T03:16:45Z</updated>
+  <updated>2026-12-09T03:27:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM change-window and rollback-plan template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html" />
+    <link rel="related" title="Worked migration rollback deadline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=rollback_plan#latest-safe-rollback" />
+    <updated>2026-12-09T03:27:33Z</updated>
+    <category term="change-management" />
+    <link rel="related" title="Verify an offline endpoint cannot pick up a held rollout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollout_hold#verify-held-rollout" />
+    <summary>Plan staged RMM changes with signed-package checks, canary stop gates, rollback authorization, post-rollback binary proof, endpoint reconciliation, and rollout-boundary evidence.</summary>
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -656,15 +666,6 @@
     <category term="migration" />
     <category term="change-management" />
     <summary>Time alert and script imports and rebuilds in one office. Use the worked example to count reusable work once, estimate site-specific checks separately, and validate ticket routing before switching.</summary>
-  </entry>
-  <entry>
-    <title>RMM change-window and rollback-plan template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html" />
-    <link rel="related" title="Worked migration rollback deadline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=rollback_plan#latest-safe-rollback" />
-    <updated>2026-12-07T12:21:59Z</updated>
-    <category term="change-management" />
-    <summary>Plan staged RMM changes with signed-package checks, canary stop gates, rollback authorization, post-rollback binary proof, endpoint reconciliation, and rollout-boundary evidence.</summary>
   </entry>
   <entry>
     <title>RMM endpoint disappeared: first 15 minutes and repair-or-reinstall checklist</title>
