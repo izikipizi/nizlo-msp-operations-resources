@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-09T10:08:53Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-09T12:10:36Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -46,6 +46,7 @@
     <p id="gorelo-co-managed-context" class="hint" hidden>The quote includes one Full Platform owner and one Co-Managed technician who supports a single client and does not handle billing. The extra technician rate represents that seat. The yearly preset uses annual prices for both seats. The 50 devices are a comparison input. Confirm the device allowance for the quoted seat mix. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#gorelo-single-client-co-managed-seat">Review the role and access limits</a>.</p>
     <p id="backup-example-context" class="hint" hidden>This example models standalone backup. Enter only the Windows devices you will protect in the endpoint field. The $25 monthly base includes five devices and 1 TB of pooled storage. Extra protected devices cost $1.50 each per month. Add the cost of any RMM you keep separately and get a storage quote if you need more than 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
     <p id="suite-backup-context" class="hint" hidden>Suite counts monitored devices for RMM and eligible Windows devices selected for Backup toward backup charges. Five protected devices and 1 TB of pooled storage are included. Get a separate storage quote if you expect to exceed 1 TB. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-vs-backup-endpoint-cost">Review the quote assumptions</a>.</p>
+    <p id="sherpadesk-ninjaone-context" class="hint" hidden>This USD example uses three SherpaDesk High Camp agents, with two paid seats at $55 each. The $110 PSA charge is entered under other required monthly fees. NinjaOne is modeled at $3.75 per device under the published 50-device minimum. <a href="rmm-quote-comparison-worksheet.html#sherpadesk-ninjaone-small-fleet">Review the vendor sources, billing terms and assumptions</a>.</p>
     <p id="billing-unit-example-context" class="hint" hidden>Loaded a public USD rate for 50 endpoints and one technician. For the annual ManageEngine tier, the monthly amount is a comparison figure. Check the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#compare-billing-units-at-50">source rates and billing terms</a> before changing the fleet size or using the total.</p>
     <p id="genticflow-example-context" class="hint" hidden>These monthly USD examples compare 50 devices and two technicians. GenticFlow Smart starts at $55 before model fees. Put the separate provider cost in <strong>Other required monthly fees</strong>. The $14 preset is a break-even example. Enter a new vendor rate if the endpoint count changes because volume bands vary. Nizlo Core uses a $59 base and one $10 additional technician. Compare the <strong>Annualized recurring</strong> result for a 12-month projection at the same rates. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#genticflow-ai-usage-quote">Review the scope and published rates</a>.</p>
     <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
@@ -172,6 +173,11 @@
     <p><a data-trial-campaign href="?example=per-user-euro&amp;currency=EUR#calculator-form">Beispiel im englischsprachigen Rechner öffnen</a>. Ändern Sie die Zahl der Geräte oder Benutzer, um ein eigenes Angebot zu berechnen.</p>
   </div>
 </aside>
+<aside class="note" aria-labelledby="sherpadesk-ninjaone-calculator-example">
+  <h2 id="sherpadesk-ninjaone-calculator-example">Model a separate PSA with a 50-device RMM minimum</h2>
+  <p>Keep the three-technician PSA cost at $110 per month and compare 25 and 50 managed endpoints. Both presets bill 50 NinjaOne devices at the published rate illustration and show a monthly total of $297.50 before tax and extras. Edit the inputs to match your written quote.</p>
+  <p><a data-trial-campaign href="?example=sherpadesk-ninjaone-25#calculator-form">Load 25 managed devices</a> · <a data-trial-campaign href="?example=sherpadesk-ninjaone-50#calculator-form">Load 50 managed devices</a>.</p>
+</aside>
 <aside class="note" aria-labelledby="annual-device-quote">
   <h2 id="annual-device-quote">Compare an annual per-device quote with a monthly plan</h2>
   <p>For a fictional quote at $30 per device per year, with 80 managed devices and a 100-device minimum, enter 30 as the endpoint price and select <strong>Per year</strong>. The subscription is $3,000 per year, equivalent to $250 per month. A $300 setup fee brings the first-year total to $3,300 before tax.</p>
@@ -232,6 +238,8 @@ const fiftyDeviceExample = {
   "endpoint-rate": 0, "tech-rate": 0, "one-time": 0,
 };
 const billingUnitExamples = new Map([
+  ["sherpadesk-ninjaone-25", { ...fiftyDeviceExample, "endpoints": 25, "technicians": 3, "included-techs": 3, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75, "addon-flat": 110 }],
+  ["sherpadesk-ninjaone-50", { ...fiftyDeviceExample, "technicians": 3, "included-techs": 3, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75, "addon-flat": 110 }],
   ["ninjaone-50", { ...fiftyDeviceExample, "endpoint-rate": 3.75 }],
   ["ninjaone-25-managed-50-paid", { ...fiftyDeviceExample, "endpoints": 25, "minimum-paid-endpoints": 50, "endpoint-rate": 3.75 }],
   ["manageengine-on-premises-50", { ...fiftyDeviceExample, "base": 795 / 12, "included-endpoints": 50 }],
@@ -403,6 +411,7 @@ const isInrExample = exampleName === "core-two-technicians-inr";
 const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
+const isSherpaDeskNinjaOneExample = exampleName === "sherpadesk-ninjaone-25" || exampleName === "sherpadesk-ninjaone-50";
 const isWorkspaceComparison = workspaceComparisonExamples.has(exampleName);
 const isGenticFlowQuoteExample = genticFlowQuoteExamples.has(exampleName);
 const isWorkspaceOwnershipExample = workspaceOwnershipExamples.has(exampleName);
@@ -461,7 +470,8 @@ currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"))
 currencyField.disabled = isSuiteBackupExample;
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
-document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample;
+document.getElementById("sherpadesk-ninjaone-context").hidden = !isSherpaDeskNinjaOneExample;
+document.getElementById("billing-unit-example-context").hidden = !isBillingUnitExample || isSherpaDeskNinjaOneExample;
 document.getElementById("genticflow-example-context").hidden = !isGenticFlowQuoteExample;
 document.getElementById("retained-tools-example-context").hidden = !isRetainedToolExample || isLicensedStaffExample;
 document.getElementById("licensed-staff-example-context").hidden = !isLicensedStaffExample;
