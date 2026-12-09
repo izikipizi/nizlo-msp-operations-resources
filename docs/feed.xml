@@ -6,11 +6,46 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T05:13:29Z</updated>
+  <updated>2026-12-09T05:19:14Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM quote normalization calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
+    <link rel="related" title="Edit the 40-endpoint RMM pricing comparison" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=per-device-40-comparison&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=forty_endpoint_comparison#calculator-form" />
+    <link rel="related" title="Compare billed versus deployed N-sight feature units" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=n-sight-charged-feature-units&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_quote_review&amp;utm_content=feature_commitment#calculator-form" />
+    <link rel="related" title="Compare upfront and monthly Nizlo costs for two technicians" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=two_technician_billing#nizlo-two-technician-billing" />
+    <link rel="related" title="Model technician and dispatcher seat costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#gorelo-technician-and-dispatcher" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=worksheet_export#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=nizlo-core-retained-tools&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=naverisk_retained_tools&amp;utm_content=two_technician_example#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=annual_rmm_quotes&amp;utm_content=device_commitment_eur#mindestabnahme-kundenverlust" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=annual-device#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html#endpoint-growth-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#renewal-cap-example" />
+    <link rel="related" title="Plan a live test after comparing quotes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=pilot_readiness#pilot-after-quote" />
+    <link rel="related" title="Load the retained deployment cost example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
+    <updated>2026-12-09T05:19:14Z</updated>
+    <category term="pricing" />
+    <category term="quote" />
+    <category term="calculator" />
+    <link rel="related" title="Check whether required add-ons use the same device minimum" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_addon_billing_basis#addon-billing-basis" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=minimum_discount_order#minimum-after-discount" />
+    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced. Two presets compare add-ons charged on managed devices or the full device commitment. Choose whether the monthly spending minimum applies before or after a discount. The exported row records the order.</summary>
+    <link rel="related" title="Price ScreenConnect support for concurrent technicians" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=screenconnect-standard-concurrent&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=screenconnect_concurrent_support#calculator-form" />
+  </entry>
+  <entry>
+    <title>RMM pricing calculator and free cost tools</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html#calculator-to-pilot" />
+    <updated>2026-12-09T05:19:14Z</updated>
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="roi" />
+    <summary>Model pricing, migration and ROI, then replace time-savings estimates with measured pilot tasks and account for first-device setup and retained subscriptions.</summary>
+  </entry>
   <entry>
     <title>RMM pilot test plan and evidence pack</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
@@ -344,30 +379,6 @@
     <category term="deployment" />
     <summary>Use 38 controls to plan, verify and close an RMM rollout. A branch-pilot example covers the local maintenance window, endpoint location and after-hours alert ownership.</summary>
     <link rel="related" title="Check the approved MSI package before assigning the pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_first_rmm&amp;utm_content=package_check#google-workspace-msi-package-check" />
-  </entry>
-  <entry>
-    <title>RMM quote normalization calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
-    <link rel="related" title="Edit the 40-endpoint RMM pricing comparison" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=per-device-40-comparison&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=forty_endpoint_comparison#calculator-form" />
-    <link rel="related" title="Compare billed versus deployed N-sight feature units" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=n-sight-charged-feature-units&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_quote_review&amp;utm_content=feature_commitment#calculator-form" />
-    <link rel="related" title="Compare upfront and monthly Nizlo costs for two technicians" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=two_technician_billing#nizlo-two-technician-billing" />
-    <link rel="related" title="Model technician and dispatcher seat costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#gorelo-technician-and-dispatcher" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=worksheet_export#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=nizlo-core-retained-tools&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=naverisk_retained_tools&amp;utm_content=two_technician_example#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=annual_rmm_quotes&amp;utm_content=device_commitment_eur#mindestabnahme-kundenverlust" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=annual-device#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html#endpoint-growth-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#renewal-cap-example" />
-    <link rel="related" title="Plan a live test after comparing quotes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=pilot_readiness#pilot-after-quote" />
-    <link rel="related" title="Load the retained deployment cost example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
-    <updated>2026-12-09T01:38:09Z</updated>
-    <category term="pricing" />
-    <category term="quote" />
-    <category term="calculator" />
-    <link rel="related" title="Check whether required add-ons use the same device minimum" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_addon_billing_basis#addon-billing-basis" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=minimum_discount_order#minimum-after-discount" />
-    <summary>Calculate recurring and contract costs in USD, EUR, or GBP and download a CSV row that matches the free comparison worksheet. Quotes shorter than 12 months keep the full-year estimate blank until the rest of the year can be priced. Two presets compare add-ons charged on managed devices or the full device commitment. Choose whether the monthly spending minimum applies before or after a discount. The exported row records the order.</summary>
-    <link rel="related" title="Price ScreenConnect support for concurrent technicians" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=screenconnect-standard-concurrent&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=screenconnect_concurrent_support#calculator-form" />
   </entry>
   <entry>
     <title>RMM permissions matrix and technician access review</title>
@@ -987,17 +998,6 @@
     <category term="consolidation" />
     <category term="calculator" />
     <summary>Compare a current MSP software stack with a proposed consolidated platform while preserving retained tools, administrative labor, subscription overlap, migration labor, implementation fees, payback, and first-year and 36-month net savings.</summary>
-  </entry>
-  <entry>
-    <title>RMM pricing calculator and free cost tools</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html#calculator-to-pilot" />
-    <updated>2026-11-26T15:04:25Z</updated>
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="roi" />
-    <summary>Model pricing, migration and ROI, then replace time-savings estimates with measured pilot tasks and account for first-device setup and retained subscriptions.</summary>
   </entry>
   <entry>
     <title>RMM agent uninstall verification checklist</title>
