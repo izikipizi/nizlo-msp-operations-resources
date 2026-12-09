@@ -6,11 +6,30 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T11:10:22Z</updated>
+  <updated>2026-12-09T11:14:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Nizlo pricing and product facts for software listings</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=pricing_and_platforms#directory-listing-facts" />
+    <updated>2026-12-09T11:14:41Z</updated>
+    <link rel="related" title="Count CSV downloads consistently" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=catalog_reuse&amp;utm_content=unique_csv_paths#catalog-download-count" />
+    <category term="RMM pricing" /><category term="Software directories" /><category term="Product references" />
+    <link rel="related" title="Display RMM prices in a local currency" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=local_currency_rmm#local-currency-rmm-listings" />
+    <link rel="related" title="Verify website and demo buttons" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=website_and_demo_links#directory-website-demo-links" />
+    <link rel="related" title="Check syndicated listings and shared referral links" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=syndicated_listing_referrals#directory-syndicated-links" />
+    <link rel="related" title="Verify overlapping RMM features in comparisons" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_comparisons&amp;utm_content=overlapping_features#verify-rmm-comparison-feature-labels" />
+    <summary>Check first-party sources before marking differently labeled RMM features exclusive. Check the RMM starting price, yearly invoice amounts, extra technician fees, standalone Backup pricing, free trial limits, and operating system coverage. Use the worked example to label local-currency estimates and verify the same starting plan across a directory. Check the final destinations of public website, demo, and trial buttons.</summary>
+    <link rel="related" title="Nizlo artwork for directories and link previews" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=brand_artwork#directory-brand-artwork" />
+    <link rel="related" title="Check Google indexing directives on a directory listing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=google_indexing#verify-directory-google-indexing-directives" />
+    <link rel="related" title="Check public trial labels and filters" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=trial_label_check#verify-directory-trial-labels" />
+    <link rel="related" title="Verify Microsoft 365 connector scope" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=microsoft_365_connector_scope#verify-directory-microsoft-365-scope" />
+    <link rel="related" title="Verify regional directory category links" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html#verify-directory-regional-category-links" />
+    <link rel="related" title="Verify RMM pricing summaries against published tiers" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_price_tier_verification#verify-rmm-price-tiers" />
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -368,24 +387,6 @@
     <category term="template" />
     <category term="exception-management" />
     <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
-  </entry>
-  <entry>
-    <title>Verify Nizlo pricing and product facts for software listings</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=pricing_and_platforms#directory-listing-facts" />
-    <updated>2026-12-09T07:04:13Z</updated>
-    <link rel="related" title="Count CSV downloads consistently" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=catalog_reuse&amp;utm_content=unique_csv_paths#catalog-download-count" />
-    <category term="RMM pricing" /><category term="Software directories" /><category term="Product references" />
-    <link rel="related" title="Display RMM prices in a local currency" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=local_currency_rmm#local-currency-rmm-listings" />
-    <link rel="related" title="Verify website and demo buttons" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=website_and_demo_links#directory-website-demo-links" />
-    <link rel="related" title="Check syndicated listings and shared referral links" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=syndicated_listing_referrals#directory-syndicated-links" />
-    <link rel="related" title="Verify overlapping RMM features in comparisons" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_comparisons&amp;utm_content=overlapping_features#verify-rmm-comparison-feature-labels" />
-    <summary>Check first-party sources before marking differently labeled RMM features exclusive. Check the RMM starting price, yearly invoice amounts, extra technician fees, standalone Backup pricing, free trial limits, and operating system coverage. Use the worked example to label local-currency estimates and verify the same starting plan across a directory. Check the final destinations of public website, demo, and trial buttons.</summary>
-    <link rel="related" title="Nizlo artwork for directories and link previews" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=brand_artwork#directory-brand-artwork" />
-    <link rel="related" title="Check Google indexing directives on a directory listing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=google_indexing#verify-directory-google-indexing-directives" />
-    <link rel="related" title="Check public trial labels and filters" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=trial_label_check#verify-directory-trial-labels" />
-    <link rel="related" title="Verify Microsoft 365 connector scope" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=microsoft_365_connector_scope#verify-directory-microsoft-365-scope" />
-    <link rel="related" title="Verify regional directory category links" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html#verify-directory-regional-category-links" />
   </entry>
   <entry>
     <title>RMM ROI, migration cost, and payback calculator</title>
