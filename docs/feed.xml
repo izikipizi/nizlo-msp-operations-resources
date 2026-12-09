@@ -6,11 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T06:38:34Z</updated>
+  <updated>2026-12-09T06:43:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM ROI, migration cost, and payback calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=atera-syncro&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#calculator-form" />
+    <updated>2026-12-09T06:43:30Z</updated>
+    <link rel="related" title="Compare an extra month of overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=renewal_overlap_cash#renewal-overlap-cash" />
+    <category term="migration" />
+    <category term="pricing" />
+    <category term="calculator" />
+    <summary>Load the retained reporting tool example to see why a switch can save $70 per month after cutover and still cost $360 more in year one. Replace the sample tool, overlap and labor figures with your own numbers.</summary>
+    <link rel="related" title="Load the retained reporting tool example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=retained-reporting&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=retained_reporting_tool#calculator-form" />
+  </entry>
   <entry>
     <title>RMM first endpoint not connecting? Activation troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -611,18 +624,6 @@
     <updated>2026-12-08T09:37:36Z</updated>
     <category term="RMM checkout" /><category term="RMM billing" /><category term="trial conversion" />
     <summary>A 48-hour cutoff can change the available checkout option on the same calendar day. Use the fictional example to check the time remaining, the amount due today and the first charge date. The worksheet also compares monthly and annual billing.</summary>
-  </entry>
-  <entry>
-    <title>RMM ROI, migration cost, and payback calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=atera-syncro&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#calculator-form" />
-    <updated>2026-12-08T07:36:21Z</updated>
-    <category term="migration" />
-    <category term="pricing" />
-    <category term="calculator" />
-    <summary>Load the retained reporting tool example to see why a switch can save $70 per month after cutover and still cost $360 more in year one. Replace the sample tool, overlap and labor figures with your own numbers.</summary>
-    <link rel="related" title="Load the retained reporting tool example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=retained-reporting&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=retained_reporting_tool#calculator-form" />
   </entry>
   <entry>
     <title>Endpoint inventory template and CMDB spreadsheet</title>
