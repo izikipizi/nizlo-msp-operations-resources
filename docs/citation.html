@@ -55,7 +55,7 @@
           ]
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-09T04:10:37Z",
+        "dateModified": "2026-12-09T05:08:46Z",
         "version": "1.108.0",
         "isAccessibleForFree": true,
         "inLanguage": "en",
@@ -381,6 +381,26 @@
           <li id="directory-terminal-and-cli"><strong>Browser terminal and CLI fields.</strong> Describe the <a href="https://nizlo.com/solutions/linux-rmm">Linux terminal</a> as browser-based endpoint access for supported Ubuntu devices, subject to technician permissions. Use a standalone CLI field for a separately distributed command-line client. Record the <a href="https://nizlo.com/openapi.json">documented read API</a> in the API field.</li>
           <li id="directory-api-and-connectors"><strong>API and connectors.</strong> Mark read-only REST API support as available. Operational requests require a permission-limited technician token and stay scoped to that technician’s workspace. API documentation is public. The <a href="https://nizlo.com/openapi.json">provider-maintained OpenAPI 3.1 contract</a> documents nine GET operations: the public plan catalog and eight authenticated workspace reads. Use the <a href="https://nizlo.com/apis.json">official API index</a> to verify the source and the <a href="https://app.nizlo.com/api/v1/billing/plans">public plan catalog</a> to check pricing without credentials. The <a href="https://nizlo.com/rmm-api">API documentation</a> covers signed outbound webhooks. Use the <a data-trial-campaign href="https://nizlo.com/integrations?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=directory_integrations">connector catalog</a> for current preview scopes. PSA record previews do not include automatic ticket creation or bidirectional sync.</li>
         </ul>
+        <h4 id="verify-directory-microsoft-365-scope">Verify what a Microsoft 365 integration can do</h4>
+        <p>
+          The <a href="https://sourceforge.net/software/product/Nizlo/">SourceForge Nizlo FAQ</a>
+          includes Microsoft 365 among its integrations. On Nizlo, this entry
+          refers to a read-only Microsoft Entra directory-user preview after
+          an authorized administrator connects a tenant. The preview excludes
+          Microsoft sign-in, Intune enrollment, device policy, and automatic
+          synchronization. Give the scope alongside the integration name when
+          a directory supports a description field.
+        </p>
+        <p>
+          Before counting an integration toward a purchase requirement, write
+          down the operation you need and ask for evidence of that operation.
+          For example, a pilot that lists a test directory user has verified
+          user lookup. A device-policy pilot needs evidence of assignment and
+          device status from the management platform. Check the
+          <a data-trial-campaign href="https://nizlo.com/integrations?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=directory_integrations">connector catalog</a>
+          and the <a href="https://nizlo.com/guides/rmm-vs-intune">RMM and Intune comparison</a>
+          to plan the two checks.
+        </p>
         <p>
           The <a href="https://mailsecuritytools.com/tool/nizlo/">Mail Security Tools RMM listing</a>
           shows how a directory can distinguish the paid plans from the free
