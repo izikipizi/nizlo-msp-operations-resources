@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-09T12:21:00Z</updated>
+  <updated>2026-12-09T12:24:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch failure triage checklist for MSPs</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-update-log-evidence-worksheet.csv" />
+    <updated>2026-12-09T12:24:30Z</updated>
+    <link rel="related" title="Record who can release the next update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction&amp;utm_content=patch_ring_decision_record#patch-ring-decision-record" />
+    <link rel="related" title="Reconcile patch rollout, restart and exposure reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#reconcile-patch-reports" />
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=restart_evidence#verify-post-update-restart" />
+    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=fleet_coverage#patch-coverage-example" />
+    <category term="patch-management" />
+    <category term="troubleshooting" />
+    <category term="checklist" />
+    <link rel="related" title="Test a business transaction before expanding a patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction#patch-ring-business-transaction" />
+    <link rel="related" title="Check the age of Windows update observations" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_reporting&amp;utm_content=observation_time#patch-report-observation-time" />
+    <summary>Separate the age of the Windows update report from the age of the underlying device observation. Compare verified Windows patch coverage across a fictional 1,400-device fleet. Reconcile unknown devices, pending reboots, confirmed installs, failures and deferrals before releasing the next ring. Includes the existing 24-check triage guide and evidence worksheet. Verify whether a Windows endpoint restarted after an update with a read-only PowerShell check and a worked UTC timeline.</summary>
+    <link rel="related" title="Check the Windows 11 disc driver boot fix and recovery update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#windows-11-disc-driver-boot-fix" />
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -478,23 +496,6 @@
     <link rel="related" title="Help for the Nizlo Remote Android viewer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=android_app_help&amp;utm_content=remote_viewer#android-remote-viewer-first-use" />
     <summary>Android users can identify the Nizlo Remote viewer, find the separate technician app, and choose a sample-data tour or an authorized live pilot. Preview device health and alerts on Android in a sample workspace, or use the iPhone app demo. For a live handoff, verify the workspace, test device, and access permissions before opening a remote session.</summary>
     <link rel="related" title="If the iPhone app is unavailable in your region" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_handoff&amp;utm_content=iphone_storefront#iphone-storefront-availability" />
-  </entry>
-  <entry>
-    <title>Windows patch failure triage checklist for MSPs</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-update-log-evidence-worksheet.csv" />
-    <updated>2026-12-09T05:58:09Z</updated>
-    <link rel="related" title="Record who can release the next update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction&amp;utm_content=patch_ring_decision_record#patch-ring-decision-record" />
-    <link rel="related" title="Reconcile patch rollout, restart and exposure reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#reconcile-patch-reports" />
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=restart_evidence#verify-post-update-restart" />
-    <link rel="related" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=windows_patch_triage&amp;utm_content=fleet_coverage#patch-coverage-example" />
-    <category term="patch-management" />
-    <category term="troubleshooting" />
-    <category term="checklist" />
-    <link rel="related" title="Test a business transaction before expanding a patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction#patch-ring-business-transaction" />
-    <link rel="related" title="Check the age of Windows update observations" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_reporting&amp;utm_content=observation_time#patch-report-observation-time" />
-    <summary>Separate the age of the Windows update report from the age of the underlying device observation. Compare verified Windows patch coverage across a fictional 1,400-device fleet. Reconcile unknown devices, pending reboots, confirmed installs, failures and deferrals before releasing the next ring. Includes the existing 24-check triage guide and evidence worksheet. Verify whether a Windows endpoint restarted after an update with a read-only PowerShell check and a worked UTC timeline.</summary>
   </entry>
   <entry>
     <title>RMM pricing calculator and free cost tools</title>

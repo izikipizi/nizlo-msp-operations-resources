@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-09T05:58:09Z",
+        "dateModified":"2026-12-09T12:24:30Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -240,6 +240,13 @@
           <li><strong>After an approved retry.</strong> Run a fresh scan and verify the expected build in Microsoft’s release notes, then test a required business workflow before widening the pilot.</li>
         </ul>
         <p><a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update">Microsoft’s KB5132057 release notes and installation options</a></p>
+        <h3 id="windows-11-disc-driver-boot-fix">Separate the Windows 11 boot fix from recovery</h3>
+        <p>Microsoft documented a boot failure affecting some Windows 11 devices with <code>PxHlpa64.sys</code> version 3.1.16 or earlier and virtualization-based security enabled. Repeated restarts, a hang at the Windows logo, or entry into recovery are symptoms Microsoft lists. Confirm the device and driver scope before attributing a boot failure to this issue.</p>
+        <ul>
+          <li><strong>Windows starts.</strong> For the affected Windows 11 release and edition, use the approved update path for <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update">December 8 cumulative update KB5135566</a> or a later applicable update. For Windows 11 24H2, Microsoft lists Enterprise and Education. After restarting, confirm the expected build, a fresh check-in, and one required business workflow before reopening the rollout ring.</li>
+          <li><strong>Windows cannot start.</strong> Follow Microsoft’s <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143112-windows-11-25h2-24h2-26h2-bcu">KB5143112 Quick Machine Recovery instructions</a> in the Windows Recovery Environment. This recovery update is distributed through Quick Machine Recovery. Have the authorized recovery owner confirm network access and access to the BitLocker recovery key if applicable. After Windows starts, verify the installed build and update history separately.</li>
+        </ul>
+        <p>Track each affected endpoint as recovered, fixed and verified, or still under investigation. A successful recovery boot is one piece of evidence. Keep the ticket open until the approved update and service checks are recorded.</p>
       </section>
       <section class="use" aria-labelledby="patch-coverage-example">
         <h2 id="patch-coverage-example">Compare patch coverage across a 1,400-device fleet</h2>
