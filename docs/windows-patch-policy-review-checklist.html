@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T11:57:37Z",
+        "dateModified":"2026-12-13T13:38:56Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -123,6 +123,13 @@
         </ol></section>
       </div>
 
+      <section class="use" aria-labelledby="emergency-windows-patch-ring">
+        <h2 id="emergency-windows-patch-ring">Run an emergency Windows patch ring</h2>
+        <p>Keep a separate approval path for an actively exploited issue that affects your fleet. Record the vendor advisory, affected builds, which devices are exposed, the fix or vendor-approved mitigation, and the person who can stop the rollout. Give the person approving the change a deadline and assign one system to install and restart each device.</p>
+        <p>If Intune owns Windows quality updates, check that Microsoft offers the update through an expedite policy and that the targeted devices meet its requirements. This route can bypass normal deferrals, so confirm the restart impact with the service owner before assignment. Leave the regular rings in place and keep RMM monitoring active for the pilot. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft's guidance on expedited quality updates</a>.</p>
+        <p>For example, an urgent update applies to 12 devices. Start with an approved pilot that includes the business app and hardware used by the exposed group. Before expanding, verify the installed build, restart, fresh management check-in, and a representative business task. Stop expansion if check-ins or the business task fail. If ten devices ultimately pass, one still needs a restart, and one is offline, record ten of twelve as verified. Give the two unverified devices an owner, a follow-up time, and any interim mitigation approved by the service owner.</p>
+        <p>Use the <a href="rmm-change-window-rollback-plan.html">change window and rollback plan</a> to record stop conditions and the evidence required to resume.</p>
+      </section>
       <section class="use" id="offline-patch-pilot" aria-labelledby="offline-patch-pilot-title">
         <h2 id="offline-patch-pilot-title">Test what happens after a Windows device misses its patch window</h2>
         <p>On an authorized pilot laptop, record the intended install and restart behavior before testing. Keep it offline through the scheduled window, then reconnect it outside that window. Record when it checks in, whether it queues or installs the update, and whether it restarts, prompts, or waits. Check the endpoint state after the next allowed window and compare it with the dashboard and exported report.</p>
