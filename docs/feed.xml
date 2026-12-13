@@ -12,10 +12,10 @@
     <uri>https://nizlo.com/</uri>
   </author>
   <entry>
-    <title>Report Windows 11 26H1 and 25H2 against their own update baselines</title>
+    <title>Report Windows Server and Android handheld patching separately</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=windows_26h1_scope#windows-26h1-patch-report" />
-    <link rel="related" title="Report Windows Server and Android handheld patching separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_and_handheld_scope#windows-servers-and-android-handhelds" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_and_handheld_scope#windows-servers-and-android-handhelds" />
+    <link rel="related" title="Report Windows 11 26H1 and 25H2 against their own update baselines" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=windows_26h1_scope#windows-26h1-patch-report" />
     <link rel="related" title="Keep end-of-support devices visible" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=end_of_support_scope#unsupported-device-patch-scope" />
     <link rel="related" title="Open the patch compliance calculator" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
     <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
@@ -26,7 +26,7 @@
     <category term="patch-management" />
     <category term="calculator" />
     <category term="reporting" />
-    <summary>Use a fictional 20-device Windows 11 fleet to verify the correct update separately for 25H2 and 26H1, then reconcile the combined patch report. The mixed-fleet example shows how to track Windows servers and Android handhelds on separate baselines.</summary>
+    <summary>Use separate reporting baselines for a fictional 30-server Windows fleet and 24 Android handhelds. Keep unsupported handhelds and devices that need a support check visible alongside the patch results.</summary>
   </entry>
   <entry>
     <title>MSP managed service margin calculator</title>
