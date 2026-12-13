@@ -96,13 +96,19 @@
      (source === "reddit" && medium === "community" &&
       campaign === "msp_weekly_promo" && inboundContent === "senso_tech_pro_quote"));
 
+  const server2016Feed = source === "nizlo_resource_feed" && medium === "rss" &&
+    campaign === "cve_remediation_register" && inboundContent === "windows_server_2016_exit" &&
+    referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/msp-cve-remediation-evidence-register.html");
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
     for (const [index, field] of campaignFields.entries()) {
       destination.searchParams.set(field, values[index]);
     }
-    if ((homepagePilot || patchScopeFeed || schoolBundle) &&
+    if ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed) &&
         destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
       destination.searchParams.set("utm_content", inboundContent);
     }
