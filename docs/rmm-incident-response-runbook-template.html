@@ -28,7 +28,7 @@
         "description": "A vendor-neutral CSV with 30 controls for readiness, detection, containment, investigation, recovery, and post-incident improvement after a suspected RMM security event.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-09T09:17:16Z",
+        "dateModified": "2026-12-13T15:49:58Z",
         "subjectOf": [
           {
             "@type": "WebPage",
@@ -126,6 +126,7 @@
         <h2 id="first-recovery-device">Prove recovery on one endpoint before expanding</h2>
         <p>After the incident lead clears the recovery test, use one authorized, noncritical endpoint. Record the clean baseline under <strong>IR-024</strong>, the endpoint and approved recovery scope under <strong>IR-025</strong>, and the criteria and length of the observation period under <strong>IR-026</strong>.</p>
         <p>For example, a device can report a fresh heartbeat and still belong to the wrong customer or site. Keep that device out of the restored group until another technician verifies its enrollment, policy assignment, and permitted access from the evidence. Expand only after the named owner records the decision.</p>
+        <p id="runbook-service-recovery">If the incident lead has cleared a workflow to resume, reconcile its recovered jobs and device state before releasing the schedule. The <a data-trial-campaign href="rmm-continuity-drill-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=continuity_reconciliation#restore-and-reconcile">five-device recovery exercise</a> shows how to verify work completed outside the RMM, hold a restart without completion evidence, and retest a restored monitoring rule. Keep any workflow still under investigation paused until the incident lead clears it.</p>
         <p>Use the <a href="rmm-first-endpoint-acceptance-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_incident_recovery&amp;utm_content=first_device">first-endpoint acceptance checklist</a> for the device checks and the <a href="rmm-trial-go-no-go-decision-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_incident_recovery&amp;utm_content=rollout_gate">rollout decision checklist</a> to capture approvals and unresolved exceptions.</p>
       </section>
       <section>
@@ -149,6 +150,6 @@
         </ul>
       </section>
     </main>
-    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 9, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 13, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
   </body>
 </html>

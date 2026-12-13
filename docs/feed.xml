@@ -6,11 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T15:45:17Z</updated>
+  <updated>2026-12-13T15:49:58Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM incident response runbook template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html</id>
+    <link rel="related" title="See the independent runbook listings" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=external_curation#external-curation" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html" />
+    <updated>2026-12-13T15:49:58Z</updated>
+    <link rel="related" title="Reconcile authorized recovery before restarting scheduled jobs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=continuity_reconciliation#runbook-service-recovery" />
+    <category term="security" />
+    <category term="incident-response" />
+    <summary>Use 30 vendor-neutral controls to prepare for, detect, contain, investigate, recover from, and learn from a suspected RMM security incident. After the incident lead clears a workflow, verify recovered jobs, endpoint state and monitoring rules before resuming it.</summary>
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -634,16 +645,6 @@
     <updated>2026-12-09T09:53:45Z</updated>
     <category term="RMM" /><category term="Windows" /><category term="pilot acceptance" />
     <summary>IT Automation Week covered evaluating a Windows-first RMM on one authorized endpoint. The free companion walks through three possible first check-in results. Continue after the correct device reports, hold when check-in is missing, and resolve an identity mismatch before running the first job.</summary>
-  </entry>
-  <entry>
-    <title>RMM incident response runbook template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html</id>
-    <link rel="related" title="See the independent runbook listings" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=external_curation#external-curation" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html" />
-    <updated>2026-12-09T09:17:16Z</updated>
-    <category term="security" />
-    <category term="incident-response" />
-    <summary>Use 30 vendor-neutral controls to prepare for, detect, contain, investigate, recover from, and learn from a suspected RMM security incident.</summary>
   </entry>
   <entry>
     <title>Cennik Nizlo RMM w USD i budżet w PLN</title>
