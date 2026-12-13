@@ -6,11 +6,37 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T17:35:57Z</updated>
+  <updated>2026-12-13T17:52:22Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Measure urgent Windows update availability in an RMM pilot</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
+    <link rel="related" title="Test branch bandwidth before expanding a Windows patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=branch_patch_bandwidth&amp;utm_content=policy_review#branch-bandwidth-patch-pilot" />
+    <link rel="related" title="Run an emergency Windows patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=emergency_windows_patch_ring#emergency-windows-patch-ring" />
+    <link rel="related" title="Test Intune Windows Server preview in a separate lab group" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=intune_server_preview#intune-windows-server-preview-pilot" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=urgent_patch_availability&amp;utm_content=pilot_timing#measure-urgent-patch-availability" />
+    <link rel="related" title="Pilot Windows updates in a shared school lab" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=shared_lab_patch_pilot#school-lab-patch-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#app-patch-evidence-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#nizlo-first-device" />
+    <link rel="related" title="Test Windows restart deadlines when users postpone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#intune-restart-deadline-example" />
+    <link rel="related" title="Verify Microsoft 365 companion app removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=m365_companion_retirement&amp;utm_content=removal_check#m365-companion-retirement" />
+    <link rel="related" title="Check app patching fit before a Windows trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_pilot_before_signup#app-pilot-before-signup" />
+    <link rel="related" title="Test catch-up after a missed patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=missed_window_catch_up#missed-window-catch-up-test" />
+    <link rel="related" title="Price the deployment tool your third-party patch pilot still needs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
+    <link rel="related" title="Check which app copy a user actually launches" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_install_scope_pilot#app-install-scope-pilot" />
+    <updated>2026-12-13T17:52:22Z</updated>
+    <category term="patch-management" />
+    <category term="policy" />
+    <category term="checklist" />
+    <summary>Measure when a specific Windows Server update is seen in Microsoft’s channel, becomes actionable for a pilot device, gets approved, and is verified after deployment. Includes a fictional 98-minute timeline and how to interpret it.</summary>
+    <link rel="related" title="Test one selected Windows update on a device and a group" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=selected_windows_update_pilot#selected-kb-pilot" />
+    <link rel="related" title="Investigate an early Windows Update prompt" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_policy_review&amp;utm_content=early_update_prompt#windows-update-prompt-before-patch-window" />
+    <link rel="related" title="Verify the Windows scan source after Intune applies an update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_update_ring_scan_source#intune-update-ring-scan-source" />
+    <link rel="related" title="Verify five-digit Windows build revisions in compliance reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#windows-build-revision-five-digits" />
+  </entry>
   <entry>
     <title>Keep end-of-support devices visible in patch reports</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
@@ -175,31 +201,6 @@
     <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Compare an attended remote session on two approved network paths while keeping the device, technician, and access controls fixed.</summary>
     <link rel="related" title="Troubleshoot remote access after an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_after_migration#remote-access-after-rmm-migration" />
-  </entry>
-  <entry>
-    <title>Pilot Windows updates in a shared school lab</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
-    <link rel="related" title="Test branch bandwidth before expanding a Windows patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=branch_patch_bandwidth&amp;utm_content=policy_review#branch-bandwidth-patch-pilot" />
-    <link rel="related" title="Run an emergency Windows patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=emergency_windows_patch_ring#emergency-windows-patch-ring" />
-    <link rel="related" title="Test Intune Windows Server preview in a separate lab group" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=intune_server_preview#intune-windows-server-preview-pilot" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=shared_lab_patch_pilot#school-lab-patch-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#app-patch-evidence-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#nizlo-first-device" />
-    <link rel="related" title="Test Windows restart deadlines when users postpone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership#intune-restart-deadline-example" />
-    <link rel="related" title="Verify Microsoft 365 companion app removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=m365_companion_retirement&amp;utm_content=removal_check#m365-companion-retirement" />
-    <link rel="related" title="Check app patching fit before a Windows trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_pilot_before_signup#app-pilot-before-signup" />
-    <link rel="related" title="Test catch-up after a missed patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=missed_window_catch_up#missed-window-catch-up-test" />
-    <link rel="related" title="Price the deployment tool your third-party patch pilot still needs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
-    <link rel="related" title="Check which app copy a user actually launches" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_install_scope_pilot#app-install-scope-pilot" />
-    <updated>2026-12-13T16:47:57Z</updated>
-    <category term="patch-management" />
-    <category term="policy" />
-    <category term="checklist" />
-    <summary>Plan shared school lab updates and choose when to use a targeted emergency Windows patch ring. Verify installation, restart, check-in, and the next class workflow before expanding. For third-party apps, record whether the intended user launches the approved version after a machine-wide update.</summary>
-    <link rel="related" title="Test one selected Windows update on a device and a group" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=selected_windows_update_pilot#selected-kb-pilot" />
-    <link rel="related" title="Investigate an early Windows Update prompt" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_policy_review&amp;utm_content=early_update_prompt#windows-update-prompt-before-patch-window" />
-    <link rel="related" title="Verify the Windows scan source after Intune applies an update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_update_ring_scan_source#intune-update-ring-scan-source" />
-    <link rel="related" title="Verify five-digit Windows build revisions in compliance reports" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#windows-build-revision-five-digits" />
   </entry>
   <entry>
     <title>RMM trial first 24 hours plan</title>

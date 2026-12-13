@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T16:47:57Z",
+        "dateModified":"2026-12-13T17:52:22Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -73,6 +73,7 @@
           <a class="button" href="https://nizlo.com/guides/windows-patch-policy-template/template.md?utm_source=github_pages&amp;utm_medium=resource_download&amp;utm_campaign=rmm_patch_management">Download the Markdown template</a>
           <a class="button" href="https://nizlo.com/solutions/rmm-for-insurance-agencies?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_insurance_agencies&amp;utm_content=patch_policy_review">Plan Windows patch visibility for insurance-agency IT</a>
           <a class="button" href="windows-patch-failure-triage-checklist.html">Triage a failed Windows update</a>
+          <a class="button" href="#measure-urgent-patch-availability">Measure urgent update availability</a>
           <a class="button" href="windows-patch-exception-review-template.html">Review and close patch exceptions</a>
           <a class="button" href="rmm-patch-compliance-calculator.html">Calculate the verified compliance denominator</a>
           <a class="button" href="rmm-change-window-rollback-plan.html">Plan the patch change window and rollback</a>
@@ -129,6 +130,17 @@
         <p>If Intune owns Windows quality updates, check that Microsoft offers the update through an expedite policy and that the targeted devices meet its requirements. This route can bypass normal deferrals, so confirm the restart impact with the service owner before assignment. Leave the regular rings in place and keep RMM monitoring active for the pilot. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft's guidance on expedited quality updates</a>.</p>
         <p>For example, an urgent update applies to 12 devices. Start with an approved pilot that includes the business app and hardware used by the exposed group. Before expanding, verify the installed build, restart, fresh management check-in, and a representative business task. Stop expansion if check-ins or the business task fail. If ten devices ultimately pass, one still needs a restart, and one is offline, record ten of twelve as verified. Give the two unverified devices an owner, a follow-up time, and any interim mitigation approved by the service owner.</p>
         <p>Use the <a href="rmm-change-window-rollback-plan.html">change window and rollback plan</a> to record stop conditions and the evidence required to resume.</p>
+      </section>
+      <section class="use" aria-labelledby="measure-urgent-patch-availability">
+        <h2 id="measure-urgent-patch-availability">How long does an urgent Windows update take to reach an RMM pilot?</h2>
+        <p>Ask the vendor to show when one exact Windows Server update becomes actionable for the supported build on your pilot. Record the operating system, build, update channel, KB, and last scan. Confirm applicability against <a href="https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info">Microsoft’s Windows Server release history</a> and the linked KB. A searchable catalog entry can appear before the update is offered to your pilot device.</p>
+        <ol>
+          <li><strong>Start the clock with evidence.</strong> Record the first time you observed the applicable update in Microsoft’s channel, or use an official timestamp if it gives the time and time zone. Record UTC and the last time you checked. A publication date alone cannot establish minute-level vendor lag.</li>
+          <li><strong>Separate discovery from permission to deploy.</strong> Record the first time the tool shows the exact KB as actionable for the pilot group. Separately record change approval, first installation attempt, and any pending restart. If the console only shows a synced catalog, capture the pilot device’s applicability and report time too. <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/manage/viewing-and-managing-updates">Microsoft’s WSUS status guidance</a> shows examples of distinct applicability and reporting states.</li>
+          <li><strong>Stop the clock at verified recovery.</strong> After any required restart, verify the installed build, current management check-in, and a representative application health check. Leave missing or ambiguous results open. Agree in advance who can switch to the approved alternate update channel if the primary route misses your response target. Keep one installation owner per device.</li>
+        </ol>
+        <p><strong>Worked example with fictional times.</strong> The operator sees the applicable update at 08:00 UTC, sees it actionable for the pilot at 08:22, records approval at 09:10, and verifies the server and app at 09:38. That is 22 minutes to observed tool availability, 48 more to approval, and 28 more to verification. The 98 minutes measure the observed workflow, and the result cannot establish the vendor’s normal turnaround or exact publication time.</p>
+        <p>Use the <a href="#emergency-windows-patch-ring">emergency patch ring</a> for the approval path and the <a href="rmm-pilot-test-evidence-pack.html#verify-patch-export-before-annual-commitment">RMM pilot evidence check</a> to compare the endpoint outcome with the report you would give the customer.</p>
       </section>
       <section class="use" id="offline-patch-pilot" aria-labelledby="offline-patch-pilot-title">
         <h2 id="offline-patch-pilot-title">Test what happens after a Windows device misses its patch window</h2>
