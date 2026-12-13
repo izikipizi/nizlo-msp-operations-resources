@@ -87,13 +87,21 @@
     campaignFields.every((field) => referral.getAll(field).length === 1) &&
     window.location.pathname.endsWith("/rmm-patch-compliance-calculator.html");
 
+  const schoolBundle = referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/rmm-ticketing-stack-cost-calculator.html") &&
+    ((source === "nizlo_resource_feed" && medium === "rss" &&
+      campaign === "school_rmm_split_pilot" && inboundContent === "tech_pro_quote") ||
+     (source === "reddit" && medium === "community" &&
+      campaign === "msp_weekly_promo" && inboundContent === "senso_tech_pro_quote"));
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
     for (const [index, field] of campaignFields.entries()) {
       destination.searchParams.set(field, values[index]);
     }
-    if ((homepagePilot || patchScopeFeed) &&
+    if ((homepagePilot || patchScopeFeed || schoolBundle) &&
         destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
       destination.searchParams.set("utm_content", inboundContent);
     }
