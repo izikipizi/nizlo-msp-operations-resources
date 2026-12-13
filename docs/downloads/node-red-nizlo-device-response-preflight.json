@@ -1,0 +1,59 @@
+[
+  {
+    "id": "d22ab5f43b0e2851",
+    "type": "tab",
+    "label": "Nizlo device response preflight",
+    "disabled": false,
+    "info": "Offline rehearsal of the Nizlo device-list response. The only input is synthetic. The flow has no HTTP node, credentials, schedule, or production actions."
+  },
+  {
+    "id": "9a6dbdd165bd91ea",
+    "type": "inject",
+    "z": "d22ab5f43b0e2851",
+    "name": "Run synthetic page",
+    "props": [{ "p": "payload" }],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "{\"items\":[{\"id\":\"example-device-a\"},{\"id\":\"example-device-b\"}],\"total\":3,\"page\":1,\"pageSize\":2}",
+    "payloadType": "json",
+    "x": 160,
+    "y": 100,
+    "wires": [["2f0c0f723fdd7e34"]]
+  },
+  {
+    "id": "2f0c0f723fdd7e34",
+    "type": "function",
+    "z": "d22ab5f43b0e2851",
+    "name": "Summarize page coverage",
+    "func": "const page = msg.payload;\nif (!page || !Array.isArray(page.items) ||\n    !Number.isSafeInteger(page.total) ||\n    !Number.isSafeInteger(page.page) || page.page < 1 ||\n    !Number.isSafeInteger(page.pageSize) || page.pageSize < 1 ||\n    page.total < page.items.length || page.items.length > page.pageSize) {\n    return { payload: { outcome: 'unexpected-response' } };\n}\nconst returned = page.items.length;\nconst complete = page.page === 1 && returned === page.total;\nreturn { payload: {\n    outcome: complete ? 'complete-result' : 'partial-result',\n    page: page.page,\n    returnedRows: returned,\n    reportedTotal: page.total\n} };",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 100,
+    "wires": [["ca05e8fdf635b4c5"]]
+  },
+  {
+    "id": "ca05e8fdf635b4c5",
+    "type": "debug",
+    "z": "d22ab5f43b0e2851",
+    "name": "Count and coverage only",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 640,
+    "y": 100,
+    "wires": []
+  }
+]
