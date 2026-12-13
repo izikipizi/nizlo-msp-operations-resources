@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-09T12:24:30Z",
+        "dateModified":"2026-12-13T13:00:59Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -125,6 +125,7 @@
         <h1 class="p-name"><a class="u-url" href="windows-patch-failure-triage-checklist.html">A Windows update failed. Diagnose before retrying.</a></h1>
         <p class="lede">A retry is not a diagnosis. Use these 24 checks to identify the affected scope, preserve the original failure evidence, classify the cause, restore servicing health safely, validate the final state, and keep every unresolved endpoint visible until closure.</p>
         <p><a href="#pending-install-after-restart">Start here if the update still shows pending after a restart.</a></p>
+        <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
         <div class="actions">
           <a data-trial-campaign class="button button-primary" href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=primary_cta">Review Nizlo patch management</a>
           <a class="button" href="templates/windows-update-log-evidence-worksheet.csv" download>Download the log evidence worksheet</a>
@@ -248,6 +249,18 @@
         </ul>
         <p>Track each affected endpoint as recovered, fixed and verified, or still under investigation. A successful recovery boot is one piece of evidence. Keep the ticket open until the approved update and service checks are recorded.</p>
       </section>
+      <section class="use" aria-labelledby="december-2026-bluetooth-calling">
+        <h2 id="december-2026-bluetooth-calling">Windows 11 December 2026 update: Bluetooth pairs, but calls fail</h2>
+        <p>Microsoft documented that the December security updates could leave some devices paired with the phone while hands-free calling failed in apps such as Phone Link. Treat pairing, the installed update and the ability to complete a call as three separate checks.</p>
+        <p>Microsoft released fixes on December 11. Check the device’s Windows version, edition, servicing channel and installed update before selecting an applicable fix or later cumulative update.</p>
+        <ul>
+          <li><strong>Windows 11 25H2 and 26H2, and 24H2 Enterprise and Education, on the standard update path:</strong> <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update">KB5143899</a> follows December 8 update KB5135566.</li>
+          <li><strong>Windows 11 26H1:</strong> Microsoft’s <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h1">26H1 release health record</a> identifies <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143901-windows-11-26h1-update">KB5143901</a> as the fix for the issue associated with KB5135564.</li>
+          <li><strong>Eligible Windows 11 devices already enrolled in Hotpatch:</strong> use the <a href="https://support.microsoft.com/en-us/servicing/os/hotpatch/windows-11/2026/kb5143900-windows-11-24h2-25h2-26h2-security-update">separate KB5143900 Hotpatch notes</a> to confirm the supported edition, version and required baseline.</li>
+        </ul>
+        <p>On one authorized device that reproduced the failure, record the baseline build, app, Bluetooth device and call result. After the approved update, verify the new build and repeat an incoming and outgoing call with the same phone and app. Record whether both directions have usable audio. Before expanding, also test the workflows the next group relies on. For example, Microsoft lists a separate Autodesk Desktop Connector issue in the KB5143899 notes, so a passed call test alone cannot clear a group using that application.</p>
+        <p>Keep failed and untested devices visible in the <a href="templates/windows-update-log-evidence-worksheet.csv" download>triage worksheet</a>. If you’re evaluating a patch tool, use the <a data-trial-campaign href="windows-patch-policy-review-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=december_bluetooth_workflow">patch policy checklist</a> to record the pilot outcome and who can release the next ring.</p>
+      </section>
       <section class="use" aria-labelledby="patch-coverage-example">
         <h2 id="patch-coverage-example">Compare patch coverage across a 1,400-device fleet</h2>
         <p>Use the same approved update, device list, scan-age limit, and reporting cutoff in each RMM pilot. In this fictional example, 80 devices have no current scan and remain unknown. Of the 1,320 devices with current scans, 120 are out of scope for this update and 1,200 are eligible.</p>
@@ -284,7 +297,7 @@
       <aside class="disclosure"><strong>Windows RMM patch-failure example:</strong> use the <a data-trial-campaign href="https://nizlo.com/solutions/windows-rmm?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=windows_rmm_guide">Windows RMM guide</a> to define the expected patching and reporting workflow, then verify current scan state, failure cause, affected scope, safe remediation, reboot and service health, post-action reconciliation, evidence, and any time-bounded exception.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the <a class="p-author h-card u-url" rel="author" href="https://nizlo.com/"><span class="p-name">Nizlo team</span></a>. Nizlo offers Windows-first RMM and patch-management capabilities. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—automatically diagnoses or resolves every Windows update failure.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 8, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 13, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
     <script src="assets/trial-campaign.js?v=20261207-publisher-checklists" defer></script>
   </body>
 </html>
