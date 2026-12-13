@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T20:25:54Z</updated>
+  <updated>2026-12-13T21:00:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>MSP CVE remediation evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
+    <link rel="related" title="Check the Windows LAPS update prerequisite" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=windows_laps_prerequisite#windows-laps-update-prerequisite" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=offline_rescan_example#runtime-rescan-handoff" />
+    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
+    <link rel="related" title="Hand off remediation when the customer owns server patching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=customer_owned_patching#customer-owned-patching" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
+    <updated>2026-12-13T21:00:56Z</updated>
+    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
+    <summary>When customer IT owns server patching, record who approves the window, who does the work, and who verifies closure. A six-server example reconciles two verified closures, a pending restart, two approved deferrals, and one decision still open. A Windows LAPS example separates confirmed update prerequisites, overdue servicing, unsupported releases and stale inventory.</summary>
+  </entry>
   <entry>
     <title>Compare RMM pricing for 500 devices</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -307,17 +319,6 @@
     <link rel="related" title="Verify endpoint allowances in directory trial fields" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=verify_directory_trial_allowance#directory-verify-trial-endpoint-limit" />
     <link rel="related" title="Check an old price in a directory search excerpt" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html#verify-directory-price-search-snippet" />
     <link rel="related" title="Verify trial fields across syndicated marketplaces" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=syndicated_marketplace_trial#verify-syndicated-marketplace-fields" />
-  </entry>
-  <entry>
-    <title>MSP CVE remediation evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=offline_rescan_example#runtime-rescan-handoff" />
-    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
-    <link rel="related" title="Hand off remediation when the customer owns server patching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=customer_owned_patching#customer-owned-patching" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
-    <updated>2026-12-13T14:59:30Z</updated>
-    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
-    <summary>When customer IT owns server patching, record who approves the window, who does the work, and who verifies closure. A six-server example reconciles two verified closures, a pending restart, two approved deferrals, and one decision still open. The register also covers partial rescans and customer-scoped pilot checks.</summary>
   </entry>
   <entry>
     <title>RMM vs remote desktop software: 8 buyer checks</title>
