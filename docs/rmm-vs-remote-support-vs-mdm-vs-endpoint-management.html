@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-09T14:10:58Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-13T21:50:10Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -63,7 +63,17 @@
 <aside class="note" aria-labelledby="mobile-console-vs-mdm">
   <h2 id="mobile-console-vs-mdm">A mobile RMM console and MDM solve different jobs</h2>
   <p>When a technician reviews a Windows endpoint alert from an iPhone, the phone is the console and the Windows device is the managed endpoint. <a href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=mobile_console#mobile-apps">Nizlo’s iPhone and Android apps</a> serve that technician workflow.</p>
-  <p>When the requirement is to enroll a company-owned iPhone and apply a passcode policy to that phone, evaluate the MDM enrollment and policy workflow. For example, <a href="https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-ios">Microsoft documents automated enrollment and passcode policy for Intune</a>. In the matrix below, give alert handling and phone policy separate owners and record evidence for both on authorized test devices. For a missing device scenario, <a href="#supervised-ipad-lost-mode-pilot">test whether MDM can lock a supervised spare and restore access</a>.</p>
+  <p>When the requirement is to enroll a company-owned iPhone and apply a passcode policy to that phone, evaluate the MDM enrollment and policy workflow. For example, <a href="https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-ios">Microsoft documents automated enrollment and passcode policy for Intune</a>. In the matrix below, give alert handling and phone policy separate owners and record evidence for both on authorized test devices. For a missing device scenario, <a href="#supervised-ipad-lost-mode-pilot">test whether MDM can lock a supervised spare and restore access</a>. For a bring-your-own-device pilot, <a href="#mam-without-device-enrollment">test app protection without enrolling the phone</a>.</p>
+</aside>
+<aside class="note" aria-labelledby="mam-without-device-enrollment">
+  <h2 id="mam-without-device-enrollment">Can you protect work data on a personal phone without enrolling it?</h2>
+  <p>If staff need work email or documents on personal phones, mobile application management (MAM) may cover the requirement. <a href="https://learn.microsoft.com/en-us/intune/app-management/protection/mam-without-enrollment">Microsoft Intune supports app protection without device enrollment</a> for supported iOS, iPadOS and Android apps. An app protection policy can require an app PIN or restrict where users paste work data. Check licensing, app support and policy targeting for your pilot.</p>
+  <ol>
+    <li>Ask the app-management owner to target a licensed test account and supported work apps. Use a test phone that remains unenrolled, a sample work document, and a personal app with sample content.</li>
+    <li>Check that the test user can open the work document and complete an allowed action inside a protected app. Then try pasting sample work text into a personal app and confirm the policy blocks it as configured. Verify the personal sample content remains accessible.</li>
+    <li>Record the operating system, app versions, policy applied, and actual results. Assign separate tests to the device-management owner if the rollout also requires device-wide Wi-Fi settings or certificates.</li>
+  </ol>
+  <p>Record app policy and technician endpoint support as separate responsibilities in the <a href="#matrix-title">RMM and MDM responsibility matrix</a>. If the rollout uses an enrolled Android work profile, <a href="#personal-android-retirement">test work-profile retirement separately</a>.</p>
 </aside>
 <aside class="note" aria-labelledby="supervised-ipad-lost-mode-pilot">
   <h2 id="supervised-ipad-lost-mode-pilot">Can your MDM lock a missing company iPad and restore access?</h2>
