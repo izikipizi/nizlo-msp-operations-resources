@@ -24,7 +24,7 @@
   "name": "Free RMM evaluation and operations templates",
   "description": "More than fifty free, vendor-neutral CSV templates for CVE remediation, patch compliance, Windows Update evidence, endpoint exceptions, RMM network monitoring, migration, evaluation, service desk escalation, agent troubleshooting, recovery, QBRs, security evidence, client lifecycle, controlled change, and incident response.",
   "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/templates/",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-13",
   "isPartOf": {
     "@type": "WebSite",
     "name": "Nizlo MSP Operations Resources",
@@ -37,8 +37,21 @@
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 56,
+    "numberOfItems": 57,
     "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 57,
+        "item": {
+          "@type": "Dataset",
+          "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
+          "name": "RMM cutover invoice calendar",
+          "description": "A worksheet for recording billable service periods, invoice due dates, transition charges and the person responsible for confirming them.",
+          "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html#migration-overlap-invoice-periods",
+          "isAccessibleForFree": true,
+          "distribution": {"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-cutover-invoice-calendar.csv","encodingFormat":"text/csv"}
+        }
+      },
       {
         "@type": "ListItem",
         "position": 56,
@@ -1264,6 +1277,12 @@
           <ul><li>Prevent duplicate automation during coexistence</li><li>Track every endpoint and migration exception</li><li>Retire source access with evidence</li></ul>
           <div class="actions"><a class="button primary" href="rmm-migration-workbook.csv" download>Download CSV</a><a class="button" href="../rmm-migration-workbook-template.html">Open workbook guide</a><a class="button" href="../rmm-migration-workbook-template.html#two-site-cutover">See the completed two-site example</a></div>
         </article>
+        <article id="rmm-cutover-invoice-calendar">
+          <div class="tag">16 fields · CSV</div>
+          <h2>RMM cutover invoice calendar</h2>
+          <p>Record the service periods and invoice dates for temporary tools during a migration. Compare full-period and daily billing with two worked scenarios, then add your own quote.</p>
+          <div class="actions"><a class="button primary" href="rmm-cutover-invoice-calendar.csv" download>Download invoice calendar</a><a class="button" href="../rmm-migration-cost-calculator.html#migration-overlap-invoice-periods">See the 10-day cutover example</a></div>
+        </article>
         <article>
           <div class="tag">16 gates · CSV</div>
           <h2>RMM checkout and billing readiness</h2>
@@ -1434,6 +1453,6 @@
       <aside class="note"><strong>Machine-readable package:</strong> Data tools can consume the CSV resources and their metadata through the standards-based <a href="../datapackage.json">Data Package descriptor</a>.</aside>
       <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains these resources. The templates are designed for use with any relevant RMM, inventory, ITAM, service-desk, or CMDB workflow and do not claim that any vendor passes their controls or supports every field.</aside>
     </main>
-    <footer class="wrap"><span>Maintained by Nizlo · Updated November 28, 2026</span><span><a href="../datapackage.json">Data Package</a> · <a href="../feed.xml">Atom feed</a> · <a href="../citation.html">Citation &amp; preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
+    <footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="../datapackage.json">Data Package</a> · <a href="../feed.xml">Atom feed</a> · <a href="../citation.html">Citation &amp; preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
   </body>
 </html>
