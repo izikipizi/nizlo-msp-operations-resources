@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T13:59:18Z</updated>
+  <updated>2026-12-13T14:06:52Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -26,7 +26,7 @@
     <link rel="related" title="Choose the right boot console" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=boot_console#boot-console-by-device" />
     <link rel="related" title="Diagnose a remote session lost when the laptop lid closes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_laptop_sleep#laptop-sleeps-during-remote-support" />
     <link rel="related" title="Check Wake-on-LAN when the endpoint stays offline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=wake_no_checkin#wake-on-lan-no-check-in" />
-    <updated>2026-12-13T13:59:18Z</updated>
+    <updated>2026-12-13T14:06:52Z</updated>
     <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Use the sample device record to review check-in, then confirm Windows installer availability before scheduling a live remote-support pilot.</summary>
     <link rel="related" title="Troubleshoot remote access after an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_after_migration#remote-access-after-rmm-migration" />
@@ -43,7 +43,7 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
     <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
-    <updated>2026-12-13T13:53:08Z</updated>
+    <updated>2026-12-13T14:06:52Z</updated>
     <category term="migration" />
     <category term="change-management" />
     <summary>Use the 30-control migration workbook and a worked example to reconcile source and destination device records before expanding the first rollout wave.</summary>
@@ -72,11 +72,11 @@
     <link rel="related" title="Check app patching fit before a Windows trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_pilot_before_signup#app-pilot-before-signup" />
     <link rel="related" title="Test catch-up after a missed patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_pilot_ownership&amp;utm_content=missed_window_catch_up#missed-window-catch-up-test" />
     <link rel="related" title="Price the deployment tool your third-party patch pilot still needs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
-    <updated>2026-12-13T13:38:56Z</updated>
+    <updated>2026-12-13T14:06:52Z</updated>
     <category term="patch-management" />
     <category term="policy" />
     <category term="checklist" />
-    <summary>Check device readiness, run a small update pilot outside class, and rehearse student sign-in, required apps, and local recovery before updating the rest of the lab. Includes a Windows 11 restart-deadline example and a Microsoft 365 companion app retirement check.</summary>
+    <summary>Plan shared school lab updates and choose when to use a targeted emergency Windows patch ring. Verify installation, restart, check-in, and the next class workflow before expanding.</summary>
     <link rel="related" title="Test one selected Windows update on a device and a group" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=selected_windows_update_pilot#selected-kb-pilot" />
     <link rel="related" title="Investigate an early Windows Update prompt" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_policy_review&amp;utm_content=early_update_prompt#windows-update-prompt-before-patch-window" />
     <link rel="related" title="Verify the Windows scan source after Intune applies an update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_update_ring_scan_source#intune-update-ring-scan-source" />
