@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T17:52:22Z",
+        "dateModified":"2026-12-13T22:42:00Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -141,6 +141,7 @@
         </ol>
         <p><strong>Worked example with fictional times.</strong> The operator sees the applicable update at 08:00 UTC, sees it actionable for the pilot at 08:22, records approval at 09:10, and verifies the server and app at 09:38. That is 22 minutes to observed tool availability, 48 more to approval, and 28 more to verification. The 98 minutes measure the observed workflow, and the result cannot establish the vendor’s normal turnaround or exact publication time.</p>
         <p>Use the <a href="#emergency-windows-patch-ring">emergency patch ring</a> for the approval path and the <a href="rmm-pilot-test-evidence-pack.html#verify-patch-export-before-annual-commitment">RMM pilot evidence check</a> to compare the endpoint outcome with the report you would give the customer.</p>
+        <p>For a pilot that includes Windows Server 2016, verify the update result and record the support decision separately. Use the <a href="msp-cve-remediation-evidence-register.html#windows-server-2016-end-of-support">Windows Server 2016 end-of-support checklist</a> to assign a migration, confirm Extended Security Updates eligibility, or document an open customer decision.</p>
       </section>
       <section class="use" id="offline-patch-pilot" aria-labelledby="offline-patch-pilot-title">
         <h2 id="offline-patch-pilot-title">Test what happens after a Windows device misses its patch window</h2>
