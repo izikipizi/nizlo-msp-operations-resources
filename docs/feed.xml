@@ -6,11 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T16:47:57Z</updated>
+  <updated>2026-12-13T16:58:47Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
+    <link rel="related" title="Diagnose a connected remote session with a black screen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=black_screen#remote-session-black-screen" />
+    <link rel="related" title="Preview the device record before a remote-support trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=sample_device_retest#remote-support-demo-first" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_office_path&amp;utm_content=agent_online#agent-online-remote-fails-on-office-network" />
+    <link rel="related" title="Start with the boot and connection checks" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=remote_support_guide#boot-or-connect" />
+    <link rel="related" title="Diagnose an expired attended request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_consent_timeout&amp;utm_content=attended_session#attended-consent-timeout" />
+    <link rel="related" title="Verify recovery in the device record" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery#check-recovery-in-rmm" />
+    <link rel="related" title="Check why only one technician cannot connect" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_technician_comparison&amp;utm_content=connection_check#one-technician-cannot-connect" />
+    <link rel="related" title="Diagnose iPhone and Android viewer handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_mobile_handoff#mobile-handoff" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-remote-access-not-connecting-troubleshooting-checklist.csv" />
+    <link rel="related" title="Recognize BitLocker recovery before Windows sign-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=bitlocker_preboot#bitlocker-before-windows" />
+    <link rel="related" title="Choose the right boot console" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=boot_console#boot-console-by-device" />
+    <link rel="related" title="Diagnose a remote session lost when the laptop lid closes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_laptop_sleep#laptop-sleeps-during-remote-support" />
+    <link rel="related" title="Check Wake-on-LAN when the endpoint stays offline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=wake_no_checkin#wake-on-lan-no-check-in" />
+    <updated>2026-12-13T16:58:47Z</updated>
+    <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>Compare an attended remote session on two approved network paths while keeping the device, technician, and access controls fixed.</summary>
+    <link rel="related" title="Troubleshoot remote access after an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_after_migration#remote-access-after-rmm-migration" />
+  </entry>
   <entry>
     <title>Pilot Windows updates in a shared school lab</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -229,26 +250,6 @@
     <category term="checklist" />
     <summary>Import a credential-free Node-RED sample and check whether two returned rows represent all three reported device matches before wiring a live inventory request.</summary>
     <link rel="related" title="Check API response and browser access separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=api_directory_browser_access#api-directory-browser-vs-server" />
-  </entry>
-  <entry>
-    <title>RMM remote access not connecting: 24-step troubleshooting checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
-    <link rel="related" title="Diagnose a connected remote session with a black screen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=black_screen#remote-session-black-screen" />
-    <link rel="related" title="Preview the device record before a remote-support trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=sample_device_retest#remote-support-demo-first" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=remote_support_guide#boot-or-connect" />
-    <link rel="related" title="Diagnose an expired attended request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_consent_timeout&amp;utm_content=attended_session#attended-consent-timeout" />
-    <link rel="related" title="Verify recovery in the device record" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery#check-recovery-in-rmm" />
-    <link rel="related" title="Check why only one technician cannot connect" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_technician_comparison&amp;utm_content=connection_check#one-technician-cannot-connect" />
-    <link rel="related" title="Diagnose iPhone and Android viewer handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_mobile_handoff#mobile-handoff" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-remote-access-not-connecting-troubleshooting-checklist.csv" />
-    <link rel="related" title="Recognize BitLocker recovery before Windows sign-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=bitlocker_preboot#bitlocker-before-windows" />
-    <link rel="related" title="Choose the right boot console" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=boot_console#boot-console-by-device" />
-    <link rel="related" title="Diagnose a remote session lost when the laptop lid closes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_laptop_sleep#laptop-sleeps-during-remote-support" />
-    <link rel="related" title="Check Wake-on-LAN when the endpoint stays offline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_boot_triage&amp;utm_content=wake_no_checkin#wake-on-lan-no-check-in" />
-    <updated>2026-12-13T14:06:52Z</updated>
-    <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>Use the sample device record to review check-in, then confirm Windows installer availability before scheduling a live remote-support pilot.</summary>
-    <link rel="related" title="Troubleshoot remote access after an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_after_migration#remote-access-after-rmm-migration" />
   </entry>
   <entry>
     <title>RMM migration plan template and checklist workbook</title>
