@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.108.0",
+  "version": "1.109.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -1220,6 +1220,86 @@
           }
         ],
         "primaryKey": "control_id"
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "rmm-cutover-invoice-calendar",
+      "title": "RMM cutover invoice calendar",
+      "description": "Compare quoted service periods and cash due dates during a cutover. Includes independent full-period and daily billing examples and a blank planning row.",
+      "path": "templates/rmm-cutover-invoice-calendar.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 785,
+      "hash": "sha256:444351113e795a3c571092631785499971e703096e9d114d03714f6270dacd49",
+      "schema": {
+        "fields": [
+          {
+            "name": "scenario",
+            "type": "string"
+          },
+          {
+            "name": "invoice_item",
+            "type": "string"
+          },
+          {
+            "name": "access_start",
+            "type": "date"
+          },
+          {
+            "name": "access_end",
+            "type": "date"
+          },
+          {
+            "name": "service_period_start",
+            "type": "date"
+          },
+          {
+            "name": "service_period_end",
+            "type": "date"
+          },
+          {
+            "name": "invoice_due",
+            "type": "date"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "billed_units",
+            "type": "number"
+          },
+          {
+            "name": "unit_amount",
+            "type": "number"
+          },
+          {
+            "name": "invoice_subtotal",
+            "type": "number"
+          },
+          {
+            "name": "tax_amount",
+            "type": "number"
+          },
+          {
+            "name": "cost_treatment",
+            "type": "string"
+          },
+          {
+            "name": "quote_or_invoice_reference",
+            "type": "string"
+          },
+          {
+            "name": "decision_owner",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          }
+        ]
       }
     },
     {

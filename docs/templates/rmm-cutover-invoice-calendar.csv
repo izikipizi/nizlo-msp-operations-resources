@@ -1,0 +1,5 @@
+scenario,invoice_item,access_start,access_end,service_period_start,service_period_end,invoice_due,currency,billed_units,unit_amount,invoice_subtotal,tax_amount,cost_treatment,quote_or_invoice_reference,decision_owner,status
+full_months,Temporary remote access,2027-01-26,2027-02-04,2027-01-01,2027-01-31,2027-01-26,USD,1,90,90,,One-time migration fee,Example January invoice,Finance owner,Illustrative
+full_months,Temporary remote access,2027-01-26,2027-02-04,2027-02-01,2027-02-28,2027-02-01,USD,1,90,90,,One-time migration fee,Example February invoice,Finance owner,Illustrative
+daily,Temporary remote access,2027-01-26,2027-02-04,2027-01-26,2027-02-04,2027-02-04,USD,10,3,30,,One-time migration fee,Example daily quote,Finance owner,Illustrative
+your_plan,,,,,,,,,,,,,,,Unconfirmed
