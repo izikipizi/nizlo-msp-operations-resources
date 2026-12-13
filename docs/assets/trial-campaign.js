@@ -81,13 +81,20 @@
     Object.hasOwn(guideByContent, inboundContent) &&
     window.location.pathname.endsWith("/" + guideByContent[inboundContent]);
 
+  const patchScopeFeed = source === "nizlo_resource_feed" && medium === "rss" &&
+    campaign === "patch_compliance_denominator" &&
+    inboundContent === "end_of_support_scope" && referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/rmm-patch-compliance-calculator.html");
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
     for (const [index, field] of campaignFields.entries()) {
       destination.searchParams.set(field, values[index]);
     }
-    if (homepagePilot && destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
+    if ((homepagePilot || patchScopeFeed) &&
+        destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
       destination.searchParams.set("utm_content", inboundContent);
     }
     link.href = destination.href;
