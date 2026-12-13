@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T10:58:23Z</updated>
+  <updated>2026-12-13T11:17:40Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>What if your RMM price goes up at renewal?</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
+    <link rel="related" title="Budget the cancellation notice period and overlapping invoices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=monthly_billing_notice_overlap#monthly-billing-notice-overlap" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=price_increase_decision#rmm-renewal-price-increase" />
+    <link rel="related" title="Check the RMM renewal date when adding a technician seat" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
+    <link rel="related" title="Price the first renewal and the following term separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=first_renewal_discount#first-renewal-discount" />
+    <updated>2026-12-13T11:17:40Z</updated>
+    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
+    <category term="contract" />
+    <category term="renewal" />
+    <category term="vendor-management" />
+    <summary>Compare a higher RMM renewal rate, a negotiated counteroffer, and a replacement with migration labor and overlapping invoices.</summary>
+  </entry>
   <entry>
     <title>Compare RMM pricing for 500 devices</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -493,21 +509,6 @@
     <category term="security" />
     <category term="incident-response" />
     <summary>Use 30 vendor-neutral controls to prepare for, detect, contain, investigate, recover from, and learn from a suspected RMM security incident.</summary>
-  </entry>
-  <entry>
-    <title>Check the RMM renewal date when adding a technician seat</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html</id>
-    <link rel="related" title="Budget the cancellation notice period and overlapping invoices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=monthly_billing_notice_overlap#monthly-billing-notice-overlap" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#midyear-seat-renewal" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_protection#bundled-protection" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-deadline-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat#calculator-form" />
-    <link rel="related" title="Price the first renewal and the following term separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_review&amp;utm_content=first_renewal_discount#first-renewal-discount" />
-    <updated>2026-12-09T09:09:34Z</updated>
-    <link rel="related" title="Budget an extra seat after cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-contract-renewal-checklist-nonrenewal-notice-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_added_seat&amp;utm_content=seat_commitment_after_cutover#seat-commitment-after-cutover" />
-    <category term="contract" />
-    <category term="renewal" />
-    <category term="vendor-management" />
-    <summary>Compare the cost of an added technician seat with the main renewal date versus a separate term. Record both notice windows and budget any costs that continue after cutover.</summary>
   </entry>
   <entry>
     <title>RMM pilot test plan and evidence pack</title>
