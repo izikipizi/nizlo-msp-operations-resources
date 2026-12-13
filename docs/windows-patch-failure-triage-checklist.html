@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T13:00:59Z",
+        "dateModified":"2026-12-13T22:54:00Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -241,6 +241,9 @@
           <li><strong>After an approved retry.</strong> Run a fresh scan and verify the expected build in Microsoft’s release notes, then test a required business workflow before widening the pilot.</li>
         </ul>
         <p><a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update">Microsoft’s KB5132057 release notes and installation options</a></p>
+        <h3 id="server-2016-linked-server-patch-check">Verify SQL linked-server behavior after updating Windows Server 2016</h3>
+        <p>If a Server 2016 patch job succeeds but SQL linked-server connections remain open, compare the actual installed KB with <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1607-and-windows-server-2016">Microsoft’s release-health notice</a>. Microsoft documented an issue with linked-server queries using OLE DB providers after updates from October 13, 2026. It identifies December 8 update KB5134786 as the resolution for Windows Server 2016. Confirm applicability and use the customer’s approved servicing path.</p>
+        <p>Have the database owner record the pre-change behavior, then run the same approved representative workload after the update and any required restart. Compare the idle connection count between runs using the application’s expected pooling behavior. Keep patch installation and application recovery as separate results. If the same server is approaching the end of regular updates, use the <a href="msp-cve-remediation-evidence-register.html#windows-server-2016-end-of-support">Server 2016 support checklist</a> to assign the migration or coverage decision separately.</p>
         <h3 id="windows-11-disc-driver-boot-fix">Separate the Windows 11 boot fix from recovery</h3>
         <p>Microsoft documented a boot failure affecting some Windows 11 devices with <code>PxHlpa64.sys</code> version 3.1.16 or earlier and virtualization-based security enabled. Repeated restarts, a hang at the Windows logo, or entry into recovery are symptoms Microsoft lists. Confirm the device and driver scope before attributing a boot failure to this issue.</p>
         <ul>
