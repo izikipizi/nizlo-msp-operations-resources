@@ -124,7 +124,7 @@
     <main>
       <p class="eyebrow" id="current-pricing-snapshot">Public dataset · Corrected December 9, 2026 snapshot</p>
       <h1>RMM pricing comparison: per endpoint vs per technician</h1>
-      <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. The dataset also includes an 800-endpoint break-even example.</p>
+      <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. See how <a href="#five-hundred-device-pricing">staffing changes the bill at 500 devices</a> and <a href="#eight-hundred-endpoint-example">compare two billing models at 800 endpoints</a>.</p>
       <p id="rmm-pricing-at-50-endpoints"><strong>At 50 endpoints:</strong> The <a href="#level-billing-options">published Level per-device rate</a> comes to <strong>$100/month</strong> at a steady 50 devices. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=50_endpoint_example#plans">Nizlo Core</a> is <strong>$59/month</strong> for one technician. Compare what each subscription includes and price any tools you would keep separately.</p>
       <p>The comparison models paid subscriptions. For evaluation, <a href="#nizlo-paid-plan-and-trial">check Nizlo’s separate trial allowance and pilot options</a>.</p>
       <div class="actions">
@@ -328,6 +328,23 @@ Yearly: USD 690.00
         <p id="rmm-backup-break-even">If you already have an RMM, compare the cost of keeping it and adding backup with the cost of a combined plan. For two technicians and eight protected Windows devices within 1 TB of pooled storage, <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_backup_break_even#plans">Nizlo Suite</a> totals $113.50/month, while <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=standalone-backup-8&amp;utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_backup_break_even#calculator-form">standalone Backup</a> adds $29.50/month to the RMM you keep. On subscription price alone, the two options are equal when your existing RMM costs <strong>$84/month</strong>. Compare platform coverage, restore requirements, any tools you still need, and transition costs before choosing. Get a separate storage quote if your protected data exceeds 1 TB.</p>
         <p id="before-pricing-trial"><strong>Testing on Windows?</strong> Confirm an approved installer is available before starting your trial. If downloads are paused, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=workspace_break_even_demo">explore the product tour with sample data</a> while you wait. If you already opened a trial, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-review-trial-timing">check what to do if the pause overlaps your trial</a>.</p>
         <p>Try the plan you priced. <a data-trial-campaign href="https://app.nizlo.com/signup?plan=core&amp;utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=workspace_break_even_core_trial">Start a Core trial</a> or <a data-trial-campaign href="https://app.nizlo.com/signup?plan=scale&amp;utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=workspace_break_even_trial">start a Scale trial</a>. Both are free for 14 days and cover up to 10 endpoints with no credit card or automatic charge. Unlimited RMM endpoints apply to a paid plan. Before choosing monthly or yearly billing, use the <a data-trial-campaign href="rmm-checkout-billing-readiness-checklist.html#nizlo-first-charge-date">first-charge checklist</a>. Use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency#nizlo-first-device">first-day trial plan</a> to verify one authorized endpoint and record any work that still requires a separate tool.</p>
+      </section>
+
+      <section aria-labelledby="five-hundred-device-pricing">
+        <h2 id="five-hundred-device-pricing">Which pricing model is cheaper for 500 devices?</h2>
+        <p>At an illustrative $1.20 per device, 500 billable devices cost $600 per month. A competing quote at $125 per technician plus $100 per month for a required tool also costs $600 with four technicians. At three technicians it costs $475, and at five it costs $725. Both are fictional quotes in USD.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Monthly subscription cost with a fixed 500-device fleet</caption>
+            <thead><tr><th scope="col">Technicians</th><th scope="col">Per device</th><th scope="col">Per technician plus required tool</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">3</th><td>$600</td><td>$475</td></tr>
+              <tr><th scope="row">4</th><td>$600</td><td>$600</td></tr>
+              <tr><th scope="row">5</th><td>$600</td><td>$725</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>If the contract allows monthly seat changes, nine months with three technicians and three months with five would total $6,450. The per-device quote would total $7,200 with the fleet unchanged. Add a $900 one-time setup fee to the technician quote and its first year rises to $7,350. Ask both vendors to price the same device classes, required workflows, seat changes, and setup work before choosing. <a href="rmm-quote-normalization-calculator.html#calculator-form">Enter each complete quote in the calculator</a>.</p>
       </section>
 
       <section aria-labelledby="eight-hundred-endpoint-example">
