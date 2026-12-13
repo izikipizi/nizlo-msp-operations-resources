@@ -75,7 +75,8 @@ function parseCsvHeader(source) {
 }
 
 const allFiles = await listFiles(docsRoot);
-const htmlFiles = allFiles.filter((path) => path.endsWith(".html"));
+const notFoundPath = join(docsRoot, "404.html");
+const htmlFiles = allFiles.filter((path) => path.endsWith(".html") && path !== notFoundPath);
 const sitemap = await readFile(join(docsRoot, "sitemap.xml"), "utf8");
 const sitemapEntries = Array.from(
   sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),
@@ -91,6 +92,9 @@ const publishedUrls = new Set(allFiles.map(localUrlFor));
 const publishedHtmlUrls = new Set(htmlFiles.map(localUrlFor));
 if (sitemapUrls.size !== sitemapEntries.length) {
   errors.push("docs/sitemap.xml: duplicate URLs");
+}
+if (sitemapUrls.has(localUrlFor(notFoundPath))) {
+  errors.push("docs/sitemap.xml: the 404 page must stay out of the sitemap");
 }
 for (const url of sitemapUrls) {
   if (!publishedUrls.has(url)) {
@@ -306,6 +310,19 @@ if (intuneMatrixSubmissionAlias !== intuneMatrixCanonical) {
 const pageLinks = new Map();
 const languageAlternates = new Map();
 const hostedFiles = new Map(allFiles.map((path) => [localUrlFor(path), path]));
+const notFoundPage = await readFile(notFoundPath, "utf8");
+if (!/<meta name="robots" content="noindex, follow">/.test(notFoundPage)) {
+  errors.push("docs/404.html: expected noindex so missing URLs do not appear in search");
+}
+for (const [, href] of notFoundPage.matchAll(/<a href="([^"]+)">/g)) {
+  const destination = new URL(href, siteOrigin);
+  const target = hostedFiles.get(destination.origin + destination.pathname);
+  if (!href.startsWith("/nizlo-msp-operations-resources/") || !target || target === notFoundPath) {
+    errors.push(`docs/404.html: recovery link must work from a nested missing path: ${href}`);
+  } else if (destination.hash && !hasHtmlAnchor(await readFile(target, "utf8"), destination.hash.slice(1))) {
+    errors.push(`docs/404.html: missing recovery link anchor: ${href}`);
+  }
+}
 for (const path of htmlFiles) {
   const relativePath = relative(repositoryRoot, path).replaceAll("\\", "/");
   const source = await readFile(path, "utf8");
