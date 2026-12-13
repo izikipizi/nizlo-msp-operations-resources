@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13T17:10:23Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-13T17:14:42Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -359,6 +359,7 @@ const examples = new Map([
   ...mixedFleetExamples,
   ...syncroSoloExamples,
   ["atera-pro-network-discovery-2-techs", { ...fiftyDeviceExample, "technicians": 2, "base": 139, "tech-rate": 139, "addon-flat": 58, "term": 1 }],
+  ["syncro-team-network-discovery-2-techs", { ...fiftyDeviceExample, "technicians": 2, "base": 209, "tech-rate": 209, "term": 1 }],
   ["core-two-technicians-inr", {
     ...fiftyDeviceExample, "technicians": 2, "base": 5015, "tech-rate": 850, "term": 1,
   }],
@@ -460,7 +461,7 @@ const goreloBillingNote = isGoreloRoleExample
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
-const unlimitedEndpointExamples = new Set(["atera-pro-network-discovery-2-techs", "nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", "scale-two-technicians-fx-comparison", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs", "nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", "scale-two-technicians-fx-comparison", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
 const isScreenConnectConcurrentExample = exampleName === "screenconnect-standard-concurrent" ||
@@ -470,8 +471,8 @@ const fathomRoleNote = isFathomRoleExample
   ? " Fathom Core annual example. The mixed preset enters collaborator cost as a monthly equivalent in required add-ons. Confirm the actual roles and billing terms."
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
-const isAteraNetworkDiscoveryExample = exampleName === "atera-pro-network-discovery-2-techs";
-const usesSourceUsd = isAteraNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
+const usesSourceUsd = isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   (isMedullaExample && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
