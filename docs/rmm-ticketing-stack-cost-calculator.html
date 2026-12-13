@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13T10:28:15Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-13T10:51:12Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -206,6 +206,12 @@ const examples = new Map([
     scope: { endpoints: 100, technicians: 3, laborRate: 0 },
     a: { Name: "Syncro Core monthly", Technician: 159 },
     b: { Name: "Nizlo Scale with two PSA seats", Base: 79, Included: 1, Technician: 10, Ticketing: 300 },
+  }],
+  ["500-device-staffing", {
+    currency: "USD",
+    scope: { endpoints: 500, technicians: 4, laborRate: 0 },
+    a: { Name: "Illustrative per-device quote", Endpoint: 1.2 },
+    b: { Name: "Illustrative per-technician quote", Technician: 125, Addons: 100, OneTime: 900 },
   }],
   ["hybrid-100-endpoints", {
     currency: "USD",
