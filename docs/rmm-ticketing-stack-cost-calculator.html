@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-06","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-13T10:28:15Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -151,6 +151,19 @@
     <h3 id="two-school-pilot">Test school separation and patch coverage</h3>
     <p>Start with one authorized Windows test device in each of two schools. Set up the site and technician roles as you would for production. Sign in as a technician scoped to School A and confirm that School B’s test device is outside their inventory, remote support, and script scope. Then check that the central IT role can reach both test devices as intended. Use <a href="https://support.senso.cloud/support/solutions/articles/79000116246-adding-a-new-site">Senso’s site setup documentation</a> to map the pilot to your proposed deployment.</p>
     <p>In Intune, Action1, or your retained patching tool, match both test devices by serial number or another stable inventory identifier. For each device, record its school, patch policy, latest check-in, and who will verify the patch result after reboot. A device visible in the RMM that lacks a patch policy remains a coverage gap. Assign an owner, fix the assignment, and repeat the check before adding more schools.</p>
+  </section>
+
+  <section class="formula" aria-labelledby="atera-vs-syncro-ai-ticket-summary">
+    <h2 id="atera-vs-syncro-ai-ticket-summary">Atera vs Syncro for AI ticket summaries</h2>
+    <p><strong>Atera</strong> starts a Copilot summary when a technician opens Copilot from a ticket. It covers the conversation and internal notes. Atera includes Copilot on current pricing, with access for older annual accounts tied to their renewal and pricing transition. <a href="https://support.atera.com/hc/en-us/articles/12415153946140-Atera-s-AI-Copilot">Atera Copilot documentation</a></p>
+    <p><strong>Syncro</strong> documents automatic summaries for eligible tickets on Team. A customer reply, reassignment, or status change can refresh the summary. Use a representative ticket with at least 1,000 characters of comments for the pilot. Confirm feature eligibility and any applicable credit charges in the quote. <a href="https://docs.syncrosecure.com/learning-syncro/move-to-syncro-team-plan#syncro-ai-capabilities">Syncro Team plan documentation</a></p>
+    <h3>Test one handoff in both tools</h3>
+    <ol>
+      <li>Recreate a fictional ticket with the same customer comments and internal notes in both test accounts. For example, record an invoice export failure, an unsuccessful browser retry, and a note that the billing owner needs to approve the next retry.</li>
+      <li>Have a second technician use each summary to identify the current symptom, the failed step, the next owner, and the approval requirement. Then add a comment moving the retry to the next morning, reassign the ticket, and check how the technician sees the change.</li>
+      <li>Time each handoff through source verification, including any corrections. Record missing blockers or invented actions separately. Keep summaries internal and verify which notes the receiving technician can access.</li>
+    </ol>
+    <p><strong>Example for the calculator:</strong> If reading the source takes 6 minutes and reading, verifying, and correcting the summary takes 4 minutes, 60 comparable handoffs save 2 hours per month in this model. At an hourly rate of $45, that is $90 in modeled monthly labor. Enter measured labor hours separately from the quoted plan or usage fees. These figures are illustrative and do not measure either product.</p>
   </section>
 
   <aside class="notice"><h2>Cost is not feature or operating equivalence.</h2>
