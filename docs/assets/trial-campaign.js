@@ -102,14 +102,32 @@
     campaignFields.every((field) => referral.getAll(field).length === 1) &&
     window.location.pathname.endsWith("/msp-cve-remediation-evidence-register.html");
 
+  // Carry this exact feed section through its first-day pilot link.
+  const invoicePeriodCampaign = campaign === "rmm_migration_cost" &&
+    inboundContent === "invoice_periods" && referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1);
+  const invoicePeriodArticle = invoicePeriodCampaign && isResourceFeed && medium === "rss" &&
+    window.location.pathname.endsWith("/rmm-migration-cost-calculator.html") &&
+    window.location.hash === "#migration-overlap-invoice-periods";
+  const invoicePeriodPilot = invoicePeriodCampaign &&
+    ((isResourceFeed && medium === "rss") ||
+     (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral")) &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#trial-plan-choices";
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
     for (const [index, field] of campaignFields.entries()) {
       destination.searchParams.set(field, values[index]);
     }
-    if ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed) &&
-        destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup") {
+    const invoicePeriodHandoff = invoicePeriodArticle &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+      destination.hash === "#trial-plan-choices";
+    if (invoicePeriodHandoff ||
+        ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot) &&
+         destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
     link.href = destination.href;
