@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T13:05:23Z</updated>
+  <updated>2026-12-13T13:10:37Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>macOS RMM pilot evaluation matrix</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
+    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
+    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
+    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
+    <updated>2026-12-13T13:10:37Z</updated>
+    <category term="macOS RMM" />
+    <category term="RMM evaluation" />
+    <category term="MDM" />
+    <summary>Test unattended Mac support separately from a request that requires user approval. Verify the endpoint identity, check-in, session result and closure. Includes the 24-control pilot CSV and separate sleep and FileVault restart tests.</summary>
+  </entry>
   <entry>
     <title>RMM vendor exit plan checklist and evidence register</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
@@ -1081,23 +1099,6 @@
     <summary>Use 24 vendor-neutral checks to separate package delivery, prerequisite, installer, security-control, detection, partial-state, and reporting failures before safely retrying a remote software deployment. Includes a tested PowerShell example that helps verify whether the job runner receives a native installer exit code.</summary>
   </entry>
 
-  <entry>
-    <title>macOS RMM pilot evaluation matrix</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
-    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
-    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
-    <updated>2026-11-28T02:58:25Z</updated>
-    <category term="macOS RMM" />
-    <category term="RMM evaluation" />
-    <category term="MDM" />
-    <summary>Evaluate when an encrypted Mac resumes monitoring and remote support after a restart. Record the console before unlock, time the first new check-in afterward, and test the support session separately. Includes the 24-control pilot CSV and retains the separate sleep test.</summary>
-  </entry>
   <entry>
     <title>MSP client onboarding timeline calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-timeline-calculator.html</id>
