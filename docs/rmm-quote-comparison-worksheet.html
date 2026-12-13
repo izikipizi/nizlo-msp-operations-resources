@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-09T12:15:00Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-13T14:20:26Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -131,10 +131,31 @@
   <h2 id="worked-quote-examples">Find a worked example that matches your quote</h2>
   <ul>
     <li>Hosting and billing scope: <a href="#medulla-shared-vs-dedicated">Medulla Shared vs Dedicated SaaS at 50 devices</a>.</li>
+    <li>Device limits and remote access: <a href="#oniconnect-device-tier-quote">OniConnect and Nizlo at 20, 40, 41, and 81 devices</a>.</li>
     <li>Billing units and usage: <a href="#compare-billing-units-at-50">per-endpoint and flat rates at 50 devices</a>, <a href="#genticflow-ai-usage-quote">GenticFlow with separately billed model usage</a>, <a href="#level-small-fleet-peak">Level’s eleventh device</a>, <a href="#level-syncro-peak-device-quote">Level vs Syncro in a replacement month</a>, <a href="#quote-example">technician count</a>, <a href="#customer-sites-vs-workspaces">customer sites and separate workspaces</a>, <a href="#billable-endpoint-reconciliation">billable endpoints</a>, <a href="#recurring-endpoint-count-change">effective date for endpoint-count changes</a>, <a href="#rmm-cost-per-managed-user">cost per managed user</a>, <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html?example=senso-retained-patching#retained-patching">Senso IT Ops with retained patching</a>.</li>
     <li>Commitment and renewal: <a href="#annual-term-monthly-invoices">monthly invoices on an annual term</a>, <a href="#manageengine-billing-term-example">monthly versus annual billing</a>, <a href="#annual-prepayment-cash">upfront cash at cutover</a>, <a href="#gbp-commitment-floor">minimum charges after a fleet shrinks</a>, <a href="#renewal-cap-example">renewal caps</a>, <a href="#retained-support-two-year-ceiling">two-year budget with a retained support tool</a>.</li>
     <li>Additional operating costs: <a href="#required-addon-example">required add-ons</a>, <a href="#n-sight-invoice-feature-scope">N-sight feature commitments</a>, <a data-trial-campaign href="rmm-network-device-monitoring-acceptance-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=network_monitoring_quote&amp;utm_content=quote_worksheet#three-site-network-monitoring-quote">dedicated network monitoring at three sites</a>, <a href="#rmm-vs-backup-endpoint-cost">backup coverage</a>, <a href="#naverisk-retained-tools">tools retained when switching from Naverisk</a>, <a href="#self-hosted-rmm-operator-cost">self-hosted labor</a>, <a href="#atera-syncro-overlap">migration overlap</a>.</li>
   </ul>
+</section>
+<section class="note" aria-labelledby="oniconnect-device-tier-quote">
+  <h2 id="oniconnect-device-tier-quote">Compare OniConnect and Nizlo across device tiers</h2>
+  <p><a href="https://oniconnectrmm.com/">OniConnect lists Solo at $10 per month for up to 20 devices</a>. The plan table lists remote access, automation policies, and updates on Team and above. When remote access is required, compare the cheapest plan that includes it. Check which licenses and devices the vendor counts before signing.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>USD monthly list prices for one technician, before tax and add-ons, checked December 13, 2026</caption>
+      <thead>
+        <tr><th scope="col">Managed devices</th><th scope="col">OniConnect with remote access</th><th scope="col">Nizlo Core</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">20</th><td>Team · $35</td><td>$59</td></tr>
+        <tr><th scope="row">40</th><td>Team · $35</td><td>$59</td></tr>
+        <tr><th scope="row">41</th><td>Growth · $59</td><td>$59</td></tr>
+        <tr><th scope="row">81</th><td>Business · $129</td><td>$59</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=oniconnect_device_tiers">Nizlo Core lists $59 per month</a> for one technician and unlimited RMM endpoints on the paid plan. At 41 devices the base monthly prices match. Before choosing, verify the same operating systems, patch rules, technician access, and remote workflows in both pilots.</p>
+  <p>OniConnect lists a three-day trial. Nizlo offers a 14-day trial for up to 10 endpoints. For a Nizlo Windows pilot, <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#windows-release-status-in-browser">check installer availability</a> before scheduling the device test.</p>
 </section>
 <section class="note" aria-labelledby="genticflow-ai-usage-quote">
   <h2 id="genticflow-ai-usage-quote">Compare GenticFlow Smart and Nizlo Core at 50 endpoints</h2>
