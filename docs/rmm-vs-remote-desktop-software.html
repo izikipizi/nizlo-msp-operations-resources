@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-06",
+        "dateModified": "2026-12-13T14:36:47Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -127,6 +127,13 @@
         <h2 id="handoff-title">Check who owns the alert after remote support ends</h2>
         <p>In a pilot, a technician closes an attended support session on a test workstation. Later, the monitoring system raises a test alert for that same device. Check that the alert opens or links to the right ticket, carries the correct customer and device, and reaches a named owner who can acknowledge and close it. Repeat the alert once to see whether the team gets a single updated ticket or two separate tickets.</p>
         <p>If the session works but alert routing fails, keep the existing monitoring and ticket workflow in place until you can repeat the handoff successfully. If you are evaluating GoTo Resolve or a replacement, use the <a href="https://nizlo.com/compare/goto-resolve-alternative?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=goto_resolve_alternative&amp;utm_content=remote_support_pilot">GoTo Resolve comparison</a> to check which workflows your proposed plan covers and which tools you would keep.</p>
+      </section>
+
+      <section aria-labelledby="remote-access-stack-cost">
+        <h2 id="remote-access-stack-cost">Compare the cost of remote access and ongoing monitoring</h2>
+        <p>Start with the same devices, technician accounts, and required workflows on both quotes. If remote access is the only requirement, compare the cost of connecting and supporting those devices. If you also need continuous monitoring and Windows patching, include the tools you would keep for that work.</p>
+        <p><strong>Illustrative monthly budget for two technicians.</strong> A remote-support quote of $49 is $20 below <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost">Nizlo Core at $69 for two technicians</a>. If that same remote-support setup also requires a $30 monitoring and patching subscription, the combined quote is $79. The $10 difference applies only if you can retire both quoted services after verifying that the replacement meets the same requirements. Remote-support and monitoring prices in this example are fictional.</p>
+        <p>Record any differences in named seats, simultaneous remote sessions, unattended device limits, patch approvals, and retained tools. Use the <a href="rmm-quote-comparison-worksheet.html">quote worksheet</a> to compare like-for-like scope and retain the evidence from your pilot.</p>
       </section>
 
       <section aria-labelledby="concurrent-support-licensing">

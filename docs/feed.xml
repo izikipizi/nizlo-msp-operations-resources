@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T14:27:38Z</updated>
+  <updated>2026-12-13T14:36:47Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vs remote desktop software: 8 buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</id>
+    <link rel="related" title="Compare the cost of remote access and ongoing monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost#remote-access-stack-cost" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html" />
+    <link rel="related" title="Calculate peak remote-support overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_overlap&amp;utm_content=calculator#session-calculator-title" />
+    <updated>2026-12-13T14:36:47Z</updated>
+    <category term="selection" />
+    <category term="remote-desktop" />
+    <category term="comparison" />
+    <summary>Compare remote access with the cost of the monitoring and patching tools you would keep, then use the concurrency calculator to check how many technicians need access at once.</summary>
+  </entry>
   <entry>
     <title>Set up your first read-only RMM device request</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
@@ -1033,17 +1045,6 @@
     <updated>2026-12-06T16:31:35Z</updated>
     <category term="continuity" /><category term="operations" /><category term="template" />
     <summary>Run a bounded 18-control exercise for independent RMM outage detection, alternate operations, recovery, reconciliation, and corrective-action retesting. The worked 30-minute scenario covers alternate intake, client updates and controlled recovery.</summary>
-  </entry>
-  <entry>
-    <title>RMM vs remote desktop software: 8 buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html" />
-    <link rel="related" title="Calculate peak remote-support overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_overlap&amp;utm_content=calculator#session-calculator-title" />
-    <updated>2026-12-06T07:09:56Z</updated>
-    <category term="selection" />
-    <category term="remote-desktop" />
-    <category term="comparison" />
-    <summary>Compare remote desktop and RMM, then use an in-browser calculator to separate named technicians, peak active technicians, and open sessions from a representative shift.</summary>
   </entry>
 
   <entry>
