@@ -6,11 +6,21 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T15:07:08Z</updated>
+  <updated>2026-12-13T15:15:06Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM continuity drill checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
+    <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
+    <updated>2026-12-13T15:15:06Z</updated>
+    <category term="continuity" /><category term="operations" /><category term="template" />
+    <summary>Use one test customer and five sample devices to check recovered inventory, jobs and monitoring settings before resuming work. Reconcile updates completed outside the RMM, hold an unverified restart, and record who approves each resumed workflow.</summary>
+  </entry>
   <entry>
     <title>Pilot Windows updates in a shared school lab</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -1049,15 +1059,6 @@
     <updated>2026-12-06T17:29:47Z</updated>
     <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Use a sample inventory export to check its actual location and output after an authorized script change. Verify that the setting persists through the applicable policy refresh before expanding the next wave. Includes the DNS, restart and runtime evidence examples and a free worksheet.</summary>
-  </entry>
-  <entry>
-    <title>RMM continuity drill checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
-    <updated>2026-12-06T16:31:35Z</updated>
-    <category term="continuity" /><category term="operations" /><category term="template" />
-    <summary>Run a bounded 18-control exercise for independent RMM outage detection, alternate operations, recovery, reconciliation, and corrective-action retesting. The worked 30-minute scenario covers alternate intake, client updates and controlled recovery.</summary>
   </entry>
 
   <entry>
