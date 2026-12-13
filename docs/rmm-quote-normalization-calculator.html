@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13T16:24:24Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-13T17:10:23Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -358,6 +358,7 @@ const examples = new Map([
   ...medullaExamples,
   ...mixedFleetExamples,
   ...syncroSoloExamples,
+  ["atera-pro-network-discovery-2-techs", { ...fiftyDeviceExample, "technicians": 2, "base": 139, "tech-rate": 139, "addon-flat": 58, "term": 1 }],
   ["core-two-technicians-inr", {
     ...fiftyDeviceExample, "technicians": 2, "base": 5015, "tech-rate": 850, "term": 1,
   }],
