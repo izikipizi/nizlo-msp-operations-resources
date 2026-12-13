@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T22:54:00Z",
+        "dateModified":"2026-12-13T23:55:00Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -126,6 +126,7 @@
         <p class="lede">A retry is not a diagnosis. Use these 24 checks to identify the affected scope, preserve the original failure evidence, classify the cause, restore servicing health safely, validate the final state, and keep every unresolved endpoint visible until closure.</p>
         <p><a href="#pending-install-after-restart">Start here if the update still shows pending after a restart.</a></p>
         <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
+        <p><a href="#december-2026-windows-hello-sign-in">Windows Hello sign-in fails after KB5135566?</a></p>
         <div class="actions">
           <a data-trial-campaign class="button button-primary" href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=primary_cta">Review Nizlo patch management</a>
           <a class="button" href="templates/windows-update-log-evidence-worksheet.csv" download>Download the log evidence worksheet</a>
@@ -263,6 +264,16 @@
         </ul>
         <p>On one authorized device that reproduced the failure, record the baseline build, app, Bluetooth device and call result. After the approved update, verify the new build and repeat an incoming and outgoing call with the same phone and app. Record whether both directions have usable audio. Before expanding, also test the workflows the next group relies on. For example, Microsoft lists a separate Autodesk Desktop Connector issue in the KB5143899 notes, so a passed call test alone cannot clear a group using that application.</p>
         <p>Keep failed and untested devices visible in the <a href="templates/windows-update-log-evidence-worksheet.csv" download>triage worksheet</a>. If you’re evaluating a patch tool, use the <a data-trial-campaign href="windows-patch-policy-review-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=december_bluetooth_workflow">patch policy checklist</a> to record the pilot outcome and who can release the next ring.</p>
+      </section>
+      <section class="use" aria-labelledby="december-2026-windows-hello-sign-in">
+        <h2 id="december-2026-windows-hello-sign-in">Windows Hello sign-in after KB5135566 on Intune-managed PCs</h2>
+        <p>The December 11 final update for Microsoft 365 incident <a href="https://m365archive.com/health/MO1587500/">MO1587500, reproduced in the public service-health archive</a>, reports a Known Issue Rollback for affected devices. The notice names Intune-managed Windows 11 PCs with KB5135566 and the <a href="https://learn.microsoft.com/en-us/windows/client-management/mdm/passportforwork-csp#devicebiometricsenableesswithsupportedperipherals">EnableESSwithSupportedPeripherals policy</a>. Have a tenant administrator confirm current applicability and instructions in Windows release health record <strong>WI1588583</strong>. The archived notice describes a rollback that can be deployed before the December update. If a device already has the update and a sign-in problem, use your tenant’s current instructions and approved support process for that state.</p>
+        <ol>
+          <li><strong>Confirm the affected profile.</strong> Record the Windows version and build, installed KB, assigned Intune policy and effective setting where available, biometric hardware model, and affected sign-in method. Test a representative Intune-managed pilot and a comparable device without the reported symptom.</li>
+          <li><strong>Verify sign-in separately from patch installation.</strong> With an authorized test user, restart the pilot device and test the sign-in methods required for that device. Record whether face, fingerprint or PIN succeeds as applicable, with the time and any safe-to-share error text. A current RMM heartbeat proves the device reports, so keep sign-in as a separate acceptance result.</li>
+          <li><strong>Hold the affected ring until the account owner has a supported path.</strong> Have the identity or endpoint owner confirm authorized recovery access before changing the pilot. Use Microsoft's <a href="https://learn.microsoft.com/en-us/troubleshoot/windows-client/group-policy/use-group-policy-to-deploy-known-issue-rollback">managed-device Known Issue Rollback guidance</a> together with the issue-specific instructions. Keep security policies in place and avoid changing a device’s sign-in requirements just to make the test pass.</li>
+        </ol>
+        <p><strong>Fictional pilot.</strong> All six laptops checked in after reboot. Four passed their required sign-in tests, one still failed and one had no authorized tester available. Report six check-ins and four of six verified sign-ins. Give the failed and untested devices named owners and retest times in the <a href="#patch-ring-decision-record">ring decision record</a>.</p>
       </section>
       <section class="use" aria-labelledby="patch-coverage-example">
         <h2 id="patch-coverage-example">Compare patch coverage across a 1,400-device fleet</h2>
