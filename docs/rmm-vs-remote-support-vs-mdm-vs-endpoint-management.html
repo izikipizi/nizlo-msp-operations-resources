@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-13T21:50:10Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-13T21:53:52Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -74,6 +74,7 @@
     <li>Record the operating system, app versions, policy applied, and actual results. Assign separate tests to the device-management owner if the rollout also requires device-wide Wi-Fi settings or certificates.</li>
   </ol>
   <p>Record app policy and technician endpoint support as separate responsibilities in the <a href="#matrix-title">RMM and MDM responsibility matrix</a>. If the rollout uses an enrolled Android work profile, <a href="#personal-android-retirement">test work-profile retirement separately</a>.</p>
+  <p>For the RMM side of the evaluation, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unenrolled_mobile_pilot">open the Nizlo sample workspace</a>. Walk through a device record and an alert on sample data before setting up an agent. Have your app-management owner run the Intune policy checks in the test environment.</p>
 </aside>
 <aside class="note" aria-labelledby="supervised-ipad-lost-mode-pilot">
   <h2 id="supervised-ipad-lost-mode-pilot">Can your MDM lock a missing company iPad and restore access?</h2>
@@ -195,6 +196,6 @@
 <aside class="note"><strong>Microsoft source check:</strong> Microsoft describes Intune as a cloud-based endpoint-management service for devices and applications. Its documentation also distinguishes lifecycle actions such as <a href="https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune">enrollment, application protection, and compliance</a>, <a href="https://learn.microsoft.com/en-us/intune/device-management/actions/retire?pivots=windows">retire</a>, and <a href="https://learn.microsoft.com/en-us/intune/device-management/actions/wipe">wipe</a>. Confirm current platform-specific behavior in Microsoft Learn during evaluation.</aside>
 <aside class="note"><strong>Safe evaluation:</strong> choose authorized, non-critical devices and test one category requirement at a time. Record expected evidence and a stop condition before granting privileged access, applying policy, running automation, or enabling unattended control.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this buyer map. It is vendor-created rather than independent research, and it does not claim that Nizlo or any other product provides every capability shown.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="citation.html">Citation</a> · <a href="intune-feed.xml">Intune field notes feed</a> · <a href="feed.xml">All resource updates</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="citation.html">Citation</a> · <a href="intune-feed.xml">Intune field notes feed</a> · <a href="feed.xml">All resource updates</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>
