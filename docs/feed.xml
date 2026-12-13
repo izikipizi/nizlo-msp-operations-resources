@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T23:28:00Z</updated>
+  <updated>2026-12-13T23:50:00Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM ROI, migration cost, and payback calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=invoice_periods#migration-overlap-invoice-periods" />
+    <link rel="related" title="Estimate the cost of switching from a free RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_switch_cost&amp;utm_content=free_tool_cost#free-rmm-switch-cost" />
+    <link rel="related" title="Open the migration cost calculator" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html#calculator-form" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=atera-syncro&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#calculator-form" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-cutover-invoice-calendar.csv" />
+    <updated>2026-12-13T23:50:00Z</updated>
+    <link rel="related" title="Compare an extra month of overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=renewal_overlap_cash#renewal-overlap-cash" />
+    <category term="migration" />
+    <category term="pricing" />
+    <category term="calculator" />
+    <summary>A short RMM cutover may cross two invoice periods. Load the full-period and daily-charge examples in the calculator. Keep the same subscription and labor inputs to see the first-year difference, then record when temporary access ends.</summary>
+    <link rel="related" title="Load the retained reporting tool example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=retained-reporting&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=retained_reporting_tool#calculator-form" />
+  </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html</id>
@@ -40,22 +56,6 @@
     <summary>Atera retires legacy API keys on January 26, 2027. Verify the Syncro importer’s supported credential in a pilot, then reconcile the transfer before ending Atera access.</summary>
     <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
     <link rel="related" title="Verify Splashtop after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_remote_handoff#atera-syncro-splashtop-handoff" />
-  </entry>
-  <entry>
-    <title>RMM ROI, migration cost, and payback calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=invoice_periods#migration-overlap-invoice-periods" />
-    <link rel="related" title="Estimate the cost of switching from a free RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=free_rmm_switch_cost&amp;utm_content=free_tool_cost#free-rmm-switch-cost" />
-    <link rel="related" title="Open the migration cost calculator" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html#calculator-form" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=atera-syncro&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap#calculator-form" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-cutover-invoice-calendar.csv" />
-    <updated>2026-12-13T23:24:00Z</updated>
-    <link rel="related" title="Compare an extra month of overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=renewal_overlap_cash#renewal-overlap-cash" />
-    <category term="migration" />
-    <category term="pricing" />
-    <category term="calculator" />
-    <summary>A short RMM cutover may cross two invoice periods. Compare full-period and daily charges in a worked example, then record when temporary access ends and keep one-time fees separate from retained tools.</summary>
-    <link rel="related" title="Load the retained reporting tool example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html?example=retained-reporting&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_cost&amp;utm_content=retained_reporting_tool#calculator-form" />
   </entry>
   <entry>
     <title>MSP CVE remediation evidence register</title>
