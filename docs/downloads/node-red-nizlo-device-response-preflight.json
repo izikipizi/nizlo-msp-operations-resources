@@ -4,7 +4,7 @@
     "type": "tab",
     "label": "Nizlo device response preflight",
     "disabled": false,
-    "info": "Offline rehearsal of the Nizlo device-list response. The only input is synthetic. The flow has no HTTP node, credentials, schedule, or production actions."
+    "info": "## Run the sample\n\nSelect **Run synthetic page**. In Debug, expect `partial-result` with two returned rows and three reported matches. Check that your report keeps those counts separate before wiring it to an API.\n\nThe flow uses synthetic data and makes no network requests. It reports counts only.\n\n[Device response guide from Nizlo](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=node_red&utm_medium=community&utm_campaign=rmm_api_preflight&utm_content=flow_info#node-red-device-response-preflight)."
   },
   {
     "id": "9a6dbdd165bd91ea",
