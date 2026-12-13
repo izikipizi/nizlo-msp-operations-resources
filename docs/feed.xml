@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T20:19:08Z</updated>
+  <updated>2026-12-13T20:25:54Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -38,7 +38,7 @@
     <link rel="related" title="Model a NetLock cloud switch with and without a credit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netlock_rmm_alternative&amp;utm_content=cloud_switch_budget#netlock-cloud-switch-budget" />
     <link rel="related" title="Compare MSP360 paid trial terms and Community Edition" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#msp360-paid-trial-vs-community" />
     <link rel="related" title="Open the corrected December 9 pricing comparison" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=latest_csv#current-pricing-snapshot" />
-    <updated>2026-12-13T20:19:08Z</updated>
+    <updated>2026-12-13T20:25:54Z</updated>
     <link rel="related" title="Calculate Level referral credits separately from the quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_rmm_alternative&amp;utm_content=referral_credit_quote#level-referral-credit-quote" />
     <category term="pricing" />
     <category term="dataset" />
