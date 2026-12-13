@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-13T17:18:06Z</updated>
+  <updated>2026-12-13T17:23:03Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM patch-compliance report template and calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
+    <link rel="related" title="Report patch scope when devices reach end of support" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=end_of_support_scope#unsupported-device-patch-scope" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+    <link rel="related" title="Recheck patch evidence on a replacement device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=replacement_awaiting_scan#replacement-patch-evidence" />
+    <updated>2026-12-13T17:23:03Z</updated>
+    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
+    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
+    <category term="patch-management" />
+    <category term="calculator" />
+    <category term="reporting" />
+    <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
+  </entry>
   <entry>
     <title>Compare RMM pricing for 500 devices</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -692,20 +707,6 @@
     <category term="RMM" />
     <category term="worksheets" />
     <summary>Pair Kip Ecklund’s published articles with worksheets for verifying the first RMM agent, closing patch exceptions, handling MFA recovery codes, documenting technician access, and triaging endpoints that stop checking in. All worksheets are public and require no signup. Use the first-day plan to apply the checks on one authorized device.</summary>
-  </entry>
-  <entry>
-    <title>RMM patch-compliance report template and calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
-    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
-    <link rel="related" title="Recheck patch evidence on a replacement device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=replacement_awaiting_scan#replacement-patch-evidence" />
-    <updated>2026-12-09T07:26:10Z</updated>
-    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
-    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
-    <category term="patch-management" />
-    <category term="calculator" />
-    <category term="reporting" />
-    <summary>Download a free 20-field CSV and calculate verified patch compliance. A worked 20-device example shows how two omitted laptops and a pending restart can change the result when two consoles report different totals.</summary>
   </entry>
   <entry>
     <title>Windows patch exception review and closure template</title>
