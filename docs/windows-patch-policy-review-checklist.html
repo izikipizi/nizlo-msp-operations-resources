@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T14:06:52Z",
+        "dateModified":"2026-12-13T15:07:08Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -236,6 +236,13 @@
         <p>A catalog match tells you that a package is listed. For the app you need, record the supported update channel and architecture, then collect separate evidence of detection, installation and the running version on an authorized pilot device.</p>
         <p>For example, target the same app update on 12 pilot devices. Eight run the approved version and pass the smoke test. Two have an install receipt and still need an app restart before you can check the running version. One installation failed and one device is offline. Report <strong>8 of 12 verified updates</strong> and keep the four open outcomes separate. Assign an owner and a next check to each, then use the <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">fleet coverage example</a> when reporting the broader rollout.</p>
         <p><a href="templates/third-party-app-patch-pilot.csv" download>Download the 12-device app patch pilot worksheet (CSV)</a>. Replace the example rows with your own devices and use one row per application and pilot device.</p>
+        <h3 id="app-install-scope-pilot">Check which app copy the user actually launches</h3>
+        <p>On a shared test PC, suppose the update job installs version 5.4 machine-wide and reports success. One staff account still opens version 5.1 from an older per-user installation. Record the machine installation and the version launched by that account separately. Keep the endpoint open for this pilot until the intended user can launch the approved version.</p>
+        <ol>
+          <li>With an authorized test user, open the app the same way staff do. Record its version, launch path and install scope. Test any other account type required for that device, such as a shared workstation profile.</li>
+          <li>Match the update tool's package identity, channel and scope to the copy in use. For WinGet, check whether the package offers the intended user or machine scope. An installer may support only one. <a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/install">Microsoft documents the scope option and installer limitations</a>.</li>
+          <li>Have the app owner choose a supported update or migration for the per-user copy. After the approved change, relaunch the app as the test user, check its version and exercise a normal task. Expand the rollout only after the intended accounts pass.</li>
+        </ol>
         <p>When you compare quotes, price fresh installation on a replacement device separately from updating a device that already has the app. If the pilot still needs a separate deployment tool, <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form">compare the first-year cost with and without that tool</a>. Use the cost of the tool you need to keep and include it once.</p>
         <p>If your existing tool will keep deploying third-party updates, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_first_device#nizlo-first-device">first-day Nizlo pilot plan</a> to test inventory, Windows Update, and endpoint check-in on that same device before expanding.</p>
         <h3 id="app-pilot-before-signup">Check fit before starting a Windows trial</h3>
@@ -272,7 +279,7 @@
       <aside class="disclosure"><strong>Restaurant patching example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-restaurants?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_restaurants&amp;utm_content=patch_policy">RMM for restaurants guide</a> to separate point-of-sale, kitchen, office, manager, and shared Windows systems, then verify pilot rings, meal-service and event blackouts, restart notices, offline-device handling, vendor dependencies, exceptions, rollback, and per-device evidence before broader deployment.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 7, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 13, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
