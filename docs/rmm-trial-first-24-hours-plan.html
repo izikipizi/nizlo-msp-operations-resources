@@ -22,7 +22,7 @@
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
 "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-"datePublished":"2026-11-21","dateModified":"2026-12-09T12:31:20Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
+"datePublished":"2026-11-21","dateModified":"2026-12-13T11:43:46Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the first-day outcome","text":"Name the owner, authorized endpoint, completion deadline, expected platform state, and evidence location before installing anything."},
@@ -44,7 +44,7 @@
 <div class="actions">
   <a class="button primary" href="#resume-existing-trial">Resume an existing Nizlo trial</a>
   <a class="button" href="#prepared-without-download">Installer prepared, no file saved</a>
-  <a class="button" href="#plan">Plan a new RMM trial</a>
+  <a class="button" href="#one-hour-rmm-trial-plan">Plan a new RMM trial</a>
 </div>
 <section class="note" aria-labelledby="resume-existing-trial">
   <h2 id="resume-existing-trial">Resume setup in your existing Nizlo trial</h2>
@@ -86,6 +86,16 @@
 </section>
 <section class="timeline" aria-label="First-day timeline"><div><strong>0–30 minutes</strong>Set owner, endpoint, authority, deadline, and evidence location.</div><div><strong>30–120 minutes</strong>Install once, prove identity, and confirm fresh telemetry.</div><div><strong>2–8 hours</strong>Run one safe test and exercise the support path.</div><div><strong>By 24 hours</strong>Record blockers and schedule the next evidence block.</div></section>
 <section id="plan">
+<article aria-labelledby="one-hour-rmm-trial-plan">
+  <h2 id="one-hour-rmm-trial-plan">Budget one technician hour before you start</h2>
+  <p>Reserve one hour of hands-on time for one authorized device and one workflow. Start the session once you can sign in, have permission to install, and have an approved package for the test device. This is a planning estimate. Waiting on approvals, downloads, or support can extend the elapsed time.</p>
+  <ol>
+    <li><strong>10 minutes:</strong> Choose the device, confirm its intended customer and site, and write down what will count as a pass.</li>
+    <li><strong>25 minutes:</strong> Install the approved agent once. Confirm the device appears in the right location and its check-in timestamp advances.</li>
+    <li><strong>25 minutes:</strong> Try one allowed workflow, such as reading inventory or handling a test alert. Save the result and decide who owns the next test.</li>
+  </ol>
+  <p><strong>If setup blocks the test, stop the clock.</strong> Record the current stage, exact message, time zone and trial end date. Use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#setup-report-template">setup report</a> to ask for help without posting private links or installer files. For a Windows-only evaluation, <a href="#check-windows-agent-before-signup">check installer availability before signup</a>. If you already have a workspace and signing is paused, <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#queued-during-windows-review">keep the workspace and leave the live test pending</a>.</p>
+</article>
 <article><h2>1. Define the first-day outcome before installation</h2><ul><li>Name one accountable trial owner and one backup operator.</li><li>Select one representative, authorized endpoint—not a production-wide deployment group.</li><li>Record the endpoint owner, business use, operating system, architecture, network location, and security controls.</li><li>Set a completion deadline and a shared evidence location.</li><li>Write the first-day pass condition: one stable identity, fresh telemetry, one safe operational result, a known rollback path, and an owned next action.</li></ul></article>
 <article><h2>2. Confirm fit and rollback authority</h2><ul><li>Verify the vendor currently supports the endpoint's operating system and architecture.</li><li>Confirm the person installing the agent has authority to do so and knows who may approve exceptions.</li><li>Identify endpoint protection, application control, proxy, DNS filtering, TLS inspection, and firewall controls before changing anything.</li><li>Retain the vendor's documented uninstall or removal path and decide what evidence will prove cleanup.</li><li>Do not disable endpoint protection, expand firewall access broadly, or reuse a tenant credential from another customer to make the test pass.</li></ul></article>
 <article id="downloaded-installer-next-step">
