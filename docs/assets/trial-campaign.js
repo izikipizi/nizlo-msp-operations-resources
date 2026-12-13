@@ -83,7 +83,7 @@
 
   const patchScopeFeed = source === "nizlo_resource_feed" && medium === "rss" &&
     campaign === "patch_compliance_denominator" &&
-    ["end_of_support_scope", "windows_26h1_scope"].includes(inboundContent) &&
+    ["end_of_support_scope", "windows_26h1_scope", "server_and_handheld_scope"].includes(inboundContent) &&
     referral.size === 4 &&
     campaignFields.every((field) => referral.getAll(field).length === 1) &&
     window.location.pathname.endsWith("/rmm-patch-compliance-calculator.html");
