@@ -152,6 +152,12 @@
       "encoding": "utf-8",
       "bytes": 7061,
       "hash": "sha256:33d833d94a360637615594fd6553cddffa5c5db02bffa48a37deea26db7c9fe6",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "domain", "type": "string" },
@@ -811,6 +817,12 @@
       "encoding": "utf-8",
       "bytes": 4431,
       "hash": "sha256:f0ab137bc0c6f3eb36f0bffb7fa3e60b981fb8ec211957be918299d7c5dc54ca",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -1373,6 +1385,12 @@
       "encoding": "utf-8",
       "bytes": 1351,
       "hash": "sha256:599de6b2383e7ea1abe78baebd86927d2a94d6e0567d16d5751c1d7fce597df7",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -1997,6 +2015,12 @@
       "encoding": "utf-8",
       "bytes": 4496,
       "hash": "sha256:65d9b20f9e833994a530f7245e8ecfdb48c10d2ebcee5b00a1670de897f22826",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -2074,6 +2098,12 @@
       "encoding": "utf-8",
       "bytes": 6126,
       "hash": "sha256:dc10a0bc845f4c33fb035e4e52456401c60bfe8a1e6f274de5a94d7a0b0626fd",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "workstream_id", "type": "string" },
@@ -2107,6 +2137,12 @@
       "encoding": "utf-8",
       "bytes": 8155,
       "hash": "sha256:a619cf509fc9a3b522d51d3de8d5ad97bd38ff2559d5d109f7775bc8d3c59c0d",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -2261,6 +2297,12 @@
       "encoding": "utf-8",
       "bytes": 12376,
       "hash": "sha256:61b4675d8cd32622a745c987ecaaf2ef2c69c83f5f942e2f07f15f3460b76a92",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -2350,6 +2392,12 @@
       "encoding": "utf-8",
       "bytes": 15219,
       "hash": "sha256:d831689e14469927401dde3657e708b0e13970bf875dc0e19d2b78a9327fec1f",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           {
@@ -3421,6 +3469,12 @@
       "encoding": "utf-8",
       "bytes": 8135,
       "hash": "sha256:3ee5dd9c70797c6ac5139e2dd707f6f5497de830a6c1e0fcb98ac0d47edce638",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "phase", "type": "string" },
@@ -3447,6 +3501,12 @@
       "encoding": "utf-8",
       "bytes": 2353,
       "hash": "sha256:998c9763537bf88facdf888116bdffdc8dfd23930f8225302b372491ccf96f36",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "Category", "type": "string" },
@@ -3499,6 +3559,12 @@
       "encoding": "utf-8",
       "bytes": 3083,
       "hash": "sha256:3afe76d8b51192bbb5e0c21a47c29401f1c101c2506f9b0ca436e52436ad550c",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "Control ID", "type": "string" },
@@ -3584,6 +3650,12 @@
       "encoding": "utf-8",
       "bytes": 10266,
       "hash": "sha256:7125b5da11bfcafff3c2eaf5ab1f632455ee44ed2e97a48d9cc0dbfeaad8ae92",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "control_id", "type": "string" },
@@ -3674,6 +3746,12 @@
       "encoding": "utf-8",
       "bytes": 5031,
       "hash": "sha256:9904e30290d5af63d9c952750ae1c0fdf9532d489c3edc19dadbdfbae2040111",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "gate_id", "type": "string" },
@@ -3735,6 +3813,12 @@
       "encoding": "utf-8",
       "bytes": 2112,
       "hash": "sha256:5cc9a6c78b3d0ff6fa7a6132318a105fbfa199bf0271d05df79be5c6eac2c607",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "gate_id", "type": "string" },
@@ -3874,6 +3958,12 @@
       "encoding": "utf-8",
       "bytes": 4359,
       "hash": "sha256:0c36b59635390657ef726f5f2b53167c693e4d88d3209eb93f621e013ea60014",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "schema": {
         "fields": [
           { "name": "gate_id", "type": "string" },
