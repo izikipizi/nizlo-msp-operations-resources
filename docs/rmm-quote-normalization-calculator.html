@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13T17:14:42Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T02:03:25Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -71,6 +71,7 @@
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <p id="inr-example-context" class="hint" hidden>This example estimates two Core technicians at an illustrative ₹85 per USD. It uses ₹5,015 for the $59 base and ₹850 for the $10 extra technician. This is a budgeting example before taxes and fees. Nizlo bills in USD. <a data-trial-campaign href="citation.html#local-currency-rmm-listings">Check the original price and billing period</a>.</p>
     <p id="fx-budget-context" class="hint" hidden>This example starts with an amount already in USD. The exchange rates in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#eur-usd-rmm-quote-sensitivity">EUR-to-USD comparison</a> are illustrative. Replace the monthly figure with your converted quote on the same tax basis before adding fees.</p>
+    <p id="netlock-cloud-context" class="hint" hidden>This EUR example uses NetLock’s Cloud Enterprise base fee for the first 1,000 devices. Change the endpoint count to model the charge for devices above 1,000. The yearly preset shows a monthly equivalent and the yearly amount. At 1,000 devices or fewer, check Cloud Professional. Above 25,000, request a quote. <a data-trial-campaign href="public-rmm-pricing-dataset.html#netlock-cloud-annual-billing">Check the rate, billing term and switch-offer assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR, GBP or INR and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
     <p id="manageengine-example-context" class="hint" hidden>This example starts with ManageEngine’s published USD base plan and add-on for 50 endpoints and one technician. The 10-month estimate assumes you can stop monthly billing after 10 months. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#manageengine-billing-term-example">Review the source and annual comparison</a>.</p>
     <div class="fields">
@@ -343,8 +344,20 @@ const fxBudgetExamples = new Map([
   ["eur-quote-high-usd-rate", { ...fiftyDeviceExample, "endpoints": 1500, "technicians": 2, "included-techs": 2, "included-endpoints": 1500, "base": 93.50, "term": 1 }],
   ["scale-two-technicians-fx-comparison", { ...workspaceComparisonExamples.get("scale-2-technicians"), "endpoints": 1500, "term": 1 }],
 ]);
+const netlockCloudExamples = new Map([
+  ["netlock-cloud-monthly", {
+    ...fiftyDeviceExample, "endpoints": 1500, "included-endpoints": 1000,
+    "base": 55, "endpoint-rate": 0.06, "term": 1,
+  }],
+  ["netlock-cloud-yearly", {
+    ...fiftyDeviceExample, "endpoints": 1500, "included-endpoints": 1000,
+    "base": 550, "base-period": "year",
+    "endpoint-rate": 0.60, "endpoint-rate-period": "year", "term": 12,
+  }],
+]);
 const examples = new Map([
   ...fxBudgetExamples,
+  ...netlockCloudExamples,
   ["per-device-40-comparison", { ...workspaceComparisonExamples.get("per-device-2-technicians"), "endpoints": 40 }],
   ...fathomRoleExamples,
   ...goreloSeatExamples,
@@ -424,6 +437,7 @@ const exampleName = query.get("example");
 const defaults = examples.get(exampleName) ?? standardExample;
 const isInrExample = exampleName === "core-two-technicians-inr";
 const isFxBudgetExample = fxBudgetExamples.has(exampleName);
+const isNetlockCloudExample = netlockCloudExamples.has(exampleName);
 const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
@@ -475,7 +489,7 @@ const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncr
 const usesSourceUsd = isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
-  (isMedullaExample && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
+  ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
 
 function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
@@ -492,6 +506,7 @@ currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"))
 currencyField.disabled = isSuiteBackupExample;
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("fx-budget-context").hidden = !isFxBudgetExample;
+document.getElementById("netlock-cloud-context").hidden = !isNetlockCloudExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("sherpadesk-ninjaone-context").hidden = !isSherpaDeskNinjaOneExample;
 document.getElementById("manageengine-rmm-central-tier-context").hidden = !rmmCentralTierNote;
