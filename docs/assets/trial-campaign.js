@@ -109,11 +109,15 @@
     ((source === "reddit" && medium === "community" && inboundContent === "vendor_thread") ||
       (isResourceFeed && medium === "rss" && inboundContent === "tenant_and_app_checks"));
 
-  const redditRemoteSupportPilot = source === "reddit" && medium === "community" &&
+  const redditRemoteSupportCampaign = source === "reddit" && medium === "community" &&
     campaign === "msp_weekly_promo_2026_12_14" && inboundContent === "remote_support_pilot" &&
-    referral.size === 4 && campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    referral.size === 4 && campaignFields.every((field) => referral.getAll(field).length === 1);
+  const redditRemoteSupportPilot = redditRemoteSupportCampaign &&
     window.location.pathname.endsWith("/rmm-vs-remote-desktop-software.html") &&
     window.location.hash === "#integrated-remote-access-pilot";
+  const redditReadinessPilot = redditRemoteSupportCampaign &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#check-windows-agent-before-signup";
 
   const onboardingPilot = campaign === "msp_client_onboarding" &&
     inboundContent === "first_checkin_after_change" && referral.size === 4 &&
@@ -167,9 +171,13 @@
     const discountExampleHandoff = discountFeed && destination.origin === window.location.origin &&
       destination.pathname === window.location.pathname && destination.hash === "#calculator-form" &&
       discountExamples.includes(destination.searchParams.get("example"));
-    if (invoicePeriodHandoff || discountExampleHandoff ||
+    const redditReadinessHandoff = redditRemoteSupportPilot &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+      destination.hash === "#check-windows-agent-before-signup";
+    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff ||
         ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
-          redditRemoteSupportPilot || onboardingPilot || discountFeed) &&
+          redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
