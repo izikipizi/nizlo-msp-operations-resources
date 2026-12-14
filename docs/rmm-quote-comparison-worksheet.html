@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T07:25:29Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T08:41:30Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -516,6 +516,19 @@
   <h2 id="level-small-fleet-peak">Check Level’s free-device threshold before a replacement</h2>
   <p>Suppose you normally manage ten devices and enroll one replacement while the old device is still active. <a href="https://level.io/pricing/">Level’s pricing FAQ</a> says a monthly peak of ten devices is free. At eleven, its published rate applies to all eleven, giving <strong>$22 for that billing month</strong> before any applicable discounts or taxes, even if the device count later returns to ten.</p>
   <p>Keep both machines managed until the replacement has passed your handoff checks. Record how many devices overlap and confirm how Level counts retired or duplicate devices before approving the budget. For larger fleets, Level’s <a href="https://docs.level.io/en/articles/10698059-level-pricing-bulk-discounts">billing documentation</a> invites quote requests at 1,500 devices, while its public calculator shows standard pricing through 2,000. Ask for a written quote if your expected peak falls in that range.</p>
+</aside></section>
+<section class="wrap" aria-labelledby="mantisrmm-agent-packs"><aside class="note">
+  <h2 id="mantisrmm-agent-packs">Compare MantisRMM agent packs with a two-technician RMM quote</h2>
+  <p><a href="https://mantisops.net/pricing">MantisOps publishes $2 per agent per month</a> for MantisRMM, with a 10-agent minimum, purchases in steps of 10 and unlimited technicians. An agent counts when an installed endpoint checks in during the billing cycle. The published <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=mantisrmm_agent_packs">Nizlo Core price</a> is $59 per month, with one technician included and $10 for a second technician. Core includes unlimited RMM endpoints on the paid plan.</p>
+  <table>
+    <caption>Illustrative monthly subscription quotes for the same two technicians, before tax</caption>
+    <thead><tr><th scope="col">Required agent count</th><th scope="col">MantisRMM agents to buy</th><th scope="col">MantisRMM</th><th scope="col">Nizlo Core</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">30</th><td>30</td><td>$60</td><td>$69</td></tr>
+      <tr><th scope="row">31</th><td>40</td><td>$80</td><td>$69</td></tr>
+    </tbody>
+  </table>
+  <p>At 30 agents the pack quote is $9 lower. At 31 it is $11 higher. Ask how a mid-month increase is billed and when you can give back a pack after removing devices. MantisOps says direct online purchasing opens at launch, so confirm current ordering and terms before relying on the published quote. Inventory, patching, remote support and retained tools still need the same pilot checks on both quotes.</p>
 </aside></section>
 <section class="wrap" aria-labelledby="no-minimum-rmm-fleet-growth"><aside class="note">
   <h2 id="no-minimum-rmm-fleet-growth">Compare no-minimum RMM costs as a small MSP adds devices</h2>
