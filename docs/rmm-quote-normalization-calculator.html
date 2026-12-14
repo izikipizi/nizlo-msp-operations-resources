@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T06:07:36Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T08:46:42Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -89,6 +89,7 @@
       <div class="field"><label for="endpoint-rate">Price per endpoint</label><input id="endpoint-rate" type="number" min="0" step="0.01" value="2.5" inputmode="decimal" /></div>
       <div class="field"><label for="endpoint-rate-period">Endpoint price period</label><select id="endpoint-rate-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
       <div class="field"><label for="minimum-paid-endpoints">Minimum paid endpoints <span class="sub">Units billed at the endpoint rate, excluding included endpoints</span></label><input id="minimum-paid-endpoints" type="number" min="0" step="1" value="0" inputmode="numeric" /></div>
+      <div class="field"><label for="endpoint-pack-size">Paid endpoints per pack <span class="sub">Use 1 for individual billing</span></label><input id="endpoint-pack-size" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
       <div class="field"><label for="included-techs">Included technicians</label><input id="included-techs" type="number" min="0" step="1" value="1" inputmode="numeric" /></div>
       <div class="field"><label for="tech-rate">Extra technician fee</label><input id="tech-rate" type="number" min="0" step="0.01" value="25" inputmode="decimal" /></div>
       <div class="field"><label for="tech-rate-period">Extra technician fee period</label><select id="tech-rate-period"><option value="month" selected>Per month</option><option value="year">Per year</option></select></div>
@@ -132,6 +133,7 @@
   <p>For 60 managed devices with a 100-device minimum at $2.50 per device, enter 60 managed endpoints, 100 minimum paid endpoints, and a $2.50 endpoint rate. With other charges set to zero, the result is $250/month, or $4.17 per managed endpoint. Set minimum monthly spend only if the quote has a separate dollar minimum.</p>
   <p>Per-endpoint add-ons use the managed count. If a required add-on is also charged on the minimum, enter its full cost under other required monthly fees instead.</p>
   <p><a data-trial-campaign href="?example=endpoint-minimum#calculator-form">Load the 100-device minimum quote</a></p>
+  <p>If the vendor sells endpoint licenses in packs, enter the number of paid endpoints per pack. A quote at $2 per endpoint in packs of 10 is $60 at 30 paid endpoints and $80 at 31. <a href="rmm-quote-comparison-worksheet.html#mantisrmm-agent-packs">Review the published quote assumptions</a>, then <a data-trial-campaign href="?example=mantisrmm-agent-packs#calculator-form">load the 31-endpoint example</a>.</p>
   <p>For the published NinjaOne example, <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-25-managed-50-paid">see the pricing and license sources for the 50-device minimum</a>.</p>
   <p>For a price quoted per device per year, see the <a data-trial-campaign href="beste-rmm-voor-msp-evaluatiematrix.html#jaarkosten-voorbeeld" hreflang="nl">worked annual-price and renewal example in euros (Dutch)</a>. It shows how a 100-device floor and setup fee can change which offer costs less over two years.</p>
 </aside>
@@ -223,11 +225,11 @@
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo maintains this calculator and sells RMM software. The default values are illustrative. The 50-device examples use public vendor rates to demonstrate the math. Verify each quote directly.</aside>
 <aside class="note"><strong>Planning limitation:</strong> this is arithmetic, not a quote, procurement decision, tax calculation, or recommendation. Confirm taxes, currency, increases, minimum commitments, retained tools, support, implementation, renewal, cancellation, and exit terms in the controlling agreement.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const standardExample = {
   "endpoints": 100, "managed-users": "", "technicians": 2, "base": 99, "base-period": "month", "minimum": 0,
-  "included-endpoints": 0, "endpoint-rate": 2.5, "endpoint-rate-period": "month", "minimum-paid-endpoints": 0,
+  "included-endpoints": 0, "endpoint-rate": 2.5, "endpoint-rate-period": "month", "minimum-paid-endpoints": 0, "endpoint-pack-size": 1,
   "included-techs": 1, "tech-rate": 25, "tech-rate-period": "month", "addon-endpoint": 0, "addon-flat": 0,
   "discount": 0, "minimum-order": "before", "term": 12, "one-time": 500,
 };
@@ -407,6 +409,10 @@ const examples = new Map([
     "base": 25, "included-endpoints": 5, "endpoint-rate": 1.5, "term": 1,
   }],
   ["endpoint-minimum", endpointMinimumExample],
+  ["mantisrmm-agent-packs", {
+    ...endpointMinimumExample,
+    "endpoints": 31, "technicians": 2, "endpoint-rate": 2, "minimum-paid-endpoints": 10, "endpoint-pack-size": 10, "term": 1,
+  }],
   ["addon-on-managed-devices", { ...endpointMinimumExample, "addon-endpoint": 0.6 }],
   ["addon-on-committed-devices", { ...endpointMinimumExample, "addon-flat": 60 }],
   ["quoted-endpoint-minimum", quotedMinimumExample],
@@ -481,7 +487,7 @@ const goreloBillingNote = isGoreloRoleExample
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
 const unlimitedEndpointExamples = new Set(["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs", "nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", "scale-two-technicians-fx-comparison", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
-const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints"].map(id => document.getElementById(id));
+const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints", "endpoint-pack-size"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
 const isScreenConnectConcurrentExample = exampleName === "screenconnect-standard-concurrent" ||
   exampleName === "screenconnect-premium-concurrent";
@@ -491,7 +497,7 @@ const fathomRoleNote = isFathomRoleExample
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
 const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
-const usesSourceUsd = isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const usesSourceUsd = exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
@@ -554,7 +560,10 @@ function calculate(){
  for (const field of endpointOverageFields) field.disabled = unlimitedEndpoints;
  const endpoints = value("endpoints");
  const minimumPaidEndpoints = unlimitedEndpoints ? 0 : value("minimum-paid-endpoints");
- const endpointUnits = unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints, endpoints - value("included-endpoints"));
+ const packSize = unlimitedEndpoints ? 1 : Math.max(1, Math.floor(value("endpoint-pack-size")));
+ const requiredPaidEndpoints = unlimitedEndpoints ? 0 : Math.max(minimumPaidEndpoints, endpoints - value("included-endpoints"));
+ const endpointUnits = packSize === 1 ? requiredPaidEndpoints : Math.ceil(requiredPaidEndpoints / packSize) * packSize;
+ const packNote = packSize > 1 ? ` (packs of ${packSize})` : "";
  endpointRateField.required = endpointUnits > 0;
  const needsRate = endpointRateField.required && !endpointRateField.validity.valid;
  document.getElementById("quote-rate-missing").hidden = !needsRate;
@@ -602,7 +611,7 @@ function calculate(){
    currency,
    billing_basis: "Monthly equivalents for comparison",
    contract_term_months: term,
-   minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency} ${minimumOrder}; ${minimumPaidEndpoints} minimum paid endpoints`,
+   minimum_spend_or_seats: `Monthly minimum ${minimum.toFixed(2)} ${currency} ${minimumOrder}; ${minimumPaidEndpoints} minimum paid endpoints${packNote}`,
    base_platform_fee: base.toFixed(basePeriod === "year" ? 8 : 2),
    included_technicians: includedTechs,
    included_endpoints: unlimitedEndpoints ? "Unlimited" : includedEndpoints,
@@ -611,7 +620,7 @@ function calculate(){
    mandatory_addons_monthly: addonCharge.toFixed(2),
    estimated_monthly_total: monthly.toFixed(2),
    estimated_year_one_total: term >= 12 ? firstYear.toFixed(2) : "",
-   assumptions: `${endpoints} managed endpoints; ${unlimitedEndpoints ? "" : `${endpointUnits} billable endpoint units; `}${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
+   assumptions: `${endpoints} managed endpoints; ${unlimitedEndpoints ? "" : `${endpointUnits} billable endpoint units${packNote}; `}${techs} technicians; ${endpointRateDescription}; ${discount}% discount; ${oneTime.toFixed(2)} ${currency} combined one-time fees`,
    notes: `${cashCostNote}. ${contractLabel}: ${contract.toFixed(2)} ${currency}. Split one-time fees using the vendor proposal.${quotedRates}${rmmCentralTierNote ? " " + rmmCentralTierNote : ""}${goreloBillingNote ? " " + goreloBillingNote + goreloRoleNote : ""}${isStandaloneBackupExample ? " Standalone backup only. Endpoints are protected Windows devices. Assumes usage within the 1 TB storage pool." : ""}${isSuiteBackupExample ? " " + backupAssumptions : ""}${secondWorkspaceNote}${fathomRoleNote}`,
  };
  const managedUsers = value("managed-users");
@@ -625,8 +634,8 @@ function calculate(){
  document.getElementById("contract-label").textContent=contractLabel;
  document.getElementById("first-year-label").textContent=cashCostLabel;
  document.getElementById("first-year-note").textContent=cashCostNote;
- document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${!minimumAfterDiscount && minimum > subtotal ? " (minimum applied)" : ""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>Monthly minimum ${minimumOrder}${minimumAfterDiscount && minimum > discounted ? " (minimum applied)" : ""}: <strong>${money.format(minimum)}</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
- window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${rmmCentralTierNote ? rmmCentralTierNote + "\n" : ""}${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + goreloRoleNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
+ document.getElementById("breakdown").innerHTML=`<li>Base: <strong>${money.format(base)}</strong></li><li>${unlimitedEndpoints ? "Unlimited endpoints included" : `${endpointUnits} billable endpoints${packNote}${minimumPaidEndpoints>endpoints-includedEndpoints && minimumPaidEndpoints>0?" (minimum applied)":""}`}: <strong>${money.format(endpointCharge)}</strong></li><li>${techUnits} billable technicians: <strong>${money.format(techCharge)}</strong></li><li>Required add-ons: <strong>${money.format(addonCharge)}</strong></li><li>Pre-discount subtotal${!minimumAfterDiscount && minimum > subtotal ? " (minimum applied)" : ""}: <strong>${money.format(preDiscount)}</strong></li><li>Discount: <strong>${discount.toFixed(2)}%</strong></li><li>Monthly minimum ${minimumOrder}${minimumAfterDiscount && minimum > discounted ? " (minimum applied)" : ""}: <strong>${money.format(minimum)}</strong></li><li>One-time fees: <strong>${money.format(oneTime)}</strong></li>`;
+ window.quoteSummary=`RMM quote normalization (${currency})\nManaged endpoints: ${endpoints}\nBillable endpoint units: ${endpointUnits} (minimum ${minimumPaidEndpoints})${packNote}\nTechnicians: ${techs}\n${monthlyLabel}: ${money.format(monthly)}\nAnnualized recurring: ${money.format(annual)} (12 months at the quoted rate)\n${cashCostLabel}: ${money.format(firstYear)} (${cashCostNote})\n${contractLabel} (${term} mo.): ${money.format(contract)}\nEffective monthly incl. one-time fees: ${money.format(effective)}\nEffective monthly per endpoint: ${perEndpoint===null?"n/a":money.format(perEndpoint)}\n${rmmCentralTierNote ? rmmCentralTierNote + "\n" : ""}${hasManagedUsers ? `Managed users: ${managedUsers}\nRecurring monthly per managed user: ${recurringPerUser}\n` : ""}${isSuiteBackupExample ? backupAssumptions + "\n" : ""}${goreloBillingNote ? goreloBillingNote + goreloRoleNote + "\n" : ""}Assumptions: monthly base equivalent ${money.format(base)}, ${endpointRateDescription}, monthly endpoint charge ${money.format(endpointCharge)}, technician overage ${money.format(techCharge)}, required add-ons ${money.format(addonCharge)}, minimum ${money.format(minimum)} ${minimumOrder}, discount ${discount.toFixed(2)}%, one-time fees ${money.format(oneTime)}.`;
 }
 currencyField.addEventListener("change", calculate);
 unlimitedEndpointsField.addEventListener("change", calculate);
