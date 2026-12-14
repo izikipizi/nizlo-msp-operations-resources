@@ -1,0 +1,7 @@
+Pilot device: [asset reference]
+Expected workspace, customer, site and policy: [approved placement]
+Agent started: [UTC or named time zone]
+Last check-in and observed placement: [time and record]
+Identity and placement: [pass / pending / hold]
+Evidence: [approved record or ticket reference]
+Next check: [owner, action and due time]

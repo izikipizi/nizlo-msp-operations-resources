@@ -17,7 +17,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"RMM first-endpoint pilot acceptance checklist",
 "description":"A vendor-neutral CSV with five evidence gates for accepting the first endpoint in an RMM pilot: identity, controlled alerting, authorized action receipts, patch reconciliation, and clean removal.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-08T22:40:42Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T03:31:04Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM pilot checklist","RMM proof of concept","first endpoint","RMM acceptance criteria","MSP software evaluation"],
 "variableMeasured":["Acceptance gate","Success criterion","Evidence","Stop condition","Owner","Status"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-endpoint-acceptance.csv","encodingFormat":"text/csv"},
@@ -76,6 +76,7 @@ Identity and placement: [pass / pending / hold]
 Evidence: [approved record or ticket reference]
 Next check: [owner, action and due time]</textarea>
 <p><button type="button" id="copy-first-check-in-ticket" hidden>Copy ticket note</button> <span id="first-check-in-copy-status" role="status"></span></p>
+<p><a href="templates/rmm-first-check-in-ticket.txt" download>Download the ticket note (plain text)</a> for a technician who will complete it offline.</p>
 <p><a href="templates/rmm-first-endpoint-acceptance.csv" download>Download the five-gate acceptance worksheet (CSV)</a> and record the evidence and owner for each gate.</p>
 <p><strong>Already have a workspace?</strong> <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">Open first-endpoint setup in Nizlo</a> and use the intended customer and site. If the installer is already on the device or the download started without a check-in, <a href="#downloaded-but-no-check-in">continue from the last confirmed step</a>.</p>
 <p><strong>Still planning your pilot?</strong> <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#trial-plan-choices">Choose a 14-day trial for an authorized test device</a>. If Windows downloads are paused, <a href="#windows-pilot-deferred">keep installation pending and record what you can verify</a>. Bring the first check-in record back to the worksheet before approving rollout.</p>
