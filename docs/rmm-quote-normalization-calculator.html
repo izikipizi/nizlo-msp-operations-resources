@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T08:50:45Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T10:00:28Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -63,6 +63,7 @@
     <p id="retained-deployment-example-context" class="hint" hidden>This hypothetical 50-endpoint quote uses a $155 monthly RMM fee, a $35 monthly deployment tool, and $300 one-time setup. If your pilot proves the RMM covers fresh installs, remove the deployment fee and compare the first-year totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#third-party-patching-quote-scope">Review the two-device test and quote assumptions</a>.</p>
     <p id="n-sight-feature-example-context" class="hint" hidden>These fictional USD estimates use a $120 monthly RMM fee for 50 devices. Other required monthly fees contains the feature amount calculated on 20 charged units or 12 deployed units at $1.50 each. Edit that amount separately after reconciling the invoice. Project 12 months only if the charge is expected to stay the same. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#n-sight-invoice-feature-scope">Review the invoice and usage checks</a>.</p>
     <p id="suite-replacement-example-context" class="hint" hidden>These fictional USD quotes compare the whole stack for the same 50 devices. Enter the recurring total for all included and retained tools in Base platform fee. Put migration and any extra overlap charges in One-time fees. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#separate-rmm-from-suite">Review what to include in both quotes</a>.</p>
+    <p id="breeze-volume-example-context" class="hint" hidden>The device input represents Breeze Cloud’s prior 30-day average of installed agents. The preset uses the published USD rate for that fleet size. If you cross a threshold, load its preset or enter the new rate for the whole fleet. Add separately quoted storage, AI usage, or other costs before comparing totals. <a data-trial-campaign href="public-rmm-pricing-dataset.html#breeze-cloud-volume-thresholds">Compare the published thresholds</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="medulla-example-context" class="hint" hidden>This example uses Medulla’s published monthly EUR rate before VAT. Edit the node count, then confirm coverage and any tools you need to retain. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#medulla-shared-vs-dedicated">Review the Shared and Dedicated quote assumptions</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
@@ -307,6 +308,12 @@ const retainedToolExamples = new Map([
   ["core-with-licensed-staff-tool", { ...workspaceComparisonExamples.get("core-2-technicians"), "managed-users": 40, "addon-flat": 51.60 }],
   ["nizlo-core-retained-tools", { ...billingUnitExamples.get("nizlo-core-50"), "technicians": 2, "addon-flat": 41 }],
 ]);
+const breezeVolumeExamples = new Map([
+  ["breeze-999-devices", { ...fiftyDeviceExample, "endpoints": 999, "endpoint-rate": 4, "term": 1 }],
+  ["breeze-1000-devices", { ...fiftyDeviceExample, "endpoints": 1000, "endpoint-rate": 3, "term": 1 }],
+  ["breeze-2499-devices", { ...fiftyDeviceExample, "endpoints": 2499, "endpoint-rate": 3, "term": 1 }],
+  ["breeze-2500-devices", { ...fiftyDeviceExample, "endpoints": 2500, "endpoint-rate": 2.5, "term": 1 }],
+]);
 const heliosTierExamples = new Map([
   ["helios-launch-25", { ...fiftyDeviceExample, "endpoints": 25, "endpoint-rate": 3, "minimum": 15, "term": 1 }],
   ["helios-starter-26", { ...fiftyDeviceExample, "endpoints": 26, "included-endpoints": 50, "base": 79, "term": 1 }],
@@ -377,6 +384,7 @@ const examples = new Map([
   ...genticFlowQuoteExamples,
   ...workspaceOwnershipExamples,
   ...intuneBudgetExamples,
+  ...breezeVolumeExamples,
   ...heliosTierExamples,
   ...medullaExamples,
   ...mixedFleetExamples,
@@ -474,6 +482,7 @@ const isMixedQuoteMinimumExample = exampleName === "quoted-minimum-165-endpoints
 const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum" || isMixedQuoteMinimumExample;
 const isMixedFleetExample = mixedFleetExamples.has(exampleName);
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
+const isBreezeVolumeExample = breezeVolumeExamples.has(exampleName);
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const isGoreloRoleExample = goreloSeatExamples.has(exampleName);
 const isGoreloCoManagedExample = exampleName === "gorelo-co-managed-monthly" || exampleName === "gorelo-co-managed-yearly";
@@ -498,7 +507,7 @@ const fathomRoleNote = isFathomRoleExample
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
 const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
-const usesSourceUsd = exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const usesSourceUsd = isBreezeVolumeExample || exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
   ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
@@ -548,6 +557,7 @@ document.getElementById("fathom-role-example-context").hidden = !isFathomRoleExa
 document.getElementById("retained-deployment-example-context").hidden = exampleName !== "first-year-quote-retained-deployment-50";
 document.getElementById("n-sight-feature-example-context").hidden = !isNSightFeatureExample;
 document.getElementById("suite-replacement-example-context").hidden = !isSuiteReplacementExample;
+document.getElementById("breeze-volume-example-context").hidden = !isBreezeVolumeExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 document.getElementById("medulla-example-context").hidden = !isMedullaExample;
 document.getElementById("gorelo-role-example-context").hidden = !isGoreloRoleExample || isGoreloCoManagedExample;
