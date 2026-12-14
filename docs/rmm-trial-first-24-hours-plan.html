@@ -22,7 +22,7 @@
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
 "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-"datePublished":"2026-11-21","dateModified":"2026-12-14T07:19:42Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
+"datePublished":"2026-11-21","dateModified":"2026-12-14T11:20:42Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the first-day outcome","text":"Name the owner, authorized endpoint, completion deadline, expected platform state, and evidence location before installing anything."},
@@ -216,6 +216,7 @@
   <p>If Azure Update Manager already handles the server, use the <a data-trial-campaign href="windows-patch-policy-review-checklist.html#arc-server-patch-pilot">Azure Arc patch policy pilot</a> to identify who owns installation and reboot. Keep that ownership in place while you test RMM inventory and update visibility.</p>
   <h3 id="check-windows-agent-before-signup">Check Windows agent availability before starting a trial</h3>
   <p id="windows-release-status-in-browser">If your evaluation needs a new Windows endpoint, <a href="https://nizlo.com/agent-releases/windows-x64/manifest.json">open the Windows agent release status in your browser</a>. This opens a small JSON response without downloading an installer or starting a trial. If it shows <code>WINDOWS_INSTALLER_SECURITY_REVIEW</code>, the release is paused. Use the <a href="#windows-tour-to-pilot-handoff">sample tour</a> for a planned trial or <a href="#return-to-existing-workspace">return to your existing workspace</a> when an approved installer is available. If the page shows a different error or no clear status, ask <a href="mailto:support@nizlo.com">Nizlo Support</a> before you schedule the Windows test.</p>
+  <p id="already-enrolled-during-download-hold"><strong>Already enrolled a Windows pilot device?</strong> Open <a href="https://app.nizlo.com/login?returnTo=%2Fdevices">Endpoints in the same workspace</a>. Match the device, customer and site, and verify that the last check-in is fresh. If it is, use the existing authorized device for <a href="#after-first-endpoint">one read-only workflow test</a>. If its last check-in is stale, keep its record and <a data-trial-campaign href="rmm-agent-offline-troubleshooting-checklist.html">check why the existing agent stopped reporting</a>. Keep any test that requires a new installer pending during the download hold.</p>
   <p>To confirm the response status and headers, run this read-only check in Windows Terminal.</p>
   <pre><code>curl.exe -sSI --max-time 10 https://nizlo.com/agent-releases/windows-x64/manifest.json</code></pre>
   <ul>
