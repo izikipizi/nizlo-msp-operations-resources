@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-14T00:47:41Z",
+        "dateModified":"2026-12-14T02:29:44Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -142,6 +142,22 @@
         <p><strong>Worked example with fictional times.</strong> The operator sees the applicable update at 08:00 UTC, sees it actionable for the pilot at 08:22, records approval at 09:10, and verifies the server and app at 09:38. That is 22 minutes to observed tool availability, 48 more to approval, and 28 more to verification. The 98 minutes measure the observed workflow, and the result cannot establish the vendor’s normal turnaround or exact publication time.</p>
         <p>Use the <a href="#emergency-windows-patch-ring">emergency patch ring</a> for the approval path and the <a href="rmm-pilot-test-evidence-pack.html#verify-patch-export-before-annual-commitment">RMM pilot evidence check</a> to compare the endpoint outcome with the report you would give the customer.</p>
         <p>For a pilot that includes Windows Server 2016, verify the update result and record the support decision separately. Use the <a href="msp-cve-remediation-evidence-register.html#windows-server-2016-end-of-support">Windows Server 2016 end-of-support checklist</a> to assign a migration, confirm Extended Security Updates eligibility, or document an open customer decision.</p>
+      </section>
+      <section class="use" aria-labelledby="patch-failure-alert-pilot">
+        <h2 id="patch-failure-alert-pilot">Test who gets an alert when an automatic patch fails</h2>
+        <p>Ask each RMM vendor to walk through the same three outcomes from an authorized lab or sample report. One device reports a failed installation, one is installed and awaiting restart, and one has no result because it missed the window. Avoid causing a failure on a production device just to test routing.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Three outcomes the pilot should keep separate</caption>
+            <thead><tr><th scope="col">Observed result</th><th scope="col">Evidence the next technician needs</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Installation failed</th><td>Correct customer and device, exact update, attempt time and error. Verify that the responsible queue receives the alert.</td></tr>
+              <tr><th scope="row">Restart pending</th><td>Installed update, approved restart window and owner. Verify that the result remains open until the endpoint reports after restart.</td></tr>
+              <tr><th scope="row">No result after the window</th><td>Last check-in and next allowed catch-up window. Verify that the missing result stays visible without being counted as a failed installation or a pass.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In a fictional pilot, the failure appears at 02:10 UTC, its alert reaches the correct queue at 02:13, and the technician accepts it at 02:20. Record three minutes to delivery and seven more to acknowledgment, then track recovery separately. If the technician has to find the failure on a dashboard, record manual review as part of the workflow and clarify who covers it after hours. Compare the alert, endpoint evidence and exported report before expanding the ring. <a href="https://learn.microsoft.com/en-us/intune/device-management/reports/overview#update-reports">Microsoft’s update report reference</a> illustrates how ring results and failure reports differ. Use the <a data-trial-campaign href="rmm-pilot-test-evidence-pack.html#alert-to-ticket-timing">alert-to-ticket timing exercise</a> to test the destination queue.</p>
       </section>
       <section class="use" id="offline-patch-pilot" aria-labelledby="offline-patch-pilot-title">
         <h2 id="offline-patch-pilot-title">Test what happens after a Windows device misses its patch window</h2>
