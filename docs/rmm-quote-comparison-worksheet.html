@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T20:29:52Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T20:42:47Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -663,15 +663,16 @@
 <section class="note" aria-labelledby="five-technician-1000-endpoint-quote">
   <h2 id="five-technician-1000-endpoint-quote">Compare published RMM license costs for five technicians and 1,000 endpoints</h2>
   <p>This example uses five technician accounts for the same 1,000 managed endpoints. Use the monthly charge for short-term budgeting and the annual total to compare a full year. Record the payment schedule, required features and retained tools separately. Published USD amounts were checked December 14, 2026, before taxes or add-ons.</p>
+  <p>Select a price to load the editable quote and export a CSV row. Put any retained tools or required fees on separate lines.</p>
   <div class="table-wrap"><table>
     <caption>Five-technician published base and seat charges</caption>
     <thead><tr><th scope="col">Plan</th><th scope="col">Month to month</th><th scope="col">Annual price for the year</th></tr></thead>
     <tbody>
-      <tr><th scope="row"><a href="https://www.atera.com/msp-pricing/">Atera MSP Pro</a></th><td>$695</td><td>$7,740</td></tr>
-      <tr><th scope="row"><a href="https://www.atera.com/msp-pricing/">Atera MSP Growth</a></th><td>$945</td><td>$9,540</td></tr>
-      <tr><th scope="row"><a href="https://syncrosecure.com/pricing/">Syncro Core</a></th><td>$795</td><td>$7,740</td></tr>
-      <tr><th scope="row"><a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=five_technician_rmm_budget&amp;utm_content=core_scale_pricing">Nizlo Core</a></th><td>$99</td><td>$990</td></tr>
-      <tr><th scope="row">Nizlo Scale</th><td>$119</td><td>$1,190</td></tr>
+      <tr><th scope="row"><a href="https://www.atera.com/msp-pricing/">Atera MSP Pro</a></th><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-atera-pro-monthly#calculator-form">$695</a></td><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-atera-pro-yearly#calculator-form">$7,740</a></td></tr>
+      <tr><th scope="row"><a href="https://www.atera.com/msp-pricing/">Atera MSP Growth</a></th><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-atera-growth-monthly#calculator-form">$945</a></td><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-atera-growth-yearly#calculator-form">$9,540</a></td></tr>
+      <tr><th scope="row"><a href="https://syncrosecure.com/pricing/">Syncro Core</a></th><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-syncro-core-monthly#calculator-form">$795</a></td><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-syncro-core-yearly#calculator-form">$7,740</a></td></tr>
+      <tr><th scope="row"><a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=five_technician_rmm_budget&amp;utm_content=core_scale_pricing">Nizlo Core</a></th><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-nizlo-core-monthly#calculator-form">$99</a></td><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-nizlo-core-yearly#calculator-form">$990</a></td></tr>
+      <tr><th scope="row">Nizlo Scale</th><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-nizlo-scale-monthly#calculator-form">$119</a></td><td><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=five-tech-nizlo-scale-yearly#calculator-form">$1,190</a></td></tr>
     </tbody>
   </table></div>
   <p>Atera and Syncro charge for five technicians. Nizlo includes one technician and charges for the other four. The total covers RMM licensing at the published seat count. Atera and Syncro include service-desk capabilities, so confirm which ticketing, PSA, network discovery and security tools each team would retain. <a href="https://docs.syncrosecure.com/syncro-account-management/syncro-acct-subbilling">Syncro documents a yearly term with monthly billing as an option</a>. Confirm the payment schedule on the quote.</p>

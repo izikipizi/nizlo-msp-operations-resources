@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T14:22:29Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T20:42:47Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -68,6 +68,7 @@
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="medulla-example-context" class="hint" hidden>This example uses Medulla’s published monthly EUR rate before VAT. Edit the node count, then confirm coverage and any tools you need to retain. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#medulla-shared-vs-dedicated">Review the Shared and Dedicated quote assumptions</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
+    <p id="five-technician-quote-context" class="hint" hidden>Starting scope: five technicians and 1,000 managed endpoints. Use Annualized recurring for a 12-month comparison and confirm the invoice schedule separately. Return to the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#five-technician-1000-endpoint-quote">five-technician comparison</a> to open another plan.</p>
     <p id="forty-endpoint-comparison-context" class="hint" hidden>Compare the same 40 endpoints and two technicians from the <a href="https://nizlo.com/compare">RMM comparison</a>. Load the <a data-trial-campaign href="?example=per-device-40-comparison#calculator-form">illustrative per-device quote at $2.50 per month</a>, <a data-trial-campaign href="?example=core-one-workspace#calculator-form">Core paid monthly</a>, or <a data-trial-campaign href="?example=core-one-workspace-yearly#calculator-form">Core paid yearly upfront</a>. At the example rates, the first-year totals are $1,200, $828, and $690 respectively, before tax, setup, or tools needed to make the quotes comparable.</p>
     <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
@@ -385,7 +386,34 @@ const quotedMinimumExample = {
   "minimum-paid-endpoints": 150, "endpoint-rate": "",
 };
 
+const fiveTechnicianFleet = { ...fiftyDeviceExample, endpoints: 1000, technicians: 5 };
+function fiveTechnicianSeatQuote(techRate, period) {
+  return {
+    ...fiveTechnicianFleet,
+    "included-techs": 0,
+    "tech-rate": techRate,
+    "tech-rate-period": period,
+    term: period === "year" ? 12 : 1,
+  };
+}
+const fiveTechnicianQuoteExamples = new Map([
+  ["five-tech-atera-pro-monthly", fiveTechnicianSeatQuote(139, "month")],
+  ["five-tech-atera-pro-yearly", fiveTechnicianSeatQuote(1548, "year")],
+  ["five-tech-atera-growth-monthly", fiveTechnicianSeatQuote(189, "month")],
+  ["five-tech-atera-growth-yearly", fiveTechnicianSeatQuote(1908, "year")],
+  ["five-tech-syncro-core-monthly", fiveTechnicianSeatQuote(159, "month")],
+  ["five-tech-syncro-core-yearly", fiveTechnicianSeatQuote(1548, "year")],
+  ["five-tech-nizlo-core-monthly", { ...fiveTechnicianFleet, base: 59, "tech-rate": 10, term: 1 }],
+  ["five-tech-nizlo-core-yearly", {
+    ...fiveTechnicianFleet, base: 590, "base-period": "year", "tech-rate": 100, "tech-rate-period": "year",
+  }],
+  ["five-tech-nizlo-scale-monthly", { ...fiveTechnicianFleet, base: 79, "tech-rate": 10, term: 1 }],
+  ["five-tech-nizlo-scale-yearly", {
+    ...fiveTechnicianFleet, base: 790, "base-period": "year", "tech-rate": 100, "tech-rate-period": "year",
+  }],
+]);
 const examples = new Map([
+  ...fiveTechnicianQuoteExamples,
   ...fxBudgetExamples,
   ...netlockCloudExamples,
   ["per-device-40-comparison", { ...workspaceComparisonExamples.get("per-device-2-technicians"), "endpoints": 40 }],
@@ -475,6 +503,7 @@ const isFxBudgetExample = fxBudgetExamples.has(exampleName);
 const isNetlockCloudExample = netlockCloudExamples.has(exampleName);
 const isSyncroSoloExample = syncroSoloExamples.has(exampleName);
 const isManageEngineExample = exampleName === "manageengine-monthly";
+const isFiveTechnicianQuoteExample = fiveTechnicianQuoteExamples.has(exampleName);
 const isBillingUnitExample = billingUnitExamples.has(exampleName);
 const isSherpaDeskNinjaOneExample = exampleName === "sherpadesk-ninjaone-25" || exampleName === "sherpadesk-ninjaone-50";
 const rmmCentralTierNotes = new Map([
@@ -513,7 +542,7 @@ const goreloBillingNote = isGoreloRoleExample
   : "";
 const unlimitedEndpointsField = document.getElementById("unlimited-endpoints");
 const isNizloCoreSoloAnnual = exampleName === "nizlo-core-solo-annual";
-const unlimitedEndpointExamples = new Set(["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs", "nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", "scale-two-technicians-fx-comparison", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys()]);
+const unlimitedEndpointExamples = new Set(["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs", "nizlo-core-solo-annual", "core-monthly-genticflow-comparison", "suite-backup-8", "nizlo-core-50", "nizlo-scale-50", "nizlo-core-retained-tools", "core-with-licensed-staff-tool", "core-2-technicians", "scale-2-technicians", "scale-one-workspace-yearly", "syncro-core-2-seats", "core-two-technicians-inr", "scale-two-technicians-fx-comparison", ...workspaceOwnershipExamples.keys(), ...intuneBudgetExamples.keys(), ...syncroSoloExamples.keys(), ...fathomRoleExamples.keys(), ...fiveTechnicianQuoteExamples.keys()]);
 const endpointOverageFields = ["included-endpoints", "endpoint-rate", "endpoint-rate-period", "minimum-paid-endpoints", "endpoint-pack-size"].map(id => document.getElementById(id));
 const isSuiteReplacementExample = exampleName === "selective-stack-replacement" || exampleName === "full-stack-replacement";
 const isScreenConnectConcurrentExample = exampleName === "screenconnect-standard-concurrent" ||
@@ -524,7 +553,7 @@ const fathomRoleNote = isFathomRoleExample
   : "";
 const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" || exampleName === "n-sight-deployed-feature-units";
 const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
-const usesSourceUsd = isBreezeVolumeExample || exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
+const usesSourceUsd = isFiveTechnicianQuoteExample || isBreezeVolumeExample || exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || ((isHeliosTierExample || isDenwenProfessionalExample) && "GBP") ||
   ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
@@ -542,6 +571,7 @@ const supportedCurrencies = new Set(Array.from(currencyField.options, option => 
 const supportedCurrency = (currency) => supportedCurrencies.has(currency) ? currency : "USD";
 currencyField.value = sourceCurrency ?? supportedCurrency(query.get("currency"));
 currencyField.disabled = isSuiteBackupExample;
+document.getElementById("five-technician-quote-context").hidden = !isFiveTechnicianQuoteExample;
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("fx-budget-context").hidden = !isFxBudgetExample;
 document.getElementById("netlock-cloud-context").hidden = !isNetlockCloudExample;
