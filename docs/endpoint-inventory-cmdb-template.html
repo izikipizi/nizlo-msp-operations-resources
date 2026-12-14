@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-14T23:07:40Z",
   "version": "2026-11-17",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -122,6 +122,16 @@
 <li>Re-export both records. Verify that a search returns two distinct IDs, serials, locations and roles, and that a new import updates the same records without creating a third one. Keep the conflict assigned to an inventory owner until the review passes.</li>
 </ol>
 <p>Use synthetic identifiers in the test. For a wider pilot, map each device role to authorized monitoring and support in the <a href="https://nizlo.com/solutions/rmm-for-law-firms?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_law_firms&amp;utm_content=endpoint_inventory">law-firm RMM planning guide</a>.</p>
+</section>
+<section class="note" aria-labelledby="loaner-inventory-reassignment">
+<h2 id="loaner-inventory-reassignment">Check ownership and alert routing when a laptop returns to the loaner pool</h2>
+<p>In a lab, reuse one fictional asset ID for the same laptop. The inventory register puts it in the loaner pool at 14:00 UTC, but the endpoint export still associates it with the previous user at 14:05 UTC. The check-in proves the endpoint reported. The return ticket and approved register change establish who owns the device.</p>
+<ol>
+<li>Keep the asset ID and serial as the matching record. Retain the old assignment in history, put the disputed current assignment in the exception queue, and appoint an inventory owner.</li>
+<li>After the owner confirms the pool assignment, export both systems and import a second time. Check that neither import creates a duplicate or restores the previous assignee.</li>
+<li>Route a harmless lab alert and confirm it reaches the designated pool support queue. Close the exception only when the current owner, alert destination and evidence references agree.</li>
+</ol>
+<p>Record inventory and alert evidence separately from the firm's decision to release a device. For teams that reuse drives, reference the firm's approved sanitization review separately. <a href="https://csrc.nist.gov/pubs/sp/800/88/r2/final">NIST SP 800-88 Rev. 2</a> describes media sanitization programs. Use the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-for-law-firms?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_for_law_firms&amp;utm_content=loaner_inventory_reassignment">law-firm endpoint pilot guide</a> to select an authorized device and define who should receive the test alert.</p>
 </section>
 <section class="note" aria-labelledby="cmdb-import-readiness">
 <h2 id="cmdb-import-readiness">Run a three-record CMDB import test</h2>
