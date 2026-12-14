@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.111.0",
+  "version": "1.112.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -4248,6 +4248,78 @@
           },
           {
             "name": "next_action",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "windows-10-ltsc-2021-inventory-audit",
+      "title": "Windows 10 LTSC 2021 inventory audit worksheet",
+      "description": "Four fictional endpoint records for choosing and verifying Windows LTSC servicing paths.",
+      "path": "templates/windows-10-ltsc-2021-inventory-audit.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1211,
+      "hash": "sha256:a9789ab7a49667a134a266e811cf887af0658a694dd510550f4eafe10a1ee0f9",
+      "schema": {
+        "fields": [
+          {
+            "name": "endpoint_id",
+            "type": "string"
+          },
+          {
+            "name": "customer_or_department",
+            "type": "string"
+          },
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "edition",
+            "type": "string"
+          },
+          {
+            "name": "os_build",
+            "type": "string"
+          },
+          {
+            "name": "inventory_observed_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "edition_evidence",
+            "type": "string"
+          },
+          {
+            "name": "servicing_path",
+            "type": "string"
+          },
+          {
+            "name": "coverage_evidence",
+            "type": "string"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "next_action",
+            "type": "string"
+          },
+          {
+            "name": "due_date",
+            "type": "date"
+          },
+          {
+            "name": "verification_state",
+            "type": "string"
+          },
+          {
+            "name": "verification_evidence",
             "type": "string"
           }
         ]
