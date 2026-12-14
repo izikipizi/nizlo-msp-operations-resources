@@ -158,6 +158,15 @@
       ((isResourceFeed && medium === "rss") ||
        (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"))));
 
+  const networkQuoteExample = source === "github" && medium === "readme" &&
+    campaign === "rmm_network_quote" &&
+    ["retained", "bundled"].includes(inboundContent) &&
+    referral.size === 5 &&
+    [...campaignFields, "utm_content", "example"].every((field) => referral.getAll(field).length === 1) &&
+    referral.get("example") === "50-endpoints-" + inboundContent + "-network" &&
+    window.location.pathname.endsWith("/rmm-quote-normalization-calculator.html") &&
+    window.location.hash === "#calculator-form";
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -175,7 +184,9 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#check-windows-agent-before-signup";
-    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff ||
+    const networkQuotePricing = networkQuoteExample &&
+      destination.origin === "https://nizlo.com" && destination.pathname === "/pricing";
+    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || networkQuotePricing ||
         ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
