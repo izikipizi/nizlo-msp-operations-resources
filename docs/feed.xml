@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T20:27:26Z</updated>
+  <updated>2026-12-14T20:29:52Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -35,7 +35,8 @@
     <link rel="related" title="Compare Pckgr RMM annual pricing at 50 and 100 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pckgr_annual_rmm_pricing#pckgr-annual-rmm-pricing" />
     <link rel="related" title="Compare Level and Syncro in a replacement month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_vs_syncro#level-syncro-peak-device-quote" />
     <link rel="related" title="Compare workstation and server pricing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workstation_server_quote#workstations-and-servers-quote" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=faronics_deploy_billing&amp;utm_content=dual_boot_licenses#faronics-deploy-dual-boot-licenses" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=five_technician_rmm_budget&amp;utm_content=1000_endpoint_quote#five-technician-1000-endpoint-quote" />
+    <link rel="related" title="Compare Faronics dual-boot license counts" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=faronics_deploy_billing&amp;utm_content=dual_boot_licenses#faronics-deploy-dual-boot-licenses" />
     <link rel="related" title="Compare seasonal technician-seat costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats#seasonal-technician-seats" />
     <link rel="related" title="Price a technician seat added mid-contract" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_midterm_seat_cost#midterm-technician-seat" />
     <link rel="related" title="Compare ManageEngine and NinjaOne at 100 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_manageengine#manageengine-msp-100-two-technicians" />
@@ -77,7 +78,7 @@
     <link rel="related" title="Check the last invoice for seasonal technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=last_invoice#seasonal-seat-last-invoice" />
     <link rel="related" title="Find the extra OptiTune device-month break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=optitune_billing_term&amp;utm_content=seasonal_break_even#optitune-seasonal-device-break-even" />
     <link rel="related" title="Compare Denwen Essentials and Professional at 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=fifty_endpoint_terms#denwen-professional-fifty-endpoints" />
-    <updated>2026-12-14T20:27:26Z</updated>
+    <updated>2026-12-14T20:29:52Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -86,7 +87,7 @@
     <link rel="related" title="Compare the cost after an introductory RMM discount" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_intro_quote_renewal#intro-price-renewal-crossover" />
     <link rel="related" title="Test what happens when a billing line reaches zero devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_connectwise_psa_billing#connectwise-psa-zero-device-billing" />
     <link rel="related" title="Compare GenticFlow Smart with separately billed model usage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=genticflow_ai_usage#genticflow-ai-usage-quote" />
-    <summary>Compare seasonal RMM seat quotes and check the first invoice after contractor access ends. One extra billed month adds $540 under the mixed-term example or $405 under the monthly seat minimum.</summary>
+    <summary>Compare published Atera, Syncro and Nizlo costs for five technicians and 1,000 endpoints. The example shows monthly and annual charges, keeps retained tools separate, and explains when a vendor quote is needed for this fleet size.</summary>
     <link rel="related" title="Model selective replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=selective-stack-replacement#calculator-form" />
     <link rel="related" title="Model full suite replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=full-stack-replacement#calculator-form" />
     <link rel="related" title="Compare annual RMM invoices for one technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_term_monthly_invoices&amp;utm_content=solo_invoice#solo-annual-rmm-invoice" />
@@ -95,7 +96,6 @@
     <link rel="related" title="Apply the RMM minimum before adding a separate PSA" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=separate_psa_minimum#sherpadesk-ninjaone-small-fleet" />
     <link rel="related" title="Compare RMMZit self-hosting and hosted RMM costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmmzit_hosting_cost#rmmzit-vs-hosted-rmm-cost" />
     <link rel="related" title="Compare ManageEngine MSP Enterprise hosting costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=manageengine_msp_hosting#manageengine-msp-enterprise-hosting-cost" />
-    <link rel="related" title="Compare five technicians and 1,000 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=five_technician_rmm_budget&amp;utm_content=1000_endpoint_quote#five-technician-1000-endpoint-quote" />
   </entry>
   <entry>
     <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
