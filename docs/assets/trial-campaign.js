@@ -136,6 +136,18 @@
     window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
     window.location.hash === "#trial-plan-choices";
 
+  const discountExamples = ["discount-covers-support", "discount-excludes-support"];
+  const isDiscountExample = window.location.hash === "#calculator-form" &&
+    discountExamples.includes(referral.get("example"));
+  const discountFeed = campaign === "rmm_quote_normalization" && inboundContent === "discount_scope" &&
+    window.location.pathname.endsWith("/rmm-quote-normalization-calculator.html") &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    ((referral.size === 4 && window.location.hash === "#excluded-discount-fees" &&
+      isResourceFeed && medium === "rss") ||
+     (referral.size === 5 && isDiscountExample &&
+      ((isResourceFeed && medium === "rss") ||
+       (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"))));
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -146,9 +158,12 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#trial-plan-choices";
-    if (invoicePeriodHandoff ||
+    const discountExampleHandoff = discountFeed && destination.origin === window.location.origin &&
+      destination.pathname === window.location.pathname && destination.hash === "#calculator-form" &&
+      discountExamples.includes(destination.searchParams.get("example"));
+    if (invoicePeriodHandoff || discountExampleHandoff ||
         ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || businessPremiumTrial ||
-          redditRemoteSupportPilot || onboardingPilot) &&
+          redditRemoteSupportPilot || onboardingPilot || discountFeed) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
