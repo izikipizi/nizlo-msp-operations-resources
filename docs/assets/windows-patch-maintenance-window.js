@@ -142,6 +142,7 @@ function summary() {
     "Total modeled duration: " + duration(result.total),
     "Available window: " + duration(result.windowMinutes),
     "Window fit: " + (result.fit ? "fits" : "modeled overrun"),
+    (result.fit ? "Time remaining: " : "Over by: ") + duration(Math.abs(result.balance)),
     "Modeled maximum: " + maximumLabel(result.maximum),
     "",
     "Fill in before approving the change:",
@@ -191,20 +192,26 @@ enableHandoffCopy(
   "deferred-wave-template-copy-status",
 );
 
-function loadExample(example) {
+function setExampleInputs(example) {
   for (const [field, value] of Object.entries(example)) {
     inputs[field].value = String(value);
   }
+}
+
+function loadExample(example) {
+  setExampleInputs(example);
   update();
   document.getElementById("result-heading").focus();
 }
 
+const intuneKioskPilot = {
+  endpoints: 10, batch: 10, concurrency: 10, window: 120,
+  download: 0, install: 16, reboot: 12, validation: 9,
+  failure: 10, retry: 15, reserve: 10,
+};
+
 document.getElementById("load-intune-kiosk-pilot").addEventListener("click", () => {
-  loadExample({
-    endpoints: 10, batch: 10, concurrency: 10, window: 120,
-    download: 0, install: 16, reboot: 12, validation: 9,
-    failure: 10, retry: 15, reserve: 10,
-  });
+  loadExample(intuneKioskPilot);
 });
 
 const lastWave = {
@@ -240,4 +247,7 @@ document.getElementById("load-client-patch-window").addEventListener("click", ()
     failure: 10, retry: 8, reserve: 10,
   });
 });
+if (window.location.hash === "#intune-kiosk-pilot") {
+  setExampleInputs(intuneKioskPilot);
+}
 update();
