@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-14T08:11:36Z",
+        "dateModified": "2026-12-14T08:36:41Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -160,7 +160,17 @@
       <section aria-labelledby="remote-access-stack-cost">
         <h2 id="remote-access-stack-cost">Compare the cost of remote access and ongoing monitoring</h2>
         <p>Start with the same devices, technician accounts, and required workflows on both quotes. If remote access is the only requirement, compare the cost of connecting and supporting those devices. If you also need continuous monitoring and Windows patching, include the tools you would keep for that work.</p>
-        <p><strong>Illustrative monthly budget for two technicians.</strong> A remote-support quote of $49 is $20 below <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost">Nizlo Core at $69 for two technicians</a>. If that same remote-support setup also requires a $30 monitoring and patching subscription, the combined quote is $79. The $10 difference applies only if you can retire both quoted services after verifying that the replacement meets the same requirements. Remote-support and monitoring prices in this example are fictional.</p>
+        <p><strong>Monthly example for two technicians.</strong> <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost">Nizlo Core starts at $59 per month</a> and includes one technician. A second technician adds $10, bringing Core to $69 per month. Compare that with a fictional $49 remote-support quote and a separate $30 monitoring and patching subscription.</p>
+        <table>
+          <caption>Monthly cost for the same required services</caption>
+          <thead><tr><th scope="col">Pilot result</th><th scope="col">Current setup</th><th scope="col">Candidate setup</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Remote support is the only requirement</th><td>$49</td><td>$69</td></tr>
+            <tr><th scope="row">The candidate replaces both tools</th><td>$79</td><td>$69</td></tr>
+            <tr><th scope="row">The candidate replaces monitoring and patching, but remote support stays</th><td>$79</td><td>$118</td></tr>
+          </tbody>
+        </table>
+        <p>The same RMM quote saves $10 per month if both tools can go, or adds $39 per month if the existing remote-support tool stays. Before budgeting the savings, verify that the replacement passes the support pilot and identify the first invoice you can stop paying.</p>
         <p>Record any differences in named seats, simultaneous remote sessions, unattended device limits, patch approvals, and retained tools. Use the <a href="rmm-quote-comparison-worksheet.html">quote worksheet</a> to compare like-for-like scope and retain the evidence from your pilot.</p>
       </section>
 
@@ -201,7 +211,7 @@ tech-c,09:45,10:10</textarea>
       <aside class="note"><strong>Repair-shop category decision:</strong> a bench-repair or break/fix workflow may need intake, estimates, parts, point of sale, invoices, and customer pickup records, while an ongoing managed-service workflow needs persistent endpoint operations. Use the <a href="https://nizlo.com/guides/repair-shop-software-vs-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=repair_shop_software_vs_rmm&amp;utm_content=remote_desktop_buyer_checks">repair-shop software vs RMM guide</a> to separate those jobs before choosing remote access, RMM, or both.</aside>
       <aside class="note"><strong>Relationship disclosure:</strong> this guide is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The decision checks are vendor-neutral and do not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="https://nizlo.com/guides/rmm-evaluation-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop">RMM evaluation checklist</a> · <a href="rmm-remote-access-session-authorization-checklist.html">Remote-access authorization</a> · <a href="./">Resource library</a></span></footer>
+    <footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="https://nizlo.com/guides/rmm-evaluation-checklist?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_vs_remote_desktop">RMM evaluation checklist</a> · <a href="rmm-remote-access-session-authorization-checklist.html">Remote-access authorization</a> · <a href="./">Resource library</a></span></footer>
   <script src="assets/trial-campaign.js" defer></script>
     <script>
 
