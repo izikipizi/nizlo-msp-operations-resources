@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-13T22:42:00Z",
+        "dateModified":"2026-12-14T00:47:41Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -201,6 +201,18 @@
         <p>In Windows Update for Business reports, compare the device's post-restart evidence with both <code>LastScan</code> and <code>TimeGenerated</code>. Microsoft refreshes the snapshot every 24 hours and lists 24–36 hours of data latency for the <code>UCClientUpdateStatus</code> update events. A new snapshot can contain an older device record. Use <code>LastScan</code> as an approximate freshness check, then reconcile the status for the same device and update. <a href="https://learn.microsoft.com/en-us/windows/deployment/update/wufb-reports-use#data-latency">See Microsoft's data latency and snapshot guidance</a>.</p>
         <p>For example, a device reboots at 02:15 and the expected build is confirmed locally at 02:22. The morning report still says pending restart and its last scan was at 01:40. Record the local verification and mark the central report as awaiting a fresh scan. Compare again when the report includes newer device evidence. If fresh evidence still disagrees, check the device identity and update record before scheduling another install or closing the rollout.</p>
         <p>For a worked example, <a data-trial-campaign href="rmm-patch-compliance-calculator.html?example=intune-reconciliation&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=intune_field_notes&amp;utm_content=intune_patch_report#calculator">reconcile an Intune report for a fictional 20-device pilot</a>. Sixteen devices have fresh evidence and count as verified. Keep the pending-restart, failed and stale devices in scope until you can reconcile them. Download the CSV to record the evidence for your own pilot.</p>
+        <h4 id="intune-patch-ring-evidence-decisions">Decide whether to expand the ring when three pilot devices disagree</h4>
+        <p>In this fictional pilot, Intune owns Windows quality updates and the RMM supplies an independent recovery check-in. The approved change covers three Windows laptops and one quality update. Record the update ID or KB with the expected build, the stable device ID, the maintenance window, and the person authorized to restart devices and expand the ring. Normalize evidence times to UTC.</p>
+        <table>
+          <caption>Fictional pilot evidence reviewed at 03:30 UTC</caption>
+          <thead><tr><th scope="col">Device</th><th scope="col">Evidence</th><th scope="col">Decision and owner</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">PILOT-01</th><td>Intune reports a successful policy check-in. The device shows the expected build after a 02:14 UTC restart, and a fresh RMM check-in confirms it is reachable.</td><td>Verified for this device. The release owner retains the endpoint evidence with the change.</td></tr>
+            <tr><th scope="row">PILOT-02</th><td>Intune reports a policy conflict. Current endpoint evidence does not show the target build.</td><td>Hold. The Intune policy owner resolves the conflict and verifies a fresh assignment and the endpoint outcome.</td></tr>
+            <tr><th scope="row">PILOT-03</th><td>The policy last checked in before the window. The device was offline, and there is no post-window update or restart evidence.</td><td>Recheck. The service desk keeps the device in the pilot denominator and checks it after its next connection and allowed window.</td></tr>
+          </tbody>
+        </table>
+        <p>The ring has one verified device out of three. Keep the wider rollout on hold under this exercise's requirement for all three outcomes to be resolved. Record any authorized exception with its owner, expiry, next check, and approval. Use <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-update-rings">Microsoft's Intune update ring reports</a> for assignment and conflict details. For device evidence, use update history and <a href="https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-protection/troubleshoot-update-rings">the WindowsUpdateClient event log</a>. Copy your evidence, decision, and owner into the <a href="templates/windows-update-log-evidence-worksheet.csv" download>Windows update evidence worksheet</a>.</p>
         <p>For Intune policy settings, see <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-update-ring-settings">Microsoft's update ring reference</a>.</p>
         <p>Follow the <a href="intune-feed.xml" type="application/atom+xml">Intune and RMM field notes</a> in a feed reader for more checks on shared policy ownership.</p>
       </section>
