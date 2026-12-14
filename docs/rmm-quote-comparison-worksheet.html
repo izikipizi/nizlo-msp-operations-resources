@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T22:33:34Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T23:04:08Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -328,6 +328,15 @@
   </table></div>
   <p>The two monthly amounts meet at $89 ÷ €85, or about <strong>$1.0471 per euro</strong>, before any currency conversion fees. These rates are hypothetical. For a real budget, write down your currency rate, quote date, payment fees and whether your provider locks a conversion rate when you pay up front.</p>
   <p>Load the <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=eur-quote-low-usd-rate#calculator-form">€85 quote converted at $0.95</a>, the <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=eur-quote-high-usd-rate#calculator-form">same quote converted at $1.10</a>, or the <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=scale-two-technicians-fx-comparison#calculator-form">$89 USD comparison</a>. Each preset loads a USD amount you can edit. Confirm both products cover the same workflows and include any retained tools before using the totals.</p>
+  <h3 id="compare-rmm-quotes-in-inr">Compare a USD RMM quote with a budget in rupees</h3>
+  <p>Confirm the quote names the RMM plan and the number of technicians before converting the price. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_inr_quote&amp;utm_content=official_rmm_pricing">Nizlo's published RMM pricing</a> puts two technicians on Core at $69 a month or $690 paid yearly. The separate $25 Backup subscription covers a different product and should be a separate budget line when needed.</p>
+  <p>For illustration, assume an exchange rate of ₹90 per US dollar and a 3% payment markup. Multiply the quoted US dollars by 90 and then by 1.03. These are example budgeting inputs. Use the rate and payment fees on your own quote or invoice.</p>
+  <div class="table-wrap"><table>
+    <caption>Two-technician Core example at the same illustrative rate, before tax</caption>
+    <thead><tr><th scope="col">Billing choice</th><th scope="col">When you pay</th><th scope="col">USD over 12 months</th><th scope="col">INR over 12 months</th></tr></thead>
+    <tbody><tr><th scope="row">Monthly</th><td>₹6,396.30 each month if the rate is unchanged</td><td>$828</td><td>₹76,755.60</td></tr><tr><th scope="row">Yearly</th><td>₹63,963 upfront at the example rate</td><td>$690</td><td>₹63,963</td></tr></tbody>
+  </table></div>
+  <p>For a vendor quote in INR, compare the same number of technicians and RMM devices and add the costs of any tools you still need. Ask each vendor for the billing currency, amounts due at signing and renewal, and a quote on the same tax basis.</p>
   <h3 id="pckgr-device-pricing">Compare included devices with a flat workspace price</h3>
   <p>Take a one-technician team growing from 50 to 100 devices. <a href="https://pckgr.com/rmm/pricing">Pckgr RMM's published monthly pricing</a> shows a free tier for up to five devices and a Pro tier at $10 for the first ten, plus $1 per added device. Pro costs <strong>$50 at 50 devices</strong> and <strong>$100 at 100 devices</strong>. Nizlo Core is <strong>$59 per month</strong> at either size with one technician.</p>
   <p>Under those assumptions, the monthly prices meet at 59 devices. With two Nizlo technicians, they meet at 69 devices because the extra seat costs $10 per month. Use the same billing currency and cadence in the worksheet, verify the quote for your region, and add any tools you would still need. These figures use monthly list prices checked November 27, 2026 and exclude taxes and annual discounts.</p>
