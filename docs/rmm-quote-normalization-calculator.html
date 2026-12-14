@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T12:09:50Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T14:22:29Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -64,6 +64,7 @@
     <p id="n-sight-feature-example-context" class="hint" hidden>These fictional USD estimates use a $120 monthly RMM fee for 50 devices. Other required monthly fees contains the feature amount calculated on 20 charged units or 12 deployed units at $1.50 each. Edit that amount separately after reconciling the invoice. Project 12 months only if the charge is expected to stay the same. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#n-sight-invoice-feature-scope">Review the invoice and usage checks</a>.</p>
     <p id="suite-replacement-example-context" class="hint" hidden>These fictional USD quotes compare the whole stack for the same 50 devices. Enter the recurring total for all included and retained tools in Base platform fee. Put migration and any extra overlap charges in One-time fees. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#separate-rmm-from-suite">Review what to include in both quotes</a>.</p>
     <p id="breeze-volume-example-context" class="hint" hidden>The device input represents Breeze Cloud’s prior 30-day average of installed agents. The preset uses the published USD rate for that fleet size. If you cross a threshold, load its preset or enter the new rate for the whole fleet. Add separately quoted storage, AI usage, or other costs before comparing totals. <a data-trial-campaign href="public-rmm-pricing-dataset.html#breeze-cloud-volume-thresholds">Compare the published thresholds</a>.</p>
+    <p id="denwen-professional-example-context" class="hint" hidden>Denwen Professional starts at 50 endpoints. These GBP rates exclude VAT and apply to 50–499 endpoints at published list prices. Use your own quote at 500 endpoints or more, where volume pricing starts. The rolling preset uses £3.60 per endpoint per month and projects 12 invoices at the same rate. The yearly preset uses £34.80 per endpoint billed once a year. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#denwen-professional-fifty-endpoints">See the Denwen plan and billing comparison</a>.</p>
     <p id="helios-tier-example-context" class="hint" hidden>This example uses a published Helios tier in GBP. Monthly presets use one billing period and show a separate annualized total. Yearly presets use the advertised monthly equivalent for the yearly invoice. If your device count crosses a tier limit, update the base rate from your quote. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-25-device-threshold">Review the Launch-to-Starter rates</a> or <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#helios-50-device-threshold">compare Starter and Growth</a>.</p>
     <p id="medulla-example-context" class="hint" hidden>This example uses Medulla’s published monthly EUR rate before VAT. Edit the node count, then confirm coverage and any tools you need to retain. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#medulla-shared-vs-dedicated">Review the Shared and Dedicated quote assumptions</a>.</p>
     <p id="workspace-comparison-context" class="hint" hidden>Compare 50 managed endpoints and two technicians. The $2.50 per-device rate is an illustration. The Nizlo plans use published USD rates. Change the endpoint count to test your crossover and include any required tools or setup fees. <a data-trial-campaign href="public-rmm-pricing-dataset.html#workspace-break-even">Review the worked comparison</a>.</p>
@@ -322,6 +323,10 @@ const breezeVolumeExamples = new Map([
   ["breeze-2499-devices", { ...fiftyDeviceExample, "endpoints": 2499, "endpoint-rate": 3, "term": 1 }],
   ["breeze-2500-devices", { ...fiftyDeviceExample, "endpoints": 2500, "endpoint-rate": 2.5, "term": 1 }],
 ]);
+const denwenProfessionalExamples = new Map([
+  ["denwen-professional-monthly", { ...fiftyDeviceExample, "endpoint-rate": 3.6, "term": 1 }],
+  ["denwen-professional-yearly", { ...fiftyDeviceExample, "endpoint-rate": 34.8, "endpoint-rate-period": "year", "term": 12 }],
+]);
 const heliosTierExamples = new Map([
   ["helios-launch-25", { ...fiftyDeviceExample, "endpoints": 25, "endpoint-rate": 3, "minimum": 15, "term": 1 }],
   ["helios-starter-26", { ...fiftyDeviceExample, "endpoints": 26, "included-endpoints": 50, "base": 79, "term": 1 }],
@@ -393,6 +398,7 @@ const examples = new Map([
   ...workspaceOwnershipExamples,
   ...intuneBudgetExamples,
   ...breezeVolumeExamples,
+  ...denwenProfessionalExamples,
   ...heliosTierExamples,
   ...medullaExamples,
   ...mixedFleetExamples,
@@ -493,6 +499,7 @@ const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum" || isMi
 const isMixedFleetExample = mixedFleetExamples.has(exampleName);
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const isBreezeVolumeExample = breezeVolumeExamples.has(exampleName);
+const isDenwenProfessionalExample = denwenProfessionalExamples.has(exampleName);
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
 const isGoreloRoleExample = goreloSeatExamples.has(exampleName);
 const isGoreloCoManagedExample = exampleName === "gorelo-co-managed-monthly" || exampleName === "gorelo-co-managed-yearly";
@@ -519,7 +526,7 @@ const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" |
 const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
 const usesSourceUsd = isBreezeVolumeExample || exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
-const sourceCurrency = (isInrExample && "INR") || (isHeliosTierExample && "GBP") ||
+const sourceCurrency = (isInrExample && "INR") || ((isHeliosTierExample || isDenwenProfessionalExample) && "GBP") ||
   ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
 
 function resetExample() {
@@ -568,6 +575,7 @@ document.getElementById("retained-deployment-example-context").hidden = exampleN
 document.getElementById("n-sight-feature-example-context").hidden = !isNSightFeatureExample;
 document.getElementById("suite-replacement-example-context").hidden = !isSuiteReplacementExample;
 document.getElementById("breeze-volume-example-context").hidden = !isBreezeVolumeExample;
+document.getElementById("denwen-professional-example-context").hidden = !isDenwenProfessionalExample;
 document.getElementById("helios-tier-example-context").hidden = !isHeliosTierExample;
 document.getElementById("medulla-example-context").hidden = !isMedullaExample;
 document.getElementById("gorelo-role-example-context").hidden = !isGoreloRoleExample || isGoreloCoManagedExample;
