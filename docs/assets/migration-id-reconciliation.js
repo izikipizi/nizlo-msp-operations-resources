@@ -39,6 +39,13 @@ if (tool) {
   ];
 
   function showResult() {
+    const extraColumns = [source, destination].filter((field) => field.value.includes("\t"));
+    if (extraColumns.length) {
+      const labels = extraColumns.map((field) => field.labels[0].textContent);
+      result.textContent = `Copy only the ID column into ${labels.join(" and ")}. Leave out headings and other columns.`;
+      return;
+    }
+
     const comparison = reconcileIds(source.value, destination.value);
     if (!comparison.expected || !comparison.observed) {
       result.textContent = "Enter at least one ID in each list before comparing.";
