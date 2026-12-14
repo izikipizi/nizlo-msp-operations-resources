@@ -6,11 +6,36 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T16:03:39Z</updated>
+  <updated>2026-12-14T16:21:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>What Business Premium replaces for remote help and app updates</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
+    <link rel="related" title="Check why an application reinstalls after RMM removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=required_app_reinstall#rmm-mdm-application-reinstall" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=business_premium_tool_replacement&amp;utm_content=tenant_and_app_checks#business-premium-tool-replacement" />
+    <link rel="related" title="Test app protection on an unenrolled phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unenrolled_mobile_pilot#mam-without-device-enrollment" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#mobile-console-vs-mdm" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#cross-platform-patch-evidence" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-device-offboarding" />
+    <link rel="related" title="Verify work-only retirement on a personal Android phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#personal-android-retirement" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-vs-compliant" />
+    <link rel="related" title="Google Workspace mixed-fleet pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-mixed-fleet-pilot" />
+    <link rel="related" title="Test work-account suspension and device sign-in separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-local-sign-in-test" />
+    <link rel="related" title="Verify Managed Lost Mode and recovery on a spare iPad" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#supervised-ipad-lost-mode-pilot" />
+    <link rel="related" title="Separate Google Workspace inventory import from device enrollment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=inventory_import_proof#google-workspace-inventory-import-proof" />
+    <updated>2026-12-14T16:21:30Z</updated>
+    <category term="selection" />
+    <category term="endpoint-management" />
+    <category term="comparison" />
+    <link rel="related" title="Verify BitLocker and FileVault recovery before rollout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=encryption_recovery_pilot#mixed-fleet-encryption-recovery-pilot" />
+    <summary>Check which Microsoft 365 Business Premium workflows can replace paid tools. Test standard attended support in each client tenant and verify an installed version for both a catalog app and a manually packaged app before retiring a subscription.</summary>
+    <link rel="related" title="Check the Windows pilot serial without WMIC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=windows_serial_check#windows-inventory-serial-check" />
+    <link rel="related" title="Pilot app protection on an unmanaged Windows laptop" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unmanaged_windows_pilot#windows-byod-app-protection" />
+  </entry>
   <entry>
     <title>Measure urgent Windows update availability in an RMM pilot</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -622,30 +647,6 @@
     <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
     <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>What Business Premium replaces for remote help and app updates</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
-    <link rel="related" title="Check why an application reinstalls after RMM removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=required_app_reinstall#rmm-mdm-application-reinstall" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=business_premium_tool_replacement&amp;utm_content=tenant_and_app_checks#business-premium-tool-replacement" />
-    <link rel="related" title="Test app protection on an unenrolled phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unenrolled_mobile_pilot#mam-without-device-enrollment" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#mobile-console-vs-mdm" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#cross-platform-patch-evidence" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-device-offboarding" />
-    <link rel="related" title="Verify work-only retirement on a personal Android phone" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#personal-android-retirement" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#offline-vs-compliant" />
-    <link rel="related" title="Google Workspace mixed-fleet pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-mixed-fleet-pilot" />
-    <link rel="related" title="Test work-account suspension and device sign-in separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#google-workspace-local-sign-in-test" />
-    <link rel="related" title="Verify Managed Lost Mode and recovery on a spare iPad" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#supervised-ipad-lost-mode-pilot" />
-    <link rel="related" title="Separate Google Workspace inventory import from device enrollment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=inventory_import_proof#google-workspace-inventory-import-proof" />
-    <updated>2026-12-14T06:53:45Z</updated>
-    <category term="selection" />
-    <category term="endpoint-management" />
-    <category term="comparison" />
-    <link rel="related" title="Verify BitLocker and FileVault recovery before rollout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=encryption_recovery_pilot#mixed-fleet-encryption-recovery-pilot" />
-    <summary>Check which Microsoft 365 Business Premium workflows can replace paid tools. Test standard attended support in each client tenant and verify an installed version for both a catalog app and a manually packaged app before retiring a subscription.</summary>
-    <link rel="related" title="Check the Windows pilot serial without WMIC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=windows_serial_check#windows-inventory-serial-check" />
   </entry>
   <entry>
     <title>Test the on-call RMM technician workflow from a phone</title>

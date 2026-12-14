@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-14T06:53:45Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-14T16:21:30Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -89,8 +89,17 @@
     <li>Check that the test user can open the work document and complete an allowed action inside a protected app. Then try pasting sample work text into a personal app and confirm the policy blocks it as configured. Verify the personal sample content remains accessible.</li>
     <li>Record the operating system, app versions, policy applied, and actual results. Assign separate tests to the device-management owner if the rollout also requires device-wide Wi-Fi settings or certificates.</li>
   </ol>
-  <p>Record app policy and technician endpoint support as separate responsibilities in the <a href="#matrix-title">RMM and MDM responsibility matrix</a>. If the rollout uses an enrolled Android work profile, <a href="#personal-android-retirement">test work-profile retirement separately</a>.</p>
+  <p>Record app policy and technician endpoint support as separate responsibilities in the <a href="#matrix-title">RMM and MDM responsibility matrix</a>. If the rollout uses an enrolled Android work profile, <a href="#personal-android-retirement">test work-profile retirement separately</a>. For personal laptops, <a href="#windows-byod-app-protection">use the Windows app protection pilot</a>.</p>
   <p>For the RMM side of the evaluation, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unenrolled_mobile_pilot">open the Nizlo sample workspace</a>. Walk through a device record and an alert on sample data before setting up an agent. Have your app-management owner run the Intune policy checks in the test environment.</p>
+</aside>
+<aside class="note" aria-labelledby="windows-byod-app-protection">
+  <h2 id="windows-byod-app-protection">Pilot Intune app protection on an unmanaged Windows laptop</h2>
+  <p>When a contractor needs work documents on a personal Windows laptop, start with the app and the access decision. Microsoft documents Windows app protection for Microsoft Edge on eligible unmanaged Windows devices. Windows App for Windows support is in preview, with separate prerequisites for Azure Virtual Desktop, Windows 365 and Microsoft Dev Box. Check the current <a href="https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows">Intune app protection scope</a> and <a href="https://learn.microsoft.com/en-us/windows-app/require-device-security-compliance-intune">Windows App requirements</a> before you include that client.</p>
+  <ol>
+    <li><strong>Test access in Edge.</strong> Use one authorized unmanaged laptop, a licensed test user, and a sample work file. In the pilot scope, verify that Edge can open the file under the expected policy. If policy restricts copying work data, test it with sample text in a personal app. Check the actual sign-in decision in <a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-windows-app-protection">Microsoft Entra Conditional Access</a>.</li>
+    <li><strong>Separate app access from device governance.</strong> On a company-managed comparison device, check the required device compliance policy separately. Microsoft says Windows app protection in this unmanaged-device flow does not apply after the device becomes managed. Record which policy applied for each device and client.</li>
+    <li><strong>Keep the support decision separate.</strong> If the support team also needs inventory, patching or remote sessions, record who can authorize ongoing management before adding an RMM agent. Leave an unauthorized personal laptop outside the agent pilot. If the work runs inside Windows 365, test the <a href="#windows-365-cloud-pc-pilot">Cloud PC and its support workflow</a> on a separate row in the ownership matrix.</li>
+  </ol>
 </aside>
 <aside class="note" aria-labelledby="supervised-ipad-lost-mode-pilot">
   <h2 id="supervised-ipad-lost-mode-pilot">Can your MDM lock a missing company iPad and restore access?</h2>
