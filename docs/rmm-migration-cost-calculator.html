@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that compares first-year RMM costs for staying and switching, then estimates recurring savings, ROI, and payback after cutover.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Migration labor estimate","Implementation fee estimate","Platform overlap estimate","Monthly cost delta","First-year cash comparison","12-month ROI after cutover","36-month net value","Payback estimate"]
 }</script>
@@ -45,6 +45,7 @@
     <p class="hint"><a href="?example=retained-reporting#calculator-form">Load the retained reporting tool example</a>.</p>
     <p class="hint" id="scenario-note" hidden>Atera to Syncro example for two technicians and one paid month of overlap. The Atera input uses a dated price snapshot. Replace both subscription inputs with your actual quotes or invoices, then add labor, fees, and retained tools.</p>
     <p class="hint" id="retained-reporting-note" hidden>Fictional example with a $50 monthly reporting tool that remains in use and two months of overlap. The new stack saves $70 per month after cutover, but switching costs $360 more over the first 12 months. Replace each figure with your approved quote or estimate.</p>
+    <p class="hint" id="office-rebuild-note" hidden>Fictional one-office estimate with 5.25 hours of alert and script work at $75 per hour. Enter 9.25 hours if four additional offices each need one hour of route checks. Add discovery, rollout, retirement, and contingency before budgeting the full move.</p>
     <p class="hint" id="invoice-period-note" hidden>Fictional invoice-period scenario. Both models use the same subscription and labor assumptions. The temporary add-on is the only extra overlap charge.</p>
     <div class="fields">
       <div class="field"><label for="current">Current monthly platform cost <span class="sub">RMM plus required modules</span></label><input id="current" type="number" min="0" step="0.01" value="600" inputmode="decimal" /></div>
@@ -75,7 +76,7 @@
 <aside class="note" aria-labelledby="validate-before-switching">
   <h2 id="validate-before-switching">Validate the estimate on one endpoint</h2>
   <p>Before committing to a migration, record the hands-on time to enroll one authorized test device and complete one routine job in the replacement. Replace the estimated labor with what you observed. Keep any tool you still need in the retained-cost line. Before using the overlap estimate, use the <a data-trial-campaign href="rmm-contract-renewal-checklist-nonrenewal-notice-template.html#checklist">renewal checklist</a> to record when the old bill can end.</p>
-  <p>Estimate shared rule imports and script rebuilds once, then add the checks each office still needs. The <a data-trial-campaign href="rmm-migration-workbook-template.html#one-office-rebuild-estimate">one-office labor example</a> shows how five hours and 15 minutes becomes <strong>5.25 migration hours</strong>. Add discovery, rollout, and retirement effort before using the total to compare costs.</p>
+  <p>Estimate shared rule imports and script rebuilds once, then add the checks each office still needs. The <a data-trial-campaign href="rmm-migration-workbook-template.html#one-office-rebuild-estimate">one-office labor example</a> shows how five hours and 15 minutes becomes <strong>5.25 migration hours</strong>. <a href="?example=office-rebuild#calculator-form">Load the one-office estimate</a> to see how that labor affects first-year costs. Add discovery, rollout, and retirement effort before budgeting the move.</p>
   <p>If Nizlo is on your shortlist, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=migration_cost_calculator#nizlo-first-device">first-day plan for a 14-day no-card trial</a> to test the work before adding endpoints.</p>
 </aside>
 <aside class="note" aria-labelledby="free-rmm-switch-cost">
@@ -131,6 +132,7 @@
   const examples = new Map([
     ["atera-syncro", {current:278,target:318,retained:0,overlap:1,hours:0,rate:0,fees:0}],
     ["retained-reporting", {current:300,target:180,retained:50,overlap:2,hours:6,rate:75,fees:150}],
+    ["office-rebuild", {current:300,target:180,retained:50,overlap:1,hours:5.25,rate:75,fees:0}],
     ["invoice-full-periods", {...invoiceCosts,fees:180}],
     ["invoice-daily-proration", {...invoiceCosts,fees:30}],
   ]);
@@ -184,6 +186,7 @@
     ids.forEach(id => document.getElementById(id).value = inputs[id]);
     document.getElementById("scenario-note").hidden = example !== "atera-syncro";
     document.getElementById("retained-reporting-note").hidden = example !== "retained-reporting";
+    document.getElementById("office-rebuild-note").hidden = example !== "office-rebuild";
     document.getElementById("invoice-period-note").hidden =
       example !== "invoice-full-periods" && example !== "invoice-daily-proration";
     calculate();
