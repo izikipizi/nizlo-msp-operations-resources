@@ -102,6 +102,13 @@
     campaignFields.every((field) => referral.getAll(field).length === 1) &&
     window.location.pathname.endsWith("/msp-cve-remediation-evidence-register.html");
 
+  const businessPremiumTrial = campaign === "business_premium_tool_replacement" &&
+    referral.size === 4 && campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html") &&
+    window.location.hash === "#business-premium-tool-replacement" &&
+    ((source === "reddit" && medium === "community" && inboundContent === "vendor_thread") ||
+      (isResourceFeed && medium === "rss" && inboundContent === "tenant_and_app_checks"));
+
   // Carry this exact feed section through its first-day pilot link.
   const invoicePeriodCampaign = campaign === "rmm_migration_cost" &&
     inboundContent === "invoice_periods" && referral.size === 4 &&
@@ -126,7 +133,7 @@
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#trial-plan-choices";
     if (invoicePeriodHandoff ||
-        ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot) &&
+        ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || businessPremiumTrial) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
