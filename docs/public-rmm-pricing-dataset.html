@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T11:31:31Z",
+        "dateModified": "2026-12-14T13:37:43Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -376,7 +376,20 @@ Yearly: USD 690.00
 
       <section aria-labelledby="free-tier-billing-thresholds">
         <h2 id="free-tier-billing-thresholds">What happens when you exceed a free endpoint limit?</h2>
-        <p>Start by checking who qualifies. Level lists up to 10 devices free and charges for the full fleet at the 11th device. MSP360 Community Edition is for MSPs serving external clients, with up to 50 endpoints free and charges only above that threshold. An in-house IT team should compare pricing for an eligible plan before budgeting for Community Edition.</p>
+        <p>Before enrolling one more device, check whether the vendor bills the whole fleet, the additional devices, or a different plan. Compare the first billable count and ask which period sets it.</p>
+        <div class="table-wrap">
+          <table>
+            <caption id="first-paid-rmm-invoice">First paid bill above four published free allowances</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">Free allowance</th><th scope="col">First bill above the allowance</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://pckgr.com/rmm/pricing">Pckgr RMM</a></th><td>5 devices</td><td>The sixth device moves the account to the $10 monthly Pro plan, which covers up to 10 devices.</td></tr>
+              <tr><th scope="row"><a href="https://level.io/pricing">Level</a></th><td>10 devices</td><td>At a monthly peak of 11, all 11 are billed at $2 each, for $22.</td></tr>
+              <tr><th scope="row"><a href="https://www.msp360.com/rmm/free-rmm-software/">MSP360 Community Edition</a></th><td>50 endpoints for MSPs serving external clients</td><td>At 51 endpoints, check the vendor calculator for one billable endpoint. Confirm any paid features separately.</td></tr>
+              <tr><th scope="row"><a href="https://www.action1.com/documentation/licensing-and-subscription-allowance/">Action1</a></th><td>First 200 managed endpoints</td><td>Quote the additional endpoint at 201 for patching or continuous vulnerability assessment, and confirm support terms.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Terms checked December 14, 2026. Amounts shown are published USD base prices before taxes or add-ons. These tools cover different workflows. Ask which device records count and how a short overlap during replacement affects billing. Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#billable-endpoint-reconciliation">billable-endpoint worksheet</a> to record the vendor's answer before rolling out.</p>
         <p><a href="https://level.io/pricing">Level's published FAQ</a> shows $0 at 10 devices and $22 per month at 11. The <a href="https://level.io/legal/terms-of-service">public billing terms</a> apply the rate to every device in the service period’s peak count once the peak reaches 11. Check the signed order for account-specific terms.</p>
         <h3 id="mspcorex-free-threshold-quote">Confirm the billable count on a euro-denominated RMM quote</h3>
         <p><a href="https://www.mspcorex.com/en/pricing">MspCoreX's published monthly pricing</a> uses €0.75 per endpoint and the previous month's peak agent count. At 11 endpoints its pricing table shows €8.25 and its free-tier section says the rate applies to the full fleet. A later FAQ answer says customers pay for endpoints above the first 10. Ask the vendor to confirm the invoice rule in writing before relying on the free allowance.</p>
