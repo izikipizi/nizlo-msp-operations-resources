@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T07:00:41Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T15:34:16Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -43,6 +43,7 @@
 <ul>
 <li><a href="#verification-link-missing">The verification email has not arrived</a></li>
 <li><a href="#verification-inbox-unavailable">I cannot open the sign-up inbox</a></li>
+<li><a href="#workspace-invite-unavailable">My organization’s workspace invitation is unavailable</a></li>
 <li><a href="#unexpected-trial-email">I received a Nizlo trial email I did not request</a></li>
 <li><a href="#unexpected-nizlo-installer">Someone sent me a Nizlo installer I wasn’t expecting</a></li>
 <li><a href="#verified-no-installer">I verified my email but have no installer</a></li>
@@ -109,6 +110,16 @@
 <h2 id="verification-inbox-unavailable">I cannot open the inbox I used to sign up</h2>
 <p>If the sign-up address was mistyped or you no longer have that inbox, resending uses the same address. <a data-trial-campaign href="https://nizlo.com/support?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=verification_inbox_unavailable">Contact Nizlo Support</a> from an inbox you can open. Say whether you can still sign in to the original workspace. If you have an existing support thread, reply there or reference its subject and the approximate time you last contacted Support. Support will review who is authorized before changing the sign-in address.</p>
 <p>If you can still open the original inbox and only need a fresh link, <a href="#verification-link-missing">request a verification email</a> in the same workspace. Keep passwords, codes, and private sign-in or installer links out of your support message.</p>
+</article>
+<article aria-labelledby="workspace-invite-unavailable">
+<h2 id="workspace-invite-unavailable">My organization’s workspace invitation is unavailable</h2>
+<p>A workspace invitation comes from the organization that granted you access. An email verification link confirms the address you already use. Choose the step that matches what you are trying to open.</p>
+<ul>
+<li><strong>You were invited to join an existing workspace.</strong> Ask its Nizlo administrator through a contact method you already know to check the address on the invitation. If the activation page says the invitation is unavailable, ask the administrator to revoke the old invitation and create a new one. Use the new invitation for that workspace.</li>
+<li><strong>You created the workspace and can open your original inbox.</strong> Sign in with that address and <a href="#verification-link-missing">request a fresh verification email from Account security</a>.</li>
+<li><strong>You need to recover your own workspace and cannot open the original inbox.</strong> Follow the <a href="#verification-inbox-unavailable">account review steps</a>. Keep the original workspace and wait for Support to confirm the authorized recovery path.</li>
+</ul>
+<p>If you can already sign in but the expected workspace is missing, ask its administrator to check your membership before starting a new trial. Keep invitation links, passwords and verification or recovery codes private.</p>
 </article>
 <article aria-labelledby="verified-no-installer">
 <h2 id="verified-no-installer">Email verified, but no installer yet?</h2>
@@ -409,7 +420,7 @@ One relevant, redacted error line (if available):</pre>
 </section>
 <section aria-labelledby="primary-sources"><h2 id="primary-sources">Primary command references</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query">Microsoft Learn: <code>sc.exe query</code></a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">Microsoft Learn: <code>Test-NetConnection</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp">Microsoft Learn: <code>netsh winhttp</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings">Microsoft Learn: Windows Time service tools and settings</a></li></ul></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. The tracked trial link above points to Nizlo. No vendor is assumed to pass these checks.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script>
 const copySetupReport = document.getElementById("copy-setup-report");
 const setupReportCopyStatus = document.getElementById("setup-report-copy-status");
