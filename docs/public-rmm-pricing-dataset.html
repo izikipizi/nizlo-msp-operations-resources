@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T17:50:05Z",
+        "dateModified": "2026-12-14T17:57:24Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -649,6 +649,20 @@ Yearly: USD 690.00
 
       <h3 id="openframe-hosted-vs-self-hosted-cost">OpenFrame pricing: hosted quotes and self-hosted operating costs</h3>
       <p><a href="https://www.flamingo.run/pricing">Flamingo’s pricing page</a> describes hosted billing using the average number of managed devices per month. For a 30-day example, 150 devices for 15 days and 165 devices for 15 days average 157.5 devices. Ask Flamingo to confirm what counts as managed, how partial days and rounding work, and the exact rate for the quoted package. Use the vendor’s confirmed billable count and rate for your budget.</p>
+      <h4 id="rmm-peak-average-billing-example">Monthly peak, monthly average, and prepaid device allowance</h4>
+      <p>Use the same 150-to-165-device month for all three calculations. These prices cover different products or billing terms, so reconcile the tools and services each quote includes before comparing the totals.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Illustrative monthly license costs for 150 devices in the first half of a 30-day month and 165 in the second half</caption>
+          <thead><tr><th scope="col">Published billing model</th><th scope="col">Count used in the example</th><th scope="col">Modeled cost</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://level.io/pricing">Level monthly peak</a></th><td>165 × $2</td><td>$330</td></tr>
+            <tr><th scope="row"><a href="https://www.flamingo.run/pricing">OpenFrame monthly average</a></th><td>157.5 × $1 before rounding</td><td>$157.50 before rounding</td></tr>
+            <tr><th scope="row">OpenFrame 150-device annual package</th><td>$120 prepaid monthly equivalent plus 7.5 × $1, if the same unrounded average is used for overage</td><td>$127.50 under that assumption</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ask for a sample bill that shows when an added or removed device counts and how a fractional device average is rounded. Ask separately whether that same count drives annual overage. The table excludes taxes, add-ons and migration costs.</p>
       <p>For a separate comparison, <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=openframe_quote_scope&amp;utm_content=workspace_baseline">Nizlo Core</a> costs $69 a month for a workspace with two technicians at published monthly pricing. Dividing by the example average gives about $0.44 per average device. This is a threshold for comparing recurring license subtotals. Add the cost of any required tools, support, and implementation on each side.</p>
       <h4 id="openframe-annual-device-package">OpenFrame annual device package and overage</h4>
       <p>The <a href="https://www.flamingo.run/pricing">hosted pricing page</a> lists $1 per device on monthly billing. On annual billing, the prepaid device package is $0.80 per device per month, and devices above the package are billed at $1 each. If you prepay for 150 devices, the package is <strong>$1,440 for the year</strong>, equivalent to $120 per month before overage.</p>

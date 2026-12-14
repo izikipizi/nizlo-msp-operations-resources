@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T17:50:05Z</updated>
+  <updated>2026-12-14T17:57:24Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -49,7 +49,7 @@
     <link rel="related" title="Compare the first bill after a free RMM device limit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_free_thresholds&amp;utm_content=first_paid_invoice#first-paid-rmm-invoice" />
     <link rel="related" title="Compare monthly, annual and mixed OptiTune computer licenses" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=optitune_billing_term&amp;utm_content=monthly_vs_annual#optitune-monthly-vs-annual" />
     <link rel="related" title="Compare Denwen’s trial limit and Professional minimum" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=trial_limit#denwen-rmm-trial-limit-and-professional-minimum" />
-    <updated>2026-12-14T17:50:05Z</updated>
+    <updated>2026-12-14T17:57:24Z</updated>
     <link rel="related" title="Calculate Level referral credits separately from the quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_rmm_alternative&amp;utm_content=referral_credit_quote#level-referral-credit-quote" />
     <category term="pricing" />
     <category term="dataset" />
@@ -58,6 +58,7 @@
     <link rel="related" title="View the December 9 CSV at its exact Git revision" href="https://github.com/izikipizi/nizlo-msp-operations-resources/blob/6bda34a7747f08a148c309622f825c4a3e240aca/docs/data/public-rmm-pricing-comparison-2026-12-09.csv" />
     <link rel="related" title="Price the whole Breeze Cloud fleet at each volume threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=breeze_cloud_pricing&amp;utm_content=whole_fleet_threshold#breeze-cloud-volume-thresholds" />
     <link rel="related" title="Compare OpenFrame annual packages and device overages" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=openframe_quote_scope&amp;utm_content=annual_device_package#openframe-annual-device-package" />
+    <link rel="related" title="Compare monthly peak, average and prepaid RMM billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=peak_average_billing#rmm-peak-average-billing-example" />
   </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
