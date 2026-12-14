@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T06:07:36Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T06:47:24Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -527,6 +527,22 @@
     <tfoot><tr><th scope="row" colspan="2">Four-month total</th><td>$200</td><td>$276</td></tr></tfoot>
   </table>
   <p>At 35 devices, Level's monthly price exceeds Nizlo in this example. Across the first four months, Level is still $76 lower. If the peak stays at 45, the cumulative totals reverse in month eight at $560 for Level and $552 for Nizlo. Confirm your expected device counts and technician permissions, then add retained PSA, monitoring, migration, and support costs to each quote.</p>
+</aside></section>
+<section class="wrap" aria-labelledby="rmmmax-peak-enabled-agent-price"><aside class="note">
+  <h2 id="rmmmax-peak-enabled-agent-price">Price RMMmax by the month’s peak enabled agents</h2>
+  <p><a href="https://rmmmax.com/pricing/">RMMmax’s published USD pricing</a> bases paid monthly charges on the peak enabled fleet and applies that fleet’s volume band to every enabled agent at the peak. Free covers up to five agents and one user. Essentials includes three users. Pro lists unlimited users and includes the remote-control feature. Confirm which workflows and separate tools the quote needs.</p>
+  <table>
+    <caption>Modeled monthly base subscriptions from the December 14, 2026 public schedule</caption>
+    <thead><tr><th scope="col">Peak enabled devices</th><th scope="col">RMMmax Essentials</th><th scope="col">RMMmax Pro</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">100</th><td>$50.00</td><td>$100.00</td></tr>
+      <tr><th scope="row">101</th><td>$47.98</td><td>$95.95</td></tr>
+      <tr><th scope="row">150</th><td>$71.25</td><td>$142.50</td></tr>
+      <tr><th scope="row">165</th><td>$78.38</td><td>$156.75</td></tr>
+    </tbody>
+  </table>
+  <p>The whole fleet gets the next band’s rate at 101, which produces a lower subtotal in this example. At 150 workstations plus 15 separately counted servers, both plans use the 101–500 band. For example, a Pro month that peaks at 165 is $156.75 before tax and optional services even if it ends at 150. The optional paid MCP add-on and metered SMS are outside the base totals. Confirm invoice rounding and the count for any duplicate records during an overlap.</p>
+  <p>Retaining your current RMM or service desk? Add its invoice on a separate worksheet row. Then use the <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html">full stack calculator</a> to compare the cost of covering the same workflows.</p>
 </aside></section>
 <section class="wrap" aria-labelledby="level-syncro-peak-device-quote"><aside class="note">
   <h2 id="level-syncro-peak-device-quote">Compare Level and Syncro in a month with device replacements</h2>
