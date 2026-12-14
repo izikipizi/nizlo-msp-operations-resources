@@ -123,7 +123,7 @@
 <section class="wrap"><aside class="note"><strong>Affordable RMM migration scenario:</strong> use the <a data-trial-campaign href="https://nizlo.com/solutions/affordable-rmm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=affordable_rmm&amp;utm_content=migration_cost_calculator">affordable RMM guide</a> to identify subscription, endpoint, technician, platform, implementation, support, parallel-run, export, retained-tool, and exit assumptions before modeling savings. A lower recurring price does not prove positive migration ROI or operational fit.</aside></section>
 <section class="wrap"><aside class="note"><strong>Continue with free planning tools:</strong> browse the <a data-trial-campaign href="https://nizlo.com/tools?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=nizlo_tools_hub&amp;utm_content=migration_cost_calculator">RMM tools, calculators, planners, and checklists</a> to compare quotes, score vendors, plan migration, and retain controlled-pilot evidence around this cost model.</aside></section>
 <section class="wrap"><aside class="note"><strong>Switching from ConnectWise Automate?</strong> Confirm when Automate stops billing and which PSA, remote-support, and reporting tools your team will keep. Use the <a data-trial-campaign href="rmm-migration-workbook-template.html#automate-pilot">one-device Automate pilot checklist</a> to decide which tool owns each scheduled patch or script during the overlap. Use the written end date and the pilot plan to estimate how long you will pay for both subscriptions.</aside></section>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 (() => {
   const ids = ["current","target","retained","overlap","hours","rate","fees"];
@@ -137,47 +137,59 @@
     ["invoice-daily-proration", {...invoiceCosts,fees:30}],
   ]);
   const defaults = {current:600,target:350,retained:75,overlap:1,hours:48,rate:65,fees:500};
-  const money = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+  const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2 });
+  const money = cents => currency.format(cents / 100);
   const number = id => Math.max(0, Number(document.getElementById(id).value) || 0);
+  const readCents = id => Math.round(number(id) * 100);
   let summary = "";
   function calculate(event){
     if(event) event.preventDefault();
-    const current=number("current"),target=number("target"),retained=number("retained"),overlap=number("overlap"),hours=number("hours"),rate=number("rate"),fees=number("fees");
-    const monthly=current-target-retained;
+    const current = readCents("current");
+    const target = readCents("target");
+    const retained = readCents("retained");
+    const overlap = number("overlap");
+    const hours = number("hours");
+    const rate = readCents("rate");
+    const fees = readCents("fees");
+    const monthly = current - target - retained;
     const targetMonthlyCost = target + retained;
-    const laborAndFees = hours * rate + fees;
-    const overlapBills = overlap * (current + targetMonthlyCost);
-    const oneTime = laborAndFees + overlap * targetMonthlyCost;
+    const laborAndFees = Math.round(hours * rate) + fees;
+    const overlapBills = Math.round(overlap * (current + targetMonthlyCost));
+    const oneTime = laborAndFees + Math.round(overlap * targetMonthlyCost);
     const firstYearStay = 12 * current;
-    const firstYearSwitch = 12 * targetMonthlyCost + Math.min(overlap, 12) * current + laborAndFees;
+    const firstYearSwitch = 12 * targetMonthlyCost + Math.round(Math.min(overlap, 12) * current) + laborAndFees;
     const firstYearDifference = firstYearStay - firstYearSwitch;
     const year=monthly*12-oneTime;
     const threeYear=monthly*36-oneTime;
     const roi=oneTime>0?year/oneTime*100:null;
     const months=monthly>0?oneTime/monthly:null;
-    document.getElementById("monthly").textContent=money.format(Math.abs(monthly));
+    document.getElementById("monthly").textContent=money(Math.abs(monthly));
     document.getElementById("monthly-note").textContent=monthly>0?"Estimated savings each month":monthly<0?"Estimated additional recurring cost each month":"No recurring-cost change";
-    document.getElementById("overlap-bills").textContent = money.format(overlapBills);
-    document.getElementById("one-time").textContent=money.format(oneTime);
+    document.getElementById("overlap-bills").textContent = money(overlapBills);
+    document.getElementById("one-time").textContent=money(oneTime);
     const firstYearDirection = firstYearDifference > 0 ? "less" : "more";
     document.getElementById("cash-year").textContent = firstYearDifference === 0
       ? "No difference"
-      : money.format(Math.abs(firstYearDifference)) + " " + firstYearDirection;
+      : money(Math.abs(firstYearDifference)) + " " + firstYearDirection;
     document.getElementById("cash-year-note").textContent =
-      money.format(firstYearSwitch) + " to switch vs. " + money.format(firstYearStay) + " to stay";
+      money(firstYearSwitch) + " to switch vs. " + money(firstYearStay) + " to stay";
     document.getElementById("cash-year-card").className = "result field-wide " +
       (firstYearDifference > 0 ? "positive" : firstYearDifference < 0 ? "caution" : "");
-    document.getElementById("year").textContent=(year<0?"−":"")+money.format(Math.abs(year));
+    document.getElementById("year").textContent=(year<0?"−":"")+money(Math.abs(year));
     document.getElementById("year-note").textContent=year>=0?"Estimated net savings after cutover":"Estimated net cost after cutover";
     document.getElementById("roi").textContent=roi===null?"Not available":`${roi<0?"−":""}${Math.abs(roi).toFixed(1)}%`;
-    document.getElementById("three-year").textContent=(threeYear<0?"−":"")+money.format(Math.abs(threeYear));
-    document.getElementById("break-even").textContent=months===null?"No savings payback":months<0.1?"Immediate":months.toFixed(1)+" months";
+    document.getElementById("three-year").textContent=(threeYear<0?"−":"")+money(Math.abs(threeYear));
+    const payback = months === null ? "No savings payback"
+      : months === 0 ? "Immediate"
+      : months < 0.1 ? "Less than 0.1 months"
+      : months.toFixed(1) + " months";
+    document.getElementById("break-even").textContent = payback;
     document.getElementById("break-even-note").textContent=months===null?"Recurring cost does not recover the one-time migration cost":"Measured after cutover at the stated monthly savings";
     document.getElementById("monthly-card").className="result "+(monthly>0?"positive":monthly<0?"caution":"");
     document.getElementById("year-card").className="result "+(year>=0?"positive":"caution");
     document.getElementById("roi-card").className="result "+(roi!==null&&roi>=0?"positive":"caution");
     document.getElementById("three-year-card").className="result "+(threeYear>=0?"positive":"caution");
-    summary=["RMM ROI and migration cost estimate",`Current monthly cost: ${money.format(current)}`,`Target monthly cost: ${money.format(target)}`,`Retained monthly tools: ${money.format(retained)}`,`Parallel run: ${overlap} months`,`Internal migration labor: ${hours} hours × ${money.format(rate)}`,`Implementation/external fees: ${money.format(fees)}`,`Recurring monthly ${monthly>=0?"savings":"increase"}: ${money.format(Math.abs(monthly))}`,`Combined overlap software bills: ${money.format(overlapBills)}`,`Additional cost to switch: ${money.format(oneTime)}`,`First-year cost from migration start: ${money.format(firstYearSwitch)} to switch vs. ${money.format(firstYearStay)} to stay`,`12-month net ${year>=0?"savings":"cost"} after cutover: ${money.format(Math.abs(year))}`,`12-month migration ROI: ${roi===null?"not available":roi.toFixed(1)+"%"}`,`36-month net ${threeYear>=0?"savings":"cost"}: ${money.format(Math.abs(threeYear))}`,`Break-even: ${months===null?"not reached from recurring savings":months.toFixed(1)+" months"}`,"Planning estimate only; validate complete costs and pilot evidence."].join("\n");
+    summary=["RMM ROI and migration cost estimate",`Current monthly cost: ${money(current)}`,`Target monthly cost: ${money(target)}`,`Retained monthly tools: ${money(retained)}`,`Parallel run: ${overlap} months`,`Internal migration labor: ${hours} hours × ${money(rate)}`,`Implementation/external fees: ${money(fees)}`,monthly === 0 ? "No recurring-cost change" : `Recurring monthly ${monthly > 0 ? "savings" : "increase"}: ${money(Math.abs(monthly))}`,`Combined overlap software bills: ${money(overlapBills)}`,`Additional cost to switch: ${money(oneTime)}`,`First-year cost from migration start: ${money(firstYearSwitch)} to switch vs. ${money(firstYearStay)} to stay`,`12-month net ${year>=0?"savings":"cost"} after cutover: ${money(Math.abs(year))}`,`12-month migration ROI: ${roi===null?"not available":roi.toFixed(1)+"%"}`,`36-month net ${threeYear>=0?"savings":"cost"}: ${money(Math.abs(threeYear))}`,`Break-even: ${payback}`,"Planning estimate only; validate complete costs and pilot evidence."].join("\n");
   }
   document.getElementById("calculator-form").addEventListener("submit",calculate);
   ids.forEach(id=>document.getElementById(id).addEventListener("input",calculate));
