@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-14T11:03:34Z",
+        "dateModified":"2026-12-14T16:03:39Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -249,6 +249,7 @@
           <li>Put both versions into a test copy of the inventory filter, compliance report, export, and any script that decides eligibility. Keep <code>26200.10248</code> intact through storage and export.</li>
           <li>Compare numeric version components within the same Windows release. For example, in PowerShell, <code>[version]'10.0.26200.10248' -gt [version]'10.0.26200.9974'</code> returns <code>True</code>. A matching five-digit pattern alone only validates the format.</li>
           <li>Reconcile each pilot device’s current build and last restart with the applicable release notes. If the reporting logic rejects the new build, correct the filter and rerun the report before expanding the ring. If the device cannot start, use the <a href="windows-patch-failure-triage-checklist.html#windows-11-disc-driver-boot-fix">separate recovery checklist</a> for the documented disc-driver issue.</li>
+          <li>If the update history records <a href="windows-patch-failure-triage-checklist.html#kb5135566-0x800f081f">KB5135566 failing with 0x800f081f</a>, preserve the installation evidence before retrying. Use the full current build and a fresh endpoint observation to verify recovery before counting the device as patched.</li>
         </ol>
         <p>Release references: <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update">Microsoft’s November security update</a> and <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update">Microsoft’s December update and five-digit revision notice</a>.</p>
       </section>
