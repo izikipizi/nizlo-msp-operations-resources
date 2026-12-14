@@ -19,7 +19,7 @@
   "identifier":"https://github.com/izikipizi/nizlo-msp-operations-resources/blob/2f9c32c71e7eadcf8c824c89f28f5034d551f594/docs/templates/rmm-patch-compliance-report-template.csv",
   "isAccessibleForFree":true,"version":"1.87.2","inLanguage":"en",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-14T01:04:36Z",
+  "datePublished":"2026-11-04","dateModified":"2026-12-14T11:37:39Z",
   "keywords":["RMM patch compliance report template","RMM patch compliance calculator","patch compliance percentage","Windows patch reporting","MSP patch report","patch compliance denominator"],
   "variableMeasured":["Managed endpoints","Approved exclusions","In-scope denominator","Verified installed","Pending reboot","Failed","Applicable not installed","Unknown or stale","Strict compliance percent","Open exception count"],
   "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-patch-compliance-report-template.csv","encodingFormat":"text/csv"},
@@ -112,6 +112,9 @@
     <li><strong>Android handhelds.</strong> Of 24 scanners and tablets, 18 have a confirmed supported baseline. Fifteen of those 18 are verified (83.3%), two still need an update, and one needs a fresh mobile management check-in. Four devices are beyond security support and two still need a support check. Keep all six visible on the 24-device inventory with their own action and owner. Label 83.3% as the result for the 18 devices with a confirmed supported baseline.</li>
   </ul>
   <p>For Zebra handhelds, record the model, Android build, security patch level and support status. <a href="https://techdocs.zebra.com/lifeguard/faq/">Zebra's LifeGuard guidance</a> explains why the security update cadence can vary by model and support level. After deployment, compare the handheld's reported build and patch level with the approved baseline and run a scan or workflow test. Assign unsupported devices a replacement or exception review. Keep each platform's unresolved count beside its verified result.</p>
+  <h3 id="server-patching-report-and-closure">Hand off the four unverified servers by device</h3>
+  <p>Keep the server result at 26 of 30 verified until new evidence arrives. Send customer IT four rows: for the two pending restarts, include the approved update, restart owner and window. For the two stale scans, include the last evidence time, scan owner and due date. If one restart is later verified against the approved build and application health, the next report can show 27 of 30 verified. Record that evidence time beside the closure.</p>
+  <p>If the security team tracks vulnerabilities separately, give it the device identifier and evidence reference so it can verify the specific finding before closing it. Use the <a href="msp-cve-remediation-evidence-register.html#customer-owned-patching">customer-owned remediation handoff and CSV</a> for those owner, approval, and verification fields. When a missing update also blocks a new control, use the <a href="msp-cve-remediation-evidence-register.html#windows-laps-update-prerequisite">Windows LAPS prerequisite example</a> to assign the platform check before booking the rollout.</p>
   <p><a href="#patch-compliance-pilot">Plan a one-device Windows patch pilot</a> · <a href="windows-patch-exception-review-template.html#patch-exception-client-review">Record exceptions for owner review</a></p>
 </aside>
 <section class="panel" aria-labelledby="patch-rollout-matched-checkpoints">
