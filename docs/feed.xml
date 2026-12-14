@@ -6,11 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T18:47:31Z</updated>
+  <updated>2026-12-14T18:53:51Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM security checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
+    <link rel="related" title="Map RMM and remote support before a CMMC Level 2 pilot and check the current rule" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_security_evidence&amp;utm_content=cmmc_level_2_scope#cmmc-level-2-rmm-scope" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
+    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
+    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
+    <link rel="related" title="Verify why a remote support request was denied" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=permission_denial#remote-access-negative-control" />
+    <updated>2026-12-14T18:53:51Z</updated>
+    <category term="security" />
+    <category term="RMM" />
+    <category term="template" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
+    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. Worked examples show how to verify why remote access failed and how to retest an alert routed to the wrong queue.</summary>
+  </entry>
   <entry>
     <title>RMM ROI, migration cost, and payback calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-cost-calculator.html</id>
@@ -683,23 +700,6 @@
     <updated>2026-12-14T07:57:01Z</updated>
     <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
     <summary>Separate inherited patch cleanup from recurring monthly service. A 40-server example keeps inherited and new findings visible while assigning patch approval, execution, recovery, escalation and verification to the appropriate teams.</summary>
-  </entry>
-  <entry>
-    <title>RMM security checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
-    <link rel="related" title="Map RMM and remote support before a CMMC Level 2 pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_security_evidence&amp;utm_content=cmmc_level_2_scope#cmmc-level-2-rmm-scope" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
-    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
-    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
-    <link rel="related" title="Verify why a remote support request was denied" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=permission_denial#remote-access-negative-control" />
-    <updated>2026-12-14T07:39:07Z</updated>
-    <category term="security" />
-    <category term="RMM" />
-    <category term="template" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
-    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. Worked examples show how to verify why remote access failed and how to retest an alert routed to the wrong queue.</summary>
   </entry>
   <entry>
     <title>MSP managed service margin calculator</title>
