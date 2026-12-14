@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-14T20:58:09Z",
+        "dateModified": "2026-12-14T22:52:43Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -142,6 +142,9 @@
           </tbody>
         </table>
         <p>The candidate took six fewer minutes across the two matched passes in this example. It has no comparable time for the third case. Keep the current support path while an owner fixes the evidence gap and repeats that test. Time savings count toward the purchase decision once the required authorization, customer isolation, and audit checks pass.</p>
+        <h3 id="remote-support-shift-change">Test access after a technician shift change</h3>
+        <p>On an authorized lab device, have the outgoing technician end an attended session and the incoming technician take over the ticket with their own account. Verify that the first session has ended, then check whether the second technician receives a fresh approval prompt under the customer's attended-access policy. Record who approved the new session and whether both sessions can be matched to the same ticket.</p>
+        <p>If the customer allows unattended support, run that case separately with the approved device and technician role. Verify that the incoming technician can reconnect within the authorized window and loses access when the approved window or assignment ends. Record the result as a hold if access stays open past the agreed cutoff or the log cannot show which technician connected.</p>
         <p><a href="rmm-remote-access-session-authorization-checklist.html#remote-support-ticket-template">Copy the support ticket fields</a> to capture the same evidence in each tool. To evaluate Nizlo specifically, see the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-with-remote-access?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_with_remote_access&amp;utm_content=integrated_support_pilot">Windows remote-access pilot</a>.</p>
         <p id="windows-remote-pilot-readiness"><strong>Testing on a new Windows endpoint?</strong> <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_with_remote_access&amp;utm_content=integrated_pilot_readiness#check-windows-agent-before-signup">Check current Windows agent availability before starting the trial</a>. If enrollment is paused, rehearse the same support task on an authorized, already enrolled device, if you have one. Record fresh installation as a separate pending test.</p>
         <p>Ready to try the workflow on an approved test device? <a data-trial-campaign href="https://app.nizlo.com/signup?plan=scale&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_with_remote_access&amp;utm_content=integrated_support_pilot_trial">Start the 14-day Nizlo Scale trial</a>. The trial supports up to 10 endpoints and requires no credit card.</p>
