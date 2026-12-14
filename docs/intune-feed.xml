@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-14T00:47:41Z</updated>
+  <updated>2026-12-14T21:46:18Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify device settings after an Intune update ring is deleted</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#intune-deleted-ring-device-settings</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=ring_residual_settings#intune-deleted-ring-device-settings" />
+    <updated>2026-12-14T21:46:18Z</updated>
+    <category term="Intune" /><category term="Windows updates" />
+    <summary>Check one device’s effective deadline and restart settings before transferring update ownership after a ring is deleted.</summary>
+  </entry>
   <entry>
     <title>Decide whether to expand a Windows update pilot ring</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#intune-patch-ring-evidence-decisions</id>
