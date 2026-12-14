@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-13T20:02:39Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T02:47:09Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -137,12 +137,29 @@
 <section class="note" aria-labelledby="worked-quote-examples">
   <h2 id="worked-quote-examples">Find a worked example that matches your quote</h2>
   <ul>
+    <li>Active endpoint tiers: <a href="#outpost-active-endpoint-cost">Outpost MSP at 480 and 600 active endpoints</a>.</li>
     <li>Hosting and billing scope: <a href="#medulla-shared-vs-dedicated">Medulla Shared vs Dedicated SaaS at 50 devices</a>.</li>
     <li>Device limits and remote access: <a href="#oniconnect-device-tier-quote">OniConnect and Nizlo at 20, 40, 41, and 81 devices</a>.</li>
     <li>Billing units and usage: <a href="#compare-billing-units-at-50">per-endpoint and flat rates at 50 devices</a>, <a href="#genticflow-ai-usage-quote">GenticFlow with separately billed model usage</a>, <a href="#level-small-fleet-peak">Level’s eleventh device</a>, <a href="#level-syncro-peak-device-quote">Level vs Syncro in a replacement month</a>, <a href="#quote-example">technician count</a>, <a href="#customer-sites-vs-workspaces">customer sites and separate workspaces</a>, <a href="#billable-endpoint-reconciliation">billable endpoints</a>, <a href="#recurring-endpoint-count-change">effective date for endpoint-count changes</a>, <a href="#rmm-cost-per-managed-user">cost per managed user</a>, <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html?example=senso-retained-patching#retained-patching">Senso IT Ops with retained patching</a>.</li>
     <li>Commitment and renewal: <a href="#annual-term-monthly-invoices">monthly invoices on an annual term</a>, <a href="#manageengine-billing-term-example">monthly versus annual billing</a>, <a href="#annual-prepayment-cash">upfront cash at cutover</a>, <a href="#gbp-commitment-floor">minimum charges after a fleet shrinks</a>, <a href="#renewal-cap-example">renewal caps</a>, <a href="#retained-support-two-year-ceiling">two-year budget with a retained support tool</a>.</li>
     <li>Additional operating costs: <a href="#required-addon-example">required add-ons</a>, <a href="#n-sight-invoice-feature-scope">N-sight feature commitments</a>, <a data-trial-campaign href="rmm-network-device-monitoring-acceptance-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=network_monitoring_quote&amp;utm_content=quote_worksheet#three-site-network-monitoring-quote">dedicated network monitoring at three sites</a>, <a href="#rmm-vs-backup-endpoint-cost">backup coverage</a>, <a href="#naverisk-retained-tools">tools retained when switching from Naverisk</a>, <a href="#self-hosted-rmm-operator-cost">self-hosted labor</a>, <a href="#atera-syncro-overlap">migration overlap</a>.</li>
   </ul>
+</section>
+<section class="note" aria-labelledby="outpost-active-endpoint-cost">
+  <h2 id="outpost-active-endpoint-cost">Compare Outpost MSP active-endpoint pricing across clients</h2>
+  <p>Outpost MSP charges $199 per month and pools the first 100 active endpoints across the account. A unique endpoint qualifies for the month once it has been online for four hours in total, including nonconsecutive sessions. The per-endpoint rate applies to each band separately. <a href="https://support.outpostplatform.com/account/plans-and-limits/#endpoint-pricing-on-enterprise-and-msp">Outpost plans and endpoint rates</a>.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Outpost MSP monthly cost at two activity levels">
+    <table>
+      <caption>Same 600 enrolled endpoints, two different billing months. USD before storage, unmanaged devices, tax and other costs.</caption>
+      <thead><tr><th scope="col">Active endpoints</th><th scope="col">Endpoint charge above the included 100</th><th scope="col">Platform plus active endpoints</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">480</th><td>380 × $1.24 = $471.20</td><td>$670.20</td></tr>
+        <tr><th scope="row">600</th><td>400 × $1.24 + 100 × $0.95 = $591.00</td><td>$790.00</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Ask for a sample monthly usage export before quoting a client. If one customer contributes 360 active endpoints and another contributes 240, apply the 100 included endpoints once. Keep separately tracked unmanaged devices and excess cloud storage on their own worksheet lines. The <a href="https://support.outpostplatform.com/account/free-trials/#what-a-trial-includes">Outpost MSP trial</a> lasts 30 days and caps enrollment at 100 managed endpoints, so an invoice example is useful for checking a 600-endpoint budget.</p>
+  <p><strong>Flat-price comparison from Nizlo.</strong> Eight technicians on <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=outpost_active_endpoint_cost&amp;utm_content=quote_worksheet#plans">Nizlo Scale</a> cost $149/month, using the $79 workspace subscription with one included technician plus seven at $10 each. Add any service desk, client billing, backup or other tools you would retain. In a pilot, try to reproduce one existing invoice, one client report and one ticket handoff before counting those tools as replaced. Prices checked December 13, 2026.</p>
 </section>
 <section class="note" aria-labelledby="oniconnect-device-tier-quote">
   <h2 id="oniconnect-device-tier-quote">Compare OniConnect and Nizlo across device tiers</h2>
@@ -406,7 +423,7 @@
   <p>If the proposal bundles several tools, use the <a data-trial-campaign href="msp-tool-consolidation-savings-calculator.html#retained-tools-example">worked software consolidation example</a> to include the backup, ticketing, or other subscriptions you still need.</p>
 </section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this worksheet. It is designed for comparing any RMM proposal and does not claim that Nizlo or another vendor is the lowest-cost or best-fit option.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Current source</a></span></footer>
 <section class="wrap"><aside class="note"><strong>ManageEngine Endpoint Central MSP quote scope:</strong> use the <a data-trial-campaign href="https://nizlo.com/compare/manageengine-endpoint-central-msp-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=manageengine_endpoint_central_msp_alternative&amp;utm_content=quote_worksheet">Endpoint Central MSP alternative comparison</a> to normalize edition, endpoint, technician, implementation, add-on, support, renewal, and retained-tool assumptions against other proposals.</aside></section>
 <section class="wrap"><aside class="note"><strong>NinjaOne alternative quote scope:</strong> use the <a data-trial-campaign href="https://nizlo.com/compare/ninjaone-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=ninjaone_alternative&amp;utm_content=quote_worksheet">NinjaOne alternative comparison</a> to normalize endpoint bands, platform coverage, patching, automation, remote support, implementation, add-ons, support, contract, renewal, and retained-tool assumptions.</aside></section>
 <section class="wrap"><aside class="note"><strong>Syncro alternative quote scope:</strong> use the <a data-trial-campaign href="https://nizlo.com/compare/syncro-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=syncro_alternative&amp;utm_content=quote_worksheet">Syncro alternative comparison</a> to normalize technician count, unlimited-endpoint assumptions, PSA and RMM scope, scripting, platform coverage, implementation, support, contract, renewal, and retained-tool assumptions.</aside></section>
