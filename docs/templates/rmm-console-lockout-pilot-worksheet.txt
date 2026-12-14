@@ -1,0 +1,43 @@
+RMM CUTOVER WHILE THE OLD CONSOLE IS UNAVAILABLE
+Two-device decision worksheet | All exercise details are fictional
+
+Client/site: __________________  Change window (UTC): __________________
+Migration lead: _______________  Service owner: _________________________
+Approved delivery/rollback owner: _______________________________________
+
+LAPTOP | Old inventory says WS-14, durable ID LT-014, North / Office.
+The new console shows WS-14, durable ID LT-621, North / Remote.
+At 15:09 UTC a test alert also arrives in both the old and new queues.
+
+Agreed identity source and result: ______________________________________
+Queue authorized to receive alerts: _____________________________________
+Evidence of one acknowledged ticket: ____________________________________
+Decision (proceed / hold / roll back): ___________________________________
+Owner, observed evidence, next retest (UTC): ____________________________
+
+SERVER | The approved 19:00 UTC test window is for North / Office, SR-02.
+The replacement agent checks in at 18:58 UTC with the right durable ID.
+The last trusted record shows an old reboot queued. Its result is unknown.
+
+Current reboot state and how it was checked: ____________________________
+Which tool can schedule the next change: ________________________________
+Service recovery check and rollback authority: __________________________
+Decision (proceed / hold / roll back): ___________________________________
+Owner, observed evidence, next retest (UTC): ____________________________
+
+WAVE DECISION
+Scope allowed to proceed: _______________________________________________
+Open exceptions and next check (UTC): ___________________________________
+Authorized decision maker: __________________  Time (UTC): ______________
+
+FACILITATOR CHECK
+Laptop: Hold management jobs until durable identity and assignment match.
+Verify one acknowledged ticket and reconcile the duplicate before
+switching notification ownership. Keep the audit trail from both queues.
+Server: Keep the replacement in monitoring-only mode until the old job
+outcome, restart state and single patch/reboot owner are verified. A
+fresh check-in proves monitoring. Record restart and service recovery
+evidence in the approved window before accepting change ownership.
+
+Keep credentials, internal links and sensitive records out of the handout.
+Maintained by Nizlo. Use with your authorized change and rollback plan.
