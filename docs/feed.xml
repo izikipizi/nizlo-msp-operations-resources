@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T23:07:40Z</updated>
+  <updated>2026-12-14T23:18:23Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
+    <link rel="related" title="Test the backup month-end approver" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=backup_approver#month-end-backup-approver" />
+    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
+    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
+    <updated>2026-12-14T23:18:23Z</updated>
+    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
+    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
+    <summary>Rehearse one month-end close before consolidating RMM and PSA. Check prorated additions, customer reporting and whether a late invoice correction creates exactly one credit.</summary>
+    <link rel="related" title="Keep a new incident visible after a delayed recovery" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_ticket_handoff&amp;utm_content=late_recovery#late-recovery-new-ticket" />
+  </entry>
   <entry>
     <title>Endpoint inventory template and CMDB spreadsheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/endpoint-inventory-cmdb-template.html</id>
@@ -1109,19 +1123,6 @@
     <category term="least-privilege" />
     <link rel="related" title="Check the scope of customer-controlled access evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=customer_managed_access_review#customer-access-evidence-scope" />
     <summary>Use a free 29-field RMM permissions matrix to review technician and role scope, privileged capabilities, business justification, MFA, approvals, review dates, exceptions, decisions, and remediation. A two-customer example shows how to verify both the allowed device and the excluded device. A new example distinguishes annual attestations, witnessed checks, and revocation-ticket acknowledgements.</summary>
-  </entry>
-  <entry>
-    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
-    <link rel="related" title="Test the backup month-end approver" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=backup_approver#month-end-backup-approver" />
-    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
-    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
-    <updated>2026-12-08T23:32:06Z</updated>
-    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
-    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
-    <summary>Rehearse one month-end close before consolidating RMM and PSA. Check prorated additions, customer reporting and whether a late invoice correction creates exactly one credit.</summary>
   </entry>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
   <entry>

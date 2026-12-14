@@ -30,7 +30,7 @@
             "headline": "RMM vs PSA Software: Differences, Integration, and Buyer Checks",
             "description": "A vendor-neutral guide to the different operating centers of RMM and PSA software and the integration evidence MSPs should test before buying.",
             "datePublished": "2026-11-07",
-            "dateModified": "2026-12-08T23:32:06Z",
+            "dateModified": "2026-12-14T23:18:23Z",
             "author": { "@type": "Person", "name": "Kip Ecklund" },
             "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
             "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html",
@@ -196,6 +196,14 @@
           <li><strong>Record the handoff decision.</strong> Save the source event ID, ticket ID, retry outcome, and recovery time. If the integration creates a duplicate or marks the device healthy too early, assign a fix and repeat the same case before adding more customers.</li>
         </ol>
         <p>Use the <a href="rmm-api-integration-preflight-checklist.html">integration preflight checklist</a> to record the expected behavior before the pilot.</p>
+              <h3 id="late-recovery-new-ticket">Check whether a delayed recovery closes a newer incident</h3>
+        <p>Set up a fictional lab case in which the same monitor recovers and then fails again. Deliver the initial alert at 09:00 UTC, have the monitor record its recovery at 09:05, and trigger a new occurrence at 09:10. Hold the 09:05 recovery in the test harness until after the 09:10 alert reaches the ticket queue.</p>
+        <ol>
+          <li>Record the monitor and endpoint identifiers, each occurrence's source identifier, both observed times, delivery order, and the ticket or history record tied to each occurrence.</li>
+          <li>Deliver the earlier recovery. Verify that it is associated with the earlier occurrence and leaves the newer one visible and actionable. An integration may use one ticket or multiple tickets according to its documented policy. In either case the support queue must still show the active newer occurrence.</li>
+          <li>Replay the earlier recovery once more and check that the newer incident remains active and keeps its assigned owner and response clock. Record the time and evidence before deciding whether to expand the integration.</li>
+        </ol>
+        <p>Keep this scenario in a test customer and queue. Use the <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html">alert-to-ticket troubleshooting checklist</a> if the active incident disappears, moves to an unexpected queue, or loses its correlation history.</p>
       </section>
 
       <section aria-labelledby="sources-title">
