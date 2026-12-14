@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-14T05:11:22Z",
+        "dateModified":"2026-12-14T07:03:57Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -125,6 +125,7 @@
         <h1 class="p-name"><a class="u-url" href="windows-patch-failure-triage-checklist.html">A Windows update failed. Diagnose before retrying.</a></h1>
         <p class="lede">A retry is not a diagnosis. Use these 24 checks to identify the affected scope, preserve the original failure evidence, classify the cause, restore servicing health safely, validate the final state, and keep every unresolved endpoint visible until closure.</p>
         <p><a href="#pending-install-after-restart">Start here if the update still shows pending after a restart.</a></p>
+        <p><a href="#december-2026-iis-update-verification">Check the December 10 IIS update across standard servicing and Hotpatch.</a></p>
         <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
         <p><a href="#december-2026-windows-hello-sign-in">Windows Hello sign-in fails after KB5135566?</a></p>
         <div class="actions">
@@ -253,6 +254,16 @@
         </ul>
         <p>Track each affected endpoint as recovered, fixed and verified, or still under investigation. A successful recovery boot is one piece of evidence. Keep the ticket open until the approved update and service checks are recorded.</p>
       </section>
+      <section class="use" aria-labelledby="december-2026-iis-update-verification">
+        <h2 id="december-2026-iis-update-verification">Verify the December 10 IIS security update by servicing channel</h2>
+        <p>Microsoft released a separate cumulative Windows security update on December 10 for IIS (CVE-2026-105519). A December 8 Patch Tuesday success alone does not verify IIS coverage. Reconcile the affected host list with the OS version, edition, servicing channel and installed update or build. Look up the applicable update or a confirmed successor in Microsoft’s release notes.</p>
+        <ul>
+          <li><strong>Windows 11 standard servicing.</strong> Microsoft lists KB5143579 for 25H2 and 26H2 and for 24H2 Enterprise and Education. The release note includes the Windows 11 build numbers and standalone package prerequisites. <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update">Microsoft’s Windows 11 release note</a></li>
+          <li><strong>Windows Server servicing.</strong> Microsoft lists KB5143580 for Windows Server 2025 standard servicing, KB5143588 for its Hotpatch channel and KB5143584 for Windows Server 2022. Check the release table for other Windows releases and for Windows 11 Hotpatch. <a href="https://learn.microsoft.com/en-us/windows/release-health/windows-message-center">Microsoft’s Windows release table</a></li>
+        </ul>
+        <p>For each affected host, record update coverage and an application check separately. Have the application owner repeat an approved normal workflow after deployment and any required restart, such as signing in and loading a page the test account is allowed to access. Record the time, owner and outcome alongside the installed update evidence. If Microsoft has not confirmed that the installed build contains the fix, keep coverage open even when the site loads.</p>
+        <p><strong>Fictional handoff.</strong> Both Server 2025 hosts show the applicable update on their respective channels. One passes its application check. The other is awaiting a test account. Report two hosts with verified update coverage and one with confirmed application health. Give the untested host an owner and a retest time in the <a href="msp-cve-remediation-evidence-register.html">remediation evidence register</a>.</p>
+      </section>
       <section class="use" aria-labelledby="december-2026-bluetooth-calling">
         <h2 id="december-2026-bluetooth-calling">Windows 11 December 2026 update: Bluetooth pairs, but calls fail</h2>
         <p>Microsoft documented that the December security updates could leave some devices paired with the phone while hands-free calling failed in apps such as Phone Link. Treat pairing, the installed update and the ability to complete a call as three separate checks.</p>
@@ -312,7 +323,7 @@
       <aside class="disclosure"><strong>Windows RMM patch-failure example:</strong> use the <a data-trial-campaign href="https://nizlo.com/solutions/windows-rmm?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=windows_rmm_guide">Windows RMM guide</a> to define the expected patching and reporting workflow, then verify current scan state, failure cause, affected scope, safe remediation, reboot and service health, post-action reconciliation, evidence, and any time-bounded exception.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the <a class="p-author h-card u-url" rel="author" href="https://nizlo.com/"><span class="p-name">Nizlo team</span></a>. Nizlo offers Windows-first RMM and patch-management capabilities. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—automatically diagnoses or resolves every Windows update failure.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 13, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 14, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
     <script src="assets/trial-campaign.js?v=20261207-publisher-checklists" defer></script>
   </body>
 </html>
