@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-14",
   "version": "1.93.0",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -76,6 +76,16 @@
     <li><strong>Recover.</strong> Send the matching recovery event using the same alert identity. Confirm the original incident closes and its timeline shows the recovery. If it stays open, compare the IDs and timestamps before changing the routing rule.</li>
   </ol>
   <p>Keep the three source event times and the single destination incident reference in the worksheet. See <a href="https://shiftctl.com/docs">Shiftctl’s alerting documentation</a> for an example of duplicate collapse and recovery handling.</p>
+</section>
+<section class="note" aria-labelledby="datto-edr-alert-forwarding">
+  <h2 id="datto-edr-alert-forwarding">Verify Datto EDR alert forwarding and site mapping separately</h2>
+  <p><a href="https://edr.datto.com/help/Content/10-release-notes/v16442.htm">Datto EDR v16442</a> adds controls for location mapping and forwarding alerts to Datto RMM. The <a href="https://edr.datto.com/help/Content/06-understanding-integrations/integration-EDR-RMM.htm">integration guide</a> limits forwarding to High and Severe alerts and says synchronized sites and devices are not automatically deduplicated.</p>
+  <p>In a fictional migration pilot, the same test laptop appears under two similarly named locations. Before you judge delivery, match the EDR location, the approved RMM site, and the device identifiers in both consoles. Ask the integration owner to reconcile any duplicate record before proceeding.</p>
+  <ol>
+    <li><strong>High severity.</strong> With forwarding enabled for the authorized test, use a vendor-supported test alert or review a previously captured alert on that device. Confirm it appears on the matching RMM record and reaches the intended test queue. Record the source alert ID, destination reference, arrival time, and response owner.</li>
+    <li><strong>Below High severity.</strong> Confirm the alert is visible in EDR and that a named owner reviews it there. Absence from the RMM queue is expected for this severity.</li>
+  </ol>
+  <p>If a High alert appears under the wrong site, keep the pilot open even when the RMM received it. Record the scope mismatch and rerun the same acceptance checks after the integration owner resolves it. Use the <a href="templates/rmm-alert-escalation-matrix.csv" download>free matrix</a> to record the response owners, or <a href="#evaluate-nizlo-alert-routing">review Nizlo's sample alert-routing workspace</a> for a separate RMM evaluation.</p>
 </section>
 <aside class="note"><strong>Distributed-retail alerting example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-retail?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_retail&amp;utm_content=alert_escalation">RMM for retail IT guide</a> to define store, endpoint-role, business-hours, offline-device, patch, service, and remote-support scenarios, then map each alert to an owner, escalation path, evidence requirement, and closure test.</aside>
 <aside class="note"><strong>Safe use:</strong> the CSV contains example rules, not production defaults. Delete or rewrite them before use. Test each rule with controlled events and do not store passwords, tokens, recovery codes, or sensitive payload contents in the matrix.</aside>
