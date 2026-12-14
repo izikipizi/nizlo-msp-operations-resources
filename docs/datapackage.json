@@ -1146,6 +1146,50 @@
     },
     {
       "profile": "tabular-data-resource",
+      "name": "rmm-restore-reconciliation-worked-example",
+      "title": "Worked RMM post-restore reconciliation",
+      "description": "Five fictional devices showing independent evidence, queue decisions and owners after an RMM console is restored.",
+      "path": "templates/rmm-restore-reconciliation-worked-example.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1112,
+      "hash": "sha256:6a77ed9e0ca7b47a18d0df4ea73fccfaf7f12b5e6b570fc608d375febed477bb",
+      "schema": {
+        "fields": [
+          {
+            "name": "sample_device_id",
+            "type": "string"
+          },
+          {
+            "name": "recovered_console_record",
+            "type": "string"
+          },
+          {
+            "name": "independent_evidence",
+            "type": "string"
+          },
+          {
+            "name": "evidence_observed_at_utc",
+            "type": "string"
+          },
+          {
+            "name": "checkpoint_status",
+            "type": "string"
+          },
+          {
+            "name": "queue_or_rule_decision",
+            "type": "string"
+          },
+          {
+            "name": "follow_up_owner",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
       "name": "rmm-incident-postmortem-template",
       "title": "RMM incident postmortem template and corrective action register",
       "description": "Twenty-four evidence questions for reviewing RMM incident scope, impact, timeline, response decisions, evidence, causes, controls, corrective actions, retesting, accepted risk, and closure.",

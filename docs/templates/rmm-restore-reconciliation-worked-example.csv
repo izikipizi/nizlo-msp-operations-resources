@@ -1,0 +1,6 @@
+sample_device_id,recovered_console_record,independent_evidence,evidence_observed_at_utc,checkpoint_status,queue_or_rule_decision,follow_up_owner
+LAB-01,Update remains queued,Approved job record plus fresh endpoint build and restart evidence,2026-12-14T14:04:00Z,Verified,Resolve duplicate queue entry after approval,Endpoint lead
+LAB-02,Update remains queued,Approved job record plus fresh endpoint build and restart evidence,2026-12-14T14:06:00Z,Verified,Resolve duplicate queue entry after approval,Endpoint lead
+LAB-03,Old build shown,Last trusted inventory and alternate ticket disagree with restored view,2026-12-14T14:08:00Z,Open,Collect fresh endpoint observation before closure,Inventory owner
+LAB-04,Restart pending,Alternate ticket contains approval but no restart completion,2026-12-14T14:10:00Z,Open,Hold queue entry until approver decides whether to retain reschedule or cancel,Customer approver
+LAB-05,Monitoring rule differs from baseline,Approved baseline differs from restored rule settings,2026-12-14T14:12:00Z,Open,Review approved settings and run one authorized routing test,Monitoring owner

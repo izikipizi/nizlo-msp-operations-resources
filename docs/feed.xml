@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T20:42:47Z</updated>
+  <updated>2026-12-14T20:46:26Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Test backup remote support during an RMM outage</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
+    <link rel="related" title="Reconcile device data and jobs after the RMM comes back" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
+    <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
+    <link rel="related" type="text/csv" title="Five-device post-restore reconciliation example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-restore-reconciliation-worked-example.csv" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
+    <updated>2026-12-14T20:46:26Z</updated>
+    <category term="continuity" /><category term="operations" /><category term="template" />
+    <summary>Test whether two remote-support tools depend on the same identity or hosting service. Use a tabletop exercise to record customer intake, authorized device access, and the handoff to a local technician as separate outcomes.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -866,17 +878,6 @@
   </entry>
 
 
-  <entry>
-    <title>Test backup remote support during an RMM outage</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
-    <link rel="related" title="Reconcile device data and jobs after the RMM comes back" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
-    <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
-    <updated>2026-12-13T18:07:56Z</updated>
-    <category term="continuity" /><category term="operations" /><category term="template" />
-    <summary>Test whether two remote-support tools depend on the same identity or hosting service. Use a tabletop exercise to record customer intake, authorized device access, and the handoff to a local technician as separate outcomes.</summary>
-  </entry>
 
 
   <entry>
