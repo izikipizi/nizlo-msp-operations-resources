@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T20:35:47Z",
+        "dateModified": "2026-12-14T21:23:58Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -424,6 +424,13 @@ Yearly: USD 690.00
         <h3 id="level-offline-devices-billing">Do offline Level devices count toward billing?</h3>
         <p>Yes. <a href="https://docs.level.io/en/articles/10698059-level-pricing-bulk-discounts">Level’s billing help</a> counts device records visible in its dashboard, including offline devices and devices in maintenance mode. For example, an account with eight online devices and three offline spares reaches 11 devices. At the public rate of $2 per device, that peak costs <strong>$22 for the monthly service period</strong> before tax. The <a href="https://level.io/legal/terms-of-service">monthly terms</a> bill from the peak, so a later reduction to 10 records does not erase that charge.</p>
         <p>When forecasting a migration, compare the full inventory with the planned replacement and retirement dates. Keep any spares you still need to manage in the projection. Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#billable-endpoint-reconciliation">billable-endpoint worksheet</a> to record which devices can be retired, who can approve removal, and when the change affects billing. Pricing and billing sources checked December 8, 2026.</p>
+        <h3 id="level-replacement-overlap-two-billing-periods">Budget replacement overlap across two billing periods</h3>
+        <p>Suppose an MSP manages 150 workstations and 10 servers, and keeps 15 old workstations enrolled until their replacements pass acceptance. <a href="https://level.io/pricing">Level's public rate</a> is $2 per device per month once the fleet exceeds 10, and its <a href="https://level.io/legal/terms-of-service">public monthly terms</a> use the peak in each service period. The baseline of 160 devices is $320 per period. The temporary peak of 175 costs $350 for any service period in which it occurs.</p>
+        <ul>
+          <li><strong>Overlap stays in one of two periods.</strong> One $350 period plus one $320 period totals $670, or $30 above the two-period baseline.</li>
+          <li><strong>Overlap spans both periods.</strong> If all 175 devices are enrolled on both sides of the boundary, two $350 periods total $700, or $60 above baseline.</li>
+        </ul>
+        <p>Use your invoice's service-period dates and an approved retirement plan to forecast both peaks. Keep old devices enrolled until the replacement passes its check-in and the owner approves removal. At <a href="https://nizlo.com/pricing">Nizlo's current monthly RMM rates</a>, two technicians cost $69 on Core or $89 on Scale with unlimited RMM endpoints on paid plans. This example compares licensing only. Use the <a href="rmm-quote-comparison-worksheet.html#billable-endpoint-reconciliation">billable-device worksheet</a> to capture the overlap, and price any separately retained RMM, backup, or server tools for the same periods.</p>
         <h3 id="small-msp-level-core-crossover">Where Level and Nizlo Core cross for a small MSP</h3>
         <p>At a monthly peak of <strong>30 devices</strong>, <a href="https://level.io/pricing">Level</a> costs <strong>$60</strong>. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=small_msp_crossover#plans">Nizlo Core</a> costs <strong>$59</strong> for one technician or <strong>$69</strong> for two. The cheaper base subscription changes when the second technician needs a separate login.</p>
         <div class="table-wrap">
