@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T01:30:27Z</updated>
+  <updated>2026-12-14T01:39:24Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM migration plan template and checklist workbook</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
+    <link rel="related" title="Reconcile devices before the first migration wave" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=device_identity#verify-device-identity" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
+    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
+    <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
+    <link rel="related" title="Schedule an assisted Syncro-to-Atera ticket import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_atera_migration&amp;utm_content=ticket_import_window#syncro-to-atera-ticket-import-window" />
+    <updated>2026-12-14T01:39:24Z</updated>
+    <category term="migration" />
+    <category term="change-management" />
+    <summary>Plan the assisted Syncro-to-Atera ticket import and confirm the support access window. Use the 30-control workbook to reconcile the source and destination before expanding rollout.</summary>
+  </entry>
   <entry>
     <title>RMM security checklist and evidence register</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
@@ -535,23 +553,6 @@
     <category term="checklist" />
     <summary>Import a credential-free Node-RED sample and check whether two returned rows represent all three reported device matches before wiring a live inventory request.</summary>
     <link rel="related" title="Check API response and browser access separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=api_directory_browser_access#api-directory-browser-vs-server" />
-  </entry>
-  <entry>
-    <title>RMM migration plan template and checklist workbook</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
-    <link rel="related" title="Reconcile devices before the first migration wave" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=device_identity#verify-device-identity" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
-    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
-    <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
-    <updated>2026-12-13T14:06:52Z</updated>
-    <category term="migration" />
-    <category term="change-management" />
-    <summary>Use the 30-control migration workbook and a worked example to reconcile source and destination device records before expanding the first rollout wave.</summary>
   </entry>
   <entry>
     <title>30 RMM vendor demo questions checklist</title>
