@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T10:25:23Z",
+        "dateModified": "2026-12-14T10:44:34Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -475,13 +475,14 @@ Yearly: USD 690.00
       <p>The 10-, 50-, 100-, and 500-endpoint columns show monthly equivalents for one technician. Where a row uses annual billing, the quoted monthly equivalent requires an annual commitment. Month-to-month alternatives are shown separately where recorded in the CSV.</p>
       <div class="actions" id="fleet-size-control" hidden>
         <label for="fleet-size-filter">Show prices for</label>
-        <select id="fleet-size-filter" aria-controls="fleet-pricing-table">
+        <select id="fleet-size-filter" aria-controls="fleet-pricing-table" aria-describedby="fleet-size-share-help">
           <option value="all">All four fleet sizes</option>
           <option value="10">10 endpoints</option>
           <option value="50">50 endpoints</option>
           <option value="100">100 endpoints</option>
           <option value="500">500 endpoints</option>
         </select>
+        <span id="fleet-size-share-help">Copy the page URL to share the selected fleet size.</span>
       </div>
       <div class="table-wrap">
         <table id="fleet-pricing-table">
@@ -646,7 +647,7 @@ Yearly: USD 690.00
       <p>Pricing is only one selection input. Use the <a href="https://nizlo.com/compare?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_software_comparison&amp;utm_content=pricing_dataset">RMM software comparison hub</a> to review platform coverage, patching, automation, remote support, integrations, and pilot fit alongside the source-dated price evidence. For small teams, the <a href="https://nizlo.com/guides/best-rmm-for-small-msps?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=best_rmm_small_msp&amp;utm_content=pricing_dataset">small-MSP RMM buying guide</a> maps the price structures to fleet size, technician workflow, platform mix, and controlled-pilot criteria.</p>
     </main>
     <footer><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></footer>
-  <script src="assets/fleet-price-filter.js" defer></script>
+  <script src="assets/fleet-price-filter.js?v=20261214-share" defer></script>
   <script src="assets/trial-campaign.js?v=20261207-economic-data" defer></script>
 </body>
 </html>
