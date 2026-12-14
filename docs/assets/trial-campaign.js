@@ -115,6 +115,14 @@
     window.location.pathname.endsWith("/rmm-vs-remote-desktop-software.html") &&
     window.location.hash === "#integrated-remote-access-pilot";
 
+  const onboardingPilot = campaign === "msp_client_onboarding" &&
+    inboundContent === "first_checkin_after_change" && referral.size === 4 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#trial-plan-choices" &&
+    ((source === "github_pages" && medium === "resource") ||
+      (source === "nizlo_resource_feed" && medium === "rss"));
+
   // Carry this exact feed section through its first-day pilot link.
   const invoicePeriodCampaign = campaign === "rmm_migration_cost" &&
     inboundContent === "invoice_periods" && referral.size === 4 &&
@@ -140,7 +148,7 @@
       destination.hash === "#trial-plan-choices";
     if (invoicePeriodHandoff ||
         ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || businessPremiumTrial ||
-          redditRemoteSupportPilot) &&
+          redditRemoteSupportPilot || onboardingPilot) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
