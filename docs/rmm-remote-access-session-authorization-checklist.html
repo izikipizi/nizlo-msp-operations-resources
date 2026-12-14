@@ -53,7 +53,7 @@
         "headline":"RMM Remote Access Session Authorization Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, conducting, auditing, revoking, and reviewing RMM remote-access sessions.",
         "datePublished":"2026-11-04",
-        "dateModified":"2026-12-09",
+        "dateModified":"2026-12-14T22:57:40Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html",
@@ -170,6 +170,11 @@ Approver, approval reference and required user notice or consent
 Actual UTC start and end, and session audit reference
 Material actions, any file transfers and how the result was verified
 Session closure, temporary access revocation and follow-up owner</pre>
+        <p id="remote-support-shift-handoff-record">If the ticket crosses a shift change, use the <a data-trial-campaign href="rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_hub&amp;utm_medium=resource&amp;utm_campaign=remote_support_handoff&amp;utm_content=session_ticket#remote-support-shift-change">two-technician pilot</a> and append these fields for each connection. Keep the outgoing session's closure and incoming session's authorization distinct in the same ticket.</p>
+        <pre class="ticket-template">Outgoing technician, session reference and actual UTC end
+Incoming technician, approved access mode and new session reference
+Fresh consent reference for attended access or authorized cutoff UTC for unattended access
+Actual access end, audit reference and reviewer outcome</pre>
         <p>Reference evidence in its approved storage location. Keep passwords and session access links out of the ticket. Follow the customer’s retention policy for personal data and recordings.</p>
       </section>
       <section class="use" aria-labelledby="intune-remote-help-diagnostics">
