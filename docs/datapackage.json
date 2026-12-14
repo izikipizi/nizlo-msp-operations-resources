@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.109.0",
+  "version": "1.110.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -2749,6 +2749,100 @@
           }
         ],
         "primaryKey": "product"
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "public-rmm-pricing-comparison-2026-12-09-by-fleet",
+      "title": "Public RMM pricing by managed endpoint count",
+      "description": "Long-format view of the corrected December 9 public RMM pricing snapshot. One row per product and fleet size. Preserves estimate basis, unavailable prices, observed zeros and original source notes.",
+      "path": "data/public-rmm-pricing-comparison-2026-12-09-by-fleet.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 18248,
+      "hash": "sha256:27bc1c19d14299497a4d7749115937d0cab44f12f5ccbc72feee9966762982a8",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "type": "string"
+          },
+          {
+            "name": "billing_term_for_estimate",
+            "type": "string"
+          },
+          {
+            "name": "public_price_visibility",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "numeric_public",
+                "free_tier_only",
+                "source_available",
+                "range_and_quote",
+                "quote_only"
+              ]
+            }
+          },
+          {
+            "name": "managed_endpoints",
+            "type": "integer",
+            "constraints": {
+              "enum": [
+                10,
+                50,
+                100,
+                500
+              ]
+            }
+          },
+          {
+            "name": "monthly_usd",
+            "type": "number",
+            "description": "Monthly USD amount for one technician. Empty when the source scenario has no supported amount."
+          },
+          {
+            "name": "estimate_kind",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "public_rate",
+                "free_tier",
+                "public_illustration",
+                "license_only",
+                "not_estimated"
+              ]
+            }
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "fact_checked",
+            "type": "date"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "product",
+          "managed_endpoints"
+        ]
       }
     },
     {
