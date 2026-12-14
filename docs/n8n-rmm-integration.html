@@ -26,7 +26,7 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-12-14T19:18:36Z",
+    "dateModified":"2026-12-14T22:42:16Z",
     "inLanguage":"en",
     "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n active customer sites workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
@@ -155,7 +155,9 @@ npm install github:izikipizi/n8n-nodes-nizlo#v0.1.0</code></pre>
         <li>Run manually. If <code>completeForThisSnapshot</code> is false, use <code>nextPage</code> to continue the same customer-filtered read before importing the list. Investigate a customer mismatch instead of using the results.</li>
       </ol>
       <p>Once you have the complete site list, resolve any site IDs without a CMDB location. Then use the <a data-trial-campaign href="endpoint-inventory-cmdb-template.html#cmdb-import-readiness">three-record CMDB import test</a> to check that renamed devices keep their record IDs, older observations stay out, and conflicting owners go to review.</p>
-      <p>The workflow reads up to 50 active sites. It does not send the results to another application. Import and execution were tested in n8n 2.50.7 against a simulated API.</p>
+      <p>The workflow reads up to 50 active sites and keeps the results in n8n. Import and execution were tested in n8n 2.50.7 against a simulated API.</p>
+      <h3 id="customer-site-workflow-import-check">Verify the downloaded workflow before selecting a credential</h3>
+      <p>The published JSON imported into a clean n8n 2.50.11 profile with seven built-in nodes and all connections intact. It remained inactive, with zero saved credentials and zero runs. Confirm the downloaded file's SHA-256 matches <code style="overflow-wrap:anywhere">533482583876faf307049eb4e8c74209615e67e12298d4d45f33b599125048b2</code>. After you verify the import, use the manual test above with a read-only credential from the intended test workspace.</p>
     </section>
     <section aria-labelledby="verify-first-manual-run">
       <h2 id="verify-first-manual-run">Verify the first manual run</h2>
