@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T15:15:03Z</updated>
+  <updated>2026-12-14T15:22:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM alert ownership and escalation matrix template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
+    <link rel="related" title="Test handoff of an acknowledged open alert" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill&amp;utm_content=shift_change#open-alert-shift-change" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
+    <updated>2026-12-14T15:22:41Z</updated>
+    <category term="monitoring" />
+    <category term="alerting" />
+    <category term="escalation" />
+    <category term="ownership" />
+    <category term="template" />
+    <summary>Rehearse an after-hours gateway outage with separate acknowledgement and response deadlines, a fallback page, and a recovery check. The editable CSV includes 27 example rules for assigning ownership, timing, and evidence.</summary>
+  </entry>
   <entry>
     <title>Active RMM trial with an offline PC before remote access</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
@@ -1213,20 +1228,6 @@
     <summary>In this 14-day example, alerts fall from 280 to 224 after 20 devices are offboarded. Both periods still produce 20 alerts per 100 endpoint-days. Keep offline devices visible in the planned scope, verify that actionable test alerts still route, and use the free worksheet to record the before-and-after evidence.</summary>
   </entry>
 
-  <entry>
-    <title>RMM alert ownership and escalation matrix template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
-    <updated>2026-11-28T21:27:50Z</updated>
-    <category term="monitoring" />
-    <category term="alerting" />
-    <category term="escalation" />
-    <category term="ownership" />
-    <category term="template" />
-    <summary>Rehearse an after-hours gateway outage with separate acknowledgement and response deadlines, a fallback page, and a recovery check. The editable CSV includes 27 example rules for assigning ownership, timing, and evidence.</summary>
-  </entry>
   <entry>
     <title>RMM software deployment or application install failed: 24-step troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-software-deployment-install-failed-troubleshooting-checklist.html</id>
