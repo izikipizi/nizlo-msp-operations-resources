@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-14T02:29:44Z",
+        "dateModified":"2026-12-14T11:03:34Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -282,7 +282,7 @@
       <section class="use"><h2>Definition of review-ready</h2><p>A patch policy is review-ready when another authorized operator can identify its scope, make the same promotion and exception decisions, stop an unsafe deployment, locate the required evidence, and prove that every endpoint has a known disposition. A green dashboard alone is not closure if failed, offline, excluded, or unknown devices are not reconciled.</p></section>
       <section class="use" aria-labelledby="app-pilot">
         <h2 id="app-pilot">Prove an update for one third-party app</h2>
-        <p>Pick a representative app your team is responsible for updating. On one authorized test endpoint, record the installed version, the approved target version, and the source for the update. Confirm which tool can identify an outdated version and which tool can actually install the approved update.</p>
+        <p>Pick a representative app your team is responsible for updating. On one authorized test endpoint, record the installed version, the approved target version, and the source for the update. Before scheduling a trial, <a href="#third-party-app-coverage-questions">ask the vendor which plan covers that exact app</a>. Then verify which tool identifies the outdated version and which tool installs the approved update.</p>
         <p>After the test install, check that the running app reports the target version and that the user's essential workflow still works. Record any restart, failure, or stalled update separately. If the pilot only proves inventory, keep the app assigned to your existing patch tool with a named owner. See <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_pilot">Nizlo's Windows Update scope and pilot checks</a> for an example of how a vendor documents that boundary.</p>
         <h3 id="app-patch-evidence-example">Count a third-party update only after checking the running version</h3>
         <p>A catalog match tells you that a package is listed. For the app you need, record the supported update channel and architecture, then collect separate evidence of detection, installation and the running version on an authorized pilot device.</p>
@@ -299,6 +299,9 @@
         <p>If your existing tool will keep deploying third-party updates, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_first_device#nizlo-first-device">first-day Nizlo pilot plan</a> to test inventory, Windows Update, and endpoint check-in on that same device before expanding.</p>
         <h3 id="app-pilot-before-signup">Check fit before starting a Windows trial</h3>
         <p>Nizlo inventories installed applications and deploys updates through its Windows Update workflow. If deploying updates from a third-party catalog is a requirement, keep the existing app patching tool in the pilot. Give its operator responsibility for the app version and give the RMM operator responsibility for inventory freshness and Windows Update evidence.</p>
+        <h4 id="third-party-app-coverage-questions">Ask for coverage of the exact app you run</h4>
+        <p>Send the vendor the publisher, product, installed version, update channel, architecture and whether the app is installed per user or per machine. Ask which paid plan covers detection and which covers unattended updates for that exact combination. For a must-have app, ask what the installation receipt reports if the package fails or the app needs a restart.</p>
+        <p>For example, if the catalog confirms an app’s stable x64 build but your client uses its extended-support channel, keep the client’s coverage marked unverified until the vendor confirms that channel. Record who will patch it and what that tool costs in the <a href="rmm-quote-comparison-worksheet.html#quote-example">quote worksheet</a>. When the channel is confirmed, use the <a href="templates/third-party-app-patch-pilot.csv" download>app pilot CSV</a> to verify installation and the version users actually launch.</p>
         <p>When Windows installer downloads are paused, use the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=app_pilot_before_signup#product-tour">sample tour</a> to see how devices and update posture are presented. Record hands-on checks as pending and use the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">Windows pilot resumption guide</a> before scheduling the test.</p>
       </section>
       <section class="use" aria-labelledby="m365-companion-retirement">
@@ -331,7 +334,7 @@
       <aside class="disclosure"><strong>Restaurant patching example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-restaurants?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_restaurants&amp;utm_content=patch_policy">RMM for restaurants guide</a> to separate point-of-sale, kitchen, office, manager, and shared Windows systems, then verify pilot rings, meal-service and event blackouts, restart notices, offline-device handling, vendor dependencies, exceptions, rollback, and per-device evidence before broader deployment.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 13, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 14, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
