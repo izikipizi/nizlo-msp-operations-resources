@@ -55,7 +55,7 @@
           ]
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-14T09:29:52Z",
+        "dateModified": "2026-12-14T11:12:23Z",
         "version": "1.110.0",
         "isAccessibleForFree": true,
         "inLanguage": "en",
@@ -431,6 +431,9 @@
           <li id="directory-terminal-and-cli"><strong>Browser terminal and CLI fields.</strong> Describe the <a href="https://nizlo.com/solutions/linux-rmm">Linux terminal</a> as browser-based endpoint access for supported Ubuntu devices, subject to technician permissions. Use a standalone CLI field for a separately distributed command-line client. Record the <a href="https://nizlo.com/openapi.json">documented read API</a> in the API field.</li>
           <li id="directory-api-and-connectors"><strong>API and connectors.</strong> Mark read-only REST API support as available. Operational requests require a permission-limited technician token and stay scoped to that technician’s workspace. API documentation is public. The <a href="https://nizlo.com/openapi.json">provider-maintained OpenAPI 3.1 contract</a> documents nine GET operations: the public plan catalog and eight authenticated workspace reads. Use the <a href="https://nizlo.com/apis.json">official API index</a> to verify the source and the <a href="https://app.nizlo.com/api/v1/billing/plans">public plan catalog</a> to check pricing without credentials. The <a data-trial-campaign href="rmm-api-integration-preflight-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=api_catalog_public_check#api-catalog-public-read">verified API examples</a> show the expected public response and the authentication required for a device-list read. The <a href="https://nizlo.com/rmm-api">API documentation</a> covers signed outbound webhooks. Use the <a data-trial-campaign href="https://nizlo.com/integrations?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=directory_integrations">connector catalog</a> for current preview scopes. PSA record previews do not include automatic ticket creation or bidirectional sync.</li>
         </ul>
+        <h4 id="verify-community-matrix-source">Check the source record and the published matrix separately</h4>
+        <p>On December 14, the <a href="https://github.com/mspgeek/matrix-data/blob/main/rmm/vendors/nizlo.md">MSPGeek repository contained Nizlo’s vendor entry</a>, while the <a href="https://matrix.mspgeek.org/rmm_matrix">public matrix</a> did not show it. The source entry still marked API access unavailable. For a current API claim, cite the <a href="https://nizlo.com/openapi.json">official OpenAPI contract</a>. It documents public plan pricing and permission-scoped workspace reads. The <a href="https://github.com/mspgeek/matrix-data/pull/10">proposed vendor correction</a> was still open.</p>
+        <p>When you cite a community catalog, record the repository file, the buyer-facing page and the date you checked each. Count a placement on the public matrix only after the entry appears there.</p>
         <h4 id="verify-directory-microsoft-365-scope">Verify what a Microsoft 365 integration can do</h4>
         <p>
           The <a href="https://sourceforge.net/software/product/Nizlo/">SourceForge Nizlo FAQ</a>
