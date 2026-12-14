@@ -96,6 +96,14 @@
     <li>Use a third test site with no company mapping. Verify that the alert goes to an agreed review queue or produces an actionable error. A ticket that silently lands under another company fails the pilot even if its timing passes.</li>
   </ol>
   <p>Save the expected and actual PSA company and ticket IDs beside the RMM alert IDs. If the handoff is manual, record who owns it and test that procedure using the same cases.</p>
+  <h3 id="verify-alerting-after-maintenance">Verify that alerts resume when maintenance ends</h3>
+  <p>Use <strong>PILOT-011</strong> and one reversible noncritical warning on an authorized pilot endpoint. Record the approved window's exact device scope, time zone, expiry, and normal destination. Keep critical and security alert rules in effect.</p>
+  <ol>
+    <li><strong>Before the window:</strong> trigger the warning once. Save the alert and ticket IDs, prove the correct queue receives it, and clear the warning so the next run starts healthy.</li>
+    <li><strong>During the window:</strong> repeat the same warning. Check that the platform records the event and applies the expected notification policy. Clear it before the window ends. If you need to prove customer or site isolation, run the <a href="rmm-maintenance-window-alert-suppression-policy.html#branch-suppression-test">second-site control</a>.</li>
+    <li><strong>After expiry:</strong> trigger a fresh warning and record its event ID. Confirm the intended queue receives it within the agreed limit without a technician having to clear the suppression. Test a warning that spans the boundary separately if your policy requires it to page as soon as the window closes.</li>
+  </ol>
+  <p>Record event, notification and ticket times separately. A successful test during maintenance does not prove routing resumed afterward. If the post-window warning goes missing or needs manual intervention, keep automated suppression out of the rollout until you can repeat the full check successfully. If you are still enrolling a pilot endpoint, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#after-first-endpoint">first-device workflow check</a> before running the alert test.</p>
   <p><a href="templates/rmm-pilot-test-evidence-pack.csv" download>Download the pilot evidence CSV</a> to record timing limits, observed results and evidence links. Once both runs are recorded, use the <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">RMM evaluation scorecard</a> to compare alerting and response across the tools on your shortlist.</p>
 </aside>
 <section class="sample" aria-labelledby="prove-role-based-automation-targets">
