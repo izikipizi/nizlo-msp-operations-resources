@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-13T14:45:56Z",
+        "dateModified": "2026-12-14T08:07:55Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -127,6 +127,22 @@
         <h2 id="handoff-title">Check who owns the alert after remote support ends</h2>
         <p>In a pilot, a technician closes an attended support session on a test workstation. Later, the monitoring system raises a test alert for that same device. Check that the alert opens or links to the right ticket, carries the correct customer and device, and reaches a named owner who can acknowledge and close it. Repeat the alert once to see whether the team gets a single updated ticket or two separate tickets.</p>
         <p>If the session works but alert routing fails, keep the existing monitoring and ticket workflow in place until you can repeat the handoff successfully. If you are evaluating GoTo Resolve or a replacement, use the <a href="https://nizlo.com/compare/goto-resolve-alternative?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=goto_resolve_alternative&amp;utm_content=remote_support_pilot">GoTo Resolve comparison</a> to check which workflows your proposed plan covers and which tools you would keep.</p>
+      </section>
+
+      <section aria-labelledby="integrated-remote-access-pilot">
+        <h2 id="integrated-remote-access-pilot">Compare integrated RMM remote access with your current support workflow</h2>
+        <p>Use the same authorized lab endpoint, technician role, support window, and read-only task in each tool. Start the timer when the ticket is assigned and stop when the technician can locate the session evidence and return the ticket to its owner. Record active technician time separately from time waiting for user approval or a connection.</p>
+        <table>
+          <caption>Fictional pilot results for the same three support scenarios</caption>
+          <thead><tr><th scope="col">Scenario</th><th scope="col">Current workflow</th><th scope="col">Integrated RMM candidate</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Routine check with a correct device record</th><td>8 minutes. Device, approver and session matched.</td><td>5 minutes. Same evidence present.</td></tr>
+            <tr><th scope="row">Two sites use the same hostname</th><td>9 minutes. Technician confirmed the site and durable device ID.</td><td>6 minutes. Technician used the customer and site context to verify the right device.</td></tr>
+            <tr><th scope="row">A second technician reviews the closed ticket</th><td>7 minutes. Required evidence was available.</td><td>Hold. Session evidence could not be matched to the ticket.</td></tr>
+          </tbody>
+        </table>
+        <p>The candidate took six fewer minutes across the two matched passes in this example. It has no comparable time for the third case. Keep the current support path while an owner fixes the evidence gap and repeats that test. Time savings count toward the purchase decision once the required authorization, customer isolation, and audit checks pass.</p>
+        <p><a href="rmm-remote-access-session-authorization-checklist.html#remote-support-ticket-template">Copy the support ticket fields</a> to capture the same evidence in each tool. To evaluate Nizlo specifically, see the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-with-remote-access?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_with_remote_access&amp;utm_content=integrated_support_pilot">Windows remote-access pilot</a>.</p>
       </section>
 
       <section aria-labelledby="meshcentral-rmm-pilot">
