@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T13:19:41Z</updated>
+  <updated>2026-12-14T13:34:40Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -72,7 +72,8 @@
     <link rel="related" title="Compare Outpost MSP at 480 and 600 active endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=outpost_active_endpoint_cost#outpost-active-endpoint-cost" />
     <link rel="related" title="Compare first-year RMM cost and payment timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=annual_payment_timing#compare-rmm-annual-payment-timing" />
     <link rel="related" title="Price two technicians at 50 RMM endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=fifty_endpoint_two_technicians#fifty-endpoint-two-technician-budget" />
-    <updated>2026-12-14T13:19:41Z</updated>
+    <link rel="related" title="Check the last invoice for seasonal technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=last_invoice#seasonal-seat-last-invoice" />
+    <updated>2026-12-14T13:34:40Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -81,7 +82,7 @@
     <link rel="related" title="Compare the cost after an introductory RMM discount" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_intro_quote_renewal#intro-price-renewal-crossover" />
     <link rel="related" title="Test what happens when a billing line reaches zero devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_connectwise_psa_billing#connectwise-psa-zero-device-billing" />
     <link rel="related" title="Compare GenticFlow Smart with separately billed model usage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=genticflow_ai_usage#genticflow-ai-usage-quote" />
-    <summary>Compare monthly RMM quotes at 30 and 31 agents and see how buying the next 10-agent pack changes the invoice.</summary>
+    <summary>Compare seasonal RMM seat quotes and check the first invoice after contractor access ends. One extra billed month adds $540 under the mixed-term example or $405 under the monthly seat minimum.</summary>
     <link rel="related" title="Model selective replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=selective-stack-replacement#calculator-form" />
     <link rel="related" title="Model full suite replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=full-stack-replacement#calculator-form" />
     <link rel="related" title="Compare annual RMM invoices for one technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_term_monthly_invoices&amp;utm_content=solo_invoice#solo-annual-rmm-invoice" />
