@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T20:42:47Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T23:37:32Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -56,6 +56,7 @@
     <p id="syncro-solo-example-context" class="hint" hidden>These USD examples start with one technician and 150 endpoints. Change the count to 165 if fifteen servers are in addition to the 150, then compare monthly and annualized recurring costs. The month-to-month example shows a one-month commitment and projects a full year at the same rate. The annual example assumes twelve monthly invoices. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-msp-monthly-invoice-vs-annual-term">Review the billing terms and source</a>.</p>
     <p id="nizlo-core-solo-annual-context" class="hint" hidden>This Nizlo Core quote starts with 150 managed devices and one technician. The $590 fee is paid annually upfront. The displayed monthly equivalent is for comparison. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-annual-rmm-invoice">Compare the first invoice and 12-month totals</a>.</p>
     <p id="mixed-fleet-example-context" class="hint" hidden>These USD examples compare Level's monthly peak device pricing with two monthly Syncro Core seats. Include servers in the managed count. Add the cost of any tools you would keep and compare the resulting totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even">See the published rates and assumptions</a>.</p>
+    <p id="network-quote-example-context" class="hint" hidden>These fictional quotes cover 50 workstations and six separately scoped network devices across two sites. Keep the network fee or setup charge on its own line. <a href="rmm-quote-comparison-worksheet.html#network-monitoring-quote-scope">Compare both budgets and verify monitoring at each site</a>.</p>
     <p id="quote-ceiling-example-context" class="hint" hidden>This hypothetical 50-endpoint budget uses a $162.50 combined monthly subtotal and a $300 setup fee. Enter your quoted amounts to compare the result with the $2,250 first-year benchmark. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#ninjaone-connectwise-quote-ceiling">Review what to include in both quotes</a>.</p>
     <p id="retained-support-example-context" class="hint" hidden>This hypothetical quote keeps attended remote support as a separate recurring cost. Review year-one cost with setup and the annual recurring cost without setup. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#retained-support-first-year">Review the assumptions</a>.</p>
     <p id="screenconnect-concurrent-context" class="hint" hidden>These USD examples use ScreenConnect’s standalone annual support rates. Enter the peak number of simultaneous technicians in Total technicians. The annual technician fee is $564 on Standard or $684 on Premium. The monthly amount is an equivalent. The 50 endpoints are used to show cost per device and do not affect the license bill. Verify each technician’s session limit and any bundled price separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#remote-support-concurrent-technicians">Review the shift and session assumptions</a>.</p>
@@ -437,6 +438,8 @@ const examples = new Map([
     ...fiftyDeviceExample, "technicians": 2, "base": 5015, "tech-rate": 850, "term": 1,
   }],
   ["nizlo-core-solo-annual", { ...yearlyCoreWorkspaceExample, "endpoints": 150, "technicians": 1 }],
+  ["50-endpoints-retained-network", { ...fiftyDeviceExample, "base": 150, "addon-flat": 45 }],
+  ["50-endpoints-bundled-network", { ...fiftyDeviceExample, "base": 180, "one-time": 240 }],
   ["first-year-quote-ceiling-50", { ...fiftyDeviceExample, "base": 162.5, "one-time": 300 }],
   ["first-year-quote-retained-support-50", { ...fiftyDeviceExample, "base": 140, "addon-flat": 40, "one-time": 300 }],
   ["screenconnect-standard-concurrent", {
@@ -597,6 +600,8 @@ if (isMixedQuoteMinimumExample) {
 document.getElementById("syncro-solo-example-context").hidden = !isSyncroSoloExample;
 document.getElementById("nizlo-core-solo-annual-context").hidden = !isNizloCoreSoloAnnual;
 document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExample;
+document.getElementById("network-quote-example-context").hidden =
+  exampleName !== "50-endpoints-retained-network" && exampleName !== "50-endpoints-bundled-network";
 document.getElementById("quote-ceiling-example-context").hidden = !isQuoteCeilingExample;
 document.getElementById("retained-support-example-context").hidden = exampleName !== "first-year-quote-retained-support-50";
 document.getElementById("screenconnect-concurrent-context").hidden = !isScreenConnectConcurrentExample;
