@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T17:02:42Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T18:03:28Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -32,6 +32,7 @@
 }</script>
 <style>
 :root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--panel2:#0d2933;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--teal2:#8be7e4;--ink:#03282d;--good:#8de3b0}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal2);outline-offset:3px}.wrap{width:min(1180px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:4.3rem 0 4rem}.eyebrow{color:var(--teal2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:980px;margin:.65rem 0 1rem;font-size:clamp(2.5rem,7vw,5rem);line-height:.98;letter-spacing:-.052em}.lede{max-width:900px;margin:0;color:var(--muted);font-size:1.12rem}.privacy{margin:1.3rem 0 2rem;color:var(--teal2);font-weight:750}.panel{margin-top:1rem;padding:1.35rem;border:1px solid var(--line);border-radius:1.15rem;background:linear-gradient(145deg,rgba(14,41,50,.97),rgba(8,28,35,.98));box-shadow:0 20px 60px rgba(0,0,0,.16)}.panel h2{margin:.1rem 0 .35rem;font-size:1.45rem}.hint{margin:0 0 1.1rem;color:var(--muted);font-size:.94rem}.global,.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.stacks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.field{display:grid;gap:.35rem}label{font-weight:760}.sub{display:block;color:var(--muted);font-size:.81rem;font-weight:500}input,select{width:100%;padding:.76rem .8rem;border:1px solid var(--line);border-radius:.7rem;background:#061a21;color:var(--text);font:inherit}input:hover,select:hover{border-color:#3a6670}.results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1.1rem}.result{padding:.9rem;border:1px solid var(--line);border-radius:.82rem;background:rgba(5,24,30,.72)}.result span{display:block;color:var(--muted);font-size:.8rem}.result strong{display:block;margin-top:.15rem;font-size:1.18rem}.comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.comparison .result{background:var(--panel2)}.comparison strong{color:var(--good)}.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}.button{border:0;border-radius:.72rem;padding:.78rem 1rem;background:var(--teal);color:var(--ink);font:inherit;font-weight:850;cursor:pointer;text-decoration:none}.button.secondary{border:1px solid var(--line);background:transparent;color:var(--text)}.formula,.notice,.related{margin-top:1.4rem;padding:1.25rem;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.formula h2,.notice h2,.related h2{margin:.1rem 0 .5rem}.formula code{color:var(--teal2);white-space:normal}.notice{border-left:4px solid var(--teal)}.notice p,.formula p,.related p{color:var(--muted)}.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.related a{color:var(--teal2)}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:900px){.global,.fields,.comparison,.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.results{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){main{padding-top:3rem}.stacks,.global,.fields,.comparison,.related-grid{grid-template-columns:1fr}nav,footer{align-items:flex-start;flex-direction:column}}
+.renewal-budget-table{overflow-x:auto}.renewal-budget-table table{width:100%;border-collapse:collapse}.renewal-budget-table caption{text-align:left;color:var(--muted);padding-bottom:.6rem}.renewal-budget-table th,.renewal-budget-table td{text-align:left;padding:.55rem;border-bottom:1px solid var(--line)}
 </style></head><body>
 <header><nav class="wrap"><a class="brand" href="./"><span class="mark">N</span><span>Nizlo MSP Operations Resources</span></a><a class="back" href="rmm-calculators.html">All calculators</a></nav></header>
 <main class="wrap">
@@ -43,7 +44,7 @@
   <section class="panel" aria-labelledby="shared-heading">
     <h2 id="shared-heading">Shared operating assumptions</h2>
     <p class="hint">Use the same managed scope and loaded labor rate for both stacks. Currency changes the display only. Enter all amounts in the selected currency.</p>
-    <p class="hint">Comparing a renewal quote? <a href="#renewal-one-month-overlap">See how one month of double billing affects payback.</a></p>
+    <p class="hint">Comparing a renewal quote? <a href="#renewal-one-month-overlap">See how double billing affects payback</a> and <a href="#renewal-cutover-spending-limit">set a cutover budget</a>.</p>
     <p class="hint">Replacing a staffed help desk? <a href="#staffed-help-desk-cost">Compare the same coverage at different ticket volumes.</a></p>
     <div class="global">
       <div class="field"><label for="currency">Quote currency</label><select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
@@ -156,6 +157,20 @@
     <h3 id="renewal-one-month-overlap">What one month of double billing changes</h3>
     <p>If the old $700 stack stays billable for an extra month after the new one starts, switching costs rise to $1,750 and year one rises to $9,310. That is $910 above staying, and the cumulative costs match in month 25. Use the old bill that actually overlaps the new subscription and subtract any credit. Record each recurring bill once.</p>
     <p>Use the <a data-trial-campaign href="rmm-migration-cost-calculator.html#overlap">parallel-run field in the migration calculator</a> when billing overlaps for only part of a month or when some tools stay after the switch.</p>
+    <h3 id="renewal-cutover-spending-limit">Set a cutover budget before signing</h3>
+    <p>Multiply the monthly savings by the maximum acceptable payback period. That gives the highest total switch cost the savings can recover by that date. Deduct overlapping bills and termination fees to find the budget left for migration work.</p>
+    <div class="renewal-budget-table">
+      <table>
+        <caption>Maximum cutover work budget with $70 in monthly savings and no termination fee</caption>
+        <thead><tr><th scope="col">Payback target</th><th scope="col">No billing overlap</th><th scope="col">With one $700 overlapping bill</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">12 months</th><td>$840</td><td>$140</td></tr>
+          <tr><th scope="row">18 months</th><td>$1,260</td><td>$560</td></tr>
+          <tr><th scope="row">24 months</th><td>$1,680</td><td>$980</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The proposed $1,050 cutover fits an 18-month target without overlap. With a $700 overlap, the same cutover exceeds the 24-month target by $70. Use the final bill and written credits to update the budget. If expected monthly savings are zero or negative, there is no finite payback from those savings.</p>
   </section>
 
   <section class="formula" aria-labelledby="hybrid-quote-cost">
