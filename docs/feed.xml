@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T01:21:00Z</updated>
+  <updated>2026-12-14T01:30:27Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM security checklist and evidence register</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
+    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
+    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
+    <link rel="related" title="Verify why a remote support request was denied" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=permission_denial#remote-access-negative-control" />
+    <updated>2026-12-14T01:30:27Z</updated>
+    <category term="security" />
+    <category term="RMM" />
+    <category term="template" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
+    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. Worked examples show how to verify why remote access failed and how to retest an alert routed to the wrong queue.</summary>
+  </entry>
   <entry>
     <title>macOS RMM pilot evaluation matrix</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
@@ -957,21 +973,6 @@
     <category term="alerts" />
     <category term="calculator" />
     <summary>Load a 400-alert example, edit your review assumptions, and check the modeled hours and labor costs. Use the linked pilot evidence table before counting any reduction as recovered capacity.</summary>
-  </entry>
-  <entry>
-    <title>RMM security checklist and evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes#first-30-minutes" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-30-minutes-evidence-log.csv" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
-    <link rel="related" type="text/html" href="https://nizlo.com/guides/rmm-mfa-recovery-code-security-checklist?utm_source=atom&amp;utm_medium=external_resource&amp;utm_campaign=rmm_mfa_recovery_code_security" />
-    <link rel="related" type="text/html" href="https://www.technovice.net/post/rmm-agent-security-first-30-minutes" />
-    <updated>2026-12-08T02:11:45Z</updated>
-    <category term="security" />
-    <category term="RMM" />
-    <category term="template" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
-    <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. A worked example shows how to hold rollout when the test alert reaches the wrong queue, then verify the retest.</summary>
   </entry>
   <entry>
     <title>Why the 11th Level agent can install and still be pending</title>
