@@ -1,0 +1,3 @@
+asset_id,record_id,record_type,export_row_present,approval_reference,reviewed_from,checked_at_utc,opens_without_outgoing_session,result,exception_owner,due_at_utc,next_action
+LAB-WS-01,CHG-104,Change,Yes,Client archive / CHG-104 / approval,Client records reviewer account,2026-12-14T14:00:00Z,Yes,Verified,,,Keep the approval reference with the exported change record.
+LAB-WS-02,EXC-209,Exception,Yes,Outgoing RMM / EXC-209 / approval,Client records reviewer account,2026-12-14T14:05:00Z,No,Open,Client records owner,2026-12-15T15:00:00Z,Obtain an authorized copy before the old console closes. Retest from the client account.

@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.110.0",
+  "version": "1.111.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -4184,6 +4184,70 @@
           },
           {
             "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "rmm-exit-archived-evidence-sample",
+      "title": "Worked MSP handover evidence access check",
+      "description": "Two fictional endpoint records showing a verified approval and an open exception when approval evidence still depends on the outgoing console.",
+      "path": "templates/rmm-exit-archived-evidence-sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 627,
+      "hash": "sha256:5539175928ed90cb1b523620703e83ed3ec77588e8185700e0b2fe5b31dd2db6",
+      "schema": {
+        "fields": [
+          {
+            "name": "asset_id",
+            "type": "string"
+          },
+          {
+            "name": "record_id",
+            "type": "string"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "export_row_present",
+            "type": "string"
+          },
+          {
+            "name": "approval_reference",
+            "type": "string"
+          },
+          {
+            "name": "reviewed_from",
+            "type": "string"
+          },
+          {
+            "name": "checked_at_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "opens_without_outgoing_session",
+            "type": "string"
+          },
+          {
+            "name": "result",
+            "type": "string"
+          },
+          {
+            "name": "exception_owner",
+            "type": "string"
+          },
+          {
+            "name": "due_at_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "next_action",
             "type": "string"
           }
         ]
