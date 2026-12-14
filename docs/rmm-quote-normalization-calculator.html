@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T05:06:40Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T06:07:36Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -52,7 +52,7 @@
     <p id="genticflow-example-context" class="hint" hidden>These monthly USD examples compare 50 devices and two technicians. GenticFlow Smart starts at $55 before model fees. Put the separate provider cost in <strong>Other required monthly fees</strong>. The $14 preset is a break-even example. Enter a new vendor rate if the endpoint count changes because volume bands vary. Nizlo Core uses a $59 base and one $10 additional technician. Compare the <strong>Annualized recurring</strong> result for a 12-month projection at the same rates. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#genticflow-ai-usage-quote">Review the scope and published rates</a>.</p>
     <p id="licensed-staff-example-context" class="hint" hidden>This example models 50 devices, two RMM technicians, and 40 licensed staff. Other required monthly fees include $51.60 at $1.29 per licensed user. If the staff count or quote changes, recalculate that fee and update it separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#licensed-users-vs-workspaces">See the billing assumptions</a>.</p>
     <p id="retained-tools-example-context" class="hint" hidden>These USD examples start with a 50-device, two-technician scenario. Confirm the actual Naverisk quote and included coverage. The $41 retained-tool cost on the Core side is the amount that brings the modeled totals to parity. Replace it with your own recurring costs and add implementation fees separately. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#naverisk-retained-tools">See the price assumptions</a>.</p>
-    <p id="quoted-minimum-example-context" class="hint" hidden>This example starts with 50 managed devices and a 150-device billing minimum. Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
+    <p id="quoted-minimum-example-context" class="hint" hidden><span id="quoted-minimum-example-count">This example starts with 50 managed devices and a 150-device billing minimum.</span> Confirm both quantities, enter your written quote's endpoint rate and currency, then add any other charges. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#superops-endpoint-minimum">See the comparison assumptions</a>.</p>
     <p id="syncro-solo-example-context" class="hint" hidden>These USD examples start with one technician and 150 endpoints. Change the count to 165 if fifteen servers are in addition to the 150, then compare monthly and annualized recurring costs. The month-to-month example shows a one-month commitment and projects a full year at the same rate. The annual example assumes twelve monthly invoices. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-msp-monthly-invoice-vs-annual-term">Review the billing terms and source</a>.</p>
     <p id="nizlo-core-solo-annual-context" class="hint" hidden>This Nizlo Core quote starts with 150 managed devices and one technician. The $590 fee is paid annually upfront. The displayed monthly equivalent is for comparison. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#solo-annual-rmm-invoice">Compare the first invoice and 12-month totals</a>.</p>
     <p id="mixed-fleet-example-context" class="hint" hidden>These USD examples compare Level's monthly peak device pricing with two monthly Syncro Core seats. Include servers in the managed count. Add the cost of any tools you would keep and compare the resulting totals. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even">See the published rates and assumptions</a>.</p>
@@ -356,6 +356,12 @@ const netlockCloudExamples = new Map([
     "endpoint-rate": 0.60, "endpoint-rate-period": "year", "term": 12,
   }],
 ]);
+const quotedMinimumExample = {
+  ...endpointMinimumExample,
+  "endpoints": 50, "technicians": 2, "included-techs": 2,
+  "minimum-paid-endpoints": 150, "endpoint-rate": "",
+};
+
 const examples = new Map([
   ...fxBudgetExamples,
   ...netlockCloudExamples,
@@ -403,11 +409,8 @@ const examples = new Map([
   ["endpoint-minimum", endpointMinimumExample],
   ["addon-on-managed-devices", { ...endpointMinimumExample, "addon-endpoint": 0.6 }],
   ["addon-on-committed-devices", { ...endpointMinimumExample, "addon-flat": 60 }],
-  ["quoted-endpoint-minimum", {
-    ...endpointMinimumExample,
-    "endpoints": 50, "technicians": 2, "included-techs": 2,
-    "minimum-paid-endpoints": 150, "endpoint-rate": "",
-  }],
+  ["quoted-endpoint-minimum", quotedMinimumExample],
+  ["quoted-minimum-165-endpoints", { ...quotedMinimumExample, "endpoints": 165 }],
   ["before-growth", { ...endpointMinimumExample, "endpoints": 80 }],
   ["after-growth", { ...endpointMinimumExample, "endpoints": 125 }],
   ["held-commitment", { ...endpointMinimumExample, "endpoints": 80, "minimum-paid-endpoints": 125 }],
@@ -460,7 +463,8 @@ const isRetainedToolExample = retainedToolExamples.has(exampleName);
 const isLicensedStaffExample = exampleName === "core-with-licensed-staff-tool";
 const isStandaloneBackupExample = exampleName === "standalone-backup-8";
 const isSuiteBackupExample = exampleName === "suite-backup-8";
-const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum";
+const isMixedQuoteMinimumExample = exampleName === "quoted-minimum-165-endpoints";
+const isQuotedMinimumExample = exampleName === "quoted-endpoint-minimum" || isMixedQuoteMinimumExample;
 const isMixedFleetExample = mixedFleetExamples.has(exampleName);
 const isQuoteCeilingExample = exampleName === "first-year-quote-ceiling-50";
 const isHeliosTierExample = heliosTierExamples.has(exampleName);
@@ -523,6 +527,10 @@ document.getElementById("backup-example-context").hidden = !isStandaloneBackupEx
 document.getElementById("suite-backup-context").hidden = !isSuiteBackupExample;
 document.getElementById("suite-backup-field").hidden = !isSuiteBackupExample;
 document.getElementById("quoted-minimum-example-context").hidden = !isQuotedMinimumExample;
+if (isMixedQuoteMinimumExample) {
+  document.getElementById("quoted-minimum-example-count").textContent =
+    "This example counts 145 agent-equipped devices plus 20 monitored network devices as 165 endpoints, above the 150-endpoint minimum.";
+}
 document.getElementById("syncro-solo-example-context").hidden = !isSyncroSoloExample;
 document.getElementById("nizlo-core-solo-annual-context").hidden = !isNizloCoreSoloAnnual;
 document.getElementById("mixed-fleet-example-context").hidden = !isMixedFleetExample;
