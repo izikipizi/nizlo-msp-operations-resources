@@ -6,11 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T06:07:36Z</updated>
+  <updated>2026-12-14T06:14:05Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Cennik Nizlo RMM w USD i budżet w PLN</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</id>
+    <link hreflang="pl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_cennik_pl#kalkulator-pln" />
+    <updated>2026-12-14T06:14:05Z</updated>
+    <category term="RMM pricing" />
+    <category term="pl" />
+    <summary>Porównaj koszty dla dwóch techników przy płatności miesięcznej i rocznej. Przelicz przykładowy budżet na PLN i poznaj warunki 14-dniowej wersji próbnej.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -766,15 +775,6 @@
     <updated>2026-12-09T09:53:45Z</updated>
     <category term="RMM" /><category term="Windows" /><category term="pilot acceptance" />
     <summary>IT Automation Week covered evaluating a Windows-first RMM on one authorized endpoint. The free companion walks through three possible first check-in results. Continue after the correct device reports, hold when check-in is missing, and resolve an identity mismatch before running the first job.</summary>
-  </entry>
-  <entry>
-    <title>Cennik Nizlo RMM w USD i budżet w PLN</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</id>
-    <link hreflang="pl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_cennik_pl#budzet-dwoch-technikow" />
-    <updated>2026-12-09T07:52:11Z</updated>
-    <category term="RMM pricing" />
-    <category term="pl" />
-    <summary>Porównaj koszty dla dwóch techników przy płatności miesięcznej i rocznej. Przelicz przykładowy budżet na PLN i poznaj warunki 14-dniowej wersji próbnej.</summary>
   </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>

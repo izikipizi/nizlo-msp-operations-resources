@@ -27,7 +27,7 @@
     "headline": "Cennik Nizlo RMM w USD i przykład budżetu w PLN",
     "inLanguage": "pl",
     "datePublished": "2026-12-09",
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-14T06:14:05Z",
     "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html",
     "author": {"@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/"},
     "publisher": {"@type": "Organization", "name": "Nizlo"}
@@ -51,6 +51,12 @@
     th,td {padding:.65rem;border-bottom:1px solid #21424c}
     caption {text-align:left;margin-bottom:.5rem;color:#abc2c8}
     .button {display:inline-block;background:#1dc6c7;color:#03282d;font-weight:750;padding:.65rem .9rem;border-radius:.65rem;text-decoration:none}
+    .budget-form {display:flex;flex-wrap:wrap;align-items:end;gap:.6rem;margin:1rem 0}
+    .budget-form[hidden] {display:none}
+    .budget-form label {display:grid;gap:.2rem}
+    .budget-form input {width:12rem;max-width:100%;padding:.55rem .65rem;border:1px solid #46606a;border-radius:.45rem;background:#102830;color:inherit;font:inherit}
+    .budget-form button {border:0;cursor:pointer;font:inherit;font-weight:750}
+    .budget-form :focus-visible {outline:3px solid #8be7e4;outline-offset:4px}
     footer {border-block-start:1px solid #21424c;color:#abc2c8;margin-top:2rem}
   </style>
 </head>
@@ -71,14 +77,32 @@
         <table>
           <caption>Jeden obszar roboczy i dwa konta techników, kwoty w USD</caption>
           <thead><tr><th scope="col">Plan</th><th scope="col">Jedna faktura miesięczna</th><th scope="col">12 faktur miesięcznych</th><th scope="col">Jedna płatność roczna</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Core</th><td>69 USD</td><td>828 USD</td><td>690 USD</td></tr>
-            <tr><th scope="row">Scale</th><td>89 USD</td><td>1 068 USD</td><td>890 USD</td></tr>
+          <tbody id="budzet-usd">
+            <tr><th scope="row">Core</th><td data-usd="69">69 USD</td><td data-usd="828">828 USD</td><td data-usd="690">690 USD</td></tr>
+            <tr><th scope="row">Scale</th><td data-usd="89">89 USD</td><td data-usd="1068">1 068 USD</td><td data-usd="890">890 USD</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Przy założonym kursie <strong>3,90 PLN za 1 USD</strong> Core kosztowałby około <strong>269,10 PLN za jedną fakturę miesięczną</strong> lub <strong>2 691 PLN przy jednej płatności rocznej</strong>. Dwanaście osobnych faktur przy tym samym kursie wyniosłoby 3 229,20 PLN. Jest to przykład planowania budżetu. Podstaw kurs stosowany przez bank lub operatora płatności i dolicz ewentualne opłaty oraz podatki.</p>
-      <p>W rocznym wariancie 224,25 PLN to średni koszt miesięczny przy przyjętym kursie. W planie wydatków zapisz pełną kwotę w miesiącu płatności. Przy innym składzie zespołu <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=core-2-technicians&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_cennik_pl&amp;utm_content=core_two_technicians#calculator-form" hreflang="en">zmień liczbę techników w kalkulatorze USD</a> i przelicz wynik według własnego kursu.</p>
+      <h3 id="kalkulator-pln">Szacunkowy koszt w PLN</h3>
+      <p id="kurs-pomoc">Podaj kurs banku lub operatora płatności. Domyślny kurs 3,90 służy jako przykład. Nizlo wystawia faktury w USD. Szacunek pomija opłaty i podatki.</p>
+      <form class="budget-form" id="kurs-formularz" hidden>
+        <label>Kurs PLN za 1 USD
+          <input id="kurs-pln" name="kurs" type="text" inputmode="decimal" value="3,90" aria-describedby="kurs-pomoc kurs-status" required />
+        </label>
+        <button class="button" type="submit">Przelicz budżet</button>
+      </form>
+      <p id="kurs-status" role="status" hidden></p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="kalkulator-pln">
+        <table>
+          <caption>Szacunek w PLN przy kursie <span id="kurs-wynik">3,90</span></caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Jedna faktura miesięczna</th><th scope="col">12 faktur miesięcznych</th><th scope="col">Jedna płatność roczna</th></tr></thead>
+          <tbody id="budzet-pln">
+            <tr><th scope="row">Core</th><td>269,10 PLN</td><td>3 229,20 PLN</td><td>2 691,00 PLN</td></tr>
+            <tr><th scope="row">Scale</th><td>347,10 PLN</td><td>4 165,20 PLN</td><td>3 471,00 PLN</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Przy rozliczeniu rocznym zapisz pełną kwotę w miesiącu płatności. Przy innym składzie zespołu <a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=core-2-technicians&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_cennik_pl&amp;utm_content=core_two_technicians#calculator-form" hreflang="en">zmień liczbę techników w kalkulatorze USD</a> i przelicz wynik według własnego kursu.</p>
     </section>
     <section aria-labelledby="proba-rmm">
       <h2 id="proba-rmm">Jak przygotować 14-dniową wersję próbną</h2>
@@ -87,7 +111,39 @@
       <p><a class="button" data-trial-campaign href="https://app.nizlo.com/signup?plan=scale&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_cennik_pl&amp;utm_content=trial_signup" hreflang="en">Rozpocznij wersję próbną Scale</a> · <a data-trial-campaign href="https://nizlo.com/solutions/rmm-free-trial?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_cennik_pl&amp;utm_content=trial_guide" hreflang="en">Zobacz instrukcję pierwszej instalacji</a></p>
     </section>
   </main>
-  <footer><div class="wrap">Materiał przygotowany przez Nizlo · Aktualizacja 9 grudnia 2026 r.</div></footer>
+  <footer><div class="wrap">Materiał przygotowany przez Nizlo · Aktualizacja 14 grudnia 2026 r.</div></footer>
+  <script>
+    const budgetForm = document.getElementById("kurs-formularz");
+    const rateInput = document.getElementById("kurs-pln");
+    const rateStatus = document.getElementById("kurs-status");
+    const rateCaption = document.getElementById("kurs-wynik");
+    const usdValues = Array.from(document.querySelectorAll("#budzet-usd td"), (cell) => Number(cell.dataset.usd));
+    const plnCells = document.querySelectorAll("#budzet-pln td");
+    const formatCurrency = new Intl.NumberFormat("pl-PL", {
+      style: "currency", currency: "PLN", currencyDisplay: "code",
+    });
+    const formatRate = new Intl.NumberFormat("pl-PL", {
+      minimumFractionDigits: 2, maximumFractionDigits: 10,
+    });
+
+    budgetForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const input = rateInput.value.trim();
+      const rate = /^\d+(?:[,.]\d{1,10})?$/.test(input) ? Number(input.replace(",", ".")) : NaN;
+      const converted = usdValues.map((value) => value * rate);
+      const invalid = !(rate > 0) || !converted.every(Number.isFinite);
+      rateInput.setAttribute("aria-invalid", String(invalid));
+      rateStatus.hidden = false;
+      if (invalid) {
+        rateStatus.textContent = "Wpisz dodatni kurs, na przykład 3,90.";
+        return;
+      }
+      rateCaption.textContent = formatRate.format(rate);
+      converted.forEach((value, index) => plnCells[index].textContent = formatCurrency.format(value));
+      rateStatus.textContent = "Budżet w PLN został przeliczony.";
+    });
+    budgetForm.hidden = false;
+  </script>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
