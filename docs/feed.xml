@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T17:37:26Z</updated>
+  <updated>2026-12-14T17:42:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -76,7 +76,7 @@
     <link rel="related" title="Check the last invoice for seasonal technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=last_invoice#seasonal-seat-last-invoice" />
     <link rel="related" title="Find the extra OptiTune device-month break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=optitune_billing_term&amp;utm_content=seasonal_break_even#optitune-seasonal-device-break-even" />
     <link rel="related" title="Compare Denwen Essentials and Professional at 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=fifty_endpoint_terms#denwen-professional-fifty-endpoints" />
-    <updated>2026-12-14T17:37:26Z</updated>
+    <updated>2026-12-14T17:42:41Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -93,6 +93,7 @@
     <link rel="related" title="Count licenses for servers that are managed and monitored" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_central_server_licenses#manageengine-rmm-central-server-license-count" />
     <link rel="related" title="Apply the RMM minimum before adding a separate PSA" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=separate_psa_minimum#sherpadesk-ninjaone-small-fleet" />
     <link rel="related" title="Compare RMMZit self-hosting and hosted RMM costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmmzit_hosting_cost#rmmzit-vs-hosted-rmm-cost" />
+    <link rel="related" title="Compare ManageEngine MSP Enterprise hosting costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=manageengine_msp_hosting#manageengine-msp-enterprise-hosting-cost" />
   </entry>
   <entry>
     <title>RMM trial-to-paid rollout decision checklist</title>
