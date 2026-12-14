@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-13T18:28:54Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T02:36:03Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -128,6 +128,12 @@
     <p>Use the <a data-trial-campaign href="rmm-vs-psa-software.html#month-end-report-reconciliation">same closed-month invoice and report</a> to measure how long both workflows take. Replace the sample PSA price and labor with your own numbers, confirm the plan covers the required workflows, and enter transition costs separately.</p>
   </section>
 
+  <section class="formula" aria-labelledby="first-client-tool-cost">
+    <h2 id="first-client-tool-cost">What does a free RMM stack cost for your first client?</h2>
+    <p><a data-trial-campaign href="?example=first-client-tool-cost#comparison-heading">Load the 10-endpoint, one-technician example</a>. Both stacks use the same ticketing setup. The free-license stack takes two hours a month to maintain. The $59/month stack takes half an hour. At $45 an hour, the total is $90/month for the first stack and $81.50/month for the second. These are assumptions to replace with your own figures.</p>
+    <p>With $180 in one-time migration work, switching costs $1,158 in year one versus $1,080 for staying. The $8.50 monthly saving covers migration in month 22. Track actual time for updates, health checks and support tasks during the pilot before taking the lower monthly figure into a client quote.</p>
+    <p>Before enrolling your first client, keep the inventory, site map and procedures somewhere you can export. Test how you would remove one agent and enroll one device in a replacement system. Include the measured handoff time in the migration estimate.</p>
+  </section>
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
     <p><a data-trial-campaign href="?example=renewal-payback#comparison-heading">Load the 200-endpoint renewal example</a>. In this illustration, the current stack costs $700 a month, including $200 for ticketing. The proposed RMM and ticketing bundle costs $520 a month, plus $110 for a separate patching tool. Both options assume the same ongoing admin time, which is excluded from this example.</p>
@@ -183,7 +189,7 @@
     <p><a data-trial-campaign href="rmm-vs-psa-software.html">Separate RMM and PSA responsibilities</a><br />Map functional ownership before treating two products as substitutes.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 13, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","technicians","laborRate","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
@@ -198,6 +204,12 @@ const money = value => new Intl.NumberFormat("en-US", {
 
 const exampleKey = new URLSearchParams(window.location.search).get("example");
 const examples = new Map([
+  ["first-client-tool-cost", {
+    currency: "USD",
+    scope: { endpoints: 10, technicians: 1, laborRate: 45 },
+    a: { Name: "Illustrative free-license stack", Hours: 2 },
+    b: { Name: "Illustrative paid stack", Base: 59, Hours: 0.5, OneTime: 180 },
+  }],
   ["eight-tech-month-end", {
     currency: "USD",
     scope: { endpoints: 1000, technicians: 8, laborRate: 75 },
