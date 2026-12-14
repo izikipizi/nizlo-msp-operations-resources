@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T03:45:46Z",
+        "dateModified": "2026-12-14T06:03:28Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -569,6 +569,22 @@ Yearly: USD 690.00
       <h3 id="breeze-cloud-billable-devices">Breeze Cloud pricing for a 50-device site</h3>
       <p>For a site with 45 workstations and servers running the Breeze agent plus five switches or access points, the <a href="https://www.breezermm.com/pricing/">Breeze Cloud pricing page</a> counts 45 billable devices. At a steady count below 50, the published monthly subtotal is <strong>$199</strong>. If five more agent-equipped workstations bring the prior 30-day average to 50, the subtotal is <strong>$200</strong> at $4 per device. Ask how the vendor handles an average that falls between whole numbers before budgeting a month with device changes.</p>
       <p>Breeze Cloud includes its PSA and unlimited technicians. For two technicians, <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=breeze_cloud_pricing&amp;utm_content=two_technician_example">Nizlo Core is $69 per month and Scale is $89</a> on monthly billing. If you need a separate PSA or network-device monitoring alongside Nizlo, add those costs before comparing. Breeze also publishes a no-license-fee self-hosted option, which still requires hosting and maintenance. Exclude tax, annual prepayment, and optional services from the example. Rates checked December 7, 2026.</p>
+
+      <h3 id="breeze-cloud-vs-self-hosted-support">Breeze Cloud vs. self-hosted at 150 billable devices</h3>
+      <p>At a steady 30-day average of 150 installed agents, <a href="https://www.breezermm.com/pricing/">Breeze Cloud's published $4 per-device rate</a> gives a $600 monthly invoice and $7,200 across 12 months. The optional 10% annual prepayment brings that to <strong>$6,480 upfront</strong>. Use the count of agent-equipped workstations and servers. Switches and access points monitored without an agent are outside that billing count.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Annual self-hosting budget that matches the $6,480 prepaid Cloud example</caption>
+          <thead><tr><th scope="col">Self-hosted option</th><th scope="col">Annual Breeze support fee</th><th scope="col">Budget left for running it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Operate independently</th><td>$0</td><td>$6,480</td></tr>
+            <tr><th scope="row">Standard support</th><td>$2,000</td><td>$4,480</td></tr>
+            <tr><th scope="row">Priority support</th><td>$6,000</td><td>$480</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Use the remaining budget for infrastructure, backup and restore testing, operator time, upgrades, and any separate coverage the MSP needs. With Standard, $4,480 a year is about $373 a month before your self-hosted cost matches the Cloud subtotal. The vendor lists next-business-day first replies for both support tiers and excludes after-hours response and work on your server. Name the person who owns recovery when the service fails outside those hours. Add required storage, AI usage, and other separately charged services to the option that incurs them. Rates checked December 14, 2026, in USD before tax.</p>
+      <p>Put the support invoice and operating costs on separate lines in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#quote-example">RMM quote worksheet</a>. Use the <a data-trial-campaign href="msp-client-onboarding-raci-matrix.html#shift-change-ownership-test">shift-change drill</a> to verify your handoff to the person responsible for unresolved work.</p>
 
       <h3 id="openframe-hosted-vs-self-hosted-cost">OpenFrame pricing: hosted quotes and self-hosted operating costs</h3>
       <p><a href="https://www.flamingo.run/pricing">Flamingo’s pricing page</a> describes hosted billing using the average number of managed devices per month. For a 30-day example, 150 devices for 15 days and 165 devices for 15 days average 157.5 devices. Ask Flamingo to confirm what counts as managed, how partial days and rounding work, and the exact rate for the quoted package. Use the vendor’s confirmed billable count and rate for your budget.</p>
