@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T02:39:16Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-14T17:02:42Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -44,11 +44,13 @@
     <h2 id="shared-heading">Shared operating assumptions</h2>
     <p class="hint">Use the same managed scope and loaded labor rate for both stacks. Currency changes the display only. Enter all amounts in the selected currency.</p>
     <p class="hint">Comparing a renewal quote? <a href="#renewal-one-month-overlap">See how one month of double billing affects payback.</a></p>
+    <p class="hint">Replacing a staffed help desk? <a href="#staffed-help-desk-cost">Compare the same coverage at different ticket volumes.</a></p>
     <div class="global">
       <div class="field"><label for="currency">Quote currency</label><select id="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></div>
       <div class="field"><label for="endpoints">Managed endpoints<span class="sub">Devices in the priced scope</span></label><input id="endpoints" type="number" min="0" step="1" value="800" /></div>
       <div class="field"><label for="technicians">Technicians<span class="sub">Total seats each stack must cover</span></label><input id="technicians" type="number" min="0" step="1" value="10" /></div>
       <div class="field"><label for="laborRate">Loaded labor rate / hour<span class="sub">Wage, burden, and overhead</span></label><input id="laborRate" type="number" min="0" step="1" value="55" /></div>
+      <div class="field"><label for="tickets">Covered tickets / month<span class="sub">Use the same eligible ticket count for both quotes</span></label><input id="tickets" type="number" min="0" step="1" value="0" /></div>
     </div>
   </section>
 
@@ -62,8 +64,10 @@
         <div class="field"><label for="aIncluded">Technicians included in base fee</label><input id="aIncluded" type="number" min="0" step="1" value="0" /></div>
         <div class="field"><label for="aTechnician">Per additional technician / month</label><input id="aTechnician" type="number" min="0" step="0.01" value="0" /></div>
         <div class="field"><label for="aTicketing">Ticketing or PSA / month</label><input id="aTicketing" type="number" min="0" step="0.01" value="0" /></div>
+        <div class="field"><label for="aService">Staffed help desk base / month</label><input id="aService" type="number" min="0" step="0.01" value="0" /></div>
+        <div class="field"><label for="aTicketRate">Staffed help desk rate / ticket</label><input id="aTicketRate" type="number" min="0" step="0.01" value="0" /></div>
         <div class="field"><label for="aAddons">Required add-ons / month</label><input id="aAddons" type="number" min="0" step="0.01" value="0" /></div>
-        <div class="field"><label for="aHours">Admin and integration hours / month</label><input id="aHours" type="number" min="0" step="0.25" value="12" /></div>
+        <div class="field"><label for="aHours">Admin, integration and escalation hours / month</label><input id="aHours" type="number" min="0" step="0.25" value="12" /></div>
         <div class="field"><label for="aOneTime">Implementation and migration</label><input id="aOneTime" type="number" min="0" step="0.01" value="5000" /></div>
       </div>
       <div class="results" id="aResults"></div>
@@ -78,8 +82,10 @@
         <div class="field"><label for="bIncluded">Technicians included in base fee</label><input id="bIncluded" type="number" min="0" step="1" value="0" /></div>
         <div class="field"><label for="bTechnician">Per additional technician / month</label><input id="bTechnician" type="number" min="0" step="0.01" value="129" /></div>
         <div class="field"><label for="bTicketing">Ticketing or PSA / month</label><input id="bTicketing" type="number" min="0" step="0.01" value="300" /></div>
+        <div class="field"><label for="bService">Staffed help desk base / month</label><input id="bService" type="number" min="0" step="0.01" value="0" /></div>
+        <div class="field"><label for="bTicketRate">Staffed help desk rate / ticket</label><input id="bTicketRate" type="number" min="0" step="0.01" value="0" /></div>
         <div class="field"><label for="bAddons">Required add-ons / month</label><input id="bAddons" type="number" min="0" step="0.01" value="150" /></div>
-        <div class="field"><label for="bHours">Admin and integration hours / month</label><input id="bHours" type="number" min="0" step="0.25" value="8" /></div>
+        <div class="field"><label for="bHours">Admin, integration and escalation hours / month</label><input id="bHours" type="number" min="0" step="0.25" value="8" /></div>
         <div class="field"><label for="bOneTime">Implementation and migration</label><input id="bOneTime" type="number" min="0" step="0.01" value="7500" /></div>
       </div>
       <div class="results" id="bResults"></div>
@@ -101,10 +107,18 @@
     <p><code>Billable technician seats = max(0, total technicians − included technicians)</code></p>
     <p><code>Recurring software = base + (endpoints × endpoint rate) + (billable seats × technician rate) + ticketing/PSA + add-ons</code></p>
     <p><code>Recurring labor = monthly admin/integration hours × loaded hourly rate</code></p>
-    <p><code>Complete monthly operating cost = recurring software + recurring labor</code></p>
+    <p><code>Staffed help desk = monthly service base + (covered tickets × ticket rate)</code></p>
+    <p><code>Complete monthly operating cost = recurring software + staffed help desk + recurring labor</code></p>
     <p><code>First-year total = (complete monthly operating cost × 12) + one-time implementation/migration</code></p>
     <p><code>36-month total = (complete monthly operating cost × 36) + one-time implementation/migration</code></p>
     <p><code>Payback month = extra one-time cost ÷ monthly savings, rounded up to the next full billing month</code>. Enter any overlap or remaining contract charges in the one-time amount if they are outside the recurring cost.</p>
+  </section>
+
+  <section class="formula" aria-labelledby="staffed-help-desk-cost">
+    <h2 id="staffed-help-desk-cost">Compare a staffed help desk retainer with per-ticket pricing</h2>
+    <p><a href="?example=help-desk-coverage#comparison-heading">Load the 240-ticket example</a>. Both quotes assume the same intake channels, support hours, tier coverage, and $320 in RMM and PSA subscriptions. The illustrative per-ticket quote charges $12 per ticket and leaves six escalation hours with the MSP. The illustrative retainer costs $2,600 a month and leaves 12 hours with the MSP. Enter those hours at the same loaded rate of $65.</p>
+    <p>At 240 tickets the totals are <strong>$3,590 per month</strong> for per-ticket coverage and <strong>$3,700</strong> for the retainer. With $500 and $350 in one-time costs respectively, the per-ticket option recovers its extra setup cost in month two. Change the ticket count to 250 and the retainer becomes $10 cheaper per month. These are fictional quotes. Replace the retained hours, service fees, and setup costs with your own estimates.</p>
+    <p>Confirm whether each quote charges for reopened tickets, includes a minimum or allowance, or bills after-hours work separately. For a tiered quote, enter the total service fee for the volume you are testing as the monthly base and leave the ticket rate at zero. Record vendor fees separately from time your own team still spends on escalations. Before switching, <a href="msp-service-desk-diagnostic-handoff-checklist.html#kaseya-help-desk-service-handoff">rehearse the receiving queue and fallback shift</a>.</p>
   </section>
 
   <section class="formula" aria-labelledby="included-seats-heading">
@@ -192,7 +206,7 @@
 </main>
 <footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
-const ids=["endpoints","technicians","laborRate","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bAddons","bHours","bOneTime"];
+const ids=["endpoints","technicians","laborRate","tickets","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aService","aTicketRate","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bService","bTicketRate","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
 const number=id=>Math.max(0,Number.parseFloat(el[id].value)||0);
 const currencyField = document.getElementById("currency");
@@ -247,13 +261,19 @@ const examples = new Map([
     a: { Name: "Current stack", Endpoint: 2.5, Ticketing: 200 },
     b: { Name: "Proposed bundle with separate patching", Base: 520, Addons: 110, OneTime: 1050 },
   }],
+  ["help-desk-coverage", {
+    currency: "USD",
+    scope: { endpoints: 250, technicians: 4, laborRate: 65, tickets: 240 },
+    a: { Name: "Illustrative per-ticket coverage", Base: 200, Ticketing: 120, TicketRate: 12, Hours: 6, OneTime: 500 },
+    b: { Name: "Illustrative fixed retainer", Base: 200, Ticketing: 120, Service: 2600, Hours: 12, OneTime: 350 },
+  }],
 ]);
 const example = examples.get(exampleKey);
 if (example) {
   currencyField.value = example.currency;
   for (const [id, value] of Object.entries(example.scope)) el[id].value = String(value);
   for (const prefix of ["a", "b"]) {
-    for (const field of ["Name", "Base", "Endpoint", "Included", "Technician", "Ticketing", "Addons", "Hours", "OneTime"]) {
+    for (const field of ["Name", "Base", "Endpoint", "Included", "Technician", "Ticketing", "Service", "TicketRate", "Addons", "Hours", "OneTime"]) {
       el[prefix + field].value = String(example[prefix][field] ?? 0);
     }
   }
@@ -265,11 +285,12 @@ function calculate(prefix){
   const billableTechnicians = Math.max(0, Math.floor(technicians) - includedTechnicians);
   const technicianCost = billableTechnicians * number(prefix + "Technician");
   const software=number(prefix+"Base")+endpoints*number(prefix+"Endpoint")+technicianCost+number(prefix+"Ticketing")+number(prefix+"Addons");
-  const labor=number(prefix+"Hours")*laborRate,monthly=software+labor,oneTime=number(prefix+"OneTime");
-  return{name,software,labor,monthly,annual:monthly*12,firstYear:monthly*12+oneTime,threeYear:monthly*36+oneTime,perEndpoint:endpoints?monthly/endpoints:0,perTechnician:technicians?monthly/technicians:0,oneTime,includedTechnicians,billableTechnicians};
+  const service = number(prefix + "Service") + Math.floor(number("tickets")) * number(prefix + "TicketRate");
+  const labor=number(prefix+"Hours")*laborRate,monthly=software+service+labor,oneTime=number(prefix+"OneTime");
+  return{name,software,service,labor,monthly,annual:monthly*12,firstYear:monthly*12+oneTime,threeYear:monthly*36+oneTime,perEndpoint:endpoints?monthly/endpoints:0,perTechnician:technicians?monthly/technicians:0,oneTime,includedTechnicians,billableTechnicians};
 }
 function cards(result){return [
-  ["Billable technician seats",result.billableTechnicians],["Software / month",money(result.software)],["Operating labor / month",money(result.labor)],["Complete monthly cost",money(result.monthly)],["Annual run rate",money(result.annual)],
+  ["Billable technician seats",result.billableTechnicians],["Software / month",money(result.software)],["Staffed help desk / month",money(result.service)],["Operating labor / month",money(result.labor)],["Complete monthly cost",money(result.monthly)],["Annual run rate",money(result.annual)],
   ["First-year total",money(result.firstYear)],["36-month total",money(result.threeYear)],["Per endpoint / month",money(result.perEndpoint)],["Per technician / month",money(result.perTechnician)]
 ].map(([label,value])=>`<div class="result"><span>${label}</span><strong>${value}</strong></div>`).join("")}
 let latest;
@@ -306,8 +327,8 @@ function update(){
     return card;
   }));
 }
-function summary(){const {a,b}=latest;return `RMM + ticketing stack cost comparison\nScope: ${number("endpoints")} endpoints, ${number("technicians")} technicians, ${money(number("laborRate"))}/hour loaded labor\n\n${a.name}\nSoftware/month: ${money(a.software)}\nLabor/month: ${money(a.labor)}\nComplete monthly: ${money(a.monthly)}\nFirst year: ${money(a.firstYear)}\n36 months: ${money(a.threeYear)}\n\n${b.name}\nSoftware/month: ${money(b.software)}\nLabor/month: ${money(b.labor)}\nComplete monthly: ${money(b.monthly)}\nFirst year: ${money(b.firstYear)}\n36 months: ${money(b.threeYear)}\n\nPayback on the lower monthly stack: ${payback(a, b)}\n\nArithmetic only; verify scope, feature fit, pilot evidence, and written terms.`}
-function csv(){const {a,b}=latest;const rows=[["Metric",a.name,b.name],["Currency",currency(),currency()],["Managed endpoints",number("endpoints"),number("endpoints")],["Technicians",number("technicians"),number("technicians")],["Technicians included in base fee",a.includedTechnicians,b.includedTechnicians],["Billable technician seats",a.billableTechnicians,b.billableTechnicians],["Recurring software monthly",a.software,b.software],["Operating labor monthly",a.labor,b.labor],["Complete monthly operating cost",a.monthly,b.monthly],["Annual run rate",a.annual,b.annual],["One-time implementation and migration",a.oneTime,b.oneTime],["First-year total",a.firstYear,b.firstYear],["36-month total",a.threeYear,b.threeYear],["Effective cost per endpoint monthly",a.perEndpoint,b.perEndpoint],["Effective cost per technician monthly",a.perTechnician,b.perTechnician]];return rows.map(row=>row.map(value=>`"${String(value).replaceAll('"','""')}"`).join(",")).join("\r\n")}
+function summary(){const {a,b}=latest;return `RMM + ticketing stack cost comparison\nScope: ${number("endpoints")} endpoints, ${number("technicians")} technicians, ${money(number("laborRate"))}/hour loaded labor\n\n${a.name}\nSoftware/month: ${money(a.software)}\nStaffed help desk/month: ${money(a.service)}\nLabor/month: ${money(a.labor)}\nComplete monthly: ${money(a.monthly)}\nFirst year: ${money(a.firstYear)}\n36 months: ${money(a.threeYear)}\n\n${b.name}\nSoftware/month: ${money(b.software)}\nStaffed help desk/month: ${money(b.service)}\nLabor/month: ${money(b.labor)}\nComplete monthly: ${money(b.monthly)}\nFirst year: ${money(b.firstYear)}\n36 months: ${money(b.threeYear)}\n\nPayback on the lower monthly stack: ${payback(a, b)}\n\nArithmetic only; verify scope, feature fit, pilot evidence, and written terms.`}
+function csv(){const {a,b}=latest;const rows=[["Metric",a.name,b.name],["Currency",currency(),currency()],["Managed endpoints",number("endpoints"),number("endpoints")],["Technicians",number("technicians"),number("technicians")],["Technicians included in base fee",a.includedTechnicians,b.includedTechnicians],["Billable technician seats",a.billableTechnicians,b.billableTechnicians],["Recurring software monthly",a.software,b.software],["Operating labor monthly",a.labor,b.labor],["Complete monthly operating cost",a.monthly,b.monthly],["Annual run rate",a.annual,b.annual],["One-time implementation and migration",a.oneTime,b.oneTime],["First-year total",a.firstYear,b.firstYear],["36-month total",a.threeYear,b.threeYear],["Effective cost per endpoint monthly",a.perEndpoint,b.perEndpoint],["Effective cost per technician monthly",a.perTechnician,b.perTechnician],["Covered tickets monthly",Math.floor(number("tickets")),Math.floor(number("tickets"))],["Staffed help desk monthly",a.service,b.service]];return rows.map(row=>row.map(value=>`"${String(value).replaceAll('"','""')}"`).join(",")).join("\r\n")}
 document.querySelectorAll("input").forEach(input=>input.addEventListener("input",update));
 currencyField.addEventListener("change", update);
 document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Summary copied."}catch{document.getElementById("status").textContent="Copy was blocked by the browser. Select and copy the visible results instead."}});
