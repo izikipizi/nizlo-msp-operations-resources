@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T12:47:52Z</updated>
+  <updated>2026-12-14T13:02:02Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vs remote desktop software: 8 buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</id>
+    <link rel="related" title="Compare integrated remote access with your existing workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=integrated_support_pilot#integrated-remote-access-pilot" />
+    <link rel="related" title="Keep MeshCentral available during an RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=meshcentral_pilot#meshcentral-rmm-pilot" />
+    <link rel="related" title="Compare the cost of remote access and ongoing monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost#remote-access-stack-cost" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html" />
+    <link rel="related" title="Calculate peak remote-support overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_overlap&amp;utm_content=calculator#session-calculator-title" />
+    <link rel="related" title="Check Windows enrollment before a remote-access pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=windows_pilot_readiness#windows-remote-pilot-readiness" />
+    <updated>2026-12-14T13:02:02Z</updated>
+    <category term="selection" />
+    <category term="remote-desktop" />
+    <category term="comparison" />
+    <summary>Compare the full monthly cost of an RMM and remote-support stack, including the second technician and any remote-support tool you still need.</summary>
+  </entry>
   <entry>
     <title>Free RMM pricing comparison worksheet</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -346,20 +361,6 @@
     <category term="operations" /><category term="remote access" /><category term="remote support" /><category term="troubleshooting" /><category term="RMM" />
     <summary>Use the original trial workspace to check the existing device record. A fresh check-in tells you when to switch from offline-device troubleshooting to diagnosing the technician viewer.</summary>
     <link rel="related" title="Troubleshoot remote access after an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_after_migration#remote-access-after-rmm-migration" />
-  </entry>
-  <entry>
-    <title>RMM vs remote desktop software: 8 buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</id>
-    <link rel="related" title="Compare integrated remote access with your existing workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=integrated_support_pilot#integrated-remote-access-pilot" />
-    <link rel="related" title="Keep MeshCentral available during an RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=meshcentral_pilot#meshcentral-rmm-pilot" />
-    <link rel="related" title="Compare the cost of remote access and ongoing monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=full_stack_cost#remote-access-stack-cost" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html" />
-    <link rel="related" title="Calculate peak remote-support overlap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_overlap&amp;utm_content=calculator#session-calculator-title" />
-    <updated>2026-12-14T10:21:41Z</updated>
-    <category term="selection" />
-    <category term="remote-desktop" />
-    <category term="comparison" />
-    <summary>Compare the full monthly cost of an RMM and remote-support stack, including the second technician and any remote-support tool you still need.</summary>
   </entry>
   <entry>
     <title>Atera-to-Syncro export and migration validation worksheet</title>
