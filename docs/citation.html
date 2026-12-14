@@ -55,7 +55,7 @@
           ]
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-14T02:53:38Z",
+        "dateModified": "2026-12-14T06:41:35Z",
         "version": "1.109.0",
         "isAccessibleForFree": true,
         "inLanguage": "en",
@@ -225,7 +225,7 @@
           <dt id="catalog-download-count">Which Nizlo resource count should a catalog use?</dt>
           <dd>
             The <a href="datapackage.json">Data Package</a> lists the downloadable CSV files. Count distinct <code>resources[].path</code> values. Separate versions of a pricing CSV each count as a download. The <a href="resource-index.json">resource index</a> covers a wider collection that also includes guides and calculators.
-            On December 9, 2026, Data Package version 1.108.0 had 73 unique CSV paths, each checked against its listed size and SHA-256. The resource index had 86 entries. Include the manifest version and check date if you publish a count.
+            On December 14, 2026, Data Package version 1.109.0 had 75 unique CSV paths, each checked against its listed size and SHA-256. The resource index had 87 entries. Include the manifest version and check date if you publish a count.
           </dd>
           <dt id="cite-data-package">Verify a downloaded CSV</dt>
           <dd>
@@ -237,6 +237,13 @@
             walks through the byte-count and hash checks.
           </dd>
         </dl>
+        <div id="package-file-verifier" hidden>
+          <h3 id="verify-a-library-csv">Check a library CSV in your browser</h3>
+          <p>Choose a CSV using its original download name. The checker reads the live manifest and compares the byte count and SHA-256 locally. Your selected file stays in your browser. For older releases, use the pinned manifest above.</p>
+          <label for="package-csv"><strong>Downloaded CSV</strong></label>
+          <input id="package-csv" type="file" accept=".csv,text/csv" aria-describedby="package-csv-result" />
+          <p id="package-csv-result" role="status">Choose an unchanged CSV downloaded from this library.</p>
+        </div>
       </section>
 
       <section class="panel" aria-labelledby="current-product-facts">
@@ -988,6 +995,7 @@
         vendor-created rather than independent research.
       </p>
     </main>
+  <script src="assets/verify-package-csv.js" defer></script>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
