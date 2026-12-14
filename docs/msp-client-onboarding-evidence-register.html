@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-evidence-register.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-14","version":"2026-11-26",
+  "datePublished":"2026-11-02","dateModified":"2026-12-14T20:17:02Z","version":"2026-11-26",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-entered MSP onboarding control review with named ownership, evidence, acceptance criteria, exceptions, and follow-up fields.",
   "keywords":["MSP onboarding checklist","MSP client onboarding checklist","MSP client go-live checklist","MSP service readiness checklist","MSP onboarding checklist template","MSP onboarding questionnaire","MSP onboarding process UK","managed services onboarding template","new client onboarding process","RMM deployment checklist","MSP onboarding evidence"],
@@ -170,6 +170,16 @@
 <li><strong>Close the exception before expanding.</strong> Confirm the sixth laptop reports under its own identity in the right workspace and shows fresh inventory. Update the register with the result and have the pilot owner approve the next group. If the approved scope changes, record the customer's decision and the revised device count.</li>
 </ol>
 <p>For a Nizlo trial, use the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#second-technician-proof">first-day pilot test plan</a> to capture the first device's identity and check-in before enrolling the rest of the pilot.</p>
+</section>
+<section class="register" aria-labelledby="matching-agent-total-missing-device">
+<h2 id="matching-agent-total-missing-device">Find a missing device when the agent count matches the roster</h2>
+<p>In a fictional onboarding, the client approves 24 devices and the RMM console shows 24 records. Twenty-two devices each have one fresh record in the correct site. A rebuilt laptop has two records, and another approved laptop has none. Record <strong>22 of 24 devices verified</strong> until both exceptions are resolved.</p>
+<ol>
+<li><strong>Match the device identities.</strong> Compare asset tags or serial numbers before counting check-ins. Keep both console IDs in the evidence until the service owner verifies which record is current. Check customer, site, policy, and timestamp together.</li>
+<li><strong>Assign two separate exceptions.</strong> The MSP engineer reconciles the rebuilt laptop. The client owner makes the missing laptop available, and the named technician verifies its first check-in. Use the existing <a href="endpoint-inventory-cmdb-template.html">inventory worksheet</a> to record each disposition.</li>
+<li><strong>Approve the next wave using verified devices.</strong> Update ONB-014 after each retest. Keep the next group on hold until the agreed coverage passes or the client approves a reduced scope in writing. Record alert delivery and service desk ownership separately from device coverage.</li>
+</ol>
+<p>Use the <a href="https://www.itserva.com/blog/msp-onboarding-checklist/#tooling-checklist-what-gets-deployed-and-verified">itserva tooling checklist</a> for the surrounding deployment checks, then use the <a href="#go-live-heading">go-live gates</a> to record remaining exceptions.</p>
 </section>
 <section class="register" aria-labelledby="first-checkin-after-onboarding-change">
 <h2 id="first-checkin-after-onboarding-change">Verify a first check-in after an onboarding change</h2>
