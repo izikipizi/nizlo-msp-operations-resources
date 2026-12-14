@@ -6,11 +6,27 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T07:10:49Z</updated>
+  <updated>2026-12-14T07:14:34Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>MSP managed service margin calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link rel="related" title="Check when a free RMM plan will cover the first client" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=free_plan_or_trial#first-client-free-plan-or-trial" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
+    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
+    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
+    <updated>2026-12-14T07:14:34Z</updated>
+    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Decide when to start an RMM trial for the first managed client, budget tool costs before onboarding, and model how many recurring customers cover the workspace. The account example uses one closed month to allocate a shared RMM invoice and compare contribution without counting the invoice twice.</summary>
+  </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
@@ -249,21 +265,6 @@
     <summary>At 500 devices and four technicians, the two sample quotes tie at $600 per month. See why setup fees and staffing changes can reverse the annual comparison, then open both quotes in the free editable calculator.</summary>
     <link rel="related" title="Reproduce the quote from the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=plan_catalog_example#verify-plan-catalog-totals" />
     <link rel="related" title="View the December 9 CSV at its exact Git revision" href="https://github.com/izikipizi/nizlo-msp-operations-resources/blob/6bda34a7747f08a148c309622f825c4a3e240aca/docs/data/public-rmm-pricing-comparison-2026-12-09.csv" />
-  </entry>
-  <entry>
-    <title>MSP managed service margin calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
-    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
-    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
-    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
-    <updated>2026-12-14T06:44:50Z</updated>
-    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>Decide when to start an RMM trial for the first managed client, budget tool costs before onboarding, and model how many recurring customers cover the workspace. The account example uses one closed month to allocate a shared RMM invoice and compare contribution without counting the invoice twice.</summary>
   </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
