@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-14T13:02:02Z",
+        "dateModified": "2026-12-14T19:56:14Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -156,6 +156,9 @@
           <li>Check installer availability for the candidate RMM, then record its first fresh check-in. Test one monitoring alert and confirm that it reaches the intended queue. Assign one tool to each scheduled patch or restart while the agents overlap.</li>
           <li>Test the candidate's remote support separately. Use the normal helpdesk role, confirm the intended device, and check the session record after disconnecting. Keep the current support path available until both sets of checks pass.</li>
         </ol>
+        <h3 id="meshcentral-tactical-rmm-dependency">Which Tactical RMM functions still use MeshCentral?</h3>
+        <p>MeshCentral can run as a standalone remote-support platform. In Tactical RMM, the <a href="https://docs.tacticalrmm.com/mesh_integration/">Take Control desktop action uses MeshCentral</a>. The <a href="https://github.com/amidaware/tacticalrmm/releases/tag/v1.6.1">Tactical RMM 1.6.1 release notes</a> document a native terminal and file browser. Older agents can still use the legacy file browser until updated to the version in the release notes.</p>
+        <p>Before retiring a MeshCentral server, test desktop, terminal, and files separately from an authorized technician account on one pilot device. Record the agent version and the service each action uses. Keep the existing desktop service until the replacement passes the access, disconnect, and audit checks.</p>
         <p><strong>Example.</strong> MeshCentral connects to the pilot PC, but the replacement agent still has no fresh check-in. Record remote support as available through the existing setup and hold the monitoring handoff. Use the <a href="rmm-first-endpoint-activation-troubleshooting-checklist.html#agent-installed-no-check-in">first-check-in checks</a> before moving another device.</p>
       </section>
 
