@@ -6,11 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-14T02:03:25Z</updated>
+  <updated>2026-12-14T02:27:18Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>macOS RMM pilot evaluation matrix</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
+    <link rel="related" title="Verify Mac screen recording after a support helper update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_screen_permission#mac-screen-recording-profile-vs-grant" />
+    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
+    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
+    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
+    <link rel="related" title="Start with a Mac if Windows enrollment has to wait" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
+    <updated>2026-12-14T02:27:18Z</updated>
+    <category term="macOS RMM" />
+    <category term="RMM evaluation" />
+    <category term="MDM" />
+    <summary>Start with an authorized Mac when Windows enrollment is deferred. Test unattended Mac support separately from a request that needs user approval. Verify the endpoint identity, check-in, session result and closure. Includes the 24-control pilot CSV and separate sleep and FileVault restart tests.</summary>
+  </entry>
   <entry>
     <title>RMM quote normalization calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html</id>
@@ -122,25 +142,6 @@
     <category term="template" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
     <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. Worked examples show how to verify why remote access failed and how to retest an alert routed to the wrong queue.</summary>
-  </entry>
-  <entry>
-    <title>macOS RMM pilot evaluation matrix</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
-    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
-    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
-    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
-    <link rel="related" title="Start with a Mac if Windows enrollment has to wait" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
-    <updated>2026-12-14T01:21:00Z</updated>
-    <category term="macOS RMM" />
-    <category term="RMM evaluation" />
-    <category term="MDM" />
-    <summary>Start with an authorized Mac when Windows enrollment is deferred. Test unattended Mac support separately from a request that needs user approval. Verify the endpoint identity, check-in, session result and closure. Includes the 24-control pilot CSV and separate sleep and FileVault restart tests.</summary>
   </entry>
   <entry>
     <title>Compare Windows patch rollout speed at matched checkpoints</title>
