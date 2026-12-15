@@ -6,11 +6,34 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T18:39:08Z</updated>
+  <updated>2026-12-15T18:43:22Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM migration plan template and checklist workbook</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_datto_migration&amp;utm_content=site_move_metric_evidence#datto-site-move-metric-evidence" />
+    <link rel="related" title="Hold offline devices with queued jobs during an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=offline_endpoint_cutover#offline-endpoint-cutover" />
+    <link rel="related" title="Plan a first migration wave within a trial endpoint limit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=pilot_under_trial_cap#pilot-under-trial-cap" />
+    <link rel="related" title="Reconcile devices before the first migration wave" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=device_identity#verify-device-identity" />
+    <link rel="related" title="Estimate alert and script rebuild time in one office" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
+    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
+    <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
+    <link rel="related" title="Schedule an assisted Syncro-to-Atera ticket import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_atera_migration&amp;utm_content=ticket_import_window#syncro-to-atera-ticket-import-window" />
+    <link rel="related" title="Export N-sight RMM devices and checks before switching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_migration&amp;utm_content=inventory_and_checks#n-sight-inventory-and-monitoring-checks" />
+    <link rel="related" title="Reconcile a Datto RMM inventory above the CSV export limit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=datto_migration_inventory&amp;utm_content=device_list_export#datto-device-list-export-reconciliation" />
+    <updated>2026-12-15T18:43:22Z</updated>
+    <category term="migration" />
+    <category term="change-management" />
+    <summary>Check for new Datto RMM metrics after a device changes sites. The example verifies the same device ID, a new sample at the destination and the history retained at the source.</summary>
+  </entry>
   <entry>
     <title>MSP service desk diagnostic handoff checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-service-desk-diagnostic-handoff-checklist.html</id>
@@ -430,28 +453,6 @@
     <category term="pricing" />
     <category term="roi" />
     <summary>Model pricing, migration and ROI, then replace time-savings estimates with measured pilot tasks and account for first-device setup and retained subscriptions.</summary>
-  </entry>
-  <entry>
-    <title>RMM migration plan template and checklist workbook</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_datto_migration&amp;utm_content=site_move_metric_evidence#datto-site-move-metric-evidence" />
-    <link rel="related" title="Hold offline devices with queued jobs during an RMM migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=offline_endpoint_cutover#offline-endpoint-cutover" />
-    <link rel="related" title="Plan a first migration wave within a trial endpoint limit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=pilot_under_trial_cap#pilot-under-trial-cap" />
-    <link rel="related" title="Reconcile devices before the first migration wave" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_plan&amp;utm_content=device_identity#verify-device-identity" />
-    <link rel="related" title="Estimate alert and script rebuild time in one office" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_rebuild_estimate&amp;utm_content=one_office#one-office-rebuild-estimate" />
-    <link rel="related" title="Test a suite handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_suite_handoff#suite-handoff-test" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_two_sites#migrazione-due-sedi" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-migration-workbook.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html#atera-syncro-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_cutover_proof#customer-cutover-update" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
-    <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
-    <link rel="related" title="Schedule an assisted Syncro-to-Atera ticket import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_atera_migration&amp;utm_content=ticket_import_window#syncro-to-atera-ticket-import-window" />
-    <link rel="related" title="Export N-sight RMM devices and checks before switching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_migration&amp;utm_content=inventory_and_checks#n-sight-inventory-and-monitoring-checks" />
-    <updated>2026-12-15T11:18:35Z</updated>
-    <category term="migration" />
-    <category term="change-management" />
-    <summary>Check for new Datto RMM metrics after a device changes sites. The example verifies the same device ID, a new sample at the destination and the history retained at the source.</summary>
   </entry>
 
   <entry>
