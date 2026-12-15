@@ -53,7 +53,7 @@
         "headline":"RMM Agent Uninstall Verification Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, executing, evidencing, and verifying RMM agent removal.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-08",
+        "dateModified":"2026-12-15",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-uninstall-verification-checklist.html",
@@ -116,6 +116,12 @@
         </ol></section>
       </div>
 
+      <section class="use" aria-labelledby="old-agent-reappears-after-intune-sync">
+        <h2 id="old-agent-reappears-after-intune-sync">When the old RMM agent reappears after an Intune sync</h2>
+        <p>On an authorized pilot device, the old agent is absent at 09:10 after the uninstall. At 10:05, it is back and reporting again. Before repeating the uninstall, ask the Intune owner to check the device&rsquo;s effective assignment for the old package and the app&rsquo;s installation status. A returning agent can also come from a different approved deployment system, so use the event and assignment records to determine which one acted.</p>
+        <p>Microsoft documents that <a href="https://learn.microsoft.com/en-us/mem/intune/apps/apps-add">Intune can reinstall a required app</a> and that the install assignment needs to be removed for the intended targets before assigning an uninstall. In the pilot, retain a dated copy of the effective assignment, get the policy owner&rsquo;s approval for the change, and check again after the device has processed the updated assignment. Confirm the old agent stays absent and the replacement still checks in before approving the next wave.</p>
+        <p>Record the device ID, original uninstall result, time of the returning check-in, and the policy owner&rsquo;s evidence. Keep devices that have not processed the change open in the <a data-trial-campaign href="rmm-vendor-exit-plan-checklist.html#offline-agent-removal-at-exit">vendor exit checklist</a>.</p>
+      </section>
       <section class="use"><h2>Definition of removed</h2><p>An RMM agent is removed when the authorized target no longer runs or checks in, management and remote-access credentials are revoked, residual components are understood, replacement controls remain healthy, retained records satisfy the handoff requirement, and every unreachable or failed device has an owned exception. A successful uninstall exit code alone is not closure evidence; record the result, exception owner, and final acceptance in the <a data-trial-campaign href="rmm-vendor-exit-plan-checklist.html">RMM vendor exit plan</a>.</p></section>
       <section class="use" aria-labelledby="retire-old-rmm-approval">
         <h2 id="retire-old-rmm-approval">Retire temporary approval for the old RMM</h2>
