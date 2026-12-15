@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15T12:40:38Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T20:42:28Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -119,6 +119,9 @@
     <h2 id="staffed-help-desk-cost">Compare a staffed help desk retainer with per-ticket pricing</h2>
     <p><a href="?example=help-desk-coverage#comparison-heading">Load the 240-ticket example</a>. Both quotes assume the same intake channels, support hours, tier coverage, and $320 in RMM and PSA subscriptions. The illustrative per-ticket quote charges $12 per ticket and leaves six escalation hours with the MSP. The illustrative retainer costs $2,600 a month and leaves 12 hours with the MSP. Enter those hours at the same loaded rate of $65.</p>
     <p>At 240 tickets the totals are <strong>$3,590 per month</strong> for per-ticket coverage and <strong>$3,700</strong> for the retainer. With $500 and $350 in one-time costs respectively, the per-ticket option recovers its extra setup cost in month two. Change the ticket count to 250 and the retainer becomes $10 cheaper per month. These are fictional quotes. Replace the retained hours, service fees, and setup costs with your own estimates.</p>
+    <h3 id="help-desk-retained-labor-sensitivity">Check whether retained work changes the result</h3>
+    <p>At 250 covered tickets, the per-ticket option is <strong>$3,710</strong> and the retainer is <strong>$3,700</strong> if both retained-hour estimates stay fixed. If the retainer leaves just 15 more minutes of work with your team each month, enter 12.25 retained hours on that side. At $65 per hour, the retainer becomes <strong>$3,716.25</strong>. The $10 saving becomes a $6.25 premium before one-time costs.</p>
+    <p>Ask whoever receives the escalations to estimate time at the same ticket volume for both quotes. Review handling time, reopened tickets and work outside coverage after the first month. If the difference is small enough to reverse on one ordinary escalation, keep the cost decision open until the test or service records support it.</p>
     <p>Confirm whether each quote charges for reopened tickets, includes a minimum or allowance, or bills after-hours work separately. For a tiered quote, enter the total service fee for the volume you are testing as the monthly base and leave the ticket rate at zero. Record vendor fees separately from time your own team still spends on escalations. Before switching, <a href="msp-service-desk-diagnostic-handoff-checklist.html#kaseya-help-desk-service-handoff">rehearse the receiving queue and fallback shift</a>.</p>
   </section>
 
