@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T13:20:00Z</updated>
+  <updated>2026-12-15T14:42:50Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Did automation cut tickets or technician work?</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_automation_outcome&amp;utm_content=recurring_incidents#verify-automated-ticket-reduction" />
+    <link rel="related" title="Compare rates when fleet size changes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fleet_change&amp;utm_content=baseline_worksheet#alert-rate-fleet-change" />
+    <link rel="enclosure" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-noise-baseline.csv" type="text/csv" />
+    <updated>2026-12-15T14:42:50Z</updated>
+    <category term="monitoring" />
+    <category term="alert-tuning" />
+    <category term="alert-fatigue" />
+    <summary>In an illustrative 50-incident pilot, count the seven cases that recur alongside the 25 handled directly. Compare 32 technician-handled incidents against the original 50, and check that the fallback still reaches a named owner.</summary>
+  </entry>
   <entry>
     <title>Precios de Nizlo RMM y prueba de 14 días</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
@@ -1366,17 +1378,6 @@
     <category term="discovery" />
     <category term="template" />
     <summary>Send sixteen discovery questions before the client call. The 30-minute kickoff agenda helps confirm scope, record change approval and blackout dates, identify the first pilot device and assign evidence owners.</summary>
-  </entry>
-  <entry>
-    <title>Did alert noise fall or did the monitored fleet shrink?</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_fleet_change&amp;utm_content=baseline_worksheet#alert-rate-fleet-change" />
-    <link rel="enclosure" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-noise-baseline.csv" type="text/csv" />
-    <updated>2026-11-30T03:36:42Z</updated>
-    <category term="monitoring" />
-    <category term="alert-tuning" />
-    <category term="alert-fatigue" />
-    <summary>In this 14-day example, alerts fall from 280 to 224 after 20 devices are offboarded. Both periods still produce 20 alerts per 100 endpoint-days. Keep offline devices visible in the planned scope, verify that actionable test alerts still route, and use the free worksheet to record the before-and-after evidence.</summary>
   </entry>
 
   <entry>
