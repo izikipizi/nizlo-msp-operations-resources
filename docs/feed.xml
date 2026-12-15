@@ -6,11 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T20:08:38Z</updated>
+  <updated>2026-12-15T20:19:40Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Start an RMM pilot with a Mac while Windows enrollment waits</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
+    <link rel="related" title="Verify Mac screen recording after a support helper update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_screen_permission#mac-screen-recording-profile-vs-grant" />
+    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
+    <link rel="related" title="macOS RMM pilot evaluation matrix" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
+    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
+    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
+    <updated>2026-12-15T20:19:40Z</updated>
+    <category term="macOS RMM" />
+    <category term="RMM evaluation" />
+    <category term="MDM" />
+    <summary>Use one authorized Mac to verify check-in and inventory. Open macOS setup in your existing Nizlo workspace or use the Core trial path. Record separate results for Windows and keep required MDM in place.</summary>
+  </entry>
   <entry>
     <title>MSP360 RMM pricing: per administrator or per endpoint?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
@@ -646,26 +666,6 @@
     <summary>Compare RMM and remote desktop software with a practical buyer pilot. Test whether attended approval, role-based unattended access and session logs hold up at a technician shift change.</summary>
     <link rel="related" title="Check which Tactical RMM actions depend on MeshCentral" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_remote_access&amp;utm_content=tactical_meshcentral_dependencies#meshcentral-tactical-rmm-dependency" />
     <link rel="related" title="Test access after a technician shift change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vs_remote_desktop&amp;utm_content=shift_change#remote-support-shift-change" />
-  </entry>
-  <entry>
-    <title>Start an RMM pilot with a Mac while Windows enrollment waits</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
-    <link rel="related" title="Verify Mac screen recording after a support helper update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_screen_permission#mac-screen-recording-profile-vs-grant" />
-    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
-    <link rel="related" title="macOS RMM pilot evaluation matrix" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
-    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
-    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
-    <updated>2026-12-15T06:18:43Z</updated>
-    <category term="macOS RMM" />
-    <category term="RMM evaluation" />
-    <category term="MDM" />
-    <summary>Use one authorized Mac to verify check-in and inventory. Reopen Enrollment in an existing Nizlo workspace or use the new Core trial path. Record separate results for Windows and keep required MDM in place.</summary>
   </entry>
   <entry>
     <title>MSP endpoint exception register</title>
