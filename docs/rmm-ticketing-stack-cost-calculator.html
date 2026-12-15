@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T07:40:48Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -177,6 +177,12 @@
     <p>Before approving the work, record the outgoing vendor’s notice deadline and last billable day, then compare them with the new vendor’s first billable day. A mid-month technical cutover can still leave a full month payable. If the old vendor confirms a $350 final charge instead of $700, the 12-month budget for the work rises from $140 to $490. Use the <a data-trial-campaign href="rmm-contract-renewal-deadline-calculator.html#calculator-form">renewal deadline calculator</a> to schedule the notice and keep the vendor’s written billing confirmation with the quote.</p>
   </section>
 
+  <section class="formula" aria-labelledby="pricing-units-fleet-growth">
+    <h2 id="pricing-units-fleet-growth">Compare per-device and per-technician prices as the fleet grows</h2>
+    <p>Hold the technician count at one. With hypothetical rates of $2 per endpoint or $100 per technician each month, <a data-trial-campaign href="?example=pricing-units-20-endpoints#comparison-heading">20 endpoints cost $40 or $100</a>. At <a data-trial-campaign href="?example=pricing-units-100-endpoints#comparison-heading">100 endpoints, the same quotes cost $200 or $100</a>. The prices meet at 50 endpoints under these assumptions.</p>
+    <p>Replace the rates and counts with your written quotes. Use the <a data-trial-campaign href="rmm-quote-normalization-calculator.html#calculator-form">quote normalization calculator</a> for minimum device counts or minimum spend. Add retained tools and support costs to compare equivalent coverage.</p>
+  </section>
+
   <section class="formula" aria-labelledby="hybrid-quote-cost">
     <h2 id="hybrid-quote-cost">Compare retained patching costs across 100 endpoints</h2>
     <p><a data-trial-campaign href="?example=hybrid-100-endpoints#shared-heading">Load the two-technician USD example</a>. The illustrative per-device proposal costs $250 a month and includes the patching scope in this scenario. Core costs $69 a month with two technicians. Keeping a separate $120 monthly patching tool brings that option to $189 a month, or $2,268 versus $3,000 over 12 months before tax and migration.</p>
@@ -267,6 +273,12 @@ const examples = new Map([
     a: { Name: "Illustrative per-device quote", Endpoint: 1.2 },
     b: { Name: "Illustrative per-technician quote", Technician: 125, Addons: 100, OneTime: 900 },
   }],
+  ...[20, 100].map(endpoints => [`pricing-units-${endpoints}-endpoints`, {
+    currency: "USD",
+    scope: { endpoints, technicians: 1, laborRate: 0 },
+    a: { Name: "Illustrative per-device quote", Endpoint: 2 },
+    b: { Name: "Illustrative per-technician quote", Technician: 100 },
+  }]),
   ["hybrid-100-endpoints", {
     currency: "USD",
     scope: { endpoints: 100, technicians: 2, laborRate: 0 },
