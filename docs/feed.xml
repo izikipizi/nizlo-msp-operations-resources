@@ -6,11 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T11:41:32Z</updated>
+  <updated>2026-12-15T11:43:09Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Test the on-call RMM technician workflow from a phone</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_technician_pilot&amp;utm_content=mobile_technician_pilot#mobile-technician-rmm-pilot" />
+    <link rel="related" title="Rehearse month-end RMM and PSA reporting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
+    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
+    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
+    <link rel="related" title="Score remote support against a pilot threshold" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=remote_support_reliability#score-remote-support-reliability" />
+    <updated>2026-12-15T11:43:09Z</updated>
+    <link rel="related" title="Record evidence for mandatory buyer requirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=mandatory_buyer_evidence#mandatory-buyer-evidence" />
+    <category term="selection" />
+    <category term="evaluation" />
+    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
+    <link rel="related" title="Compare two incomplete RMM pilots" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=incomplete_pilot_comparison#compare-partially-tested-rmm-pilots" />
+    <link rel="related" title="Model the value of a measured pilot workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=measured_pilot_roi#measured-pilot-roi" />
+    <summary>Use the vendor-neutral evaluation scorecard to test mobile alert triage, customer access scope, and the remote viewer or desktop handoff. Record mandatory buyer evidence separately from the weighted score and use the month-end worksheet to rehearse reconciliation.</summary>
+    <link rel="related" title="Use equivalent pilot devices to compare RMM tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=matched_devices_pilot#matched-devices-rmm-pilot" />
+    <link rel="related" title="Check Windows installer availability before the pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=windows_pilot_readiness#check-windows-pilot-readiness" />
+  </entry>
   <entry>
     <title>Verify Datto RMM patch CSV results after the 15.3.0 rollout</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
@@ -1027,25 +1047,6 @@
     <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
     <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>Test the on-call RMM technician workflow from a phone</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mobile_technician_pilot&amp;utm_content=mobile_technician_pilot#mobile-technician-rmm-pilot" />
-    <link rel="related" title="Rehearse month-end RMM and PSA reporting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=scorecard#month-end-reconciliation" />
-    <link rel="enclosure" title="Month-end rehearsal worksheet" type="text/csv" length="1705" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-month-end-rehearsal.csv" />
-    <link rel="related" title="RMM migration workbook" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_month_end_reconciliation&amp;utm_content=migration_workbook" />
-    <updated>2026-12-14T06:37:40Z</updated>
-    <link rel="related" title="Record evidence for mandatory buyer requirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=mandatory_buyer_evidence#mandatory-buyer-evidence" />
-    <category term="selection" />
-    <category term="evaluation" />
-    <link rel="related" title="Use the product tour to plan the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=before_the_rmm_trial#before-the-rmm-trial" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=weighted_evidence_coverage#pilot-evidence-coverage" />
-    <link rel="related" title="Compare two incomplete RMM pilots" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=incomplete_pilot_comparison#compare-partially-tested-rmm-pilots" />
-    <link rel="related" title="Model the value of a measured pilot workflow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=measured_pilot_roi#measured-pilot-roi" />
-    <summary>Use the vendor-neutral evaluation scorecard to test mobile alert triage, customer access scope, and the remote viewer or desktop handoff. Record mandatory buyer evidence separately from the weighted score and use the month-end worksheet to rehearse reconciliation.</summary>
-    <link rel="related" title="Use equivalent pilot devices to compare RMM tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=matched_devices_pilot#matched-devices-rmm-pilot" />
-    <link rel="related" title="Check Windows installer availability before the pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_evaluation_scorecard&amp;utm_content=windows_pilot_readiness#check-windows-pilot-readiness" />
   </entry>
   <entry>
     <title>Cennik Nizlo RMM w USD i budżet w PLN</title>

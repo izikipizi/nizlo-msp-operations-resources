@@ -27,7 +27,7 @@
 "@context":"https://schema.org","@type":"WebApplication","@id":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html#calculator",
 "name":"Weighted RMM evaluation calculator","url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html",
 "description":"A free browser-based calculator that keeps an RMM evaluation pending until all ten criteria are scored and weights total 100%, and flags rollout-blocking failures.",
-"dateModified":"2026-12-14T06:37:40Z",
+"dateModified":"2026-12-15T11:43:09Z",
 "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en",
 "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
 "featureList":["Editable criterion weights","0–2 observed-behavior scoring","Evaluation completion tracking","Critical-zero rollout warning","Downloadable evidence CSV"],
@@ -69,6 +69,11 @@
     <li><strong>Technician access.</strong> Use a pilot technician assigned to one client and confirm the other client's device is absent from their console. Start an authorized remote-support session on the assigned device and verify that the audit record names the operator and device.</li>
   </ol>
   <p>Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html">quote worksheet</a> to record how many technicians need access and which tools you would retain. For a Nizlo pilot, read the <a data-trial-campaign href="https://nizlo.com/solutions/rmm-free-trial?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=evaluation_scorecard&amp;utm_content=remote_client_pilot">trial walkthrough</a> or <a data-trial-campaign href="https://app.nizlo.com/signup?plan=scale&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=evaluation_scorecard&amp;utm_content=remote_client_pilot_signup">start a 14-day Scale trial without a credit card</a>.</p>
+</section>
+<section class="note" aria-labelledby="score-remote-support-reliability">
+  <h2 id="score-remote-support-reliability">Score remote support against the minimum you set before the trial</h2>
+  <p>For a small evaluation, agree which devices and network conditions must work, what counts as usable access, and when to stop waiting. Record the proportion that connects within that time alongside the median wait among successful attempts. Use the <a href="rmm-pilot-test-evidence-pack.html#compare-remote-session-timing">worked remote-session timing test</a> to record a timeout in the same log as a successful connection.</p>
+  <p>If your pilot requires all eight scheduled sessions to connect within 60 seconds, six fast connections and two timeouts are a partial result that needs a retest. Eight connections within the cutoff pass the timing and reliability check for that sample. Score consent, permissions and session termination separately, and apply your rollout stop conditions before approving a vendor.</p>
 </section>
 <section class="note" aria-labelledby="matched-devices-rmm-pilot">
   <h2 id="matched-devices-rmm-pilot">Compare two RMM tools on equivalent pilot devices</h2>
