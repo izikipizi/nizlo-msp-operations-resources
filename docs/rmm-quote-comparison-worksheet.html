@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T20:08:38Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T20:51:48Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -639,6 +639,13 @@
   <h3 id="compare-rmm-annual-payment-timing">Compare first-year cost and payment timing</h3>
   <p>Extend the same two-technician example through month 12 and assume a 45-device peak each month from month four onward. Level totals <strong>$920</strong> at its published month-to-month rate. Nizlo Core totals <strong>$828</strong> across twelve monthly invoices or <strong>$690</strong> on a single annual invoice, including the second technician. These amounts exclude taxes, discounts, credits and retained tools.</p>
   <p>For a steady 30-device peak instead, Level would total <strong>$720</strong> over twelve months. It costs less than Core paid monthly, while Core paid yearly is $30 lower than Level over the year. Record the upfront $690 payment alongside the annual total. Confirm the first charge and renewal dates using the <a data-trial-campaign href="rmm-checkout-billing-readiness-checklist.html#nizlo-first-charge-date">trial-to-billing checklist</a> before choosing the annual option. Compare the same required workflows, even when the invoices differ.</p>
+</aside></section>
+<section class="wrap" aria-labelledby="flowrmm-endpoint-month-proration"><aside class="note">
+  <h2 id="flowrmm-endpoint-month-proration">Price FlowRMM when extra devices are enrolled for half a month</h2>
+  <p><a href="https://flowrmm.com/pricing">FlowRMM’s December 15 public rate card</a> bills RMM at $1 per endpoint-month with a $100 monthly minimum. Optional FlowPSA is $0.50 per endpoint-month with a 100-endpoint minimum. Optional patching is $0.75 per endpoint per month from the first device. FlowRMM says partial months are prorated by enrolled time. Microsoft bills the Azure infrastructure separately.</p>
+  <p>Suppose 90 devices are enrolled for the whole month and 30 join for exactly half of it. That is <strong>105 endpoint-months</strong>. The RMM line is <strong>$105</strong> and the PSA line is <strong>$52.50</strong>. If your quote confirms that the patching add-on uses the same proration and the same devices, patching is <strong>$78.75</strong> and the total is <strong>$236.25</strong> before Azure charges and tax.</p>
+  <p>At 90 devices for the full month, the same scope is <strong>$217.50</strong>: $100 RMM, $50 PSA and $67.50 patching. At 120 devices for a full month it is <strong>$270</strong>. Ten months at 90 devices plus two months with the half-month additions total <strong>$2,647.50</strong> before Azure and tax. This is twelve modeled monthly bills.</p>
+  <p>Ask the vendor for the measurement window, rounding and module-specific enrolled count. Use a separately estimated infrastructure bill and record its payment timing. Apply the <a data-trial-campaign href="#rmm-quote-request-template">same scope and invoice questions to each quote</a> before using the total.</p>
 </aside></section>
 <section class="wrap" aria-labelledby="rmmmax-peak-enabled-agent-price"><aside class="note">
   <h2 id="rmmmax-peak-enabled-agent-price">Price RMMmax by the month’s peak enabled agents</h2>
