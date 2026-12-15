@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T07:46:24Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T08:05:29Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -652,6 +652,21 @@
   </table>
   <p>The whole fleet gets the next band’s rate at 101, which produces a lower subtotal in this example. At 150 workstations plus 15 separately counted servers, both plans use the 101–500 band. For example, a Pro month that peaks at 165 is $156.75 before tax and optional services even if it ends at 150. The optional paid MCP add-on and metered SMS are outside the base totals. Confirm invoice rounding and the count for any duplicate records during an overlap.</p>
   <p>Retaining your current RMM or service desk? Add its invoice on a separate worksheet row. Then use the <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html">full stack calculator</a> to compare the cost of covering the same workflows.</p>
+</aside></section>
+<section class="wrap" aria-labelledby="revolutionary-rmm-enrolled-records"><aside class="note">
+  <h2 id="revolutionary-rmm-enrolled-records">Revolutionary RMM pricing when retired devices still count</h2>
+  <p>Revolutionary RMM publishes a standard self-service RMM 1.0 rate of $5 per enrolled device per month in USD, plus applicable tax. Its terms use the latest nightly enrolled-record count in effect when the invoice is created. Offline devices still count until their records are removed. The standard offer charges no separate technician seats and applies no mid-cycle proration.</p>
+  <table>
+    <caption>Illustrative monthly standard-offer charges before tax, checked December 15, 2026</caption>
+    <thead><tr><th scope="col">Enrolled records counted on the invoice</th><th scope="col">Monthly device charge</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">25 current devices plus five retired records</th><td>$150</td></tr>
+      <tr><th scope="row">25 current devices after approved retirement and the next billing sync</th><td>$125</td></tr>
+    </tbody>
+  </table>
+  <p>The five retired records add $25 when they are still enrolled at invoicing. Before using the lower count in a budget, reconcile the workspace against the authorized inventory, retain any required records, and confirm that the billing sync reflects approved removals. Keep temporarily offline devices in the forecast. The separately scoped 12-week design-partner pilot and planned future tiers have their own terms.</p>
+  <p>The standard 14-day trial begins after provisioning. Its terms say billing starts automatically after the trial when a card is saved and the subscription remains active. With no card saved, the workspace pauses and there is no charge at trial end. Record the actual offer, first invoice date, payment status and applicable counting rules before comparing suppliers.</p>
+  <p><a href="https://revolutionaryrmm.com/pricing/">Revolutionary RMM pricing</a> · <a href="https://revolutionaryrmm.com/product-terms/">Standard-offer terms</a> · <a data-trial-campaign href="rmm-checkout-billing-readiness-checklist.html">Compare trial and first-charge terms</a></p>
 </aside></section>
 <section class="wrap" aria-labelledby="level-syncro-peak-device-quote"><aside class="note">
   <h2 id="level-syncro-peak-device-quote">Compare Level and Syncro in a month with device replacements</h2>

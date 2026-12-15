@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T07:46:24Z</updated>
+  <updated>2026-12-15T08:05:29Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -33,6 +33,7 @@
     <link rel="related" title="Compare advertised endpoint rates with the annual invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=annual_invoice_basis#compare-billing-units-at-50" />
     <link rel="related" title="Compare device and seat costs for a 150 to 165 device fleet" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#mixed-fleet-seat-break-even" />
     <link rel="related" title="Compare Pckgr RMM annual pricing at 50 and 100 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pckgr_annual_rmm_pricing#pckgr-annual-rmm-pricing" />
+    <link rel="related" title="Compare Revolutionary RMM invoices before and after device retirement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=revolutionary_enrolled_records#revolutionary-rmm-enrolled-records" />
     <link rel="related" title="Compare Level and Syncro in a replacement month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_vs_syncro#level-syncro-peak-device-quote" />
     <link rel="related" title="Compare workstation and server pricing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workstation_server_quote#workstations-and-servers-quote" />
     <link rel="related" title="What does deployment labor add to a 150-workstation RMM quote?" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_deployment_labor&amp;utm_content=deployment_labor_150#worksheet-deployment-labor-150" />
@@ -82,7 +83,7 @@
     <link rel="related" title="Compare Denwen Essentials and Professional at 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=fifty_endpoint_terms#denwen-professional-fifty-endpoints" />
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=raptorone_growth_usage&amp;utm_content=raptorone_usage_example#raptorone-growth-usage-quote" />
     <link rel="related" title="Compare pricing as your fleet and technician count grow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_units#price-fleet-and-technician-growth" />
-    <updated>2026-12-15T07:46:24Z</updated>
+    <updated>2026-12-15T08:05:29Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
