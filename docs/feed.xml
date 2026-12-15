@@ -589,7 +589,8 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=connectwise_automate_migration#automate-pilot" />
     <link rel="related" title="Work backward to the latest safe rollback time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-change-window-rollback-plan.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_rollback_deadline&amp;utm_content=migration_workbook#latest-safe-rollback" />
     <link rel="related" title="Schedule an assisted Syncro-to-Atera ticket import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_atera_migration&amp;utm_content=ticket_import_window#syncro-to-atera-ticket-import-window" />
-    <updated>2026-12-14T22:36:26Z</updated>
+    <link rel="related" title="Export N-sight RMM devices and checks before switching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_migration&amp;utm_content=inventory_and_checks#n-sight-inventory-and-monitoring-checks" />
+    <updated>2026-12-15T11:18:35Z</updated>
     <category term="migration" />
     <category term="change-management" />
     <summary>Check for new Datto RMM metrics after a device changes sites. The example verifies the same device ID, a new sample at the destination and the history retained at the source.</summary>
