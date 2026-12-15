@@ -1,0 +1,7 @@
+server_id,state,installation_evidence,restart_evidence,assessment_evidence,next_owner,next_check_utc,deferral_expires_utc,next_action
+LAB-SRV-01,Verified closed,Target update recorded,Required restart recorded,Fresh assessment cleared the finding,Security provider,,,Archive verified evidence
+LAB-SRV-02,Verified closed,Target update recorded,Required restart recorded,Fresh assessment cleared the finding,Security provider,,,Archive verified evidence
+LAB-SRV-03,Pending restart,Target update recorded,Required restart pending,Recheck after restart,Customer IT,2027-01-20T15:00:00Z,,Book the restart and notify the security provider for verification
+LAB-SRV-04,Deferred,Update pending,No restart yet,Finding remains open,Customer risk owner,2027-01-21T15:00:00Z,2027-01-24T15:00:00Z,Review temporary access restrictions and confirm the next patch window
+LAB-SRV-05,Deferred,Update pending,No restart yet,Finding remains open,Customer risk owner,2027-01-21T15:00:00Z,2027-01-24T15:00:00Z,Review temporary traffic restrictions and confirm the next patch window
+LAB-SRV-06,Awaiting decision,Update pending,No restart yet,Finding remains open,Customer service owner,2027-01-20T15:00:00Z,,Approve a change window or escalate through the agreed route
