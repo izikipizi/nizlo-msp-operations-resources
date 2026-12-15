@@ -199,6 +199,16 @@
     ((isResourceFeed && medium === "rss") || toolHandoffReddit ||
       (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"));
 
+  const boundaryRegisterCampaign = source === "github" && medium === "founder_profile" &&
+    campaign === "rmm_boundary_register" && inboundContent === "publisher_byline" &&
+    referral.size === 4 && [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1);
+  const boundaryRegisterArticle = boundaryRegisterCampaign &&
+    window.location.pathname.endsWith("/rmm-technician-access-review-matrix.html") &&
+    window.location.hash === "#boundary-register-example";
+  const boundaryRegisterPilot = boundaryRegisterCampaign &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#check-windows-agent-before-signup";
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -225,8 +235,12 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#check-windows-agent-before-signup";
-    if (toolHandoff || invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
-        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || toolHandoffPilot || fleetTablePilot || businessPremiumTrial ||
+    const boundaryRegisterHandoff = boundaryRegisterArticle &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+      destination.hash === "#check-windows-agent-before-signup";
+    if (boundaryRegisterHandoff || toolHandoff || invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
+        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || toolHandoffPilot || boundaryRegisterPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed || dattoInventoryReferral) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
