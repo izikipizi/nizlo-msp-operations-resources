@@ -181,7 +181,8 @@
     window.location.pathname.endsWith("/rmm-migration-workbook-template.html") &&
     window.location.hash === "#datto-device-list-export-reconciliation" &&
     ((source === "spotontech" && medium === "referral" && inboundContent === "asset_handoff") ||
-     (isResourceFeed && medium === "rss" && inboundContent === "device_list_export"));
+     (inboundContent === "device_list_export" &&
+      ((isResourceFeed && medium === "rss") || (source === "github" && medium === "readme"))));
 
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
