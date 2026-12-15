@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15T20:42:28Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T22:09:01Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -227,6 +227,9 @@
     <p>Suppose a team needs a small reporting workflow. Building it takes 20 hours at $75/hour, and hosting costs $40/month. The hosted alternative costs $145/month and takes six hours to set up. Allow two hours a month to maintain the internal tool and one hour to administer the hosted tool.</p>
     <p>The internal tool costs <strong>$190/month</strong> to run, compared with <strong>$220/month</strong> for the hosted tool. Its $1,050 extra setup cost takes 35 months to recover at that rate. Over 12 months, including setup, the internal tool costs $3,780 and the hosted tool costs $3,090. At three maintenance hours a month, the internal tool costs $265/month and the setup gap never closes under these assumptions.</p>
     <p>Time dependency updates, access reviews, a restore test, and an actual support incident or integration change before relying on the estimate. List the capabilities both paths must deliver and use the same loaded labor rate on both sides. <a href="?example=build-or-buy-maintenance#shared-heading">Load the example and change the upkeep hours</a>.</p>
+    <h3 id="internal-tool-owner-handoff">Can a second technician run it without the builder?</h3>
+    <p>Give a second technician the runbook and their own approved access. In a test environment, ask them to rerun the monthly report, handle an expired integration credential using the documented owner and process, and restore the last known-good configuration. Record the hands-on time and any step that still needs the builder. Assign those follow-up steps to an owner before relying on the tool for a customer deadline.</p>
+    <p>With the assumptions above, the internal option can absorb <strong>74 minutes a month</strong> of upkeep and still match the hosted option over year one. Once setup is paid for, the recurring break-even is <strong>144 minutes a month</strong>. Budget scheduled upkeep and incident time together, then compare the handoff result with the time limit for the period you care about.</p>
   </section>
   <aside class="notice"><h2>Cost is not feature or operating equivalence.</h2>
     <p>This calculator performs arithmetic only. An included ticketing module is not automatically equivalent to a complete PSA. Confirm customer separation, supported operating systems, monitoring, patching, automation, remote access, service desk workflow, billing, reporting, security controls, integrations, support, implementation, export, and exit requirements in writing and in a representative pilot.</p>
