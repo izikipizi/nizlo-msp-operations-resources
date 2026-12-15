@@ -184,6 +184,21 @@
      (inboundContent === "device_list_export" &&
       ((isResourceFeed && medium === "rss") || (source === "github" && medium === "readme"))));
 
+  const toolHandoffCampaign = campaign === "msp_tool_maintenance" &&
+    inboundContent === "owner_handoff" &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1);
+  const toolHandoffReddit = source === "reddit" && medium === "community";
+  const toolHandoffArticle = toolHandoffCampaign &&
+    window.location.pathname.endsWith("/rmm-ticketing-stack-cost-calculator.html") &&
+    window.location.hash === "#internal-tool-owner-handoff" &&
+    referral.size === 5 && referral.get("example") === "build-or-buy-maintenance" &&
+    ((isResourceFeed && medium === "rss") || toolHandoffReddit);
+  const toolHandoffPilot = toolHandoffCampaign && referral.size === 4 &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#check-windows-agent-before-signup" &&
+    ((isResourceFeed && medium === "rss") || toolHandoffReddit ||
+      (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"));
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -206,8 +221,12 @@
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html");
     const networkQuotePricing = networkQuoteExample &&
       destination.origin === "https://nizlo.com" && destination.pathname === "/pricing";
-    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
-        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
+    const toolHandoff = toolHandoffArticle &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+      destination.hash === "#check-windows-agent-before-signup";
+    if (toolHandoff || invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
+        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || toolHandoffPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed || dattoInventoryReferral) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);

@@ -230,6 +230,7 @@
     <h3 id="internal-tool-owner-handoff">Can a second technician run it without the builder?</h3>
     <p>Give a second technician the runbook and their own approved access. In a test environment, ask them to rerun the monthly report, handle an expired integration credential using the documented owner and process, and restore the last known-good configuration. Record the hands-on time and any step that still needs the builder. Assign those follow-up steps to an owner before relying on the tool for a customer deadline.</p>
     <p>With the assumptions above, the internal option can absorb <strong>74 minutes a month</strong> of upkeep and still match the hosted option over year one. Once setup is paid for, the recurring break-even is <strong>144 minutes a month</strong>. Budget scheduled upkeep and incident time together, then compare the handoff result with the time limit for the period you care about.</p>
+    <p>If you also plan to replace the RMM, use a separate acceptance test for the managed endpoint. <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#check-windows-agent-before-signup">Check agent availability and plan a one-device pilot</a> before starting the trial clock.</p>
   </section>
   <aside class="notice"><h2>Cost is not feature or operating equivalence.</h2>
     <p>This calculator performs arithmetic only. An included ticketing module is not automatically equivalent to a complete PSA. Confirm customer separation, supported operating systems, monitoring, patching, automation, remote access, service desk workflow, billing, reporting, security controls, integrations, support, implementation, export, and exit requirements in writing and in a representative pilot.</p>
@@ -397,5 +398,5 @@ currencyField.addEventListener("change", update);
 document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Summary copied."}catch{document.getElementById("status").textContent="Copy was blocked by the browser. Select and copy the visible results instead."}});
 document.getElementById("csv").addEventListener("click",()=>{const blob=new Blob([csv()],{type:"text/csv;charset=utf-8"}),link=document.createElement("a");link.href=URL.createObjectURL(blob);link.download="rmm-ticketing-stack-cost-comparison.csv";link.click();URL.revokeObjectURL(link.href);document.getElementById("status").textContent="CSV downloaded."});
 update();
-</script><script src="assets/trial-campaign.js" defer></script>
+</script><script src="assets/trial-campaign.js?v=20261215-owner-handoff" defer></script>
 </body></html>
