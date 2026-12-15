@@ -6,11 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T11:18:35Z</updated>
+  <updated>2026-12-15T11:21:50Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>How much can you spend switching your first client off a free RMM?</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-year-one-break-even&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=year_one_break_even#first-client-switch-budget" />
+    <link rel="related" title="Set a cutover budget at renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost&amp;utm_content=cutover_budget#renewal-cutover-spending-limit" />
+    <link rel="related" title="Compare the Senso IT Ops and Tech Pro quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot&amp;utm_content=tech_pro_quote#senso-tech-pro-quote" />
+    <link rel="related" title="Try the 100-endpoint hybrid stack example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=hybrid-100-endpoints&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hybrid_cost_calculator#shared-heading" />
+    <link rel="related" title="Try the 200-endpoint renewal payback example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=renewal-payback&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost#comparison-heading" />
+    <link rel="related" title="See what one extra bill changes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_overlap#renewal-one-month-overlap" />
+    <link rel="related" title="Model three RMM seats and two PSA seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=separate-psa-seats&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_seat_split#different-psa-seat-counts" />
+    <link rel="related" title="Test school separation and patch coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot#two-school-pilot" />
+    <link rel="related" title="Model reporting labor in an eight-technician quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=eight-tech-month-end&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=eight_technician_cost#eight-tech-labor-break-even" />
+    <link rel="related" title="Test Atera and Syncro ticket summaries" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ticket_summary#atera-vs-syncro-ai-ticket-summary" />
+    <link rel="related" title="Compare tool costs for your first 10 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-tool-cost&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost#first-client-tool-cost" />
+    <link rel="related" title="Compare staffed help desk retainer and per-ticket costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=help-desk-coverage&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_help_desk_cost#comparison-heading" />
+    <link rel="related" title="Compare per-device and per-technician prices as the fleet grows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_units#pricing-units-fleet-growth" />
+    <link rel="related" title="Compare internal maintenance with a hosted tool" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=build-or-buy-maintenance&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_tool_maintenance#build-or-buy-maintenance" />
+    <updated>2026-12-15T11:21:50Z</updated>
+    <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
+    <summary>Model the migration budget for a 12-month payback with your first 10 endpoints, then calculate how much upkeep the free-license stack would need for a larger switch to pay back.</summary>
+  </entry>
   <entry>
     <title>RMM migration plan template and checklist workbook</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
@@ -225,26 +246,6 @@
     <link rel="related" title="Edit the quote with a retained network monitor" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=50-endpoints-retained-network&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=50-endpoints-retained-network#calculator-form" />
     <link rel="related" title="Edit the quote with bundled network monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=50-endpoints-bundled-network&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=50-endpoints-bundled-network#calculator-form" />
     <link rel="related" title="Compare contractor seats by billed month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=contractor_billing_months#contractor-seat-billing-months" />
-  </entry>
-  <entry>
-    <title>How much can you spend switching your first client off a free RMM?</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-year-one-break-even&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=year_one_break_even#first-client-switch-budget" />
-    <link rel="related" title="Set a cutover budget at renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost&amp;utm_content=cutover_budget#renewal-cutover-spending-limit" />
-    <link rel="related" title="Compare the Senso IT Ops and Tech Pro quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot&amp;utm_content=tech_pro_quote#senso-tech-pro-quote" />
-    <link rel="related" title="Try the 100-endpoint hybrid stack example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=hybrid-100-endpoints&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_hybrid_cost_calculator#shared-heading" />
-    <link rel="related" title="Try the 200-endpoint renewal payback example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=renewal-payback&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_cost#comparison-heading" />
-    <link rel="related" title="See what one extra bill changes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_overlap#renewal-one-month-overlap" />
-    <link rel="related" title="Model three RMM seats and two PSA seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=separate-psa-seats&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_seat_split#different-psa-seat-counts" />
-    <link rel="related" title="Test school separation and patch coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=school_rmm_split_pilot#two-school-pilot" />
-    <link rel="related" title="Model reporting labor in an eight-technician quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=eight-tech-month-end&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=eight_technician_cost#eight-tech-labor-break-even" />
-    <link rel="related" title="Test Atera and Syncro ticket summaries" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_ticket_summary#atera-vs-syncro-ai-ticket-summary" />
-    <link rel="related" title="Compare tool costs for your first 10 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-tool-cost&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost#first-client-tool-cost" />
-    <link rel="related" title="Compare staffed help desk retainer and per-ticket costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=help-desk-coverage&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_help_desk_cost#comparison-heading" />
-    <link rel="related" title="Compare per-device and per-technician prices as the fleet grows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_units#pricing-units-fleet-growth" />
-    <updated>2026-12-15T07:40:48Z</updated>
-    <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
-    <summary>Model the migration budget for a 12-month payback with your first 10 endpoints, then calculate how much upkeep the free-license stack would need for a larger switch to pay back.</summary>
   </entry>
   <entry>
     <title>Build one post-patch verification queue</title>
