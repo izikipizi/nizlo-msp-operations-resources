@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T20:51:48Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T20:54:10Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -646,6 +646,7 @@
   <p>Suppose 90 devices are enrolled for the whole month and 30 join for exactly half of it. That is <strong>105 endpoint-months</strong>. The RMM line is <strong>$105</strong> and the PSA line is <strong>$52.50</strong>. If your quote confirms that the patching add-on uses the same proration and the same devices, patching is <strong>$78.75</strong> and the total is <strong>$236.25</strong> before Azure charges and tax.</p>
   <p>At 90 devices for the full month, the same scope is <strong>$217.50</strong>: $100 RMM, $50 PSA and $67.50 patching. At 120 devices for a full month it is <strong>$270</strong>. Ten months at 90 devices plus two months with the half-month additions total <strong>$2,647.50</strong> before Azure and tax. This is twelve modeled monthly bills.</p>
   <p>Ask the vendor for the measurement window, rounding and module-specific enrolled count. Use a separately estimated infrastructure bill and record its payment timing. Apply the <a data-trial-campaign href="#rmm-quote-request-template">same scope and invoice questions to each quote</a> before using the total.</p>
+  <p>Before choosing a plan, select one device and the workflows the quote needs to cover: inventory, patching or ticket handoff. If you’re also evaluating Nizlo, <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=flowrmm_endpoint_month_pricing&amp;utm_content=scope_to_pilot#trial-plan-choices">check installer availability and plan the one-device pilot</a>. Record the PSA and tools you would keep. The pilot should test the same scope you priced.</p>
 </aside></section>
 <section class="wrap" aria-labelledby="rmmmax-peak-enabled-agent-price"><aside class="note">
   <h2 id="rmmmax-peak-enabled-agent-price">Price RMMmax by the month’s peak enabled agents</h2>
