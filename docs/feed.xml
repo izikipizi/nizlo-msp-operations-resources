@@ -6,11 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T00:34:37Z</updated>
+  <updated>2026-12-15T00:48:10Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Build one post-patch verification queue</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=verification_queue#patch-report-verification-queue" />
+    <link rel="related" title="Hand off four unverified servers after a patch report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_closure_handoff#server-patching-report-and-closure" />
+    <link rel="related" title="Compare two patch rollouts at the same elapsed time" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=matched_patch_checkpoints#patch-rollout-matched-checkpoints" />
+    <link rel="related" title="Report Windows Server and Android handheld patching separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_and_handheld_scope#windows-servers-and-android-handhelds" />
+    <link rel="related" title="Report Windows 11 26H1 and 25H2 against their own update baselines" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=windows_26h1_scope#windows-26h1-patch-report" />
+    <link rel="related" title="Keep end-of-support devices visible" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=end_of_support_scope#unsupported-device-patch-scope" />
+    <link rel="related" title="Open the patch compliance calculator" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+    <link rel="related" title="Recheck patch evidence on a replacement device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=replacement_awaiting_scan#replacement-patch-evidence" />
+    <updated>2026-12-15T00:48:10Z</updated>
+    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
+    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
+    <category term="patch-management" />
+    <category term="calculator" />
+    <category term="reporting" />
+    <summary>Worked 100-device example with 92 verified outcomes and eight assigned follow-ups. Use fresh endpoint evidence to reconcile restarts, stale reports, and conflicting observations.</summary>
+  </entry>
+
   <entry>
     <title>What Level bills when your first client takes you past ten devices</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
@@ -796,25 +817,7 @@
     <link rel="related" title="Test endpoint agents, technician viewers, and mobile MDM separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_test_evidence_pack&amp;utm_content=managed_os_vs_technician_viewer#compare-endpoint-agent-and-mobile-mdm" />
     <link rel="related" title="Verify alert routing resumes after maintenance" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=maintenance_expiry#verify-alerting-after-maintenance" />
   </entry>
-  <entry>
-    <title>Compare Windows patch rollout speed at matched checkpoints</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
-    <link rel="related" title="Hand off four unverified servers after a patch report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_closure_handoff#server-patching-report-and-closure" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=matched_patch_checkpoints#patch-rollout-matched-checkpoints" />
-    <link rel="related" title="Report Windows Server and Android handheld patching separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=server_and_handheld_scope#windows-servers-and-android-handhelds" />
-    <link rel="related" title="Report Windows 11 26H1 and 25H2 against their own update baselines" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=windows_26h1_scope#windows-26h1-patch-report" />
-    <link rel="related" title="Keep end-of-support devices visible" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=end_of_support_scope#unsupported-device-patch-scope" />
-    <link rel="related" title="Open the patch compliance calculator" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator" />
-    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
-    <link rel="related" title="Recheck patch evidence on a replacement device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=replacement_awaiting_scan#replacement-patch-evidence" />
-    <updated>2026-12-14T11:56:06Z</updated>
-    <link rel="related" title="Reconcile two patch consoles with different totals" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_reconciliation#reconcile-console-counts" />
-    <link rel="related" title="Run a one-device patch reporting pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator#patch-compliance-pilot" />
-    <category term="patch-management" />
-    <category term="calculator" />
-    <category term="reporting" />
-    <summary>Compare two fictional Windows pilot groups at 24 and 48 hours after approval using fixed device counts and separate restart and offline outcomes.</summary>
-  </entry>
+
   <entry>
     <title>Set up your first read-only RMM device request</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
