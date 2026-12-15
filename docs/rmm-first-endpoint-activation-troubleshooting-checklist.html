@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-14T15:34:16Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T02:50:33Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -66,6 +66,7 @@
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#mac-agent-service-after-install">Mac setup finished, but the device is missing</a></li>
 <li><a href="#agent-installed-no-check-in">The installer ran and the device has never checked in</a></li>
+<li><a href="#check-endpoint-list-filters">I opened a saved view and cannot find the device</a></li>
 <li><a href="#online-inventory-empty">The device is online, but inventory is still empty</a></li>
 <li><a href="#two-records-after-reinstall">A reinstall left two records with the same hostname</a></li>
 <li><a href="#unexpected-device-check-in">A device checked in that was outside the approved pilot</a></li>
@@ -203,7 +204,7 @@
 <ul>
 <li><strong>Error 1060:</strong> Windows has no installed service under that name. Confirm you ran the workspace's agent MSI on this computer, then <a href="#windows-msi-event-evidence">look up the installer result</a> around the time setup ran. <a href="https://learn.microsoft.com/en-us/windows/win32/debug/system-error-codes--1000-1299-">Microsoft documents error 1060</a>.</li>
 <li><strong>STOPPED:</strong> Record the Windows and service exit codes and the time. Compare them with the installer result and local Windows events. Use the <a data-trial-campaign href="rmm-agent-offline-troubleshooting-checklist.html#first-15-minutes">local service checks</a> to investigate the stop before reinstalling.</li>
-<li><strong>RUNNING:</strong> The service is present. Confirm that you are viewing the intended workspace, customer and site. Continue with <a href="#agent-installed-no-check-in">enrollment and connection checks</a> if the device still has no fresh check-in.</li>
+<li><strong>RUNNING:</strong> The service is present. <a href="#check-endpoint-list-filters">Open the endpoint list without saved filters</a> and confirm the intended workspace, customer and site. Continue with <a href="#agent-installed-no-check-in">enrollment and connection checks</a> if the device still has no fresh check-in.</li>
 </ul>
 <p>Use the <a data-trial-campaign href="https://nizlo.com/guides/nizlo-rmm-security-indicators?utm_source=github_pages&amp;utm_medium=activation_guide&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=windows_service_check">published Nizlo Windows service reference</a> to confirm the name and expected destination. If the endpoint still has no check-in, use the <a href="#first-endpoint-support-ticket">support ticket outline</a> to send the result without including any enrollment token or private installer URL.</p>
 </article>
@@ -223,6 +224,12 @@
 <li><strong>ActiveState=active:</strong> Confirm the intended workspace, customer and site. If the device is still missing, check outbound HTTPS to <code>app.nizlo.com</code> under your network policy and <a href="#agent-installed-no-check-in">trace enrollment and check-in separately</a>.</li>
 </ul>
 <p>Share the state fields and the exact setup error if one appeared. Keep setup files, private links and enrollment tokens out of the report. <a href="https://nizlo.com/solutions/linux-rmm">Nizlo Linux prerequisites</a></p>
+</article>
+<article aria-labelledby="check-endpoint-list-filters">
+<h2 id="check-endpoint-list-filters">Check the endpoint list before reinstalling</h2>
+<p>A saved view or a link to a customer, site, or status can hide a device that has already checked in. If the agent service is running, open <a href="https://app.nizlo.com/devices">Endpoints without saved filters</a> in the workspace used to prepare the installer. For your first search, leave the lifecycle at <strong>Active endpoints</strong> and the connection status at <strong>Any status</strong>. Search for the exact hostname.</p>
+<p>For example, a link filtered to offline devices will omit a new endpoint that is online. If you find the expected hostname in the unfiltered list, check its customer, site, and last check-in. A fresh check-in in the intended scope means you can proceed to the <a href="rmm-first-endpoint-acceptance-checklist.html#first-workflow-proof">first approved read-only check</a>.</p>
+<p>If the device still does not appear, verify the workspace and ask an administrator to confirm your access to the intended customer and site. If you find an archived record or matching devices in different scopes, stop before reinstalling and <a href="#nizlo-archived-endpoint">reconcile the existing records</a>. If access is correct and there is no matching record, <a href="#agent-installed-no-check-in">continue tracing enrollment and the first check-in</a>.</p>
 </article>
 <article><h2 id="agent-installed-no-check-in">1. Define exactly what failed</h2><p>Record the last stage you can prove, the first stage you cannot prove, the endpoint name, operating system build, architecture, installer version, local time and UTC time. A dashboard with no endpoint does not prove that the installer never ran; an installed service does not prove enrollment.</p></article>
 <article><h2>2. Verify the test is authorized and supported</h2><ul><li>Use a designated test endpoint with an owner and rollback plan.</li><li>Confirm the operating system, edition, architecture, and required runtime match the vendor's current support documentation.</li><li>Verify the installer is current and came from the intended workspace or customer.</li><li>Check file integrity or signature when the vendor publishes a signature or checksum.</li><li>Run with the documented elevation level. Capture the exit code rather than assuming a quiet installer succeeded.</li></ul></article>
