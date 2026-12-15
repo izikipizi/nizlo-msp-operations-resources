@@ -83,6 +83,9 @@
   <h3 id="stale-device-paging-drift">Catch a duplicate across pages before reporting</h3>
   <p>In a synthetic test with four expected devices and a page size of two, page 1 returns A and B. Page 2 returns B and D after the inventory changes. Both pages still report a total of four, but only three distinct IDs were collected and C is missing. Mark the scan incomplete. Retest against the approved inventory roster before publishing a stale-device count, and retain the scan time and the duplicate or missing IDs. An unchanged total alone does not establish completeness.</p>
   <p>The <a href="https://github.com/WYRE-AI/msp-claude-plugins/pull/258">merged WYRE design review</a> documents this reporting boundary for Nizlo’s proposed read-only integration. The example can be used to test a report independently of any marketplace package.</p>
+  <h3 id="wyre-design-contract-check">Compare the proposed plugin with the published API</h3>
+  <p>On December 15, the WYRE design named five upstream routes. The <a href="https://nizlo.com/openapi.json">current Nizlo OpenAPI contract</a> publishes the four collection reads for customers, sites, devices, and alerts. It does not list <code>GET /dashboard/summary</code>, which the design also names. Use the published route schemas when evaluating those four reads. Keep the proposed dashboard summary outside an implementation that relies on this contract until its interface and permissions are documented and verified separately.</p>
+  <p>The stale-endpoint report is calculated from device pages. It does not require a dashboard summary or a separate reporting endpoint. Test the <a href="#stale-device-paging-drift">duplicate-device example</a> with sample data before comparing counts with a dashboard.</p>
 </section>
 
 <section class="decision" id="public-plan-catalog-price-check">
