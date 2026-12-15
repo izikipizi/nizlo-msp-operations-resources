@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T14:42:50Z</updated>
+  <updated>2026-12-15T16:16:46Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify technician access and queued jobs after an RMM restore</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=verify_tenant_access_after_restore#verify-tenant-access-after-restore" />
+    <link rel="related" title="Test what a backup remote-support tool covers" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#attended-vs-unattended-fallback" />
+    <link rel="related" title="Test shared dependencies across both remote-support tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
+    <link rel="related" title="Reconcile device data and jobs after the RMM comes back" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
+    <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
+    <link rel="related" type="text/csv" title="Five-device post-restore reconciliation example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-restore-reconciliation-worked-example.csv" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
+    <updated>2026-12-15T16:16:46Z</updated>
+    <category term="continuity" /><category term="operations" /><category term="template" />
+    <summary>Use a worked incident example to record technician access, endpoint check-ins and schedule approval separately before resuming queued work.</summary>
+  </entry>
   <entry>
     <title>Did automation cut tickets or technician work?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-noise-baseline-worksheet.html</id>
@@ -820,19 +834,6 @@
     <link rel="related" title="Assign and test a customer access control from an RMM SOC 2 report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=soc2_customer_access#soc2-customer-access-control-example" />
     <link rel="related" title="Measure active enforcement coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_vendor_due_diligence&amp;utm_content=enforcement_coverage#remote-tool-enforcement-evidence" />
     <link rel="related" title="Estimate enforcement exception labor" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_due_diligence&amp;utm_content=enforcement_exception_labor#enforcement-exception-labor" />
-  </entry>
-  <entry>
-    <title>Which support jobs does a backup remote tool cover?</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=attended_unattended_fallback#attended-vs-unattended-fallback" />
-    <link rel="related" title="Test shared dependencies across both remote-support tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
-    <link rel="related" title="Reconcile device data and jobs after the RMM comes back" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
-    <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
-    <link rel="related" type="text/csv" title="Five-device post-restore reconciliation example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-restore-reconciliation-worked-example.csv" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
-    <updated>2026-12-15T08:28:06Z</updated>
-    <category term="continuity" /><category term="operations" /><category term="template" />
-    <summary>Compare an attended session, a device with no user present, and a background diagnostic. Record which jobs the fallback actually covers before paying for a second RMM.</summary>
   </entry>
   <entry>
     <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
