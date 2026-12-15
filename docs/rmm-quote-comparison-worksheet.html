@@ -23,7 +23,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Free RMM pricing comparison worksheet",
 "description":"A vendor-neutral 30-field CSV for normalizing RMM quotes across recurring fees, minimums, technicians, endpoints, implementation, service dates, renewal notice windows, auto-renewal terms, termination, and exit costs.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T06:15:29Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T06:53:12Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM contract renewal","RMM non-renewal notice","RMM pricing comparison","RMM contract comparison","RMM quote comparison","RMM pricing worksheet"],
 "variableMeasured":["Platform fee","Minimum commitment","Included technicians","Included endpoints","Add-ons","Implementation fee","Year-one total","Service start date","Renewal date","Non-renewal notice window","Automatic renewal term","Renewal uplift","Termination terms","Exit cost"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-quote-comparison-worksheet.csv","encodingFormat":"text/csv"}}
@@ -440,6 +440,20 @@
     <li>At 5% above the $100 list rate, year two costs $1,260 ($105 per month), for <strong>$2,420 over two years</strong>.</li>
   </ul>
   <p>The two interpretations differ by $252 before tax. Ask the vendor to identify the baseline in writing and confirm whether add-ons and minimum commitments are covered by the cap. Record the confirmed rate and the notice deadline in the worksheet. Use the <a data-trial-campaign href="rmm-contract-renewal-checklist-nonrenewal-notice-template.html#checklist">RMM contract renewal checklist</a> to review renewal and exit terms alongside cost.</p>
+  <h3 id="three-year-renewal-escalator">Compare fixed and rising rates over three years</h3>
+  <p>In a worked managed-service quote, 50 users at $155 per user per month cost $93,000 in year one. Keep user count and scope fixed, and apply each increase to the prior year’s rate at the start of years two and three. This compares managed-service fees before tax and other charges. Use the same method for a separate RMM license only if its agreement increases prices on that schedule.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="escalator-cost-caption">
+    <table>
+      <caption id="escalator-cost-caption">Recurring fees by year and over 36 months</caption>
+      <thead><tr><th scope="col">Rate change</th><th scope="col">Year 1</th><th scope="col">Year 2</th><th scope="col">Year 3</th><th scope="col">Total</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Fixed rate</th><td>$93,000.00</td><td>$93,000.00</td><td>$93,000.00</td><td>$279,000.00</td></tr>
+        <tr><th scope="row">3% every year</th><td>$93,000.00</td><td>$95,790.00</td><td>$98,663.70</td><td>$287,453.70</td></tr>
+        <tr><th scope="row">8% every year</th><td>$93,000.00</td><td>$100,440.00</td><td>$108,475.20</td><td>$301,915.20</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The 8% scenario adds <strong>$22,915.20</strong> against fixed pricing and <strong>$14,461.50</strong> against a full 3% increase in both years. A cap sets a ceiling. Ask when the first increase applies, which charges it covers, and how the rate is determined. Check your <a data-trial-campaign href="rmm-contract-renewal-deadline-calculator.html#calculator-form">renewal and notice dates</a> against the written quote.</p>
   <h3 id="intro-price-renewal-crossover">When does an introductory RMM discount stop saving money?</h3>
   <p>Compare two fictional quotes for the same device count, technician seats and required tools. Quote A charges $100 per month for months 1–6, $180 per month for months 7–12, and $220 per month in year two. Quote B is $155 per month for both years. Assume both invoices start in month one, with no tax, setup fees or usage changes.</p>
   <div class="table-wrap">
