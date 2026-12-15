@@ -6,13 +6,13 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T06:15:29Z</updated>
+  <updated>2026-12-15T06:18:43Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <entry>
-    <title>What does deployment labor add to a 150-workstation RMM quote?</title>
+    <title>Compare RaptorOne Growth device, user, and AI charges</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
     <link rel="related" title="Compare named seats and concurrent technician access" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=named_or_concurrent#contractor-named-versus-concurrent" />
     <link rel="related" title="Check Windows pilot readiness before choosing a trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=worksheet_windows_readiness#worksheet-windows-pilot-readiness" />
@@ -35,7 +35,7 @@
     <link rel="related" title="Compare Pckgr RMM annual pricing at 50 and 100 devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pckgr_annual_rmm_pricing#pckgr-annual-rmm-pricing" />
     <link rel="related" title="Compare Level and Syncro in a replacement month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=level_vs_syncro#level-syncro-peak-device-quote" />
     <link rel="related" title="Compare workstation and server pricing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_workstation_server_quote#workstations-and-servers-quote" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_deployment_labor&amp;utm_content=deployment_labor_150#worksheet-deployment-labor-150" />
+    <link rel="related" title="What does deployment labor add to a 150-workstation RMM quote?" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_deployment_labor&amp;utm_content=deployment_labor_150#worksheet-deployment-labor-150" />
     <link rel="related" title="Compare network monitoring quote scope" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=network_monitoring_scope#network-monitoring-quote-scope" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=five_technician_rmm_budget&amp;utm_content=1000_endpoint_quote#five-technician-1000-endpoint-quote" />
     <link rel="related" title="Compare Faronics dual-boot license counts" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=faronics_deploy_billing&amp;utm_content=dual_boot_licenses#faronics-deploy-dual-boot-licenses" />
@@ -80,8 +80,8 @@
     <link rel="related" title="Check the last invoice for seasonal technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=last_invoice#seasonal-seat-last-invoice" />
     <link rel="related" title="Find the extra OptiTune device-month break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=optitune_billing_term&amp;utm_content=seasonal_break_even#optitune-seasonal-device-break-even" />
     <link rel="related" title="Compare Denwen Essentials and Professional at 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=fifty_endpoint_terms#denwen-professional-fifty-endpoints" />
-    <link rel="related" title="Quote RaptorOne Growth devices, users, and AI usage separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=raptorone_growth_usage&amp;utm_content=raptorone_usage_example#raptorone-growth-usage-quote" />
-    <updated>2026-12-15T06:15:29Z</updated>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=raptorone_growth_usage&amp;utm_content=raptorone_usage_example#raptorone-growth-usage-quote" />
+    <updated>2026-12-15T06:18:43Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -90,7 +90,7 @@
     <link rel="related" title="Compare the cost after an introductory RMM discount" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_intro_quote_renewal#intro-price-renewal-crossover" />
     <link rel="related" title="Test what happens when a billing line reaches zero devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_connectwise_psa_billing#connectwise-psa-zero-device-billing" />
     <link rel="related" title="Compare GenticFlow Smart with separately billed model usage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=genticflow_ai_usage#genticflow-ai-usage-quote" />
-    <summary>Ask for ongoing network monitoring on the same sites and devices when comparing endpoint quotes. The worksheet models retained tools, one-time setup, and the month the bundle breaks even.</summary>
+    <summary>Separate the quoted device and active-user rates from published AI usage charges. Compare $30 and $60 in illustrative monthly AI costs, then model each total using your written quote.</summary>
     <link rel="related" title="Model selective replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=selective-stack-replacement#calculator-form" />
     <link rel="related" title="Model full suite replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=full-stack-replacement#calculator-form" />
     <link rel="related" title="Compare annual RMM invoices for one technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_term_monthly_invoices&amp;utm_content=solo_invoice#solo-annual-rmm-invoice" />
@@ -105,6 +105,26 @@
     <link rel="related" title="Compare contractor seats by billed month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=contractor_billing_months#contractor-seat-billing-months" />
   </entry>
   <entry>
+    <title>Start an RMM pilot with a Mac while Windows enrollment waits</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
+    <link rel="related" title="Verify Mac screen recording after a support helper update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_screen_permission#mac-screen-recording-profile-vs-grant" />
+    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
+    <link rel="related" title="macOS RMM pilot evaluation matrix" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
+    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
+    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
+    <updated>2026-12-15T06:18:43Z</updated>
+    <category term="macOS RMM" />
+    <category term="RMM evaluation" />
+    <category term="MDM" />
+    <summary>Use one authorized Mac to verify check-in and inventory. Reopen Enrollment in an existing Nizlo workspace or use the new Core trial path. Record separate results for Windows and keep required MDM in place.</summary>
+  </entry>
+  <entry>
     <title>RMM pricing comparison calculators</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-calculators.html</id>
     <link rel="related" title="Calculate endpoint license packs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=mantisrmm-agent-packs&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_normalization&amp;utm_content=endpoint_packs_catalog#calculator-form" />
@@ -117,26 +137,6 @@
     <category term="pricing" />
     <category term="roi" />
     <summary>Model pricing, migration and ROI, then replace time-savings estimates with measured pilot tasks and account for first-device setup and retained subscriptions.</summary>
-  </entry>
-  <entry>
-    <title>macOS RMM pilot evaluation matrix</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html</id>
-    <link rel="related" title="Verify Mac screen recording after a support helper update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_screen_permission#mac-screen-recording-profile-vs-grant" />
-    <link rel="related" title="Compare Pckgr and Nizlo with Intel and Apple silicon Macs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=macos_rmm_pilot#compare-pckgr-mac-coverage" />
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_filevault_restart#filevault-restart-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_reconnect#mac-sleep-and-reconnect" />
-    <link rel="related" title="Test macOS update authorization on Apple silicon" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_rmm_update_authorization#apple-silicon-update-authorization" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/macos-rmm-pilot-evaluation-matrix.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#remote-support-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot" />
-    <link rel="related" title="Verify unattended remote support on one Mac" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_unattended_support#verify-mac-unattended-support" />
-    <link rel="related" title="Start with a Mac if Windows enrollment has to wait" href="https://izikipizi.github.io/nizlo-msp-operations-resources/macos-rmm-pilot-evaluation-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_first_pilot#mac-first-windows-deferred" />
-    <updated>2026-12-15T05:53:50Z</updated>
-    <category term="macOS RMM" />
-    <category term="RMM evaluation" />
-    <category term="MDM" />
-    <summary>Start with an authorized Mac when Windows enrollment is deferred. Test unattended Mac support separately from a request that needs user approval. Verify the endpoint identity, check-in, session result and closure. Includes the 24-control pilot CSV and separate sleep and FileVault restart tests.</summary>
   </entry>
   <entry>
     <title>MSP endpoint exception register</title>
