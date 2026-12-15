@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Precios de Nizlo RMM y prueba de 14 días</title>
-  <meta name="description" content="Compara Nizlo Core y Scale en USD. Calcula el precio con dos técnicos y prepara una prueba RMM de 14 días para hasta 10 dispositivos, sin tarjeta." />
+  <meta name="description" content="Compara Nizlo Core y Scale en USD. Calcula el precio según el número de técnicos y prepara una prueba RMM de 14 días para hasta 10 dispositivos, sin tarjeta." />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <link rel="alternate" hreflang="pl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html" />
   <link rel="alternate" hreflang="fr" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html" />
@@ -27,7 +27,7 @@
     "headline": "Precios de Nizlo RMM y prueba de 14 días",
     "inLanguage": "es",
     "datePublished": "2026-12-06",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-15T10:56:26Z",
     "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html",
     "image": "https://nizlo.com/opengraph-image",
     "author": {"@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/"},
@@ -51,6 +51,7 @@
     table {width:100%;min-width:28rem;border-collapse:collapse;text-align:left}
     th,td {padding:.65rem;border-bottom:1px solid #21424c}
     caption {text-align:left;margin-bottom:.5rem;color:#abc2c8}
+    #cantidad-tecnicos {width:7rem;margin-inline-start:.5rem;font:inherit}
     .actions {display:flex;gap:.7rem;flex-wrap:wrap}
     .button {display:inline-block;background:#1dc6c7;color:#03282d;font-weight:750;padding:.65rem .9rem;border-radius:.65rem;text-decoration:none}
     footer {border-block-start:1px solid #21424c;color:#abc2c8;margin-top:2rem}
@@ -79,20 +80,28 @@
     </section>
 
     <p><a data-trial-campaign href="rmm-quote-normalization-calculator.html?example=core-2-technicians&amp;currency=USD&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_precio_es&amp;utm_content=core_dos_tecnicos#calculator-form" hreflang="en">Abrir el ejemplo de Core con dos técnicos en la calculadora en inglés</a></p>
+    <p><a href="#presupuesto-tecnicos">Calcular el presupuesto según el número de técnicos</a></p>
     <section aria-labelledby="facturacion-anual">
       <h2 id="facturacion-anual">¿Cuánto cuesta pagar al año?</h2>
       <p>Con facturación anual, Core cuesta 590 USD, Scale cuesta 790 USD y cada técnico adicional cuesta 100 USD al año. El importe anual se paga por adelantado. Ambos planes también se pueden pagar mes a mes.</p>
+      <div id="presupuesto-tecnicos">
+        <div id="controles-presupuesto" hidden>
+          <label for="cantidad-tecnicos">Número total de técnicos</label>
+          <input id="cantidad-tecnicos" type="number" value="2" min="1" step="1" inputmode="numeric" aria-describedby="estado-presupuesto" />
+          <p id="estado-presupuesto" role="status"></p>
+        </div>
+      </div>
       <div class="table-wrap" tabindex="0" role="region" aria-labelledby="facturacion-anual">
-        <table>
-          <caption>Costo en USD durante 12 meses con dos técnicos, antes de impuestos</caption>
+        <table id="tabla-presupuesto">
+          <caption id="titulo-presupuesto">Costo en USD durante 12 meses con dos técnicos, antes de impuestos</caption>
           <thead><tr><th scope="col">Plan</th><th scope="col">12 pagos mensuales</th><th scope="col">Pago anual por adelantado</th><th scope="col">Ahorro con el pago anual</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Core</th><td>828 USD</td><td>690 USD</td><td>138 USD</td></tr>
-            <tr><th scope="row">Scale</th><td>1068 USD</td><td>890 USD</td><td>178 USD</td></tr>
+            <tr data-month="59" data-year="590"><th scope="row">Core</th><td data-total>828 USD</td><td data-total>690 USD</td><td data-total>138 USD</td></tr>
+            <tr data-month="79" data-year="790"><th scope="row">Scale</th><td data-total>1068 USD</td><td data-total>890 USD</td><td data-total>178 USD</td></tr>
           </tbody>
         </table>
       </div>
-      <p>El ejemplo supone dos técnicos durante todo el año. Si pagas en otra moneda, usa el tipo de cambio y los cargos de tu proveedor de pagos para calcular tu presupuesto. Antes de confirmar, revisa el importe que se cobra hoy y las condiciones de renovación en la <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#plans" hreflang="en">página oficial de precios</a>.</p>
+      <p>El cálculo supone que el equipo mantiene el mismo número de técnicos durante todo el año. Si pagas en otra moneda, usa el tipo de cambio y los cargos de tu proveedor de pagos para calcular tu presupuesto. Antes de confirmar, revisa el importe que se cobra hoy y las condiciones de renovación en la <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#plans" hreflang="en">página oficial de precios</a>.</p>
     </section>
 
     <section aria-labelledby="prueba">
@@ -137,6 +146,45 @@
     </section>
   </main>
   <footer class="wrap"><p>Precios verificados el <time datetime="2026-12-07">7 de diciembre de 2026</time>.</p></footer>
+  <script>
+    (() => {
+      const controls = document.getElementById("controles-presupuesto");
+      const input = document.getElementById("cantidad-tecnicos");
+      const status = document.getElementById("estado-presupuesto");
+      const caption = document.getElementById("titulo-presupuesto");
+      const rows = document.querySelectorAll("#tabla-presupuesto tr[data-month]");
+      const format = new Intl.NumberFormat("es", {
+        style: "currency", currency: "USD", currencyDisplay: "code", maximumFractionDigits: 0,
+      });
+
+      function updateBudget() {
+        const count = input.valueAsNumber;
+        const extra = count - 1;
+        if (!Number.isSafeInteger(count) || count < 1 ||
+            !Number.isSafeInteger((79 + extra * 10) * 12)) {
+          input.setAttribute("aria-invalid", "true");
+          status.textContent = "Introduce un número entero de técnicos mayor o igual a 1. La tabla conserva el último cálculo válido.";
+          return;
+        }
+        input.removeAttribute("aria-invalid");
+        const team = count === 1 ? "1 técnico" : count + " técnicos";
+        caption.textContent = "Costo en USD durante 12 meses con " + team + ", antes de impuestos";
+        for (const row of rows) {
+          const monthlyTotal = (Number(row.dataset.month) + extra * 10) * 12;
+          const annualTotal = Number(row.dataset.year) + extra * 100;
+          const cells = row.querySelectorAll("[data-total]");
+          cells[0].textContent = format.format(monthlyTotal);
+          cells[1].textContent = format.format(annualTotal);
+          cells[2].textContent = format.format(monthlyTotal - annualTotal);
+        }
+        status.textContent = "Presupuesto actualizado para " + team + ".";
+      }
+
+      input.addEventListener("input", updateBudget);
+      controls.hidden = false;
+      updateBudget();
+    })();
+  </script>
   <script src="assets/trial-campaign.js" defer></script>
 </body>
 </html>
