@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T02:50:33Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T04:10:43Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -33,46 +33,70 @@
 {"@type":"HowToStep","name":"Escalate with evidence","text":"Provide timestamps, versions, sanitized logs, failed stage, and reversible changes without exposing secrets."}
 ]}
 </script>
-<style>:root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(980px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:900px;margin:.65rem 0 1rem;font-size:clamp(2.5rem,7vw,5rem);line-height:.98;letter-spacing:-.05em}.lede{max-width:820px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3rem}.button{display:inline-flex;padding:.8rem 1.05rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.status{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin:2rem 0}.status div{padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:var(--panel);font-size:.9rem}.status strong{display:block;color:#8be7e4}article{margin:1rem 0;padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}h2{margin:.1rem 0 .5rem;font-size:1.45rem}h3{margin:1.1rem 0 .35rem}article p,article li{color:var(--muted)}ul{padding-left:1.25rem}.note{margin:2rem 0;padding:1.35rem 1.5rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}code{color:#d7fbfa}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:760px){main{padding-top:3.5rem}.status{grid-template-columns:1fr}footer{flex-direction:column}}</style>
+<style>:root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(980px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:900px;margin:.65rem 0 1rem;font-size:clamp(2.5rem,7vw,5rem);line-height:.98;letter-spacing:-.05em}.lede{max-width:820px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3rem}.button{display:inline-flex;padding:.8rem 1.05rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.status{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem;margin:2rem 0}.status div{padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:var(--panel);font-size:.9rem}.status strong{display:block;color:#8be7e4}article{margin:1rem 0;padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}h2{margin:.1rem 0 .5rem;font-size:1.45rem}h3{margin:1.1rem 0 .35rem}article p,article li{color:var(--muted)}ul{padding-left:1.25rem}.note{margin:2rem 0;padding:1.35rem 1.5rem;border-left:4px solid var(--teal);background:var(--panel);color:var(--muted)}code{color:#d7fbfa}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:760px){main{padding-top:3.5rem}.status{grid-template-columns:1fr}footer{flex-direction:column}}
+.setup-navigation summary{cursor:pointer;font-weight:700;color:var(--text);padding:.6rem 0}
+.setup-navigation details{border-top:1px solid var(--line)}
+.setup-navigation summary:focus-visible{outline:3px solid #8be7e4;outline-offset:3px}
+.setup-navigation details ul{margin:.25rem 0 1rem}
+.setup-quick{margin:.65rem 0 1.15rem}
+.setup-quick a{font-weight:700;color:var(--text)}
+</style>
 </head><body>
 <header><nav class="wrap"><a class="brand" href="./"><span class="mark">N</span><span>Nizlo MSP Operations Resources</span></a><a class="back" href="./">All resources</a></nav></header>
 <main class="wrap"><div class="eyebrow">First endpoint · Activation troubleshooting · No signup</div><h1>Get your first RMM endpoint to check in</h1>
 <p class="lede">Do not treat “downloaded,” “ran,” “installed,” “enrolled,” and “reporting” as the same event. Find the first missing proof, correct only that stage, and preserve enough evidence to reproduce the result.</p>
-<section class="note" aria-labelledby="choose-installer-stage">
+<section class="note setup-navigation" aria-labelledby="choose-installer-stage">
 <h2 id="choose-installer-stage">Where did setup stop?</h2>
+<ul class="setup-quick">
+<li><a href="#prepared-installer-no-file">I don’t have a completed download</a></li>
+<li><a href="#resume-prepared-installer">The file saved but setup didn’t finish</a></li>
+<li><a href="#agent-installed-no-check-in">Setup finished but the device is missing</a></li>
+<li><a href="#first-endpoint-support-ticket">Send a setup report</a></li>
+</ul>
+<details><summary>Account, invitation and sign-in</summary>
 <ul>
 <li><a href="#verification-link-missing">The verification email has not arrived</a></li>
 <li><a href="#verification-inbox-unavailable">I cannot open the sign-up inbox</a></li>
 <li><a href="#workspace-invite-unavailable">My organization’s workspace invitation is unavailable</a></li>
-<li><a href="#unexpected-trial-email">I received a Nizlo trial email I did not request</a></li>
-<li><a href="#unexpected-nizlo-installer">Someone sent me a Nizlo installer I wasn’t expecting</a></li>
 <li><a href="#verified-no-installer">I verified my email but have no installer</a></li>
 <li><a href="#authenticator-before-download">My email is verified, but two-factor setup is incomplete</a></li>
 <li><a href="#installer-help-in-enrollment">I can sign in and need help with the installer</a></li>
 <li><a href="#browser-console-or-agent">A browser shortcut opened the console</a></li>
 <li><a href="#agent-or-technician-app">Nizlo Remote opened, but the device is missing</a></li>
+</ul>
+</details>
+<details><summary>Installer preparation and download</summary>
+<ul>
 <li><a href="#windows-agent-system-type">The Windows installer may not match the device architecture</a></li>
 <li><a href="#windows-installer-security-review">Nizlo says Windows downloads are paused for security review</a></li>
 <li><a href="#windows-review-trial-already-ended">The trial ended during Windows installer review</a></li>
 <li><a href="#windows-installer-signing">Nizlo is still preparing the Windows installer</a></li>
 <li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
-<li><a href="#installer-warning-evidence">The browser or Windows showed a warning</a></li>
-<li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
-<li><a href="#prepared-installer-no-file">I prepared an installer, but there’s no file in Downloads</a></li>
 <li><a href="#download-started-no-check-in">The download started, but my first device is missing</a></li>
 <li><a href="#windows-installer-copied-to-another-pc">I downloaded the Windows installer on a different PC</a></li>
 <li><a href="#prepared-more-than-once">I prepared setup more than once and still have no file</a></li>
 <li><a href="#mac-setup-terminal">The Mac setup file is ready to run</a></li>
+</ul>
+</details>
+<details><summary>Installation, check-in and inventory</summary>
+<ul>
+<li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#windows-agent-service-after-install">The Windows installer finished, but the device is missing</a></li>
 <li><a href="#mac-agent-service-after-install">Mac setup finished, but the device is missing</a></li>
-<li><a href="#agent-installed-no-check-in">The installer ran and the device has never checked in</a></li>
 <li><a href="#check-endpoint-list-filters">I opened a saved view and cannot find the device</a></li>
 <li><a href="#online-inventory-empty">The device is online, but inventory is still empty</a></li>
 <li><a href="#two-records-after-reinstall">A reinstall left two records with the same hostname</a></li>
-<li><a href="#unexpected-device-check-in">A device checked in that was outside the approved pilot</a></li>
-<li><a href="#first-endpoint-support-ticket">I need to send a setup report</a></li>
 <li><a data-trial-campaign href="rmm-software-deployment-install-failed-troubleshooting-checklist.html#already-enrolled">The endpoint checks in, but an app deployment failed</a></li>
 </ul>
+</details>
+<details><summary>Security warnings and unexpected activity</summary>
+<ul>
+<li><a href="#unexpected-trial-email">I received a Nizlo trial email I did not request</a></li>
+<li><a href="#unexpected-nizlo-installer">Someone sent me a Nizlo installer I wasn’t expecting</a></li>
+<li><a href="#installer-warning-evidence">The browser or Windows showed a warning</a></li>
+<li><a href="#unexpected-device-check-in">A device checked in that was outside the approved pilot</a></li>
+</ul>
+</details>
 </section>
 <aside class="note"><strong>Did this endpoint report successfully before?</strong> If it has never reported, start with the activation checklist below. If it previously reported and is now missing or stale, preserve its device ID, last known heartbeat, and active console filters, then use <a href="https://www.techwrix.com/the-first-15-minutes-after-an-rmm-endpoint-disappears/">The First 15 Minutes After an RMM Endpoint Disappears</a>, published by Techwrix and written by Nizlo founder Kip Ecklund.</aside>
 <p class="lede">Prepared by <a href="https://nizlo.com/about">Kip Ecklund</a>, founder of Nizlo. Vendor relationship disclosed below.</p>
@@ -427,7 +451,7 @@ One relevant, redacted error line (if available):</pre>
 </section>
 <section aria-labelledby="primary-sources"><h2 id="primary-sources">Primary command references</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query">Microsoft Learn: <code>sc.exe query</code></a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">Microsoft Learn: <code>Test-NetConnection</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-winhttp">Microsoft Learn: <code>netsh winhttp</code></a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings">Microsoft Learn: Windows Time service tools and settings</a></li></ul></section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. The tracked trial link above points to Nizlo. No vendor is assumed to pass these checks.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 15, 2026</span><span><a href="citation.html">Citation</a> · <a href="feed.xml">Feed</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></span></footer>
 <script>
 const copySetupReport = document.getElementById("copy-setup-report");
 const setupReportCopyStatus = document.getElementById("setup-report-copy-status");
