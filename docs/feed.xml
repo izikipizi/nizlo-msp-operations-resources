@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T01:05:47Z</updated>
+  <updated>2026-12-15T01:12:21Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Measure both recovery objectives in a Windows file-restore drill</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives#backup-rpo-rto-restore-drill" />
+    <link rel="related" title="Open the full backup restore checklist" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
+    <updated>2026-12-15T01:12:21Z</updated>
+    <category term="backup" />
+    <category term="recovery" />
+    <category term="checklist" />
+    <summary>Run 24 vendor-neutral checks and record the evidence in a public nine-field CSV covering recovery scope, isolated restore execution, data integrity, permissions, application usability, RPO, RTO, exception ownership, cleanup, and closure.</summary>
+    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
+  </entry>
+
   <entry>
     <title>What does deployment labor add to a 150-workstation RMM quote?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -1036,18 +1050,7 @@
     <summary>Use a free 32-control MSP client offboarding checklist to coordinate transition authority, environment inventory, documentation and backup handoff, monitored overlap, access revocation, controlled RMM agent removal, acceptance, and post-exit verification.</summary>
     <link rel="related" title="Verify recovery access after MSP offboarding" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html#verify-recovery-after-offboarding" />
   </entry>
-  <entry>
-    <title>MSP backup restore test checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
-    <updated>2026-12-09T11:36:26Z</updated>
-    <category term="backup" />
-    <category term="recovery" />
-    <category term="checklist" />
-    <summary>Run 24 vendor-neutral checks and record the evidence in a public nine-field CSV covering recovery scope, isolated restore execution, data integrity, permissions, application usability, RPO, RTO, exception ownership, cleanup, and closure.</summary>
-    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
-  </entry>
+
   <entry>
     <title>Three first-device decisions for a Windows RMM pilot</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/#it-automation-week-pilot</id>

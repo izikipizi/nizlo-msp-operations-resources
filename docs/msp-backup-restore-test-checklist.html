@@ -50,7 +50,7 @@
         "headline":"Backup Restore Test Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist and public CSV for planning, executing, evidencing, and closing a managed backup restore test.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-09T11:36:26Z",
+        "dateModified":"2026-12-15T01:12:21Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html",
@@ -153,6 +153,13 @@
         <p>In an authorized test folder, save a synthetic file with the text “version one” and record its SHA-256 checksum. Capture a recovery point, then change the test file to “version two” and record the new checksum separately.</p>
         <p>Restore the first recovery point to an empty recovery folder. The restored file should open and match the version-one checksum. The file in the original folder should still match the version-two checksum. Record the selected recovery point, both file paths, the checksums and the time the restored file became usable. If either check fails, record the discrepancy before expanding the pilot.</p>
         <p><a href="https://nizlo.com/backup?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=backup_restore_pilot&amp;utm_content=separate_folder_restore">Nizlo Backup documents separate-folder recovery</a> for Windows files. This check establishes which file version was restored and whether the original stayed intact. Use a separate test for recovery objectives covering a full workload or device.</p>
+      </section>
+      <section class="use" aria-labelledby="backup-rpo-rto-restore-drill">
+        <h2 id="backup-rpo-rto-restore-drill">Measure recovery time and the age of the restored data separately</h2>
+        <p>Before an authorized file-restore drill, agree which event starts the clock and what proves the user can resume work. The <a href="https://csrc.nist.gov/glossary/term/recovery_point_objective">recovery point objective (RPO)</a> states how current the recovered data needs to be. The <a href="https://csrc.nist.gov/glossary/term/recovery_time_objective">recovery time objective (RTO)</a> sets the time allowed to recover the agreed operation. Record the observed result for each objective.</p>
+        <p><strong>Worked Windows file-restore drill.</strong> The team declares the test outage at 10:20. The 10:00 point fails the agreed integrity check. The newest point that produces a usable file is 09:05, leaving <strong>75 minutes of data at risk</strong> against a 60-minute target. The restore job finishes at 10:42, and the owner confirms the recovered copy opens and is usable at 11:03. That is <strong>43 minutes to usable recovery</strong> against a 45-minute target. The measured file workflow meets the recovery-time target and misses the recovery-point target.</p>
+        <p>Keep the result open, record both point IDs and the failed check, and assign an owner to verify why the later point failed and repeat the test. The <a href="#separate-folder-restore">separate-folder drill</a> shows how to verify the restored version against the untouched source. Use a separate test for recovery of an application or entire device.</p>
+        <p>If you're evaluating <a href="https://nizlo.com/backup/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives">Nizlo Backup</a>, the published standalone offer covers Windows file and folder backup and has no free trial. Price your protected endpoints and confirm the desired file-restore workflow before activating service.</p>
       </section>
       <section class="use" aria-labelledby="recovering-the-rmm">
         <h2 id="recovering-the-rmm">Test recovery of the RMM separately</h2>
