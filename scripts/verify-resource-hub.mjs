@@ -261,6 +261,9 @@ const feedUpdated = matchOne(
 const feedEntries = [...feed.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(
   ([, entry]) => ({
     id: matchOne(entry, /<id>([^<]+)<\/id>/, "entry id", "docs/feed.xml"),
+    linkRelations: [...entry.matchAll(/<link\b[^>]*>/g)].map(
+      ([link]) => /\srel="([^"]+)"/.exec(link)?.[1] ?? "alternate",
+    ),
     updated: matchOne(
       entry,
       /<updated>([^<]+)<\/updated>/,
@@ -269,6 +272,14 @@ const feedEntries = [...feed.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(
     ),
   }),
 );
+for (const { id, linkRelations } of feedEntries) {
+  if (
+    linkRelations[0] !== "alternate" ||
+    linkRelations.filter((relation) => relation === "alternate").length !== 1
+  ) {
+    errors.push("docs/feed.xml: " + id + " must put its single primary link first");
+  }
+}
 const latestFeedEntry = [...feedEntries].sort((left, right) =>
   right.updated.localeCompare(left.updated),
 )[0];
