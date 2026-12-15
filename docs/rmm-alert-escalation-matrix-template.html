@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-02",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-15T21:25:43Z",
   "version": "1.93.0",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -77,6 +77,15 @@
   </ol>
   <p>Keep the three source event times and the single destination incident reference in the worksheet. See <a href="https://shiftctl.com/docs">Shiftctl’s alerting documentation</a> for an example of duplicate collapse and recovery handling.</p>
 </section>
+<section class="note" aria-labelledby="late-alert-recovery">
+  <h2 id="late-alert-recovery">Keep a fresh incident open when an older recovery arrives late</h2>
+  <p>Use a test queue with customer notifications off. In this fictional drill, one authorized device fires alert A at 10:00 UTC and recovers at 10:05. A new failure fires alert B at 10:09, but the integration receives A’s recovery at 10:12. It then receives a retry of A’s original 10:00 notification at 10:15.</p>
+  <ul>
+    <li><strong>When the late recovery arrives:</strong> resolve A only after matching its original alert instance and customer. B stays open with its own owner and escalation clock. Check that the source still shows B as active.</li>
+    <li><strong>When A’s trigger retries:</strong> keep A resolved and B open. Record the retry as a delivery event. It should neither page again for A nor become a new incident.</li>
+  </ul>
+  <p>Record the source event time and receipt time separately, with the source alert instance and destination incident IDs. If the integration cannot match the recovery to an instance, have the owner reconcile it in the source console before allowing an automatic closure. For Azure Monitor metric alerts, the <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-common-schema">common alert schema</a> documents the alert instance ID, fired and resolved conditions, and their timestamps.</p>
+</section>
 <section class="note" aria-labelledby="datto-edr-alert-forwarding">
   <h2 id="datto-edr-alert-forwarding">Verify Datto EDR alert forwarding and site mapping separately</h2>
   <p><a href="https://edr.datto.com/help/Content/10-release-notes/v16442.htm">Datto EDR v16442</a> adds controls for location mapping and forwarding alerts to Datto RMM. The <a href="https://edr.datto.com/help/Content/06-understanding-integrations/integration-EDR-RMM.htm">integration guide</a> limits forwarding to High and Severe alerts and says synchronized sites and devices are not automatically deduplicated.</p>
@@ -93,6 +102,6 @@
 <aside class="note"><strong>When the alert fires without a ticket.</strong> Record the alert ID and timestamp, then check the routing decision and destination ticket before paging another technician. Use the <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html">missing-ticket troubleshooting checklist</a> to confirm whether the integration suppressed, merged, or failed to deliver the alert.</aside>
 <aside id="evaluate-nizlo-alert-routing" class="note"><strong>Evaluating Nizlo alert routing?</strong> <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=alert_ownership_matrix&amp;utm_content=worksheet_alert_tour#product-tour">Open the sample workspace</a> and find the server marked Review. Use its customer, endpoint and check-in context to decide what information you need in a real test alert. For a hands-on test, <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#pilot-platform-fit">check platform and installer readiness</a>, then <a data-trial-campaign href="https://app.nizlo.com/signup?plan=core&amp;utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=alert_ownership_matrix&amp;utm_content=worksheet_core_trial">start a 14-day Core trial</a> for up to 10 endpoints with no credit card. Enroll one authorized, noncritical device and record whether a test alert reaches the expected owner.</aside>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any RMM, PSA, service desk, monitoring platform, or incident workflow and does not claim that every product exposes every listed field.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.93.0">Version 1.93.0</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 15, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.93.0">Version 1.93.0</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script>
 </body></html>

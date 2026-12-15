@@ -6,11 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T21:10:18Z</updated>
+  <updated>2026-12-15T21:25:43Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Test late alert recovery without closing the new incident</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill&amp;utm_content=late_alert_recovery#late-alert-recovery" />
+    <link rel="related" title="Verify Datto EDR site mapping" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=datto_edr_alert_routing&amp;utm_content=site_and_severity#datto-edr-alert-forwarding" />
+    <link rel="related" title="Test handoff of an acknowledged open alert" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill&amp;utm_content=shift_change#open-alert-shift-change" />
+    <link rel="related" title="Run the after-hours site outage drill" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
+    <updated>2026-12-15T21:25:43Z</updated>
+    <category term="monitoring" />
+    <category term="alerting" />
+    <category term="escalation" />
+    <category term="ownership" />
+    <category term="template" />
+    <summary>Replay an older recovery and an older trigger after a new incident opens. Match source alert instances and receipt times and verify that the new incident stays open.</summary>
+  </entry>
   <entry>
     <title>Budget Microsoft 365 workflows before changing Syncro plans</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -964,22 +981,6 @@
     <category term="n8n" /><category term="RMM API" /><category term="MSP automation" />
     <summary>Run built-in n8n HTTP workflows to read critical alerts, find offline Windows endpoints, and check customer sites before preparing a CMDB import. The CMDB workflow checks customer scope and pagination and leaves the destination untouched. The guide includes local credential setup and installation of the optional GitHub-tagged community node.</summary>
     <link rel="related" title="Verify the pinned offline Windows workflow import" href="https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html#offline-windows-template-import-check" />
-  </entry>
-  <entry>
-    <title>RMM alert ownership and escalation matrix template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=datto_edr_alert_routing&amp;utm_content=site_and_severity#datto-edr-alert-forwarding" />
-    <link rel="related" title="Test handoff of an acknowledged open alert" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill&amp;utm_content=shift_change#open-alert-shift-change" />
-    <link rel="related" title="Run the after-hours site outage drill" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_escalation_drill#after-hours-site-example" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-escalation-matrix-template.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-escalation-matrix.csv" />
-    <updated>2026-12-14T22:26:07Z</updated>
-    <category term="monitoring" />
-    <category term="alerting" />
-    <category term="escalation" />
-    <category term="ownership" />
-    <category term="template" />
-    <summary>Check that a Datto EDR pilot alert reaches the expected RMM site and that the EDR team owns alerts below the forwarding threshold. The editable CSV includes 27 rules for assigning ownership, timing, and evidence.</summary>
   </entry>
   <entry>
     <title>NetLock RMM Cloud vs self-hosted recovery evidence</title>
