@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-14T21:46:18Z</updated>
+  <updated>2026-12-15T15:39:46Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Windows update evidence after an offline device returns</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#autopatch-device-back-online</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=autopatch_device_back_online#autopatch-device-back-online" />
+    <updated>2026-12-15T15:39:46Z</updated>
+    <category term="Intune" /><category term="Windows updates" />
+    <summary>Check the RMM heartbeat, Intune report freshness, and the last recorded update stage before counting a returned laptop as current.</summary>
+  </entry>
   <entry>
     <title>Verify device settings after an Intune update ring is deleted</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#intune-deleted-ring-device-settings</id>
