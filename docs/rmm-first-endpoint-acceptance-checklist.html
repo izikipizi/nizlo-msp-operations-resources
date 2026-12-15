@@ -17,7 +17,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"RMM first-endpoint pilot acceptance checklist",
 "description":"A vendor-neutral CSV with five evidence gates for accepting the first endpoint in an RMM pilot: identity, controlled alerting, authorized action receipts, patch reconciliation, and clean removal.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T12:56:36Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T15:16:28Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["RMM pilot checklist","RMM proof of concept","first endpoint","RMM acceptance criteria","MSP software evaluation"],
 "variableMeasured":["Acceptance gate","Success criterion","Evidence","Stop condition","Owner","Status"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-endpoint-acceptance.csv","encodingFormat":"text/csv"},
@@ -37,6 +37,9 @@
 <section class="note" aria-labelledby="windows-pilot-deferred">
 <h2 id="windows-pilot-deferred">Record a deferred Windows pilot when downloads are paused</h2>
 <p>If your Nizlo workspace reports Windows installer downloads are paused for security review, enter <strong>Deferred</strong> in the pilot record. Include the message, the time you saw it, the intended test device and the person who will recheck enrollment. Keep the five acceptance gates open.</p>
+<h3 id="deferred-pilot-evidence-log">Worked example for the installation checkpoint</h3>
+<p>In the <a href="templates/rmm-first-30-minutes-evidence-log.csv" download>first 30 minutes evidence log</a>, a service desk could record <strong>Pilot laptop 01</strong> as the device reference and <strong>Tuesday 9:15 a.m. Eastern</strong> as the observation time. In the evidence reference field, record the installer pause and the internal ticket that contains the original message. Set the result to <strong>Deferred</strong>, assign the pilot technician as owner, and set a recheck time before trial expiry. Leave enrollment, access, operation, detection, and removal at <strong>Not started</strong>.</p>
+<p>If the operator’s recheck falls after the trial ends, keep the incumbent setup in place and <a href="rmm-trial-go-no-go-decision-checklist.html#installer-review-decision">record a retest decision before committing to rollout</a>.</p>
 <p>Use the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#product-tour">read-only Nizlo tour</a> to review device navigation, site labels and where job results appear. Record that as a sample-data review. First check-in, patch results, remote access and removal require the approved agent on your own test device.</p>
 <p>Resume in your existing workspace after the pause clears. Follow the <a data-trial-campaign href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">Windows installer review guidance</a> and obtain the currently approved installer through the authorized setup flow.</p>
 </section>
