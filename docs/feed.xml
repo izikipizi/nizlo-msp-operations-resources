@@ -6,11 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T16:26:25Z</updated>
+  <updated>2026-12-15T16:35:28Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Review approval evidence before enabling RMM MCP writes</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-extension-integration-security-review.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-extension-integration-security-review.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_integration_security&amp;utm_content=mcp_approval_evidence#rmm-mcp-approval-evidence" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
+    <updated>2026-12-15T16:35:28Z</updated>
+    <category term="RMM security" /><category term="integration security" /><category term="MSP operations" />
+    <summary>Use a tabletop exercise to validate how an RMM connector records approved reads, rejected or expired approvals, and the outcome of an approved change.</summary>
+  </entry>
   <entry>
     <title>Compare Lunixar Device and Professional prices at 105, 106 and 251 endpoints</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#lunixar-device-vs-professional</id>
@@ -1467,15 +1476,6 @@
     <updated>2026-11-20T00:00:00Z</updated>
     <category term="MSP cybersecurity stack" /><category term="small business security" /><category term="MSP operations" />
     <summary>Define a defensible minimum stack across identity, endpoint operations and detection, email, recovery, network, exposure, access lifecycle, incident response, evidence, and ownership.</summary>
-  </entry>
-  <entry>
-    <title>RMM extension and integration security review</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-extension-integration-security-review.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-extension-integration-security-review.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-security-evidence-checklist.csv" />
-    <updated>2026-11-18T00:00:00Z</updated>
-    <category term="RMM security" /><category term="integration security" /><category term="MSP operations" />
-    <summary>Inventory RMM extensions and integration paths, map effective authority, and prove secret safety, tenant isolation, attributable audit evidence, containment, and revocation.</summary>
   </entry>
   <entry>
     <title>Endpoint stack alignment register</title>
