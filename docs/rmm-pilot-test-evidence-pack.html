@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-13T12:01:37Z","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-15T09:02:36Z","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -129,6 +129,16 @@
   <h3 id="verify-patch-export-before-annual-commitment">Export the result a client would receive</h3>
   <p>Before signing, ask whether the quoted plan can export the per-device result you need. Export the lab run and check that the file identifies the same device and update, the observation time, and any unresolved reboot. If the console marks the lab device as pending but the export counts it as complete, save both records in <code>PILOT-021</code> and keep reporting approval open. Ask the editor or automation owner to repeat the export after the status is reconciled.</p>
   <p>If the quoted plan prevents testing the export during the trial, ask the vendor to run that exact lab case in a supervised evaluation and give you the resulting file. Keep the row unverified until someone on your team can reconcile the file with the device evidence.</p>
+  <h3 id="datto-rmm-patch-summary-csv">Reconcile a Datto RMM patch summary CSV after the 15.3.0 rollout</h3>
+  <p><a href="https://rmm.datto.com/help/en/Content/0HOME/ReleaseNotes/2026/ReleaseNotesDattoRMMv15.3.0.htm">Datto RMM 15.3.0 release notes</a> describe expanded Device Details and Device Patch Summary CSVs. The added fields cover patch policy, pending work, audit error codes and audit and patch times. The Patch Summary also adds a reboot-required field. Check the version in your own region before looking for the columns.</p>
+  <p>Export the same customer, devices, update and reporting cutoff for every check. In this example, four lab devices remain in the report:</p>
+  <ul>
+    <li><strong>Closure verified:</strong> the device confirms the target update, the new audit is fresh and no restart remains. Mark it complete.</li>
+    <li><strong>Restart still due:</strong> the installation shows success and the export says a reboot is required. Keep closure open until the approved restart and a fresh confirmation.</li>
+    <li><strong>Audit failed:</strong> an earlier patch result shows success, but the latest audit returned an error. Resolve the audit and verify the current result before closing the row.</li>
+    <li><strong>Policy missing:</strong> the device belongs in the pilot roster but has no patch policy assigned. Review its intended assignment and record the owner. Keep the device in the denominator.</li>
+  </ul>
+  <p>Report <strong>one verified closure out of four</strong> at that cutoff. Put the export, device checks and exception owners in <code>PILOT-021</code>. Use the <a href="rmm-patch-compliance-calculator.html#reconcile-console-counts">patch reconciliation checklist</a> if the console and client report still disagree.</p>
   <p>Save the timestamps and console evidence in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. Compare the operational results separately from the invoice schedule and annual commitment in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#annual-term-monthly-invoices">quote worksheet</a>.</p>
 </section>
 <section class="note" aria-labelledby="time-vendor-support-in-rmm-trial">
