@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T13:00:19Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T14:49:12Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -48,6 +48,8 @@
 <section class="note setup-navigation" aria-labelledby="choose-installer-stage">
 <h2 id="choose-installer-stage">Where did setup stop?</h2>
 <ul class="setup-quick">
+<li><a href="#verified-no-installer">My email is verified, but I haven’t downloaded the agent</a></li>
+<li><a href="#windows-installer-security-review">Windows downloads are paused for security review</a></li>
 <li><a href="#prepared-installer-no-file">I don’t have a completed download</a></li>
 <li><a href="#resume-prepared-installer">The file saved but setup didn’t finish</a></li>
 <li><a href="#agent-installed-no-check-in">Setup finished but the device is missing</a></li>
@@ -58,7 +60,6 @@
 <li><a href="#verification-link-missing">The verification email has not arrived</a></li>
 <li><a href="#verification-inbox-unavailable">I cannot open the sign-up inbox</a></li>
 <li><a href="#workspace-invite-unavailable">My organization’s workspace invitation is unavailable</a></li>
-<li><a href="#verified-no-installer">I verified my email but have no installer</a></li>
 <li><a href="#authenticator-before-download">My email is verified, but two-factor setup is incomplete</a></li>
 <li><a href="#installer-help-in-enrollment">I can sign in and need help with the installer</a></li>
 <li><a href="#browser-console-or-agent">A browser shortcut opened the console</a></li>
@@ -68,7 +69,6 @@
 <details><summary>Installer preparation and download</summary>
 <ul>
 <li><a href="#windows-agent-system-type">The Windows installer may not match the device architecture</a></li>
-<li><a href="#windows-installer-security-review">Nizlo says Windows downloads are paused for security review</a></li>
 <li><a href="#windows-review-trial-already-ended">The trial ended during Windows installer review</a></li>
 <li><a href="#windows-installer-signing">Nizlo is still preparing the Windows installer</a></li>
 <li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
