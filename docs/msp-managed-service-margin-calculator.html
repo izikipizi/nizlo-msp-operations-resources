@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for modeling managed-service revenue, direct delivery cost, contribution margin, break-even price, and target-margin endpoint pricing.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15T00:22:49Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T00:34:37Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint service revenue","Client base fees","RMM and security tool cost","Delivery labor","Contribution margin","Break-even price","Target-margin price","Copyable results"]
 }</script>
@@ -63,6 +63,10 @@
       <li><strong>Nizlo’s time-limited trial.</strong> The 14-day trial covers up to ten endpoints and requires no card. If the MSP chooses to continue on Core after testing, budget $59 per month for one technician. <a href="https://nizlo.com/solutions/rmm-free-trial">Nizlo trial terms</a> · <a href="https://nizlo.com/pricing">Nizlo pricing</a></li>
     </ul>
     <p>Put the current vendor terms beside your service promise. Check client use, support response, availability of the workflows you need, and the bill for the next device. If the pilot cannot fit the whole first site, pick a representative subset and leave the others out of the pilot’s coverage report. Before rollout, prove inventory export and one authorized agent removal so migration costs are based on a test. <a data-trial-campaign href="rmm-ticketing-stack-cost-calculator.html?example=first-client-tool-cost#first-client-tool-cost">Model the labor and switching costs for both options</a>.</p>
+    <h3 id="level-replacement-month-margin">What happens to client margin when a replacement takes Level to 11 devices?</h3>
+    <p>Keep the customer’s eight workstations in the revenue calculation. The two lab devices and the temporary replacement affect the Level bill, but they do not add customer revenue. In this fictional month, the client pays $80. Other tools cost $18, labor costs $30, and the $22 Level bill leaves <strong>$10 of modeled contribution, or 12.5%</strong>, before other costs. If the account stays within ten devices in a later cycle, use that cycle’s actual RMM bill.</p>
+    <p>Enter the full $22 bill in fixed service costs for this single-client example. If several clients share the workspace, allocate the invoice once across those clients. <a href="#shared-rmm-invoice-allocation">See how to allocate a shared RMM invoice</a>.</p>
+    <button class="button" type="button" id="load-level-replacement-peak">Load the 11-device billing example</button>
     <h3 id="first-client-cash-gap">How much cash does your first managed client need before they pay?</h3>
     <p>Put the vendor charge dates and the expected customer receipt on one calendar. In this fictional example, a repair shop opens a $59 monthly RMM workspace on April 1 and spends $18 per month on other tools. It pays a one-time $40 setup fee at kickoff. The first $140 customer payment is expected on May 15, after the second round of tool charges.</p>
     <ul>
@@ -125,7 +129,7 @@
   <aside class="notice"><h2>This is a pricing model, not accounting or financial advice.</h2><p>Accounting definitions of gross margin and direct cost differ. This page reports a modeled contribution margin using only the costs entered. It does not include taxes, sales and marketing, bad debt, churn, utilization changes, escalation spikes, after-hours work, warranty obligations, financing, or scope creep unless you include them in an input.</p><p><strong>Relationship disclosure:</strong> Nizlo maintains this calculator. The new-workspace example uses Nizlo’s published Core rate. Replace it with your own costs to evaluate any vendor.</p></aside>
   <section class="related"><h2>Continue with written evidence</h2><div class="related-grid"><p><a href="msp-technician-capacity-calculator.html">Model technician capacity</a><br />Convert measured ticket demand, handling time, non-ticket work, rework, and headroom into a required-FTE estimate.</p><p><a href="rmm-ticketing-stack-cost-calculator.html">Compare complete stack costs</a><br />Normalize platform, endpoint, technician, ticketing, add-on, labor, implementation, and multi-year costs.</p><p><a href="rmm-quote-comparison-worksheet.html">Compare actual vendor quotes</a><br />Record minimums, included quantities, renewal terms, cancellation, and exit costs.</p><p><a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=msp_service_margin_calculator">Check Nizlo's disclosed pricing</a><br />Use the public plan prices as one dated input; verify scope and fit separately.</p><p><a href="https://nizlo.com/guides/rmm-pricing-models?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=msp_service_margin_calculator">Compare RMM pricing models</a><br />Separate per-endpoint, per-technician, flat-rate, minimum, and add-on structures.</p><p><a href="rmm-calculators.html">Browse all calculators</a><br />Continue with migration ROI, quote normalization, public pricing, and renewal deadlines.</p></div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 15, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","clients","endpointPrice","clientBase","targetMargin","rmmCost","securityCost","otherDeviceCost","minutesPerEndpoint","laborRate","clientOverhead","fixedCost"];const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));const num=id=>Math.max(0,Number.parseFloat(el[id].value)||0);const money=value=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(value);let latest={};
 function update(){const endpoints=Math.max(1,num("endpoints")),clients=Math.max(1,num("clients")),endpointPrice=num("endpointPrice"),clientBase=num("clientBase"),target=Math.min(99.9,num("targetMargin"))/100;const deviceTools=endpoints*(num("rmmCost")+num("securityCost")+num("otherDeviceCost"));const labor=endpoints*num("minutesPerEndpoint")/60*num("laborRate");const clientCosts=clients*num("clientOverhead"),fixed=num("fixedCost"),cost=deviceTools+labor+clientCosts+fixed;const baseRevenue=clients*clientBase,revenue=endpoints*endpointPrice+baseRevenue,contribution=revenue-cost,margin=revenue?contribution/revenue:null;const breakEven=(cost-baseRevenue)/endpoints,targetPrice=(cost/(1-target)-baseRevenue)/endpoints,gap=targetPrice-endpointPrice;latest={endpoints,clients,endpointPrice,clientBase,target,deviceTools,labor,clientCosts,fixed,cost,baseRevenue,revenue,contribution,margin,breakEven,targetPrice,gap};document.getElementById("revenue").textContent=money(revenue);document.getElementById("cost").textContent=money(cost);document.getElementById("contribution").textContent=money(contribution);document.getElementById("margin").textContent=margin===null?"Not available":`${(margin*100).toFixed(1)}%`;document.getElementById("costPerEndpoint").textContent=money(cost/endpoints);document.getElementById("breakEven").textContent=money(Math.max(0,breakEven));document.getElementById("targetPrice").textContent=money(Math.max(0,targetPrice));document.getElementById("priceGap").textContent=`${gap>0?"Raise ":gap<0?"Above target by ":"On target "}${money(Math.abs(gap))}`;document.getElementById("marginCard").className=`result ${margin!==null&&margin>=target?"good":"warn"}`;}
@@ -181,6 +185,15 @@ document.getElementById("load-first-client").addEventListener("click", () =>
 );
 document.getElementById("load-first-workspace").addEventListener("click", () =>
   loadExample({ ...firstClientExample, fixedCost: 59 })
+);
+document.getElementById("load-level-replacement-peak").addEventListener("click", () =>
+  loadExample({
+    ...firstClientExample,
+    endpoints: 8,
+    otherDeviceCost: 2.25,
+    minutesPerEndpoint: 3.75,
+    fixedCost: 22,
+  })
 );
 function loadWorkspaceGrowthExample(clients) {
   loadExample({
