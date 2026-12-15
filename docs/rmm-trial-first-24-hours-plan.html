@@ -22,7 +22,7 @@
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-first-24-hours-plan.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
 "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-"datePublished":"2026-11-21","dateModified":"2026-12-15T06:50:19Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
+"datePublished":"2026-11-21","dateModified":"2026-12-15T12:25:42Z","inLanguage":"en","totalTime":"PT24H","isAccessibleForFree":true,
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the first-day outcome","text":"Name the owner, authorized endpoint, completion deadline, expected platform state, and evidence location before installing anything."},
@@ -220,6 +220,13 @@
     <li>Use the <a data-trial-campaign href="macos-rmm-pilot-evaluation-matrix.html#match-mac-installer">matching Mac installer</a> or <a href="#ubuntu-first-device">supported Ubuntu setup</a>. If you already saved a Windows installer, keep it separate and prepare the matching setup for this device. Record a fresh check-in and inventory after setup.</li>
   </ol>
   <p>This verifies the workflows on the selected device. Leave any Windows-specific tests in the pilot plan and schedule them once an approved Windows installer is available.</p>
+  <h3 id="mixed-platform-pilot-evidence">Record what a Mac or Ubuntu pilot actually proved</h3>
+  <p>Keep each workflow on its own line in the <a data-trial-campaign href="rmm-evaluation-scorecard-template.html">evaluation scorecard</a>. In this example, a team needs inventory visibility and Windows patch evidence. It already has a workspace and an approved Mac and Ubuntu device.</p>
+  <ul>
+    <li><strong>Mac inventory, passed:</strong> the record matched the intended customer and site, and a fresh inventory snapshot showed the expected operating-system build. <a data-trial-campaign href="macos-rmm-pilot-evaluation-matrix.html#one-mac-pilot">Verify Mac inventory and check-in</a> on your test device.</li>
+    <li><strong>Ubuntu service visibility, pending:</strong> the device checked in, but the service list had no fresh timestamp. <a data-trial-campaign href="rmm-first-endpoint-acceptance-checklist.html#ubuntu-first-endpoint">Confirm current service evidence</a> before marking this check passed.</li>
+    <li><strong>Windows patching, untested:</strong> keep the authorized Windows test device and owner on the plan. Use the <a href="#windows-tour-to-pilot-handoff">sample workspace</a> to locate the evidence you will need. Record a result after the live Windows test.</li>
+  </ul>
   <h3 id="windows-tour-to-pilot-handoff">Turn the sample workspace into a Windows pilot plan</h3>
   <p>Open the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=first_endpoint_resume&amp;utm_content=windows_review_tour#product-tour">public tour with sample data</a>. Pick one workflow below and assign an owner, the authorized test device, and the evidence they will capture. The tour prepares the test. Record each live result as pending until the approved Windows package is available and the owner runs the test in the existing workspace.</p>
   <ul>
