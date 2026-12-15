@@ -50,7 +50,7 @@
         "headline":"Backup Restore Test Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist and public CSV for planning, executing, evidencing, and closing a managed backup restore test.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-15T01:12:21Z",
+        "dateModified":"2026-12-15T16:49:17Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html",
@@ -160,6 +160,19 @@
         <p><strong>Worked Windows file-restore drill.</strong> The team declares the test outage at 10:20. The 10:00 point fails the agreed integrity check. The newest point that produces a usable file is 09:05, leaving <strong>75 minutes of data at risk</strong> against a 60-minute target. The restore job finishes at 10:42, and the owner confirms the recovered copy opens and is usable at 11:03. That is <strong>43 minutes to usable recovery</strong> against a 45-minute target. The measured file workflow meets the recovery-time target and misses the recovery-point target.</p>
         <p>Keep the result open, record both point IDs and the failed check, and assign an owner to verify why the later point failed and repeat the test. The <a href="#separate-folder-restore">separate-folder drill</a> shows how to verify the restored version against the untouched source. Use a separate test for recovery of an application or entire device.</p>
         <p>If you're evaluating <a href="https://nizlo.com/backup/pricing?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives">Nizlo Backup</a>, the published standalone offer covers Windows file and folder backup and has no free trial. Price your protected endpoints and confirm the desired file-restore workflow before activating service.</p>
+      </section>
+      <section class="use" aria-labelledby="file-restore-vs-proxmox-service-recovery">
+        <h2 id="file-restore-vs-proxmox-service-recovery">Compare Windows file restore with Proxmox service recovery</h2>
+        <p>Use separate acceptance criteria when a client needs both document recovery and the return of a virtualized business application. NAKIVO documents Proxmox VE replica failover, failback and Site Recovery jobs in its <a href="https://helpcenter.nakivo.com/Release-Notes/Content/v11-Release-Notes/v11.3-Release-Notes.htm">v11.3 release notes</a>. The required machines, application dependencies and return-to-primary decision belong in the client’s recovery scope.</p>
+        <table>
+          <caption>Fictional lab exercise with a 09:00 start</caption>
+          <thead><tr><th scope="col">Workflow</th><th scope="col">Acceptance evidence</th><th scope="col">Result</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Windows file recovery</th><td>At 09:14 the designated user can open the expected file version in the separate recovery folder.</td><td>14 minutes. Meets a 30-minute file recovery target.</td></tr>
+            <tr><th scope="row">Proxmox application recovery</th><td>The VM boots at 09:19. The application owner completes an agreed synthetic transaction at 09:47 in the isolated lab.</td><td>47 minutes. Misses a 30-minute application recovery target by 17 minutes.</td></tr>
+          </tbody>
+        </table>
+        <p>Record the recovery point and the service owner’s acceptance time for each workflow. If the service commitment includes returning to the original environment, give failback its own approval and test result. Use the <a href="#backup-rpo-rto-restore-drill">recovery objective example</a> to report data age separately from elapsed time.</p>
       </section>
       <section class="use" aria-labelledby="recovering-the-rmm">
         <h2 id="recovering-the-rmm">Test recovery of the RMM separately</h2>

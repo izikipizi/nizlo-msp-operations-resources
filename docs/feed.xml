@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T16:35:28Z</updated>
+  <updated>2026-12-15T16:49:17Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify file recovery and Proxmox application recovery separately</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_vs_vm_recovery#file-restore-vs-proxmox-service-recovery" />
+    <link rel="related" title="Measure Windows file recovery objectives" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives#backup-rpo-rto-restore-drill" />
+    <link rel="related" title="Open the full backup restore checklist" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
+    <updated>2026-12-15T16:49:17Z</updated>
+    <category term="backup" />
+    <category term="recovery" />
+    <category term="checklist" />
+    <summary>Use two acceptance clocks to compare a recovered Windows file with a running Proxmox application. The example records end-user access, a synthetic transaction, and a separate failback decision.</summary>
+    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
+  </entry>
   <entry>
     <title>Review approval evidence before enabling RMM MCP writes</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-extension-integration-security-review.html</id>
@@ -611,19 +625,6 @@
     <category term="acceptance" />
     <category term="template" />
     <summary>Use the fictional two-client example to choose one authorized device for an RMM pilot. Record which customer is approved for ongoing monitoring, who owns the alert inbox, and which devices stay out of scope.</summary>
-  </entry>
-  <entry>
-    <title>Measure both recovery objectives in a Windows file-restore drill</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives#backup-rpo-rto-restore-drill" />
-    <link rel="related" title="Open the full backup restore checklist" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
-    <updated>2026-12-15T01:12:21Z</updated>
-    <category term="backup" />
-    <category term="recovery" />
-    <category term="checklist" />
-    <summary>Run 24 vendor-neutral checks and record the evidence in a public nine-field CSV covering recovery scope, isolated restore execution, data integrity, permissions, application usability, RPO, RTO, exception ownership, cleanup, and closure.</summary>
-    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
   </entry>
 
 
