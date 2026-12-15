@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T00:22:49Z</updated>
+  <updated>2026-12-15T00:31:11Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Check automatic account management in a Windows LAPS pilot</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=laps_account_management#windows-laps-automatic-account-management" />
+    <link rel="related" title="Decide who owns the patch backlog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=patch_backlog_service_scope#patch-backlog-service-scope" />
+    <link rel="related" title="Assign a Windows Server 2016 exit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=windows_server_2016_exit#windows-server-2016-end-of-support" />
+    <link rel="related" title="Check the Windows LAPS update prerequisite" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=windows_laps_prerequisite#windows-laps-update-prerequisite" />
+    <link rel="related" title="Reconcile an old runtime after the rescan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=offline_rescan_example#runtime-rescan-handoff" />
+    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
+    <link rel="related" title="Hand off remediation when the customer owns server patching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=customer_owned_patching#customer-owned-patching" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
+    <updated>2026-12-15T00:31:11Z</updated>
+    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
+    <summary>Distinguish rotating a password for an existing local account from testing automatic local account management on the Windows Server 2025 canary.</summary>
+  </entry>
   <entry>
     <title>What Level bills when your first client takes you past ten devices</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
@@ -822,20 +837,6 @@
     <category term="checklist" />
     <summary>Import a credential-free Node-RED sample and check whether two returned rows represent all three reported device matches before wiring a live inventory request.</summary>
     <link rel="related" title="Check API response and browser access separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=api_directory_browser_access#api-directory-browser-vs-server" />
-  </entry>
-  <entry>
-    <title>MSP CVE remediation evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=patch_backlog_service_scope#patch-backlog-service-scope" />
-    <link rel="related" title="Assign a Windows Server 2016 exit" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=windows_server_2016_exit#windows-server-2016-end-of-support" />
-    <link rel="related" title="Check the Windows LAPS update prerequisite" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=windows_laps_prerequisite#windows-laps-update-prerequisite" />
-    <link rel="related" title="Reconcile an old runtime after the rescan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=offline_rescan_example#runtime-rescan-handoff" />
-    <link rel="related" title="Test whether findings, exports and approvals stay within a customer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=two_customer_pilot#msp-customer-scope" />
-    <link rel="related" title="Hand off remediation when the customer owns server patching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=cve_remediation_register&amp;utm_content=customer_owned_patching#customer-owned-patching" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-cve-remediation-evidence-register.csv" />
-    <updated>2026-12-14T07:57:01Z</updated>
-    <category term="CVE remediation" /><category term="vulnerability management" /><category term="MSP security" />
-    <summary>Separate inherited patch cleanup from recurring monthly service. A 40-server example keeps inherited and new findings visible while assigning patch approval, execution, recovery, escalation and verification to the appropriate teams.</summary>
   </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
