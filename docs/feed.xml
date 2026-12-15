@@ -6,11 +6,30 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T22:09:01Z</updated>
+  <updated>2026-12-15T22:22:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Reconcile billed devices before closing customer margin</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=vendor_units_vs_customer_billing#vendor-units-vs-customer-billing" />
+    <link rel="related" title="Compare the first-year labor budget" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin&amp;utm_content=first_year_labor_budget#year-one-renewal-budget" />
+    <link rel="related" title="Compare first-client free and paid tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=free_plan_or_trial#first-client-free-plan-or-trial" />
+    <link rel="related" title="Load the 11-device first-client margin example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=level_replacement_margin#level-replacement-month-margin" />
+    <link rel="related" title="Time the first-client RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
+    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
+    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
+    <updated>2026-12-15T22:22:31Z</updated>
+    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Compare the vendor invoice, agent export, and customer billing roster for the same month. Assign replacement overlap, active devices outside the roster, and retired records to the right owner.</summary>
+  </entry>
   <entry>
     <title>What can your internal MSP tool afford in monthly upkeep?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
@@ -826,24 +845,6 @@
     <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
     <link rel="related" title="Verify Splashtop after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_remote_handoff#atera-syncro-splashtop-handoff" />
     <link rel="related" title="Check a shared contact address before migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=shared_contact_address#atera-syncro-shared-contact-address" />
-  </entry>
-  <entry>
-    <title>How much labor can a cheaper RMM quote absorb?</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin&amp;utm_content=first_year_labor_budget#year-one-renewal-budget" />
-    <link rel="related" title="Compare first-client free and paid tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=free_plan_or_trial#first-client-free-plan-or-trial" />
-    <link rel="related" title="Load the 11-device first-client margin example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=level_replacement_margin#level-replacement-month-margin" />
-    <link rel="related" title="Time the first-client RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
-    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
-    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
-    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
-    <updated>2026-12-15T03:50:21Z</updated>
-    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>Compare two RMM quotes after migration and technician time. In the editable example, a $75 monthly software saving becomes a $210 first-year cost increase once the replacement workflow adds 35 minutes a month.</summary>
   </entry>
   <entry>
     <title>MSP client offboarding checklist and evidence register</title>
