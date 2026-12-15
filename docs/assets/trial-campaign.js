@@ -119,6 +119,15 @@
     window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
     window.location.hash === "#check-windows-agent-before-signup";
 
+  const producerPreview = source === "echannelnews" && medium === "editorial" &&
+    campaign === "rmm_first_endpoint_proof" && inboundContent === "producer_preview" &&
+    referral.size === 4 && campaignFields.every((field) => referral.getAll(field).length === 1);
+  const producerPreviewVideo = producerPreview &&
+    window.location.pathname.endsWith("/rmm-first-endpoint-acceptance-checklist.html") &&
+    window.location.hash === "#nizlo-one-endpoint-tour";
+  const producerPreviewPlan = producerPreview &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html");
+
   const onboardingPilot = campaign === "msp_client_onboarding" &&
     inboundContent === "first_checkin_after_change" && referral.size === 4 &&
     campaignFields.every((field) => referral.getAll(field).length === 1) &&
@@ -184,10 +193,13 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#check-windows-agent-before-signup";
+    const producerPreviewHandoff = producerPreviewVideo &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html");
     const networkQuotePricing = networkQuoteExample &&
       destination.origin === "https://nizlo.com" && destination.pathname === "/pricing";
-    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || networkQuotePricing ||
-        ((homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
+    if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
+        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
