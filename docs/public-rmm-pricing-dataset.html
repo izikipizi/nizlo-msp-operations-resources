@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-15T20:06:03Z",
+        "dateModified": "2026-12-15T20:59:33Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -183,6 +183,9 @@
         <p><a href="data/public-rmm-pricing-comparison-2026-12-09-by-fleet.csv" download>Download the chart-ready CSV</a> with one row per product and fleet size. The December 9 snapshot produces 56 rows: 14 products at 10, 50, 100 and 500 endpoints. Use <code>managed_endpoints</code> for the horizontal axis and <code>monthly_usd</code> for the vertical axis.</p>
         <p>Keep the 21 blank amounts out of cost calculations. They remain visible as <code>not_estimated</code> so you can count missing prices separately. An explicit zero is kept at zero. Use <code>estimate_kind</code> to distinguish public rates, free tiers, public illustrations and license-only costs. Each row retains its source, observation date, billing basis and notes.</p>
         <p>This download reshapes the same snapshot. Cite the December 9 source and record any filters you use. Both layouts are published under CC BY 4.0. The <a href="datapackage.json">Data Package</a> lists the columns and checksum for the by-fleet file.</p>
+        <h3 id="flowrmm-pricing-csv">FlowRMM pricing by fleet size, December 15, 2026</h3>
+        <p><a href="data/flowrmm-pricing-2026-12-15-by-fleet.csv" download>Download the eight-row FlowRMM pricing CSV</a> for the same 10, 50, 100 and 500 endpoint sizes. This dated addendum uses the December 9 chart columns and leaves the original snapshot unchanged. The <a href="https://flowrmm.com/pricing">vendor’s public rates</a> model FlowRMM at $100 per month through 100 fully enrolled endpoints and $500 at 500. With FlowPSA the same totals are $150 through 100 and $750 at 500. Microsoft bills Azure infrastructure separately. The CSV excludes optional patching and taxes.</p>
+        <p>Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=flowrmm_endpoint_month_pricing&amp;utm_content=fleet_csv_scope#flowrmm-endpoint-month-proration">FlowRMM quote worksheet</a> when devices join for part of a month. Verify the CSV by selecting <code>flowrmm-pricing-2026-12-15-by-fleet</code> in the <a href="datapackage.json">Data Package</a>.</p>
         <h3 id="verify-csv-snapshot">Verify the CSV against its Data Package</h3>
         <p><a href="citation.html?utm_source=github_pages&amp;utm_medium=resource_hub&amp;utm_campaign=catalog_reuse&amp;utm_content=pricing_csv_verifier#verify-a-library-csv">Check the download in your browser</a> to compare its size and checksum before importing it. Choose the original download. Your file stays on your device.</p>
         <p>Open the <a href="datapackage.json">manifest</a> and find <code>public-rmm-pricing-comparison-2026-12-09</code> in <code>resources</code>. The manifest gives the CSV path, column names, byte count, and SHA-256. Run this example with Python 3 to check the downloaded bytes before opening or resaving the CSV in a spreadsheet.</p>

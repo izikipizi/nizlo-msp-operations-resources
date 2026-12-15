@@ -189,6 +189,7 @@ expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-11-26.csv");
 expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-12-08.csv");
 expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-12-09.csv");
 expectedPackagePaths.add("data/public-rmm-pricing-comparison-2026-12-09-by-fleet.csv");
+expectedPackagePaths.add("data/flowrmm-pricing-2026-12-15-by-fleet.csv");
 for (const path of expectedPackagePaths) {
   if (!packagePaths.has(path))
     errors.push(`docs/datapackage.json: missing ${path}`);

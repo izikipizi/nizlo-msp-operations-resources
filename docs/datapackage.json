@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.112.0",
+  "version": "1.113.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -4366,6 +4366,100 @@
             "name": "verification_evidence",
             "type": "string"
           }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "flowrmm-pricing-2026-12-15-by-fleet",
+      "title": "FlowRMM published pricing by managed endpoint count",
+      "description": "December 15 source-dated addendum with eight modeled monthly license totals. Azure infrastructure, optional patching and taxes are outside the figures.",
+      "path": "data/flowrmm-pricing-2026-12-15-by-fleet.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2318,
+      "hash": "sha256:c0c983e9604c8f886ddcbaf099b8e404890cf9b5129b5b8d7b8326dd53828243",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "type": "string"
+          },
+          {
+            "name": "billing_term_for_estimate",
+            "type": "string"
+          },
+          {
+            "name": "public_price_visibility",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "numeric_public",
+                "free_tier_only",
+                "source_available",
+                "range_and_quote",
+                "quote_only"
+              ]
+            }
+          },
+          {
+            "name": "managed_endpoints",
+            "type": "integer",
+            "constraints": {
+              "enum": [
+                10,
+                50,
+                100,
+                500
+              ]
+            }
+          },
+          {
+            "name": "monthly_usd",
+            "type": "number",
+            "description": "Monthly USD software amount for the modeled full-month fleet; Azure infrastructure, optional add-ons and taxes are excluded."
+          },
+          {
+            "name": "estimate_kind",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "public_rate",
+                "free_tier",
+                "public_illustration",
+                "license_only",
+                "not_estimated"
+              ]
+            }
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "fact_checked",
+            "type": "date"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "product",
+          "managed_endpoints"
         ]
       }
     }
