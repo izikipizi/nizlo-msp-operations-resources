@@ -25,7 +25,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-09T12:42:00Z",
+  "dateModified": "2026-12-15T02:35:34Z",
   "version": "1.87.4",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -75,6 +75,16 @@
   <p>Record separate evidence for the departing MSP's console and any customer-owned portal it could reach. For example, an MSP can show that it removed a technician from its own RMM while the customer still needs to revoke the MSP role in its vendor portal. Keep the portal row open until the customer confirms the change and provides an approved evidence reference.</p>
   <p>Have the customer check individual accounts, delegated roles, and any approved support access that was meant to survive cutover. Record who approved each remaining grant and when it expires. Use the <a href="rmm-technician-access-review-matrix.html#customer-managed-access">customer-managed access example</a> for acceptable evidence when the customer keeps the logs in its own system.</p>
   <p><strong>Test sessions that were already open.</strong> In an approved test account, open a customer-owned portal before cutoff. After the customer removes the role, check in a fresh sign-in and in the original session. Record whether each can still load customer data. If a session still has access, have the portal owner end it and repeat the check before closing the row. The <a href="rmm-technician-access-review-matrix.html#technician-reassignment-test">technician reassignment example</a> shows how to record the two results.</p>
+</section>
+<section class="note" aria-labelledby="test-support-intake-after-msp-handoff">
+  <h2 id="test-support-intake-after-msp-handoff">Test the support address and open tickets after an MSP handoff</h2>
+  <p>A reconciled ticket import shows which records arrived. The first new request still has to reach the incoming support queue. <a href="https://www.ciopages.com/trench-notes/managed-service-provider-transition">CIOPages' MSP transition guide</a> recommends checking who owns the service-desk license. Also record who controls the published support address, existing ticket reply addresses, and any mailbox routing rules.</p>
+  <ol>
+    <li><strong>Before the change,</strong> record the old and new support addresses, the open-ticket owner, and the appointment for the routing change. Give staff an approved fallback channel and record when to use it.</li>
+    <li><strong>After the change,</strong> have an authorized test user send a synthetic new request and reply to an existing test ticket. Confirm the new request reaches the expected queue, the reply is visible to the owner of the open ticket, and the acknowledgement gives the correct support contact. Record the message and ticket references, queue, timestamp, and reviewer.</li>
+    <li><strong>If the old reply address cannot be transferred,</strong> keep the affected tickets assigned. Send the approved new contact or replacement ticket reference to the people waiting on those tickets. Confirm the replacement route works before removing the old access or marking the handoff complete.</li>
+  </ol>
+  <p>For example, the new-request test passes at 17:00, but a reply to the previous provider's test ticket bounces. Mark new intake verified and old-ticket replies open. The incoming service lead owns the fallback and checks acceptance separately. Record both results in the <a href="templates/msp-client-offboarding-evidence-register.csv">offboarding evidence register</a>.</p>
 </section>
 <section class="note" aria-labelledby="scheduled-integrations-after-cutoff">
   <h2 id="scheduled-integrations-after-cutoff">Check scheduled integrations after the MSP cutoff</h2>
