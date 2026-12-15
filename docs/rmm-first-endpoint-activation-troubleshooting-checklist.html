@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T20:22:21Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T22:27:24Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -50,6 +50,7 @@
 <ul class="setup-quick">
 <li><a href="#verified-no-installer">My email is verified, but I haven’t downloaded the agent</a></li>
 <li><a href="#windows-installer-security-review">Windows downloads are paused for security review</a></li>
+<li><a href="#setup-ready-but-no-installer">Enrollment opened, but no installer was offered</a></li>
 <li><a href="#prepared-installer-no-file">I don’t have a completed download</a></li>
 <li><a href="#resume-prepared-installer">The file saved but setup didn’t finish</a></li>
 <li><a href="#agent-installed-no-check-in">Setup finished but the device is missing</a></li>
@@ -194,6 +195,15 @@
 <h2 id="agent-or-technician-app">Nizlo Remote opened, but the device is missing</h2>
 <p>On Windows, Nizlo Remote is the app a technician uses to connect from their own computer. Installing it does not enroll that computer as a managed endpoint. The <a data-trial-campaign href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=activation_guide&amp;utm_campaign=first_endpoint_troubleshooting&amp;utm_content=agent_vs_technician_app">official downloads page explains both roles</a>.</p>
 <p>On the authorized device you want to manage, open <a href="https://app.nizlo.com/admin/enrollment">Enrollment in your existing workspace</a>. Choose <strong>Install agent</strong>, check the customer, site and platform, then <a href="#resume-prepared-installer">resume the installer and verify the first check-in</a>.</p>
+</article>
+<article aria-labelledby="setup-ready-but-no-installer">
+<h2 id="setup-ready-but-no-installer">Enrollment opened, but no installer was offered</h2>
+<p>Open <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">first-endpoint setup in the same workspace</a>. The next step depends on the last screen you can verify.</p>
+<ol>
+<li><strong>Choose scope is still open.</strong> Check the intended operating system, customer and optional site. A deployment key or scope selection alone does not confirm a package was made. If there is a Windows review notice, <a href="#windows-installer-security-review">leave the Windows test pending</a>. Otherwise, use the download action for the selected platform on the authorized device.</li>
+<li><strong>Install &amp; verify is open, or a signing status appears.</strong> Check the browser’s Downloads list. If the setup shows Windows signing in progress, <a href="#windows-signing-queue-or-expired">check the existing job status</a> before opening another setup attempt.</li>
+<li><strong>No download action is available.</strong> Record the selected platform, the last screen or exact warning, and the time with its time zone. <a href="#setup-report-before-download">Send the pre-download setup report</a> without including a deployment key or private link.</li>
+</ol>
 </article>
 <article aria-labelledby="resume-prepared-installer">
 <h2 id="resume-prepared-installer">Prepared an installer? Resume on the device you want to manage</h2>
