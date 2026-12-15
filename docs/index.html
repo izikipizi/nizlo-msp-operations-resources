@@ -71,7 +71,7 @@
         "name": "Nizlo MSP Operations Resources",
         "description": "Free operational resources for managed service providers and IT teams.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-        "dateModified": "2026-12-15T00:12:49Z",
+        "dateModified": "2026-12-15T03:33:11Z",
         "image": "https://nizlo.com/opengraph-image",
         "isPartOf": {
           "@type": "WebSite",
@@ -1081,6 +1081,12 @@
         color: var(--muted);
       }
 
+      .library-topics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 1rem;
+        margin-top: 0.65rem;
+      }
       .grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1460,11 +1466,17 @@
           </p>
         </div>
 
-        <div class="library-search" role="search" aria-label="Resource library" hidden>
+        <form class="library-search" role="search" aria-label="Resource library" hidden>
           <label for="resource-search">Search the resource library</label>
-          <input id="resource-search" type="search" autocomplete="off" aria-controls="resource-cards" />
+          <input id="resource-search" type="search" name="q" autocomplete="off" aria-controls="resource-cards" />
           <p id="resource-search-status" role="status"></p>
-        </div>
+          <nav class="library-topics" aria-label="Common resource searches">
+            <a data-trial-campaign href="?q=RMM+pricing#library">RMM pricing</a>
+            <a data-trial-campaign href="?q=first+endpoint#library">First endpoint</a>
+            <a data-trial-campaign href="?q=patch+compliance#library">Patch compliance</a>
+            <a data-trial-campaign href="?q=renewal+notice#library">Renewal notice</a>
+          </nav>
+        </form>
 
         <div class="grid" id="resource-cards">
           <article class="card">

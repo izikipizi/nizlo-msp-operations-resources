@@ -1,14 +1,24 @@
 (() => {
   const input = document.getElementById("resource-search");
   const status = document.getElementById("resource-search-status");
+  const form = input.closest(".library-search");
+
+  function normalize(value) {
+    return value.normalize("NFKD")
+      .toLowerCase()
+      .replace(/\p{M}/gu, "")
+      .replace(/[^\p{L}\p{N}+#]+/gu, " ")
+      .trim();
+  }
+
   const cards = [...document.querySelectorAll("#resource-cards > .card")];
   const searchable = cards.map((card) => ({
     card,
-    text: card.textContent.toLowerCase(),
+    text: normalize(card.textContent),
   }));
 
   function filterResources() {
-    const terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const terms = normalize(input.value).split(" ").filter(Boolean);
     let count = 0;
     for (const { card, text } of searchable) {
       card.hidden = !terms.every((term) => text.includes(term));
@@ -20,7 +30,32 @@
       : `${count} ${count === 1 ? "resource" : "resources"}`;
   }
 
-  filterResources();
+  function restoreQuery() {
+    input.value = new URL(window.location.href).searchParams.get("q") ?? "";
+    filterResources();
+  }
+
+  function saveQuery() {
+    const url = new URL(window.location.href);
+    const query = input.value.trim();
+    if (query) {
+      url.searchParams.set("q", query);
+      if (!url.hash) url.hash = "library";
+    } else {
+      url.searchParams.delete("q");
+    }
+    if (url.href !== window.location.href) {
+      window.history.replaceState(window.history.state, "", url);
+    }
+  }
+
   input.addEventListener("input", filterResources);
-  input.closest(".library-search").hidden = false;
+  input.addEventListener("change", saveQuery);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    saveQuery();
+  });
+  window.addEventListener("popstate", restoreQuery);
+  restoreQuery();
+  form.hidden = false;
 })();
