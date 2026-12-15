@@ -176,6 +176,13 @@
     window.location.pathname.endsWith("/rmm-quote-normalization-calculator.html") &&
     window.location.hash === "#calculator-form";
 
+  const dattoInventoryReferral = campaign === "datto_migration_inventory" &&
+    referral.size === 4 && [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    window.location.pathname.endsWith("/rmm-migration-workbook-template.html") &&
+    window.location.hash === "#datto-device-list-export-reconciliation" &&
+    ((source === "spotontech" && medium === "referral" && inboundContent === "asset_handoff") ||
+     (isResourceFeed && medium === "rss" && inboundContent === "device_list_export"));
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -200,7 +207,7 @@
       destination.origin === "https://nizlo.com" && destination.pathname === "/pricing";
     if (invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
         ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || fleetTablePilot || businessPremiumTrial ||
-          redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed) &&
+          redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed || dattoInventoryReferral) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
     }
