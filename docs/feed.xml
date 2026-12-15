@@ -6,57 +6,11 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T01:54:49Z</updated>
+  <updated>2026-12-15T02:02:58Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
-  <entry>
-    <title>MSP client onboarding go-live acceptance record</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-go-live-acceptance.csv</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_client_onboarding&amp;utm_content=first_client_scope#solo-consultant-first-device" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-go-live-acceptance.csv" />
-    <updated>2026-12-15T01:54:49Z</updated>
-    <category term="client-lifecycle" />
-    <category term="onboarding" />
-    <category term="acceptance" />
-    <category term="template" />
-    <summary>Use the fictional two-client example to choose one authorized device for an RMM pilot. Record which customer is approved for ongoing monitoring, who owns the alert inbox, and which devices stay out of scope.</summary>
-  </entry>
-  <entry>
-    <title>RMM first-endpoint pilot acceptance checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video#nizlo-one-endpoint-tour" />
-    <link rel="related" title="Verify an installation request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
-    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
-    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
-    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
-    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
-    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
-    <link rel="related" title="Three first check-in decisions from one pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_go_hold#first-check-in-go-hold" />
-    <link rel="related" title="Choose the next pilot test after a successful job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html#first-workflow-passed" />
-    <updated>2026-12-15T01:34:44Z</updated>
-    <category term="selection" />
-    <category term="template" />
-    <category term="rmm-pilot" />
-    <summary>Watch the 30-second Windows lab walkthrough, then use the checklist to verify the first endpoint and capture the result of one authorized read-only job.</summary>
-    <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
-    <link rel="related" type="text/plain" title="Download the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-check-in-ticket.txt" />
-  </entry>
-  <entry>
-    <title>Measure both recovery objectives in a Windows file-restore drill</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives#backup-rpo-rto-restore-drill" />
-    <link rel="related" title="Open the full backup restore checklist" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
-    <updated>2026-12-15T01:12:21Z</updated>
-    <category term="backup" />
-    <category term="recovery" />
-    <category term="checklist" />
-    <summary>Run 24 vendor-neutral checks and record the evidence in a public nine-field CSV covering recovery scope, isolated restore execution, data integrity, permissions, application usability, RPO, RTO, exception ownership, cleanup, and closure.</summary>
-    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
-  </entry>
-
   <entry>
     <title>What does deployment labor add to a 150-workstation RMM quote?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -126,7 +80,7 @@
     <link rel="related" title="Check the last invoice for seasonal technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=last_invoice#seasonal-seat-last-invoice" />
     <link rel="related" title="Find the extra OptiTune device-month break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=optitune_billing_term&amp;utm_content=seasonal_break_even#optitune-seasonal-device-break-even" />
     <link rel="related" title="Compare Denwen Essentials and Professional at 50 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=denwen_rmm_pricing&amp;utm_content=fifty_endpoint_terms#denwen-professional-fifty-endpoints" />
-    <updated>2026-12-15T01:05:47Z</updated>
+    <updated>2026-12-15T02:02:58Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -147,7 +101,54 @@
     <link rel="related" title="Compare USD RMM quotes with a budget in rupees" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_inr_quote&amp;utm_content=worksheet#compare-rmm-quotes-in-inr" />
     <link rel="related" title="Edit the quote with a retained network monitor" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=50-endpoints-retained-network&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=50-endpoints-retained-network#calculator-form" />
     <link rel="related" title="Edit the quote with bundled network monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=50-endpoints-bundled-network&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=50-endpoints-bundled-network#calculator-form" />
+    <link rel="related" title="Compare contractor seats by billed month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=contractor_billing_months#contractor-seat-billing-months" />
   </entry>
+  <entry>
+    <title>MSP client onboarding go-live acceptance record</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-go-live-acceptance.csv</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_client_onboarding&amp;utm_content=first_client_scope#solo-consultant-first-device" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-go-live-acceptance.csv" />
+    <updated>2026-12-15T01:54:49Z</updated>
+    <category term="client-lifecycle" />
+    <category term="onboarding" />
+    <category term="acceptance" />
+    <category term="template" />
+    <summary>Use the fictional two-client example to choose one authorized device for an RMM pilot. Record which customer is approved for ongoing monitoring, who owns the alert inbox, and which devices stay out of scope.</summary>
+  </entry>
+  <entry>
+    <title>RMM first-endpoint pilot acceptance checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video#nizlo-one-endpoint-tour" />
+    <link rel="related" title="Verify an installation request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
+    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
+    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
+    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
+    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
+    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
+    <link rel="related" title="Three first check-in decisions from one pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_go_hold#first-check-in-go-hold" />
+    <link rel="related" title="Choose the next pilot test after a successful job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html#first-workflow-passed" />
+    <updated>2026-12-15T01:34:44Z</updated>
+    <category term="selection" />
+    <category term="template" />
+    <category term="rmm-pilot" />
+    <summary>Watch the 30-second Windows lab walkthrough, then use the checklist to verify the first endpoint and capture the result of one authorized read-only job.</summary>
+    <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
+    <link rel="related" type="text/plain" title="Download the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-check-in-ticket.txt" />
+  </entry>
+  <entry>
+    <title>Measure both recovery objectives in a Windows file-restore drill</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_restore_test_checklist&amp;utm_content=file_recovery_objectives#backup-rpo-rto-restore-drill" />
+    <link rel="related" title="Open the full backup restore checklist" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-backup-restore-test-checklist.csv" />
+    <updated>2026-12-15T01:12:21Z</updated>
+    <category term="backup" />
+    <category term="recovery" />
+    <category term="checklist" />
+    <summary>Run 24 vendor-neutral checks and record the evidence in a public nine-field CSV covering recovery scope, isolated restore execution, data integrity, permissions, application usability, RPO, RTO, exception ownership, cleanup, and closure.</summary>
+    <link rel="related" title="Check pooled backup capacity before adding endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-backup-restore-test-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=backup_pool_forecast#pooled-backup-storage-readiness" />
+  </entry>
+
 
   <entry>
     <title>RMM quote normalization calculator</title>
