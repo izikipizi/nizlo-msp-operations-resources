@@ -6,11 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T23:40:20Z</updated>
+  <updated>2026-12-15T23:54:27Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Budget for PDQ cloud devices added midyear</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#pdq-cloud-monthly-true-up</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pdq_cloud_billing&amp;utm_content=monthly_true_up#pdq-cloud-monthly-true-up" />
+    <updated>2026-12-15T23:54:27Z</updated>
+    <summary>Work through the three-day count snapshot, monthly true-up, prorated charge, and renewal estimate on a 100-device PDQ Plus contract.</summary>
+  </entry>
   <entry>
     <title>Download FlowRMM pricing at four fleet sizes</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html</id>
