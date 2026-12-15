@@ -1,0 +1,23 @@
+Subject: First endpoint missing after [last confirmed step]
+
+Workspace and expected customer/site:
+Endpoint ID (if one exists):
+Attempt date, time and time zone:
+Target operating system and architecture (if known):
+Last confirmed step:
+What appeared at that step (short message or observed result):
+
+Installer source: [Workspace Enrollment / vendor download page / unknown]
+Download attempted on: [Target device / technician device / unknown]
+Browser download on the target device: [Not reached / saved / interrupted / blocked / unknown]
+Time the browser last changed download status:
+Installer version (if known):
+Installer opened: [Yes / no / unknown]
+Installer result or exact error:
+Agent service: [Running / stopped / missing / unknown]
+Console check-in: [Time shown / never appeared / unknown]
+
+Checks already done and their results:
+One relevant, redacted error line (if available):
+
+Use this in a private support channel. Redact private installer links, enrollment tokens, credentials, customer data and unrelated log lines before sending.
