@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T02:57:34Z</updated>
+  <updated>2026-12-15T03:50:21Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>How much labor can a cheaper RMM quote absorb?</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin&amp;utm_content=first_year_labor_budget#year-one-renewal-budget" />
+    <link rel="related" title="Compare first-client free and paid tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=free_plan_or_trial#first-client-free-plan-or-trial" />
+    <link rel="related" title="Load the 11-device first-client margin example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=level_replacement_margin#level-replacement-month-margin" />
+    <link rel="related" title="Time the first-client RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
+    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
+    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
+    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
+    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
+    <updated>2026-12-15T03:50:21Z</updated>
+    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
+    <category term="calculator" />
+    <category term="pricing" />
+    <category term="margin" />
+    <summary>Compare two RMM quotes after migration and technician time. In the editable example, a $75 monthly software saving becomes a $210 first-year cost increase once the replacement workflow adds 35 minutes a month.</summary>
+  </entry>
   <entry>
     <title>MSP client offboarding checklist and evidence register</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html</id>
@@ -260,23 +278,6 @@
     <summary>Worked 100-device example with 92 verified outcomes and eight assigned follow-ups. Use fresh endpoint evidence to reconcile restarts, stale reports, and conflicting observations.</summary>
   </entry>
 
-  <entry>
-    <title>What Level bills when your first client takes you past ten devices</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=free_plan_or_trial#first-client-free-plan-or-trial" />
-    <link rel="related" title="Load the 11-device first-client margin example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=level_replacement_margin#level-replacement-month-margin" />
-    <link rel="related" title="Time the first-client RMM pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_pilot_timing#first-client-rmm-pilot-timing" />
-    <link rel="related" title="Model the first managed client cash gap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace&amp;utm_content=first_client_cash_gap#first-client-cash-gap" />
-    <link rel="related" title="Compare renewal margin" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_renewal_margin#rmm-repricing-example" />
-    <link rel="related" title="First managed client example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#first-managed-client" />
-    <link rel="related" title="Repair-shop workspace break-even" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_shop_first_workspace#repair-shop-workspace-break-even" />
-    <updated>2026-12-15T00:34:37Z</updated>
-    <link rel="related" title="Allocate a shared RMM invoice in an account review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_service_margin_calculator&amp;utm_content=shared_invoice_allocation#shared-rmm-invoice-allocation" />
-    <category term="calculator" />
-    <category term="pricing" />
-    <category term="margin" />
-    <summary>A temporary 11-device peak can create a $22 Level bill. Load the editable example to see its effect on the one client’s contribution margin.</summary>
-  </entry>
   <entry>
     <title>Check automatic account management in a Windows LAPS pilot</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-cve-remediation-evidence-register.html</id>
