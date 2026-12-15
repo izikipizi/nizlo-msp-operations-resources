@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T08:20:06Z</updated>
+  <updated>2026-12-15T08:28:06Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -83,7 +83,7 @@
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=revolutionary_enrolled_records#revolutionary-rmm-enrolled-records" />
     <link rel="related" title="Compare RaptorOne Growth device, user, and AI charges" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=raptorone_growth_usage&amp;utm_content=raptorone_usage_example#raptorone-growth-usage-quote" />
     <link rel="related" title="Compare pricing as your fleet and technician count grow" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pricing_units#price-fleet-and-technician-growth" />
-    <updated>2026-12-15T08:20:06Z</updated>
+    <updated>2026-12-15T08:28:06Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -672,16 +672,17 @@
     <link rel="related" title="Estimate enforcement exception labor" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-due-diligence-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_due_diligence&amp;utm_content=enforcement_exception_labor#enforcement-exception-labor" />
   </entry>
   <entry>
-    <title>Test backup remote support during an RMM outage</title>
+    <title>Which support jobs does a backup remote tool cover?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=attended_unattended_fallback#attended-vs-unattended-fallback" />
+    <link rel="related" title="Test shared dependencies across both remote-support tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=independent_remote_support#test-independent-remote-support" />
     <link rel="related" title="Reconcile device data and jobs after the RMM comes back" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_continuity_drill&amp;utm_content=restore_and_reconcile#restore-and-reconcile" />
     <link rel="related" title="Tabletop exercise for the first 30 minutes" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-continuity-drill-checklist.html#first-30-minutes" />
     <link rel="related" type="text/csv" title="Five-device post-restore reconciliation example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-restore-reconciliation-worked-example.csv" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-continuity-drill-checklist.csv" />
-    <updated>2026-12-14T20:46:26Z</updated>
+    <updated>2026-12-15T08:28:06Z</updated>
     <category term="continuity" /><category term="operations" /><category term="template" />
-    <summary>Test whether two remote-support tools depend on the same identity or hosting service. Use a tabletop exercise to record customer intake, authorized device access, and the handoff to a local technician as separate outcomes.</summary>
+    <summary>Compare an attended session, a device with no user present, and a background diagnostic. Record which jobs the fallback actually covers before paying for a second RMM.</summary>
   </entry>
   <entry>
     <title>Free MSP onboarding checklist: discovery, evidence, and go-live</title>
