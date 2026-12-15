@@ -25,7 +25,7 @@
         "headline": "RMM vs Remote Desktop Software: 8 Buyer Checks",
         "description": "A vendor-neutral decision guide for separating remote desktop connection managers and support sessions from remote monitoring and management requirements.",
         "datePublished": "2026-11-04",
-        "dateModified": "2026-12-15T10:35:21Z",
+        "dateModified": "2026-12-15T13:43:54Z",
         "author": { "@type": "Person", "name": "Kip Ecklund" },
         "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html"
@@ -142,6 +142,8 @@
           </tbody>
         </table>
         <p>The candidate took six fewer minutes across the two matched passes in this example. It has no comparable time for the third case. Keep the current support path while an owner fixes the evidence gap and repeats that test. Time savings count toward the purchase decision once the required authorization, customer isolation, and audit checks pass.</p>
+        <h3 id="remote-support-pilot-run-order">Reverse the run order before estimating time savings</h3>
+        <p>Run the current tool first for one matched pair and the candidate first for the next. Start each run with a fresh authorized session and record whether anyone already knows the device, ticket, or approval steps. If the second run is consistently faster regardless of the tool, rehearse both workflows and repeat the timed comparison. Keep elapsed time, active technician time, and audit pass or hold separate. Price recurring savings only after a second technician can reproduce the evidence checks.</p>
         <h3 id="remote-support-shift-change">Test access after a technician shift change</h3>
         <p>On an authorized lab device, have the outgoing technician end an attended session and the incoming technician take over the ticket with their own account. Verify that the first session has ended, then check whether the second technician receives a fresh approval prompt under the customer's attended-access policy. Record who approved the new session and whether both sessions can be matched to the same ticket.</p>
         <p>If the customer allows unattended support, run that case separately with the approved device and technician role. Verify that the incoming technician can reconnect within the authorized window and loses access when the approved window or assignment ends. Record the result as a hold if access stays open past the agreed cutoff or the log cannot show which technician connected.</p>
