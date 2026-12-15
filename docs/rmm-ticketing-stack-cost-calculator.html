@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15T11:21:50Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T12:40:38Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -152,6 +152,9 @@
     <h3 id="first-client-switch-budget">How much can you spend to switch in the first year?</h3>
     <p>At $8.50 in monthly savings, the switch budget is <strong>$102</strong> for a 12-month payback. Count agent removal, policy rebuilds, verification and any overlap in that amount. The original $180 estimate exceeds the first-year budget by $78. <a data-trial-campaign href="?example=first-client-year-one-break-even#comparison-heading">Load the $102 break-even scenario</a> and replace that figure with your measured migration cost.</p>
     <p>If migration still costs $180, the paid stack needs to save $15 per month to break even in 12 months. With the same $59 subscription, half an hour of paid-stack upkeep and $45 hourly labor, the free-license stack has to take at least <strong>2 hours and 9 minutes of upkeep per month</strong>, rounded up to the nearest minute. Time one routine maintenance run on each stack before using that threshold.</p>
+    <h3 id="first-client-eleventh-endpoint">What changes when the monthly peak reaches 11 endpoints?</h3>
+    <p><a href="https://level.io/pricing">Level’s pricing FAQ</a> says the 11th device triggers its $2 monthly rate on the whole fleet. At an 11-device monthly peak, the subscription is <strong>$22</strong>. Keeping the 10-device example's illustrative labor assumptions, that brings the current stack to <strong>$112/month</strong> versus <strong>$81.50/month</strong> for the proposed stack. <a data-trial-campaign href="?example=first-client-eleventh-endpoint#comparison-heading">Load the 11-endpoint example</a> for months with at least 11 devices. Use the original 10-endpoint example for months that stay within the free tier.</p>
+    <p>If the peak stays at 11 each month and switching still costs $180, the $30.50 monthly gap covers migration in month six. The modeled first-year totals are $1,344 to stay and $1,158 to switch. If the 11th device is temporary, budget the months at each peak separately. Verify that both stacks handle the same workflow and replace the assumed labor with measured time.</p>
   </section>
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
@@ -235,7 +238,7 @@
     <p><a data-trial-campaign href="rmm-vs-psa-software.html">Separate RMM and PSA responsibilities</a><br />Map functional ownership before treating two products as substitutes.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 15, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["endpoints","technicians","laborRate","tickets","aName","aBase","aEndpoint","aIncluded","aTechnician","aTicketing","aService","aTicketRate","aAddons","aHours","aOneTime","bName","bBase","bEndpoint","bIncluded","bTechnician","bTicketing","bService","bTicketRate","bAddons","bHours","bOneTime"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
@@ -263,6 +266,11 @@ const examples = new Map([
     b: { Name: "Hosted reporting tool", Base: 145, Hours: 1, OneTime: 450 },
   }],
   ["first-client-tool-cost", firstClientExample],
+  ["first-client-eleventh-endpoint", {
+    ...firstClientExample,
+    scope: { ...firstClientExample.scope, endpoints: 11 },
+    a: { ...firstClientExample.a, Name: "Level at an 11+ device monthly peak", Endpoint: 2 },
+  }],
   ["first-client-year-one-break-even", {
     ...firstClientExample,
     b: { ...firstClientExample.b, OneTime: 102 },
