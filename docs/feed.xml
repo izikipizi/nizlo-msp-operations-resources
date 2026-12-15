@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T19:19:05Z</updated>
+  <updated>2026-12-15T19:21:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch exception review and closure template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
+    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
+    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+        <link rel="related" title="Record an urgent patch approval and its verification" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html#patch-approval-exception" />
+<updated>2026-12-15T19:21:41Z</updated>
+    <category term="patch-management" />
+    <category term="template" />
+    <category term="exception-management" />
+    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
+  </entry>
   <entry>
     <title>Build one post-patch verification queue</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
@@ -1230,23 +1248,6 @@
     <category term="RMM" />
     <category term="worksheets" />
     <summary>Pair Kip Ecklund’s published articles with worksheets for verifying the first RMM agent, closing patch exceptions, handling MFA recovery codes, documenting technician access, and triaging endpoints that stop checking in. All worksheets are public and require no signup. Use the first-day plan to apply the checks on one authorized device.</summary>
-  </entry>
-  <entry>
-    <title>Windows patch exception review and closure template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
-    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
-    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
-    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
-    <updated>2026-12-09T07:09:47Z</updated>
-    <category term="patch-management" />
-    <category term="template" />
-    <category term="exception-management" />
-    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
   </entry>
   <entry>
     <title>RMM change-window and rollback-plan template</title>
