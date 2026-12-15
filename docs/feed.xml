@@ -6,11 +6,32 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T18:55:38Z</updated>
+  <updated>2026-12-15T19:01:36Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify backup and recovery evidence before patch rollout</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=pre_update_backup_proof#acronis-pre-update-backup-proof" />
+    <link rel="related" title="Verify mixed-fleet patch reporting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=mixed_fleet_patch_report#ninjaone-mixed-fleet-patch-evidence" />
+    <link rel="related" title="Reconcile Datto RMM patch export evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=datto_patch_csv_15_3#datto-rmm-patch-summary-csv" />
+    <link rel="related" title="Verify Ubuntu x64 and ARM64 pilot results" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ubuntu_architecture_pilot#ubuntu-architecture-pilot" />
+    <link rel="related" title="Test dynamic RMM automation targeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_automation_targets#prove-role-based-automation-targets" />
+    <link rel="related" title="Compare remote-session wait time and connection success" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=remote_session_timing#compare-remote-session-timing" />
+    <link rel="related" title="Test newly supported Datto RMM Linux distributions" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=datto_linux_release#datto-linux-release-pilot" />
+    <updated>2026-12-15T19:01:36Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
+    <category term="evaluation" />
+    <category term="pilot" />
+    <category term="template" />
+    <summary>Adds a two-device Acronis example that records patch closure and recovery proof separately. Use an example with three operating systems to distinguish available patching from the evidence needed to report a verified result to a customer.</summary>
+    <link rel="related" title="Verify patching before an annual commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=annual_patching_acceptance#verify-patching-before-annual-commitment" />
+    <link rel="related" title="Measure support during the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=support_response#time-vendor-support-in-rmm-trial" />
+    <link rel="related" title="Test endpoint agents, technician viewers, and mobile MDM separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_test_evidence_pack&amp;utm_content=managed_os_vs_technician_viewer#compare-endpoint-agent-and-mobile-mdm" />
+    <link rel="related" title="Verify alert routing resumes after maintenance" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=maintenance_expiry#verify-alerting-after-maintenance" />
+  </entry>
   <entry>
     <title>RMM migration plan template and checklist workbook</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
@@ -65,26 +86,6 @@
     <link rel="related" title="Schedule the billing handoff before the owner is away" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=billing_owner_availability#billing-owner-unavailable" />
     <link rel="related" title="Finish the first-endpoint test before scheduled billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_go_no_go&amp;utm_content=billing_first_endpoint#billing-connected-first-endpoint-pending" />
     <link rel="related" title="Resume a trial decision in the existing workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=resume_trial_decision#resume-trial-decision" />
-  </entry>
-  <entry>
-    <title>Verify backup and recovery evidence before patch rollout</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=pre_update_backup_proof#acronis-pre-update-backup-proof" />
-    <link rel="related" title="Verify mixed-fleet patch reporting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=mixed_fleet_patch_report#ninjaone-mixed-fleet-patch-evidence" />
-    <link rel="related" title="Reconcile Datto RMM patch export evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=datto_patch_csv_15_3#datto-rmm-patch-summary-csv" />
-    <link rel="related" title="Verify Ubuntu x64 and ARM64 pilot results" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ubuntu_architecture_pilot#ubuntu-architecture-pilot" />
-    <link rel="related" title="Test dynamic RMM automation targeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_automation_targets#prove-role-based-automation-targets" />
-    <link rel="related" title="Compare remote-session wait time and connection success" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=remote_session_timing#compare-remote-session-timing" />
-    <updated>2026-12-15T17:37:20Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
-    <category term="evaluation" />
-    <category term="pilot" />
-    <category term="template" />
-    <summary>Adds a two-device Acronis example that records patch closure and recovery proof separately. Use an example with three operating systems to distinguish available patching from the evidence needed to report a verified result to a customer.</summary>
-    <link rel="related" title="Verify patching before an annual commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=annual_patching_acceptance#verify-patching-before-annual-commitment" />
-    <link rel="related" title="Measure support during the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=support_response#time-vendor-support-in-rmm-trial" />
-    <link rel="related" title="Test endpoint agents, technician viewers, and mobile MDM separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_test_evidence_pack&amp;utm_content=managed_os_vs_technician_viewer#compare-endpoint-agent-and-mobile-mdm" />
-    <link rel="related" title="Verify alert routing resumes after maintenance" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=maintenance_expiry#verify-alerting-after-maintenance" />
   </entry>
   <entry>
     <title>RMM vendor exit checklist: verify VSA 10 custom-field procedures</title>
