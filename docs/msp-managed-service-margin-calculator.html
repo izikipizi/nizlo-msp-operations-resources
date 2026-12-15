@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for modeling managed-service revenue, direct delivery cost, contribution margin, break-even price, and target-margin endpoint pricing.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-managed-service-margin-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-15T00:34:37Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15T03:50:21Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint service revenue","Client base fees","RMM and security tool cost","Delivery labor","Contribution margin","Break-even price","Target-margin price","Copyable results"]
 }</script>
@@ -116,6 +116,27 @@
       <button class="button" type="button" id="load-proposed-renewal">Load proposed RMM costs</button>
       <a data-trial-campaign class="button" href="rmm-quote-normalization-calculator.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_renewal_margin#calculator-form">Normalize your vendor quote</a>
     </div>
+  </section>
+  <section class="panel" aria-labelledby="year-one-renewal-budget">
+    <h2 id="year-one-renewal-budget">How much labor can a cheaper RMM quote absorb?</h2>
+    <p>A fictional renewal drops the monthly software bill from $350 to $275 but requires $480 to migrate. That leaves $420 in first-year savings before added labor. At $90 per hour, the price difference covers about 23 extra technician minutes per month. At 35 minutes per month, the proposed option costs $210 more in year one.</p>
+    <p>Enter both quotes for the same customers and service scope. Include any tools you would keep, and use the time difference measured on the same task in each workflow.</p>
+    <form id="renewal-budget" hidden>
+      <div class="fields">
+        <div class="field"><label for="renewal-current">Current monthly software cost ($)</label><input id="renewal-current" type="number" min="0" step="0.01" value="350" required /></div>
+        <div class="field"><label for="renewal-proposed">Proposed monthly software cost ($)</label><input id="renewal-proposed" type="number" min="0" step="0.01" value="275" required /></div>
+        <div class="field"><label for="renewal-migration">One-time migration cost ($)</label><input id="renewal-migration" type="number" min="0" step="0.01" value="480" required /></div>
+        <div class="field"><label for="renewal-labor">Loaded labor cost per hour ($)</label><input id="renewal-labor" type="number" min="0" step="0.01" value="90" required /></div>
+        <div class="field"><label for="renewal-minutes">Monthly technician minutes added <span class="sub">Use a negative number for time saved</span></label><input id="renewal-minutes" type="number" step="1" value="35" required /></div>
+      </div>
+      <div class="results" aria-live="polite">
+        <div class="result"><span>Monthly software savings</span><strong id="renewal-monthly-result">—</strong></div>
+        <div class="result"><span>First-year savings before added labor</span><strong id="renewal-before-labor-result">—</strong></div>
+        <div class="result"><span>Monthly labor budget at break-even</span><strong id="renewal-threshold-result">—</strong></div>
+        <div class="result"><span>Net first-year savings</span><strong id="renewal-net-result">—</strong></div>
+      </div>
+    </form>
+    <p>Before accepting a quote, <a data-trial-campaign href="rmm-contract-renewal-deadline-calculator.html#calculator-form">calculate your notice deadline</a> and set an earlier date to finish the pilot and review the results.</p>
   </section>
   <section class="panel" aria-labelledby="shared-rmm-invoice-allocation">
     <h2 id="shared-rmm-invoice-allocation">Allocate one RMM invoice across managed clients</h2>
@@ -216,5 +237,42 @@ document.getElementById("load-current-renewal").addEventListener("click", () =>
 document.getElementById("load-proposed-renewal").addEventListener("click", () =>
   loadExample({ ...currentRenewalExample, rmmCost: 1.8, minutesPerEndpoint: 1.8 })
 );
-document.querySelectorAll("input").forEach(input=>input.addEventListener("input",update));document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Pricing summary copied."}catch{document.getElementById("status").textContent="Copy was blocked. Select and copy the visible results instead."}});update();
+Object.values(el).forEach(input=>input.addEventListener("input",update));document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary());document.getElementById("status").textContent="Pricing summary copied."}catch{document.getElementById("status").textContent="Copy was blocked. Select and copy the visible results instead."}});update();
+const renewalForm = document.getElementById("renewal-budget");
+const renewalInputs = Array.from(renewalForm.querySelectorAll("input"));
+const renewalOutputs = ["monthly", "before-labor", "threshold", "net"].map(
+  key => document.getElementById("renewal-" + key + "-result")
+);
+function updateRenewalBudget() {
+  if (renewalInputs.some(input => !input.validity.valid)) {
+    renewalOutputs.forEach(output => { output.textContent = "—"; });
+    return;
+  }
+
+  const [current, proposed, migration, hourlyRate, addedMinutes] =
+    renewalInputs.map(input => input.valueAsNumber);
+  const monthly = current - proposed;
+  const beforeLabor = 12 * monthly - migration;
+  const net = beforeLabor - (addedMinutes / 60) * hourlyRate * 12;
+  if (![monthly, beforeLabor, net].every(Number.isFinite)) {
+    renewalOutputs.forEach(output => { output.textContent = "—"; });
+    return;
+  }
+
+  let threshold = "No labor cost entered";
+  if (hourlyRate > 0) {
+    const minutes = (beforeLabor / 12 / hourlyRate) * 60;
+    if (Number.isFinite(minutes)) {
+      const count = Math.abs(minutes).toLocaleString("en-US", { maximumFractionDigits: 1 });
+      threshold = (minutes < 0 ? "Save " : "Up to ") + count + (minutes < 0 ? " min" : " extra min");
+    }
+  }
+
+  const values = [money(monthly), money(beforeLabor), threshold, money(net)];
+  renewalOutputs.forEach((output, index) => { output.textContent = values[index]; });
+}
+renewalForm.addEventListener("input", updateRenewalBudget);
+renewalForm.addEventListener("submit", event => event.preventDefault());
+updateRenewalBudget();
+renewalForm.hidden = false;
 </script><script src="assets/trial-campaign.js" defer></script></body></html>
