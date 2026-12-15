@@ -6,11 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T12:56:36Z</updated>
+  <updated>2026-12-15T13:20:00Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Precios de Nizlo RMM y prueba de 14 días</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
+    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
+    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
+    <link rel="related" title="Comparar el costo con 10, 11 y 35 dispositivos" hreflang="es" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=primer_cliente_11_dispositivos#presupuesto-primer-cliente" />
+    <updated>2026-12-15T13:20:00Z</updated>
+    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
+    <summary>Compara Core y Scale en USD y elige el equipo para la prueba. Comprueba qué puedes evaluar en Windows, macOS y Ubuntu antes de instalar el agente.</summary>
+    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
+    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
+  </entry>
   <entry>
     <title>RMM first-endpoint pilot acceptance checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
@@ -319,18 +332,6 @@
     <category term="migration" />
     <category term="change-management" />
     <summary>Check for new Datto RMM metrics after a device changes sites. The example verifies the same device ID, a new sample at the destination and the history retained at the source.</summary>
-  </entry>
-  <entry>
-    <title>Precios de Nizlo RMM y prueba de 14 días</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
-    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
-    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
-    <updated>2026-12-15T10:56:26Z</updated>
-    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
-    <summary>Compara Core y Scale en USD y elige el equipo para la prueba. Comprueba qué puedes evaluar en Windows, macOS y Ubuntu antes de instalar el agente.</summary>
-    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
-    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
   </entry>
 
   <entry>
