@@ -22,7 +22,7 @@
 "description":"A vendor-neutral sequence for diagnosing an RMM agent that installs but does not connect or report telemetry.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html",
 "author":{"@type":"Person","name":"Kip Ecklund","url":"https://nizlo.com/about"},
-"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T06:57:49Z","inLanguage":"en","totalTime":"PT30M",
+"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T13:00:19Z","inLanguage":"en","totalTime":"PT30M",
 "isBasedOn":["https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-deployment-readiness-template.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html","https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html"],
 "step":[
 {"@type":"HowToStep","name":"Define the missing proof","text":"Separate installer launch, service installation, outbound connection, tenant enrollment, and dashboard telemetry."},
@@ -432,6 +432,7 @@ One relevant, redacted error line (if available):</pre>
   <p>Redact private installer URLs, tokens, credentials, customer data and unrelated log lines before sending. Sign in to the affected workspace and choose the link that matches the last step you attempted.</p>
   <ul>
     <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=download">Report an installer download problem</a> if the installer never saved. Include what the browser or the Enrollment warning showed.</li>
+    <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=install">Report an installer error or warning</a> if the file saved and setup opened but did not finish. Include the operating system, exact message and approximate time. Leave security protections enabled.</li>
     <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker&amp;step=check-in">Report a missing first check-in</a> if setup finished and the endpoint never appeared online. Include the installer result, agent service state and approximate install time.</li>
     <li><a href="https://app.nizlo.com/feedback?intent=setup-blocker">Report another setup problem</a> if you reached a different blocker. Include the last screen you reached.</li>
   </ul>
