@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-14T18:03:28Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-15","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -149,6 +149,9 @@
     <p>With $180 in one-time migration work, switching costs $1,158 in year one versus $1,080 for staying. The $8.50 monthly saving covers migration in month 22. Track actual time for updates, health checks and support tasks during the pilot before taking the lower monthly figure into a client quote.</p>
     <p>Once you have the subscription and labor totals, <a data-trial-campaign href="msp-managed-service-margin-calculator.html#first-client-cash-gap">check what you must pay before the client pays you</a>. Apply the vendor charge dates and expected receipt date to the cash-flow example.</p>
     <p>Before enrolling your first client, keep the inventory, site map and procedures somewhere you can export. Test how you would remove one agent and enroll one device in a replacement system. Include the measured handoff time in the migration estimate.</p>
+    <h3 id="first-client-switch-budget">How much can you spend to switch in the first year?</h3>
+    <p>At $8.50 in monthly savings, the switch budget is <strong>$102</strong> for a 12-month payback. Count agent removal, policy rebuilds, verification and any overlap in that amount. The original $180 estimate exceeds the first-year budget by $78. <a data-trial-campaign href="?example=first-client-year-one-break-even#comparison-heading">Load the $102 break-even scenario</a> and replace that figure with your measured migration cost.</p>
+    <p>If migration still costs $180, the paid stack needs to save $15 per month to break even in 12 months. With the same $59 subscription, half an hour of paid-stack upkeep and $45 hourly labor, the free-license stack has to take at least <strong>2 hours and 9 minutes of upkeep per month</strong>, rounded up to the nearest minute. Time one routine maintenance run on each stack before using that threshold.</p>
   </section>
   <section class="formula" aria-labelledby="renewal-payback">
     <h2 id="renewal-payback">When a lower renewal bill costs more in year one</h2>
@@ -233,12 +236,17 @@ const money = value => new Intl.NumberFormat("en-US", {
 }).format(value);
 
 const exampleKey = new URLSearchParams(window.location.search).get("example");
+const firstClientExample = {
+  currency: "USD",
+  scope: { endpoints: 10, technicians: 1, laborRate: 45 },
+  a: { Name: "Illustrative free-license stack", Hours: 2 },
+  b: { Name: "Illustrative paid stack", Base: 59, Hours: 0.5, OneTime: 180 },
+};
 const examples = new Map([
-  ["first-client-tool-cost", {
-    currency: "USD",
-    scope: { endpoints: 10, technicians: 1, laborRate: 45 },
-    a: { Name: "Illustrative free-license stack", Hours: 2 },
-    b: { Name: "Illustrative paid stack", Base: 59, Hours: 0.5, OneTime: 180 },
+  ["first-client-tool-cost", firstClientExample],
+  ["first-client-year-one-break-even", {
+    ...firstClientExample,
+    b: { ...firstClientExample.b, OneTime: 102 },
   }],
   ["eight-tech-month-end", {
     currency: "USD",
