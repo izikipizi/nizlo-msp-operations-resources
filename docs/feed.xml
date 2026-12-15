@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T02:35:34Z</updated>
+  <updated>2026-12-15T02:57:34Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -14,9 +14,9 @@
   <entry>
     <title>MSP client offboarding checklist and evidence register</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=msp_offboarding&amp;utm_content=support_intake_handoff#test-support-intake-after-msp-handoff" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_offboarding&amp;utm_content=support_intake_handoff#test-support-intake-after-msp-handoff" />
     <link rel="related" title="Full MSP client offboarding evidence register" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-offboarding-evidence-register.html" />
-    <updated>2026-12-15T02:35:34Z</updated>
+    <updated>2026-12-15T02:57:34Z</updated>
     <category term="client-lifecycle" />
     <category term="offboarding" />
     <summary>Use a free 32-control MSP client offboarding checklist to coordinate transition authority, environment inventory, documentation and backup handoff, monitored overlap, access revocation, controlled RMM agent removal, acceptance, and post-exit verification. The worked handoff checks a new support request and a reply to an existing ticket separately.</summary>
