@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-14T09:06:09Z","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-15T10:14:08Z","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -114,6 +114,18 @@
     <li><strong>Run and close the test.</strong> Copy the displayed secret once and keep it in your approved secret store. Use the <a href="#powershell-first-read">masked PowerShell prompt</a> to check the device count. Reconcile it with the test workspace, then revoke the disposable token in API access when the pilot is finished.</li>
   </ol>
 </section>
+
+<section class="decision" id="api-directory-first-inventory-result">
+  <h2>Distinguish an empty trial workspace from an API access problem</h2>
+  <p>If you came from the <a href="https://freeapidata.com/apis/nizlo-rmm-api">FreeAPIData listing</a>, the public OpenAPI document and plan catalog are available before signup. Nizlo offers a 14-day product trial without a card. Workspace inventory requires a token from an authorized technician in that workspace.</p>
+  <ol>
+    <li><strong>Unexpected technician or workspace.</strong> Use the authenticated <code>GET /auth/me</code> operation in the <a href="https://nizlo.com/openapi.json">first-party contract</a> to verify the context before reading inventory. Stop and choose the approved workspace if it differs.</li>
+    <li><strong>Authenticated inventory returns no devices.</strong> Check the same workspace's device list. If the test device has never checked in, <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_api_preflight&amp;utm_content=api_inventory_first_checkin#resume-existing-trial">resume first-endpoint setup</a> and repeat the same inventory read after its first check-in.</li>
+    <li><strong>Authentication or permission error.</strong> Keep that result separate from an empty list. Verify the intended token and its documented <code>devices.view</code> permission in the approved workspace before retrying.</li>
+  </ol>
+  <p>For a Windows-only evaluation, <a href="rmm-trial-first-24-hours-plan.html#windows-release-status-in-browser">check current installer availability</a> before scheduling the live device test.</p>
+</section>
+
 
 <section class="decision" aria-labelledby="node-red-device-response-preflight">
   <h2 id="node-red-device-response-preflight">Rehearse a device inventory response in Node-RED</h2>
