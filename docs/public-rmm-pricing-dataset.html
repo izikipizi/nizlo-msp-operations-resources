@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-15T22:31:04Z",
+        "dateModified": "2026-12-15T23:00:33Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -127,7 +127,7 @@
     <main>
       <p class="eyebrow" id="current-pricing-snapshot">Public dataset · Corrected December 9, 2026 snapshot</p>
       <h1>RMM pricing comparison: per endpoint vs per technician</h1>
-      <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. See how <a href="#five-hundred-device-pricing">staffing changes the bill at 500 devices</a> and <a href="#eight-hundred-endpoint-example">compare two billing models at 800 endpoints</a>.</p>
+      <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. See how <a href="#five-hundred-device-pricing">staffing changes the bill at 500 devices</a>, <a href="#nonprofit-endpoint-management-cost">compare discounted nonprofit costs</a>, and <a href="#eight-hundred-endpoint-example">compare two billing models at 800 endpoints</a>.</p>
       <p id="rmm-pricing-at-50-endpoints"><strong>At 50 endpoints:</strong> The <a href="#level-billing-options">published Level per-device rate</a> comes to <strong>$100/month</strong> at a steady 50 devices. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=50_endpoint_example#plans">Nizlo Core</a> is <strong>$59/month</strong> for one technician. Compare what each subscription includes and price any tools you would keep separately.</p>
       <p>The comparison models paid subscriptions. For evaluation, <a href="#nizlo-paid-plan-and-trial">check Nizlo’s separate trial allowance</a> and <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=pricing_dataset_windows_readiness#windows-release-status-in-browser">check Windows installer readiness before starting a trial</a>.</p>
       <div class="actions">
@@ -464,6 +464,22 @@ Yearly: USD 690.00
           </table>
         </div>
         <p>If five incoming laptops overlap with five outgoing ones during a 30-device rollout, use a peak of 35 for the Level quote. Keep seat count, required tools and the workflows you need on separate lines in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#rmm-quote-request-template">quote worksheet</a>. Paid subscription costs are shown here. The separate Nizlo evaluation lasts 14 days and covers up to 10 endpoints without a card. Sources checked December 7, 2026.</p>
+        <h3 id="nonprofit-endpoint-management-cost">Compare endpoint costs with a nonprofit discount</h3>
+        <p><a href="https://level.io/pricing">Level</a> publishes a 10% discount for nonprofits and educational organizations. Its <a href="https://docs.level.io/en/articles/10698059-level-pricing-bulk-discounts">billing help</a> explains how to request it. Once the discount is applied, an account with a monthly peak of 11 or more devices pays $1.80 for each device at that peak. At 10 devices or fewer, the published Level cost remains $0.</p>
+        <p>Compare that with Nizlo Core's public monthly prices of $59 for one technician or $69 for two, before taxes and extras. The example compares subscriptions only. Confirm which patching, remote access, and support workflows each quote covers.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Monthly subscription examples with the Level nonprofit or education discount applied</caption>
+            <thead><tr><th scope="col">Peak devices</th><th scope="col">Level with discount</th><th scope="col">Nizlo Core, one technician</th><th scope="col">Nizlo Core, two technicians</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">32</th><td>$57.60</td><td>$59</td><td>$69</td></tr>
+              <tr><th scope="row">33</th><td>$59.40</td><td>$59</td><td>$69</td></tr>
+              <tr><th scope="row">38</th><td>$68.40</td><td>$59</td><td>$69</td></tr>
+              <tr><th scope="row">39</th><td>$70.20</td><td>$59</td><td>$69</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>At these rates, the first peak where Core costs less is 33 devices for one technician or 39 for two. Request a written quote if a provider will manage the devices on your behalf, and verify whose account qualifies for the discount. Ask Level how annual billing interacts with the discount before budgeting both. Use <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=nonprofit_monthly#plans">Nizlo's public plan table</a> for current workspace prices, and <a href="rmm-quote-comparison-worksheet.html#rmm-quote-request-template">request quotes on the same billing basis</a>.</p>
         <h3 id="level-referral-credit-quote">Budget Level referral credits separately from the base price</h3>
         <p>At a monthly peak of 50 devices, <a href="https://level.io/pricing">Level’s published base price</a> is $100. Its <a href="https://level.io/referrals">customer referral terms</a> grant approved referrers one free endpoint for each complete group of ten eligible paid endpoints, totaled across qualifying accounts. Each account must exceed ten endpoints and pay Level directly for that service month.</p>
         <p>If two referred accounts each pay for 15 endpoints, their combined 30 eligible endpoints produce three credits. At $2 per credited endpoint, the eligible $100 bill falls to <strong>$94</strong>. If one of those accounts drops to ten endpoints the next month and the other stays at 15, only one credit applies and the same bill becomes <strong>$98</strong>. Without eligible credits, budget <strong>$100</strong>, before tax or other charges.</p>
