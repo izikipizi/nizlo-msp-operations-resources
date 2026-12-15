@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-14T21:58:51Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-15T19:10:41Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -147,6 +147,7 @@
   <p>For each proposed tool, deploy one approved OS update and one representative app update where both are required. Record what was missing, what was deployed, and what a fresh scan sees after any required restart. If the scanner and deployment console disagree, match the device identity, target version and evidence timestamps before closing the ticket.</p>
   <p>Use <a href="https://nizlo.com/guides/rmm-vs-patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=mixed_os_patch_pilot&amp;utm_content=ownership_example">Nizlo's RMM vs patch management guide</a> to compare the deployment and reporting workflows.</p>
   <p>On Apple silicon, use the <a data-trial-campaign href="macos-rmm-pilot-evaluation-matrix.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=mac_rmm_update_authorization&amp;utm_content=rmm_mdm_buyer_map#apple-silicon-update-authorization">Mac update authorization test</a> to record the MDM result and the RMM check-in separately.</p>
+  <p>For a mixed Linux fleet, use the <a href="rmm-pilot-test-evidence-pack.html#datto-linux-release-pilot">worked Linux pilot by distribution</a> to record check-in and alert delivery separately before you assign update ownership.</p>
 </aside>
 <aside class="note" aria-labelledby="offline-device-offboarding">
   <h2 id="offline-device-offboarding">Who closes offboarding when a laptop is offline?</h2>
