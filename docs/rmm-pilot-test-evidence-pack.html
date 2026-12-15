@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-pilot-test-evidence-pack.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-15T09:02:36Z","version":"1.57.4",
+  "datePublished":"2026-11-02","dateModified":"2026-12-15T11:41:32Z","version":"1.57.4",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-recorded controlled RMM pilot testing with pass criteria, evidence, stop conditions, defects, remediation, retest dates, and explicit rollout decisions.",
   "keywords":["RMM pilot test plan","RMM proof of concept checklist","RMM evaluation template","RMM testing checklist","remote monitoring and management pilot"],
@@ -140,6 +140,12 @@
   </ul>
   <p>Report <strong>one verified closure out of four</strong> at that cutoff. Put the export, device checks and exception owners in <code>PILOT-021</code>. Use the <a href="rmm-patch-compliance-calculator.html#reconcile-console-counts">patch reconciliation checklist</a> if the console and client report still disagree.</p>
   <p>Save the timestamps and console evidence in the <a href="templates/rmm-pilot-test-evidence-pack.csv" download>pilot evidence CSV</a>. Compare the operational results separately from the invoice schedule and annual commitment in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#annual-term-monthly-invoices">quote worksheet</a>.</p>
+</section>
+<section class="section" aria-labelledby="compare-remote-session-timing">
+  <h2 id="compare-remote-session-timing">Compare remote-session wait time and connection success</h2>
+  <p>Use the same authorized pilot devices, technician role and consent settings. Pair attempts by device and network condition. Start the timer when the technician requests the session and stop it when the intended screen is visible and accepts input. Record the result of every scheduled attempt and choose a timeout before you begin.</p>
+  <p>In a fictional test with a 60-second timeout, Tool A connects in 9, 11, 12, 12, 14 and 16 seconds, then times out on two attempts. Tool B connects in 18, 20, 22, 24, 26, 28, 30 and 32 seconds. Report Tool A as <strong>6 of 8 connected, 12-second median on successful sessions</strong>. Report Tool B as <strong>8 of 8 connected, 25-second median on successful sessions</strong>. Compare both measures and investigate the two timeouts before making a rollout decision.</p>
+  <p>Record consent delays and blocked sessions separately from network or setup failures. Keep retries linked to the original attempt and report them under the same test plan. Carry both results into the <a href="rmm-evaluation-scorecard-template.html">evaluation scorecard</a> and use the <a href="rmm-remote-access-not-connecting-troubleshooting-checklist.html">remote-access troubleshooting checklist</a> for sessions that miss the cutoff.</p>
 </section>
 <section class="note" aria-labelledby="time-vendor-support-in-rmm-trial">
   <h2 id="time-vendor-support-in-rmm-trial">Time how vendor support handles a real trial question</h2>

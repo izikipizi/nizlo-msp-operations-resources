@@ -6,11 +6,29 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T11:34:33Z</updated>
+  <updated>2026-12-15T11:41:32Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Datto RMM patch CSV results after the 15.3.0 rollout</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=datto_patch_csv_15_3#datto-rmm-patch-summary-csv" />
+    <link rel="related" title="Verify Ubuntu x64 and ARM64 pilot results" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ubuntu_architecture_pilot#ubuntu-architecture-pilot" />
+    <link rel="related" title="Test dynamic RMM automation targeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_automation_targets#prove-role-based-automation-targets" />
+    <link rel="related" title="Compare remote-session wait time and connection success" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=remote_session_timing#compare-remote-session-timing" />
+    <updated>2026-12-15T11:41:32Z</updated>
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
+    <category term="evaluation" />
+    <category term="pilot" />
+    <category term="template" />
+    <summary>Reconcile four example devices with the expanded patch CSV fields. Keep restart, audit failure and missing policy visible beside verified closure.</summary>
+    <link rel="related" title="Verify patching before an annual commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=annual_patching_acceptance#verify-patching-before-annual-commitment" />
+    <link rel="related" title="Measure support during the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=support_response#time-vendor-support-in-rmm-trial" />
+    <link rel="related" title="Test endpoint agents, technician viewers, and mobile MDM separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_test_evidence_pack&amp;utm_content=managed_os_vs_technician_viewer#compare-endpoint-agent-and-mobile-mdm" />
+    <link rel="related" title="Verify alert routing resumes after maintenance" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=maintenance_expiry#verify-alerting-after-maintenance" />
+  </entry>
   <entry>
     <title>RMM alert not creating a ticket: 24-step troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html</id>
@@ -158,23 +176,6 @@
     <link rel="related" title="Hand off the last verified boot and remote-session state" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html#remote-connection-triage-handoff" />
   </entry>
 
-  <entry>
-    <title>Verify Datto RMM patch CSV results after the 15.3.0 rollout</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=datto_patch_csv_15_3#datto-rmm-patch-summary-csv" />
-    <link rel="related" title="Verify Ubuntu x64 and ARM64 pilot results" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ubuntu_architecture_pilot#ubuntu-architecture-pilot" />
-    <link rel="related" title="Test dynamic RMM automation targeting" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_automation_targets#prove-role-based-automation-targets" />
-    <updated>2026-12-15T09:02:36Z</updated>
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html#offline-queue-example" />
-    <category term="evaluation" />
-    <category term="pilot" />
-    <category term="template" />
-    <summary>Reconcile four example devices with the expanded patch CSV fields. Keep restart, audit failure and missing policy visible beside verified closure.</summary>
-    <link rel="related" title="Verify patching before an annual commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=annual_patching_acceptance#verify-patching-before-annual-commitment" />
-    <link rel="related" title="Measure support during the trial" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=support_response#time-vendor-support-in-rmm-trial" />
-    <link rel="related" title="Test endpoint agents, technician viewers, and mobile MDM separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_test_evidence_pack&amp;utm_content=managed_os_vs_technician_viewer#compare-endpoint-agent-and-mobile-mdm" />
-    <link rel="related" title="Verify alert routing resumes after maintenance" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_pilot_evidence&amp;utm_content=maintenance_expiry#verify-alerting-after-maintenance" />
-  </entry>
 
   <entry>
     <title>Schedule Windows Server 2016 cutover before the January support deadline</title>
