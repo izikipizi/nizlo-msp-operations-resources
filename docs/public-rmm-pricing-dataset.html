@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-14T23:23:16Z",
+        "dateModified": "2026-12-15T03:17:46Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -263,6 +263,19 @@ print(f&quot;Verified {sum(1 for row in reader)} rows, {len(reader.fieldnames)} 
           <li>For a minimum above your fleet size, record both the devices you manage and the quantity you pay for. Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=published_vs_quote_minimum#superops-endpoint-minimum">50-device minimum example</a>.</li>
           <li>For a monthly figure attached to a yearly term, record the invoice cadence, term and money due at signing. Use the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=published_vs_quote_term#annual-term-monthly-invoices">monthly invoices and annual term example</a>.</li>
         </ul>
+      </section>
+
+      <section aria-labelledby="rmm-starting-price-median">
+        <h2 id="rmm-starting-price-median">Can you use a category median to budget for RMM?</h2>
+        <p>A category pricing index can help you find vendors that publish prices. Before using its median in a budget, check which billing units and tiers it includes. The <a href="https://mspcompared.com/research/msp-software-pricing-index/">MSP Compared pricing index</a> uses each tool's lowest published paid rate in its listed unit and excludes quote-only vendors. A median across different billing units has no single unit you can multiply by your fleet size.</p>
+        <p>Suppose three hypothetical plans start at $3 per device, $65 per technician, and $160 per workspace per month. For 30 devices, three technicians, and one workspace, assume the device plan has a 40-device minimum, each plan meets the same requirements, and there are no other fees.</p>
+        <ul>
+          <li>Per device: $3 × 40 billed devices = $120 per month.</li>
+          <li>Per technician: $65 × 3 technicians = $195 per month.</li>
+          <li>Per workspace: $160 × 1 workspace = $160 per month.</li>
+        </ul>
+        <p>The median headline number is $65, while the median monthly bill for this team is $160. For your own shortlist, calculate a monthly total for each plan at the same scope and term. Carry missing quotes separately until you have enough information to price them.</p>
+        <p><a href="rmm-quote-normalization-calculator.html">Normalize an RMM quote for your fleet</a>.</p>
       </section>
 
       <section aria-labelledby="pricing-model-comparison">
