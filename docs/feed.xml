@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-15T11:30:58Z</updated>
+  <updated>2026-12-15T11:34:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM alert not creating a ticket: 24-step troubleshooting checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-not-creating-ticket-troubleshooting-checklist.csv" />
+    <link rel="related" title="Reconcile tickets and work time after a service desk outage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=alert_ticket_routing_troubleshooting&amp;utm_content=psa_outage_reconcile#after-psa-outage-reconcile-tickets-and-time" />
+    <updated>2026-12-15T11:34:33Z</updated>
+    <category term="operations" />
+    <category term="alert-routing" />
+    <category term="ticketing" />
+    <summary>Trace an alert from monitor eligibility and suppression through route selection, mapping, API delivery, retry and deduplication safety, ticket ownership, recovery, and closure.</summary>
+  </entry>
   <entry>
     <title>Build one post-patch verification queue</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html</id>
@@ -1477,17 +1489,6 @@
     <category term="allowlisting" />
     <category term="RMM" />
     <summary>Preserve the alert, prove the RMM binary and tenant are authorized, reproduce the block safely, test the narrowest temporary exception, retain telemetry, and verify that altered or unapproved activity remains detected.</summary>
-  </entry>
-  <entry>
-    <title>RMM alert not creating a ticket: 24-step troubleshooting checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-alert-not-creating-ticket-troubleshooting-checklist.csv" />
-    <updated>2026-11-08T00:00:00Z</updated>
-    <category term="operations" />
-    <category term="alert-routing" />
-    <category term="ticketing" />
-    <summary>Trace an alert from monitor eligibility and suppression through route selection, mapping, API delivery, retry and deduplication safety, ticket ownership, recovery, and closure.</summary>
   </entry>
   <entry>
     <title>RMM agent repair vs reinstall decision matrix</title>
