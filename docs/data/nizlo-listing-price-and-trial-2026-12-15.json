@@ -1,0 +1,66 @@
+{
+  "title": "Nizlo listing price and trial facts",
+  "observedAtUtc": "2026-12-15T21:29:36.0491075Z",
+  "publisher": "Nizlo",
+  "currency": "USD",
+  "priceUnit": "cents",
+  "sourceNote": "Source-dated snapshot for directory editors. Recheck the linked official sources before publishing.",
+  "rmm": {
+    "pricingUrl": "https://nizlo.com/pricing",
+    "billingCatalogUrl": "https://app.nizlo.com/api/v1/billing/plans",
+    "startingMonthlyPerWorkspaceCents": 5900,
+    "hasPermanentFreePlan": false,
+    "paidPlansSupportUnlimitedRmmEndpoints": true,
+    "plans": [
+      {
+        "code": "core",
+        "name": "Core",
+        "monthlyPerWorkspaceCents": 5900,
+        "yearlyPerWorkspaceCents": 59000,
+        "includedTechnicians": 1,
+        "extraTechnicianMonthlyCents": 1000,
+        "extraTechnicianYearlyCents": 10000
+      },
+      {
+        "code": "scale",
+        "name": "Scale",
+        "monthlyPerWorkspaceCents": 7900,
+        "yearlyPerWorkspaceCents": 79000,
+        "includedTechnicians": 1,
+        "extraTechnicianMonthlyCents": 1000,
+        "extraTechnicianYearlyCents": 10000
+      },
+      {
+        "code": "suite",
+        "name": "Suite",
+        "monthlyPerWorkspaceCents": 9900,
+        "yearlyPerWorkspaceCents": 99000,
+        "includedTechnicians": 1,
+        "extraTechnicianMonthlyCents": 1000,
+        "extraTechnicianYearlyCents": 10000
+      }
+    ],
+    "trial": {
+      "url": "https://nizlo.com/solutions/rmm-free-trial",
+      "available": true,
+      "days": 14,
+      "maximumRmmEndpoints": 10,
+      "paymentCardRequired": false,
+      "autoConvertsToPaid": false,
+      "planCodes": [
+        "core",
+        "scale"
+      ],
+      "defaultPlanCode": "scale",
+      "backupIncluded": false
+    }
+  },
+  "standaloneBackup": {
+    "pricingUrl": "https://nizlo.com/backup/pricing",
+    "startingMonthlyCents": 2500,
+    "includedProtectedWindowsEndpoints": 5,
+    "includedPooledStorageTB": 1,
+    "additionalProtectedEndpointMonthlyCents": 150,
+    "freeTrialAvailable": false
+  }
+}
