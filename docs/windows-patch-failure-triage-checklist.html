@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T09:50:19Z",
+        "dateModified":"2026-12-16T14:08:21Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -131,6 +131,7 @@
         <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
         <p><a href="#kb5135566-0x800f081f">KB5135566 fails to install with 0x800f081f?</a></p>
         <p><a href="#december-2026-windows-hello-sign-in">Windows Hello sign-in fails after KB5135566?</a></p>
+        <p><a href="#office-sign-in-after-app-restart">Office keeps asking for sign-in when the app reopens?</a></p>
         <div class="actions">
           <a data-trial-campaign class="button button-primary" href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=primary_cta">Review Nizlo patch management</a>
           <a class="button" href="templates/windows-update-log-evidence-worksheet.csv" download>Download the log evidence worksheet</a>
@@ -312,6 +313,16 @@
           <li><strong>Hold the affected ring until the account owner has a supported path.</strong> Have the identity or endpoint owner confirm authorized recovery access before changing the pilot. Use Microsoft's <a href="https://learn.microsoft.com/en-us/troubleshoot/windows-client/group-policy/use-group-policy-to-deploy-known-issue-rollback">managed-device Known Issue Rollback guidance</a> together with the issue-specific instructions. Keep security policies in place and avoid changing a device’s sign-in requirements just to make the test pass.</li>
         </ol>
         <p><strong>Fictional pilot.</strong> All six laptops checked in after reboot. Four passed their required sign-in tests, one still failed and one had no authorized tester available. Report six check-ins and four of six verified sign-ins. Give the failed and untested devices named owners and retest times in the <a href="#patch-ring-decision-record">ring decision record</a>.</p>
+      </section>
+      <section class="use" aria-labelledby="office-sign-in-after-app-restart">
+        <h2 id="office-sign-in-after-app-restart">Verify repeated Office sign-in prompts after an app restart</h2>
+        <p>On December 16, 2026, <a href="https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted">Microsoft listed fixed Office builds</a> for a service-side issue that prompts users each time they reopen Office apps on Windows. Record the Office version and installed build separately from the Windows build and last RMM check-in. Use the listed fix for the affected Office version and your approved deployment workflow.</p>
+        <ol>
+          <li>On an authorized pilot, confirm the installed Office build against the Microsoft table. For example, Microsoft lists Version 2611 build 16.0.20625.20232 and requires a manual update for Version 2610 build 16.0.20527.20288. Use the table for other versions and Office 2024.</li>
+          <li>Restart all Office apps. Complete the expected recovery sign-in with the authorized test account. Then close and reopen the affected app again. Record whether another prompt appears and whether the user can perform the required work.</li>
+          <li>Keep the application check open if the prompt returns on a listed fixed build. Record the app, build, and test time. Follow Microsoft’s diagnostic and support path before using the pilot result to release the next group.</li>
+        </ol>
+        <p><strong>Fictional pilot.</strong> Four laptops check in and all have the expected Office build. Three reopen the app without another prompt after signing in once. One still asks at every launch. Report four current builds and three of four verified app recoveries. Keep the fourth with its application owner in the <a href="#patch-ring-decision-record">ring decision record</a>.</p>
       </section>
       <section class="use" aria-labelledby="kb5135566-0x800f081f">
         <h2 id="kb5135566-0x800f081f">Triage KB5135566 installation error 0x800f081f</h2>
