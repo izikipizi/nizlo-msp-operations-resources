@@ -6,11 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T01:16:08Z</updated>
+  <updated>2026-12-16T01:25:48Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Confirm the RMM job can find PowerShell after an MSIX update</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime&amp;utm_content=msix_runner_check#powershell-msix-runner-check" />
+    <link rel="related" title="Verify the result of an RMM script on one canary" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_script_canary&amp;utm_content=export_check#verify-the-canary-result" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime#powershell-runtime-evidence" />
+    <link rel="related" title="Read the Techwrix canary test guide" href="https://www.techwrix.com/the-15-minute-canary-test-before-endpoint-automation/" />
+    <updated>2026-12-16T01:25:48Z</updated>
+    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
+    <summary>Start with the observed symptom, from a pending job to a missing change. The PowerShell example checks whether the runner can resolve pwsh.exe after a package or install-scope change.</summary>
+  </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html</id>
@@ -43,21 +58,6 @@
     <link rel="related" title="Check an old price in a directory search excerpt" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html#verify-directory-price-search-snippet" />
     <link rel="related" title="Verify trial fields across syndicated marketplaces" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=syndicated_marketplace_trial#verify-syndicated-marketplace-fields" />
     <link rel="related" title="Verify localized directory cards" href="https://izikipizi.github.io/nizlo-msp-operations-resources/citation.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=directory_product_facts&amp;utm_content=localized_directory_cards#verify-localized-directory-cards" />
-  </entry>
-  <entry>
-    <title>Confirm the RMM job can find PowerShell after an MSIX update</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime&amp;utm_content=msix_runner_check#powershell-msix-runner-check" />
-    <link rel="related" title="Verify the result of an RMM script on one canary" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_script_canary&amp;utm_content=export_check#verify-the-canary-result" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_dns_drift#dns-drift-pilot" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-script-not-running-job-stuck-troubleshooting-checklist.csv" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_restart_recovery#restart-during-job" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-script-not-running-job-stuck-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_powershell_runtime#powershell-runtime-evidence" />
-    <link rel="related" title="Read the Techwrix canary test guide" href="https://www.techwrix.com/the-15-minute-canary-test-before-endpoint-automation/" />
-    <updated>2026-12-16T01:06:50Z</updated>
-    <category term="operations" /><category term="automation" /><category term="troubleshooting" /><category term="RMM" />
-    <summary>Check which PowerShell engine a job launched and whether its runner can resolve pwsh.exe after a change in package type or install scope.</summary>
   </entry>
   <entry>
     <title>MSP tool consolidation savings calculator</title>
