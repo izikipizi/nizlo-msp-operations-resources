@@ -6,11 +6,34 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T10:41:28Z</updated>
+  <updated>2026-12-16T10:53:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM first-endpoint pilot acceptance checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video#nizlo-one-endpoint-tour" />
+    <link rel="enclosure" type="video/mp4" length="545059" href="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/nizlo-windows-rmm-product-tour.mp4" />
+    <link rel="related" title="Read the one-endpoint walkthrough" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video_transcript#one-endpoint-tour-transcript" />
+    <link rel="related" title="Verify an installation request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
+    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
+    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
+    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
+    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
+    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
+    <link rel="related" title="Three first check-in decisions from one pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_go_hold#first-check-in-go-hold" />
+    <link rel="related" title="Choose the next pilot test after a successful job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html#first-workflow-passed" />
+    <link rel="related" title="Watch the one-endpoint pilot video" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-one-endpoint-pilot-video.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video" />
+    <updated>2026-12-16T10:53:31Z</updated>
+    <category term="selection" />
+    <category term="template" />
+    <category term="rmm-pilot" />
+    <summary>Watch or download the silent Windows lab walkthrough, or read its text version. Use the worksheet to verify the first endpoint and record the result of one authorized read-only job.</summary>
+    <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
+    <link rel="related" type="text/plain" title="Download the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-check-in-ticket.txt" />
+  </entry>
   <entry>
     <title>What Business Premium replaces for remote help and app updates</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
@@ -797,28 +820,6 @@
     <category term="service-delivery" /><category term="client-reporting" /><category term="template" />
     <summary>Build a 30-day MSP service baseline before renewal. See a worked ticket-response example with missing timestamps, reconcile endpoint coverage, and test an escalation handoff. Use the existing CSV to assign a next action, owner, and evidence to each gap.</summary>
     <link rel="related" title="Update the roadmap after a renewal baseline" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-qbr-agenda-client-report-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_qbr_roadmap#qbr-30-day-baseline" />
-  </entry>
-  <entry>
-    <title>RMM first-endpoint pilot acceptance checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video#nizlo-one-endpoint-tour" />
-    <link rel="enclosure" type="video/mp4" length="545059" href="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/nizlo-windows-rmm-product-tour.mp4" />
-    <link rel="related" title="Read the one-endpoint walkthrough" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=one_endpoint_video_transcript#one-endpoint-tour-transcript" />
-    <link rel="related" title="Verify an installation request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_install_request&amp;utm_content=authorization_check#verify-install-request" />
-    <link rel="related" title="Evidence for the first device check-in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_check_in#first-check-in-evidence" />
-    <link rel="related" title="PC refresh handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=pc_refresh_handoff#field-refresh-handoff" />
-    <link rel="related" title="Installer downloaded but the device has not checked in" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=downloaded_no_check_in#downloaded-but-no-check-in" />
-    <link rel="related" title="How to record a deferred Windows pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=windows_pilot_deferred#windows-pilot-deferred" />
-    <link rel="related" title="Compare agent start and check-in timestamps" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=check_in_after_install#check-in-after-install" />
-    <link rel="related" title="Three first check-in decisions from one pilot" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_go_hold#first-check-in-go-hold" />
-    <link rel="related" title="Choose the next pilot test after a successful job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html#first-workflow-passed" />
-    <updated>2026-12-16T02:06:11Z</updated>
-    <category term="selection" />
-    <category term="template" />
-    <category term="rmm-pilot" />
-    <summary>Watch or download the silent Windows lab walkthrough, or read its text version. Use the worksheet to verify the first endpoint and record the result of one authorized read-only job.</summary>
-    <link rel="related" title="Copy the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_acceptance&amp;utm_content=first_check_in_ticket#first-check-in-ticket" />
-    <link rel="related" type="text/plain" title="Download the first check-in ticket note" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-first-check-in-ticket.txt" />
   </entry>
   <entry>
     <title>Who handles a weekend Tactical RMM outage?</title>

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-one-endpoint-pilot-video.html</loc>
+    <lastmod>2026-12-16T10:53:31Z</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://izikipizi.github.io/nizlo-msp-operations-resources/assets/nizlo-windows-rmm-thumbnail.png</video:thumbnail_loc>
+      <video:title>Nizlo RMM One-Endpoint Pilot Video</video:title>
+      <video:description>Watch a 30-second Nizlo lab walkthrough. Verify that one Windows endpoint checks in, inspect device health, and review the result of a read-only uptime job.</video:description>
+      <video:content_loc>https://izikipizi.github.io/nizlo-msp-operations-resources/assets/nizlo-windows-rmm-product-tour.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-15T01:31:32Z</video:publication_date>
+    </video:video>
+  </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</loc>
     <lastmod>2026-12-16T10:21:09Z</lastmod>
@@ -477,7 +489,7 @@
   </url>
   <url>
     <loc>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-acceptance-checklist.html</loc>
-    <lastmod>2026-12-16T02:06:11Z</lastmod>
+    <lastmod>2026-12-16T10:53:31Z</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>

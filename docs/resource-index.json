@@ -1373,6 +1373,16 @@
       "account_required": false
     },
     {
+      "id": "nizlo-one-endpoint-pilot-video",
+      "title": "Nizlo RMM one-endpoint pilot video",
+      "category": "selection",
+      "landing_page": "https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-one-endpoint-pilot-video.html",
+      "download_url": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/nizlo-windows-rmm-product-tour.mp4",
+      "format": "video/mp4",
+      "access": "public",
+      "account_required": false
+    },
+    {
       "id": "rmm-first-endpoint-acceptance",
       "title": "RMM first-endpoint pilot acceptance checklist",
       "category": "selection",
