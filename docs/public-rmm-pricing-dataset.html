@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-16T19:14:05Z",
+        "dateModified": "2026-12-16T20:20:46Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -130,6 +130,7 @@
       <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. See how <a href="#five-hundred-device-pricing">staffing changes the bill at 500 devices</a>, <a href="#nonprofit-endpoint-management-cost">compare discounted nonprofit costs</a>, and <a href="#eight-hundred-endpoint-example">compare two billing models at 800 endpoints</a>.</p>
       <p id="compare-rmm-by-fleet-size">Jump to monthly prices for <a href="?endpoints=10#pricing-by-endpoint-count">10 endpoints</a>, <a href="?endpoints=50#pricing-by-endpoint-count">50 endpoints</a>, <a href="?endpoints=100#pricing-by-endpoint-count">100 endpoints</a>, or <a href="?endpoints=500#pricing-by-endpoint-count">500 endpoints</a>. If a vendor does not publish a price for your fleet size, use the <a href="#quote-where-public-pricing-stops">quote comparison</a>.</p>
       <p id="rmm-pricing-at-50-endpoints"><strong>At 50 endpoints:</strong> The <a href="#level-billing-options">published Level per-device rate</a> comes to <strong>$100/month</strong> at a steady 50 devices. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=50_endpoint_example#plans">Nizlo Core</a> is <strong>$59/month</strong> for one technician. Compare what each subscription includes and price any tools you would keep separately.</p>
+      <p>For an EU-hosted example, <a href="#xcellerate-rmm-cloud-self-hosted-cost">compare Xcellerate RMM Cloud billing with the cost of running it yourself</a>.</p>
       <p>The comparison models paid subscriptions. For evaluation, <a href="#nizlo-paid-plan-and-trial">check Nizlo’s separate trial allowance</a> and <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=pricing_dataset_windows_readiness#windows-release-status-in-browser">check Windows installer readiness before starting a trial</a>.</p>
       <div class="actions">
         <a class="button primary" href="data/public-rmm-pricing-comparison-2026-12-09.csv" download>Download the December 9 CSV</a>
@@ -682,6 +683,21 @@ Yearly: USD 690.00
       <p><strong>Use the calculations:</strong> open the <a href="https://nizlo.com/tools?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=nizlo_tools_hub&amp;utm_content=pricing_dataset">free RMM tools, calculators, scorecards, and checklists</a> to model endpoint cost, migration economics, vendor fit, and controlled-pilot evidence while preserving the source-dated price assumptions.</p>
       <p><strong>Small-MSP buying context:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-small-msps?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_small_msps&amp;utm_content=pricing_dataset">RMM for small MSPs guide</a> to connect source-dated prices to endpoint count, technician capacity, customer separation, patching, scripts, remote support, reporting, retained tools, and a controlled pilot. Verify every current quote and scope before deciding fit.</p>
       <p><strong>IT-consultant buying context:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-it-consultants?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_it_consultants&amp;utm_content=pricing_dataset">RMM for IT consultants guide</a> to connect source-dated prices to customer separation, technician capacity, monitoring, patching, remote support, reporting, retained tools, and a controlled pilot. Verify every current quote and scope before deciding fit.</p>
+      <h3 id="xcellerate-rmm-cloud-self-hosted-cost">Xcellerate RMM pricing at 50 and 250 devices</h3>
+      <p>The <a href="https://rmmlabs.io/en/pricing">RMM Labs pricing page</a> lists the first ten Cloud devices at no charge and €1.25 per additional device per month. Its <a href="https://rmmlabs.io/en/products/rmm/roi">vendor calculator</a> shows €3,600 a year at 250 devices, matching the ten-device allowance. The examples below use steady device counts and exclude taxes, discounts and optional services. Sources checked December 16, 2026.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Xcellerate RMM Cloud models in EUR</caption>
+          <thead><tr><th scope="col">Managed devices</th><th scope="col">Billable devices</th><th scope="col">Monthly subtotal</th><th scope="col">12 monthly invoices</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">50</th><td>40</td><td>€50</td><td>€600</td></tr>
+            <tr><th scope="row">250</th><td>240</td><td>€300</td><td>€3,600</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For the vendor’s source-available self-hosted Community edition, the listed software fee is €0. Include infrastructure, backups, restore tests, updates, staff time and any support contract when comparing it with hosted Cloud. At 250 devices, an all-in self-hosting budget of €300 per month would match the modeled Cloud subscription before migration costs. Ask which devices are billable and how additions and removals affect the invoice. Confirm feature entitlements for the edition you would deploy.</p>
+      <p>For a hosted per-workspace comparison, <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=xcellerate_rmm_pricing&amp;utm_content=cloud_self_hosted#plans">Nizlo Core is $59/month</a> for one technician, or $69 with a second. Put both quotes in your accounting currency and price any retained tools separately in the <a href="rmm-quote-comparison-worksheet.html#quote-example">RMM quote worksheet</a>.</p>
+
       <h3 id="breeze-cloud-billable-devices">Breeze Cloud pricing for a 50-device site</h3>
       <p>For a site with 45 workstations and servers running the Breeze agent plus five switches or access points, the <a href="https://www.breezermm.com/pricing/">Breeze Cloud pricing page</a> counts 45 billable devices. At a steady count below 50, the published monthly subtotal is <strong>$199</strong>. If five more agent-equipped workstations bring the prior 30-day average to 50, the subtotal is <strong>$200</strong> at $4 per device. Ask how the vendor handles an average that falls between whole numbers before budgeting a month with device changes.</p>
       <p>Breeze Cloud includes its PSA and unlimited technicians. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=breeze_cloud_pricing&amp;utm_content=two_technician_example">Nizlo Core starts at $59/month and Scale at $79/month</a>, each with one technician. A second technician adds $10/month, bringing the monthly total to $69 on Core or $89 on Scale. Breeze also offers a self-hosted option without a software subscription fee. Budget for hosting and maintenance if you choose it.</p>

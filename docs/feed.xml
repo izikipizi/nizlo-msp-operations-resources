@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T19:47:37Z</updated>
+  <updated>2026-12-16T20:20:46Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Compare Xcellerate RMM Cloud and self-hosting at 50 and 250 devices</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#xcellerate-rmm-cloud-self-hosted-cost</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=xcellerate_rmm_pricing&amp;utm_content=cloud_self_hosted#xcellerate-rmm-cloud-self-hosted-cost" />
+    <updated>2026-12-16T20:20:46Z</updated>
+    <category term="RMM" /><category term="pricing" />
+    <summary>Apply the ten-device Cloud allowance, then compare EUR invoices with the cost of running the source-available edition.</summary>
+  </entry>
   <entry>
     <title>Verify Windows 11 KB5143579 against the installed build</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#kb5143579-installed-build-check</id>
