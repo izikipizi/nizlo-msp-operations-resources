@@ -157,6 +157,19 @@
     window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
     window.location.hash === "#trial-plan-choices";
 
+  const retainedPsaCampaign = campaign === "rmm_quote_comparison" &&
+    inboundContent === "first_year_retained_psa" && referral.size === 4 &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    ((isResourceFeed && medium === "rss") ||
+     (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral") ||
+     (source === "github_pages" && medium === "resource"));
+  const retainedPsaArticle = retainedPsaCampaign &&
+    window.location.pathname.endsWith("/rmm-quote-comparison-worksheet.html") &&
+    window.location.hash === "#first-year-cost-with-retained-psa";
+  const retainedPsaPilot = retainedPsaCampaign &&
+    window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+    window.location.hash === "#check-windows-agent-before-signup";
+
   const fleetTablePilot = source === "github_pages" && medium === "dataset" &&
     campaign === "rmm_pricing_transparency" && inboundContent === "fleet_table_pilot" &&
     referral.size === 4 && campaignFields.every((field) => referral.getAll(field).length === 1) &&
@@ -247,6 +260,10 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#trial-plan-choices";
+    const retainedPsaHandoff = retainedPsaArticle &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
+      destination.hash === "#check-windows-agent-before-signup";
     const discountExampleHandoff = discountFeed && destination.origin === window.location.origin &&
       destination.pathname === window.location.pathname && destination.hash === "#calculator-form" &&
       discountExamples.includes(destination.searchParams.get("example"));
@@ -279,8 +296,8 @@
         if (remoteEvidencePilot) destination.searchParams.set("utm_content", "boot_or_connect");
       }
     }
-    if (boundaryRegisterHandoff || toolHandoff || invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
-        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || toolHandoffPilot || boundaryRegisterPilot || fleetTablePilot || businessPremiumTrial ||
+    if (boundaryRegisterHandoff || toolHandoff || invoicePeriodHandoff || retainedPsaHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
+        ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || retainedPsaPilot || toolHandoffPilot || boundaryRegisterPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed || dattoInventoryReferral) &&
          destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       destination.searchParams.set("utm_content", inboundContent);
