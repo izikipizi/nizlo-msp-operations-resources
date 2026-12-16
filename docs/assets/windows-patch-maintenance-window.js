@@ -1,5 +1,5 @@
 const inputIds = [
-  "endpoints", "batch", "concurrency", "window", "download", "install",
+  "endpoints", "batch", "concurrency", "window", "elapsed", "download", "install",
   "reboot", "validation", "failure", "retry", "reserve",
 ];
 const inputs = Object.fromEntries(
@@ -84,6 +84,8 @@ function maximumLabel(maximum) {
 function update() {
   const endpointCount = countInput("endpoints");
   const windowMinutes = Math.max(1, numberInput("window"));
+  const elapsedMinutes = numberInput("elapsed");
+  const availableMinutes = windowMinutes - elapsedMinutes;
   const timings = {
     download: numberInput("download"),
     install: numberInput("install"),
@@ -100,12 +102,12 @@ function update() {
     reserve: numberInput("reserve"),
   };
   const result = model(endpointCount, settings);
-  const balance = windowMinutes - result.total;
-  const maximum = maxEndpoints(endpointCount, windowMinutes, settings);
+  const balance = availableMinutes - result.total;
+  const maximum = maxEndpoints(endpointCount, availableMinutes, settings);
   const fit = balance >= 0;
   const retryLabel = result.retryEndpoints === 1 ? " endpoint" : " endpoints";
 
-  latest = { ...result, ...settings, timings, balance, windowMinutes, fit, maximum };
+  latest = { ...result, ...settings, timings, balance, windowMinutes, elapsedMinutes, availableMinutes, fit, maximum };
   document.getElementById("batches").textContent = format(result.batches);
   document.getElementById("waves").textContent = format(result.waves);
   document.getElementById("base").textContent = duration(result.base);
@@ -140,7 +142,9 @@ function summary() {
       (result.retryEndpoints === 1 ? "endpoint" : "endpoints"),
     "Safety reserve: " + duration(result.reserve),
     "Total modeled duration: " + duration(result.total),
-    "Available window: " + duration(result.windowMinutes),
+    "Approved window: " + duration(result.windowMinutes),
+    "Time already elapsed: " + duration(result.elapsedMinutes),
+    "Available window: " + duration(Math.max(0, result.availableMinutes)),
     "Window fit: " + (result.fit ? "fits" : "modeled overrun"),
     (result.fit ? "Time remaining: " : "Over by: ") + duration(Math.abs(result.balance)),
     "Modeled maximum: " + maximumLabel(result.maximum),
@@ -193,6 +197,7 @@ enableHandoffCopy(
 );
 
 function setExampleInputs(example) {
+  inputs.elapsed.value = "0";
   for (const [field, value] of Object.entries(example)) {
     inputs[field].value = String(value);
   }
