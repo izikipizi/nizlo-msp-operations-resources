@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T01:59:32Z",
+        "dateModified":"2026-12-16T02:17:09Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -75,6 +75,7 @@
           <a class="button" href="windows-patch-failure-triage-checklist.html">Triage a failed Windows update</a>
           <a class="button" href="#measure-urgent-patch-availability">Measure urgent update availability</a>
           <a class="button" href="#defender-update-channel-evidence">Verify Defender update channels</a>
+          <a class="button" href="#windows-11-26h2-feature-update-pilot">Check the Windows 11 26H2 rollout</a>
           <a class="button" href="#windows-10-ltsc-2021-inventory">Audit Windows 10 LTSC 2021 devices</a>
           <a class="button" href="windows-patch-exception-review-template.html">Review and close patch exceptions</a>
           <a class="button" href="rmm-patch-compliance-calculator.html">Calculate the verified compliance denominator</a>
@@ -133,6 +134,18 @@
         <p>For example, an urgent update applies to 12 devices. Start with an approved pilot that includes the business app and hardware used by the exposed group. Before expanding, verify the installed build, restart, fresh management check-in, and a representative business task. Stop expansion if check-ins or the business task fail. If ten devices ultimately pass, one still needs a restart, and one is offline, record ten of twelve as verified. Give the two unverified devices an owner, a follow-up time, and any interim mitigation approved by the service owner.</p>
         <p>Use the <a href="rmm-change-window-rollback-plan.html">change window and rollback plan</a> to record stop conditions and the evidence required to resume.</p>
       </section>
+      <section class="use" aria-labelledby="windows-11-26h2-feature-update-pilot">
+        <h2 id="windows-11-26h2-feature-update-pilot">Which Windows 11 devices should move to 26H2?</h2>
+        <p><a href="https://learn.microsoft.com/windows/release-health/status-windows-11-26h2">Microsoft’s rollout notice</a> describes gradual automatic delivery beginning with eligible unmanaged Windows 11 24H2 and 25H2 devices. For a managed fleet, audit who controls the feature version before interpreting an offer or changing an assignment.</p>
+        <ol>
+          <li><strong>Confirm the update owner.</strong> Record the edition, current version, and whether Intune, Group Policy, or the device’s own Windows Update settings control the target. Use <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-feature-updates">Intune feature update policy</a> for the approved target on eligible Intune-managed devices. Track the monthly quality update as a separate check.</li>
+          <li><strong>Investigate a missing offer.</strong> Check the target group and last device sync before attributing the delay to a compatibility issue. If the report identifies a <a href="https://learn.microsoft.com/en-us/windows/deployment/update/safeguard-holds">safeguard hold</a>, record its ID, assign an owner, and leave the upgrade pending until the issue clears.</li>
+          <li><strong>Verify the pilot after restart.</strong> Record the installed feature version, a fresh management check-in, and a representative customer workflow. Expand only after those checks pass on the approved pilot.</li>
+        </ol>
+        <p><strong>Fictional example.</strong> A managed 25H2 workstation has the current quality update but still reports a feature safeguard. It stays open for 26H2. An unmanaged loaner has already moved to 26H2, so it goes on the inventory reconciliation list. Only the managed pilot workstation that confirms 26H2, checks in, and passes the line-of-business app test counts as complete in the managed rollout.</p>
+        <p>Use the <a href="rmm-change-window-rollback-plan.html">change window and rollback plan</a> to record who approves the next group and what would stop expansion.</p>
+      </section>
+
       <section class="use" aria-labelledby="defender-update-channel-evidence">
         <h2 id="defender-update-channel-evidence">Check Defender update channels separately from Windows patch rings</h2>
         <p><a href="https://learn.microsoft.com/en-us/defender-endpoint/manage-gradual-rollout#sdp-deployment-channels-preview">Microsoft describes Safe Deployment Process channels as a preview</a> for monthly Windows Defender platform and engine updates and Linux Defender platform updates. Microsoft currently says to plan the change before May 2027. Confirm the schedule and your tenant's available settings before changing a policy. Check security intelligence updates separately because they have a different cadence.</p>
