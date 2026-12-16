@@ -6,11 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T09:50:19Z</updated>
+  <updated>2026-12-16T09:55:51Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM remote access session authorization checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
+    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
+    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
+    <link rel="related" title="Test background tools and screen sharing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_modes#background-tools-vs-screen-sharing" />
+    <link rel="related" title="Test one-time support without enrolling the device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#one-time-support-vs-enrollment" />
+    <link rel="related" title="Check the PDQ Connect remote desktop agent and viewer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_authorization&amp;utm_content=pdq_remote_desktop_agent_pilot#pdq-remote-desktop-agent-pilot" />
+    <updated>2026-12-16T09:55:51Z</updated>
+    <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
+    <category term="remote-access" />
+    <category term="security" />
+    <category term="checklist" />
+    <link rel="related" title="Test a declined remote support request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_consent#attended-consent-declined" />
+    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
+    <link rel="related" title="Test remote support from a Mac to Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_to_windows_support_pilot#mac-to-windows-support-pilot" />
+    <link rel="related" title="Record both sessions across a technician shift change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_handoff&amp;utm_content=session_ticket#remote-support-shift-handoff-record" />
+  </entry>
   <entry>
     <title>Windows patch failure triage checklist for MSPs</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
@@ -125,25 +145,6 @@
     <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
     <link rel="related" title="Verify Splashtop after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_remote_handoff#atera-syncro-splashtop-handoff" />
     <link rel="related" title="Check a shared contact address before migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=shared_contact_address#atera-syncro-shared-contact-address" />
-  </entry>
-  <entry>
-    <title>RMM remote access session authorization checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
-    <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
-    <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
-    <link rel="related" title="Test background tools and screen sharing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_modes#background-tools-vs-screen-sharing" />
-    <link rel="related" title="Test one-time support without enrolling the device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#one-time-support-vs-enrollment" />
-    <updated>2026-12-16T09:34:33Z</updated>
-    <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
-    <category term="remote-access" />
-    <category term="security" />
-    <category term="checklist" />
-    <link rel="related" title="Test a declined remote support request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_consent#attended-consent-declined" />
-    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
-    <link rel="related" title="Test remote support from a Mac to Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_to_windows_support_pilot#mac-to-windows-support-pilot" />
-    <link rel="related" title="Record both sessions across a technician shift change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_handoff&amp;utm_content=session_ticket#remote-support-shift-handoff-record" />
   </entry>
   <entry>
     <title>Precios de Nizlo RMM y prueba de 14 días</title>
