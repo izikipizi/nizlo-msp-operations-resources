@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"offers":{"@type":"Offer","price":0},"dateModified":"2026-12-15T06:41:22Z","inLanguage":"en",
+  "isAccessibleForFree":true,"offers":{"@type":"Offer","price":0},"dateModified":"2026-12-16T07:38:07Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -433,6 +433,8 @@ const examples = new Map([
   ...medullaExamples,
   ...mixedFleetExamples,
   ...syncroSoloExamples,
+  ["800-endpoints-per-device", { ...fiftyDeviceExample, "endpoints": 800, "technicians": 4, "included-techs": 4, "endpoint-rate": 2.5 }],
+  ["800-endpoints-per-technician", { ...fiftyDeviceExample, "endpoints": 800, "technicians": 4, "included-techs": 0, "tech-rate": 129 }],
   ["atera-pro-network-discovery-2-techs", { ...fiftyDeviceExample, "technicians": 2, "base": 139, "tech-rate": 139, "addon-flat": 58, "term": 1 }],
   ["syncro-team-network-discovery-2-techs", { ...fiftyDeviceExample, "technicians": 2, "base": 209, "tech-rate": 209, "term": 1 }],
   ["core-two-technicians-inr", {
@@ -569,7 +571,7 @@ function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
     document.getElementById(id).value = amount;
   }
-  unlimitedEndpointsField.checked = unlimitedEndpointExamples.has(exampleName);
+  unlimitedEndpointsField.checked = unlimitedEndpointExamples.has(exampleName) || exampleName === "800-endpoints-per-technician";
   if (sourceCurrency) currencyField.value = sourceCurrency;
   calculate();
 }
