@@ -6,11 +6,31 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T10:14:49Z</updated>
+  <updated>2026-12-16T10:21:09Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Nizlo Scale und Suite mit Backup vergleichen</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=scale_suite_backup#scale-suite-backup" />
+    <link rel="related" title="Monatsbudget in Euro planen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de#euro-budget" />
+    <updated>2026-12-16T10:21:09Z</updated>
+    <link rel="related" hreflang="de" title="Status des Windows-x64-Installationspakets prüfen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=windows_installer_status#status-windows-installationspaket" />
+    <link rel="related" title="Workspace- und Endpunktpreise vergleichen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=abrechnungseinheit#abrechnungseinheit" />
+    <summary>Monatskosten für zwei Techniker und acht Windows-Geräte vergleichen. Die getrennte RMM-Testphase und die Kosten für Backup prüfen.</summary>
+  </entry>
+  <entry>
+    <title>Cennik Nizlo RMM w USD i budżet w PLN</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</id>
+    <link hreflang="pl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_cennik_pl#kalkulator-pln" />
+    <updated>2026-12-16T10:21:09Z</updated>
+    <link rel="related" hreflang="pl" title="Sprawdź stan instalatora Windows x64" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_cennik_pl&amp;utm_content=windows_installer_status#stan-instalatora-windows" />
+    <category term="RMM pricing" />
+    <category term="pl" />
+    <summary>Porównaj koszty dla dwóch techników przy płatności miesięcznej i rocznej. Przelicz przykładowy budżet na PLN i poznaj warunki 14-dniowej wersji próbnej.</summary>
+  </entry>
   <entry>
     <title>n8n RMM integration: read-only MSP workflows</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/n8n-rmm-integration.html</id>
@@ -1272,15 +1292,6 @@
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-security-evidence-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_first_30_minutes&amp;utm_content=alert_routing_retest#alert-routing-hold-example" />
     <summary>Download the six-step RMM pilot evidence log to record the result, owner, and follow-up for one authorized endpoint. Use it alongside Kip Ecklund’s TechNovice article and the broader security checklist. Worked examples show how to verify why remote access failed and how to retest an alert routed to the wrong queue.</summary>
   </entry>
-  <entry>
-    <title>Nizlo Scale und Suite mit Backup vergleichen</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=scale_suite_backup#scale-suite-backup" />
-    <link rel="related" title="Monatsbudget in Euro planen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de#euro-budget" />
-    <updated>2026-12-14T18:08:12Z</updated>
-    <link rel="related" title="Workspace- und Endpunktpreise vergleichen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=abrechnungseinheit#abrechnungseinheit" />
-    <summary>Monatskosten für zwei Techniker und acht Windows-Geräte vergleichen. Die getrennte RMM-Testphase und die Kosten für Backup prüfen.</summary>
-  </entry>
 
   <entry>
     <title>Windows patch maintenance window calculator</title>
@@ -1297,15 +1308,6 @@
     <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
     <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
     <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-  </entry>
-  <entry>
-    <title>Cennik Nizlo RMM w USD i budżet w PLN</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html</id>
-    <link hreflang="pl" href="https://izikipizi.github.io/nizlo-msp-operations-resources/cennik-nizlo-rmm-pl.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_cennik_pl#kalkulator-pln" />
-    <updated>2026-12-14T06:14:05Z</updated>
-    <category term="RMM pricing" />
-    <category term="pl" />
-    <summary>Porównaj koszty dla dwóch techników przy płatności miesięcznej i rocznej. Przelicz przykładowy budżet na PLN i poznaj warunki 14-dniowej wersji próbnej.</summary>
   </entry>
   <entry>
     <title>MSP client onboarding RACI matrix</title>
