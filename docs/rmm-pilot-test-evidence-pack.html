@@ -52,7 +52,7 @@
 <style>
 :root{color-scheme:dark;--bg:#06141a;--panel:#0b222b;--line:#21424c;--text:#edf8fa;--muted:#abc2c8;--teal:#1dc6c7;--ink:#03282d}*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(circle at 80% 0,rgba(29,198,199,.17),transparent 32rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:3px solid #8be7e4;outline-offset:4px}.wrap{width:min(1040px,calc(100% - 2rem));margin:auto}header{padding:1.1rem 0;border-bottom:1px solid rgba(139,231,228,.13)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;font-weight:850;text-decoration:none}.mark{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.65rem;background:var(--teal);color:var(--ink)}.back{color:var(--muted)}main{padding:5rem 0 4rem}.eyebrow{color:#8be7e4;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}h1{max-width:900px;margin:.65rem 0 1rem;font-size:clamp(2.7rem,7vw,5.5rem);line-height:.96;letter-spacing:-.055em}.lede{max-width:800px;margin:0;color:var(--muted);font-size:1.15rem}.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.35rem}.button{display:inline-flex;padding:.75rem 1rem;border-radius:.72rem;border:1px solid var(--line);text-decoration:none;font-weight:800}.primary{background:var(--teal);color:var(--ink);border-color:var(--teal)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:3rem 0}.grid article{padding:1.5rem;border:1px solid var(--line);border-radius:1.1rem;background:linear-gradient(145deg,rgba(14,41,50,.95),rgba(8,28,35,.96))}h2{margin:.2rem 0 .6rem;font-size:1.55rem;line-height:1.15}.grid p,.note,.faq p{color:var(--muted)}.note{margin-top:1rem;padding:1.4rem 1.6rem;border-left:4px solid var(--teal);background:var(--panel)}.faq{margin:3rem 0}.faq article{padding:1.2rem 0;border-top:1px solid var(--line)}.faq h3{margin:0 0 .35rem;font-size:1.08rem}.faq p{margin:0}footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}@media(max-width:720px){main{padding-top:3.5rem}.grid{grid-template-columns:1fr}footer{flex-direction:column}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","name":"RMM pilot test evidence pack","dateModified":"2026-12-16T04:44:07Z"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-pilot-test-evidence-pack.html","name":"RMM pilot test evidence pack","dateModified":"2026-12-16T11:02:12Z"}</script>
 </head>
 <body>
 <header><nav class="wrap"><a class="brand" href="./"><span class="mark">N</span><span>Nizlo MSP Operations Resources</span></a><a class="back" href="templates/">Template library</a></nav></header>
@@ -94,6 +94,24 @@
   <p><strong>Fictional online run.</strong> The endpoint shows the warning at 09:00. The RMM detects it at 09:02, the ticket reaches the right queue at 09:03, and the technician verifies recovery at 09:11. That is 2 minutes to detect, 1 minute from detection to routing, and 8 minutes from routing to verified recovery.</p>
   <p><strong>Fictional offline run.</strong> The warning starts at 10:00 while the device is offline. It reconnects at 10:06, the RMM detects the warning at 10:07, the ticket reaches the queue at 10:08, and recovery is verified at 10:14. Record both 7 minutes from fault to detection and 1 minute from reconnect to detection. Keep any separate offline alert out of the health-warning clock.</p>
   <p>If the alert or ticket never appears, record it as missing. Record duplicates and wrong-queue tickets separately. Use the same warning and routing policy for each candidate. <a href="#time-vendor-support-in-rmm-trial">Measure vendor support response</a> on its own clock.</p>
+  <h3 id="alert-response-timing-table">Compare detection, acknowledgement and recovery</h3>
+  <p>Use the same warning, queue and verification step for each candidate. In this fictional example, the acknowledgement target is five minutes from delivery to the right queue. Take acknowledgement from the ticket history and recovery from a fresh endpoint check.</p>
+  <table>
+    <caption>Worked RMM pilot timings for the same warning</caption>
+    <thead><tr><th scope="col">Milestone</th><th scope="col">Online run</th><th scope="col">Offline run</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Fault begins</th><td>09:00</td><td>10:00</td></tr>
+      <tr><th scope="row">Endpoint reconnects</th><td>Already online</td><td>10:06</td></tr>
+      <tr><th scope="row">RMM detects warning</th><td>09:02</td><td>10:07</td></tr>
+      <tr><th scope="row">Ticket reaches correct queue</th><td>09:03</td><td>10:08</td></tr>
+      <tr><th scope="row">Technician acknowledges</th><td>09:05</td><td>10:13</td></tr>
+      <tr><th scope="row">Recovery verified</th><td>09:11</td><td>10:14</td></tr>
+      <tr><th scope="row">Queue to acknowledgement</th><td>2 minutes</td><td>5 minutes</td></tr>
+      <tr><th scope="row">Fault to verified recovery</th><td>11 minutes</td><td>14 minutes</td></tr>
+    </tbody>
+  </table>
+  <p>Both runs meet the acknowledgement target. The offline run still took seven minutes to detect the fault, including six minutes while disconnected. Report both measures so a fast queue handoff cannot hide time when the endpoint was unreachable.</p>
+  <p>If an expected milestone is missing when the agreed observation window ends, report it as incomplete and count it in the total runs. For example, with two complete runs and one missing ticket, report <strong>2 of 3 runs completed</strong> beside the timings. Use a separate measure for time to a vendor support reply.</p>
   <h3 id="alert-company-mapping">Prove the alert reaches the right PSA customer</h3>
   <p>Use two authorized lab devices with the same display name and different endpoint IDs. Assign each to a different test customer and map each RMM site to its own PSA company and queue. Record those identifiers and the expected ticket priority before the test.</p>
   <ol>
