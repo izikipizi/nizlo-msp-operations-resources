@@ -6,24 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T19:02:19Z</updated>
+  <updated>2026-12-16T19:05:23Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <entry>
-    <title>Diagnose a Datto Web Remote connection limit</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html#datto-web-remote-connection-limit</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=datto_connection_limit#datto-web-remote-connection-limit" />
-    <updated>2026-12-16T19:02:19Z</updated>
-    <category term="remote support" /><category term="RMM" />
-    <summary>Compare an affected PC with a known-good endpoint and check which remote sessions are still open. Keep the support ticket open until an authorized retry on the original target passes.</summary>
-  </entry>
-  <entry>
     <title>Verify the quoted RMM plan covers the demo</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html#compare-demo-and-paid-plan</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=quoted_plan_entitlement#compare-demo-and-paid-plan" />
-    <updated>2026-12-16T19:02:19Z</updated>
+    <updated>2026-12-16T19:05:23Z</updated>
     <category term="evaluation" /><category term="RMM" />
     <summary>Record what the vendor showed, what passed in the trial and what the paid quote includes. The worked example shows when a scheduled reporting requirement changes the plan and monthly cost.</summary>
   </entry>
@@ -34,11 +26,19 @@
     <link rel="related" title="Test RMM vendor support before you buy" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=trial_vendor_support#trial-vendor-support-test" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-demo-questions-checklist.csv" />
     <link rel="related" title="Turn an RMM demo into a first-day trial plan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=carry_demo_into_trial#carry-demo-into-trial" />
-    <updated>2026-12-16T18:53:31Z</updated>
+    <updated>2026-12-16T19:05:23Z</updated>
     <category term="selection" /><category term="evaluation" /><category term="template" />
     <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
     <link rel="related" title="Choose a demo checklist, agenda or sample workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=demo_next_steps#demo-next-steps" />
     <link rel="related" title="Verify the quoted RMM plan covers the demo" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=quoted_plan_entitlement#compare-demo-and-paid-plan" />
+  </entry>
+  <entry>
+    <title>Diagnose a Datto Web Remote connection limit</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html#datto-web-remote-connection-limit</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_recovery&amp;utm_content=datto_connection_limit#datto-web-remote-connection-limit" />
+    <updated>2026-12-16T19:02:19Z</updated>
+    <category term="remote support" /><category term="RMM" />
+    <summary>Compare an affected PC with a known-good endpoint and check which remote sessions are still open. Keep the support ticket open until an authorized retry on the original target passes.</summary>
   </entry>
   <entry>
     <title>Active RMM trial with an offline PC before remote access</title>

@@ -253,6 +253,13 @@
      (gistBootCampaign && window.location.hash === "#boot-or-connect"));
   const remoteEvidencePilot = (remoteUpdateCampaign || gistBootCampaign) &&
     window.location.pathname.endsWith(firstDayPlanPath) && window.location.hash === readinessSection;
+  const quotedPlanFeed = campaign === "rmm_demo_questions" &&
+    inboundContent === "quoted_plan_entitlement" && referral.size === 4 &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    ((source === "nizlo_resource_feed" && medium === "rss") ||
+     (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral")) &&
+    window.location.pathname.endsWith("/rmm-vendor-demo-questions-checklist.html") &&
+    window.location.hash === "#compare-demo-and-paid-plan";
 
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
@@ -291,6 +298,11 @@
     const remoteEvidenceHandoff = remoteEvidenceArticle &&
       destination.origin === window.location.origin &&
       destination.pathname.endsWith(firstDayPlanPath) && destination.hash === readinessSection;
+    if (quotedPlanFeed && link.id === "demo-scale-trial" &&
+        destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup" &&
+        destination.searchParams.get("plan") === "scale") {
+      destination.searchParams.set("utm_content", inboundContent);
+    }
     if (remoteEvidenceHandoff || (remoteEvidencePilot &&
         destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
       if (remoteUpdateCampaign) {
