@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T19:05:23Z</updated>
+  <updated>2026-12-16T19:14:05Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>What Splashtop’s $6 price covers for an MSP comparison</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html#splashtop-solo-vs-msp-support-cost</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_licensing&amp;utm_content=splashtop_solo_scope#splashtop-solo-vs-msp-support-cost" />
+    <updated>2026-12-16T19:14:05Z</updated>
+    <category term="pricing" /><category term="remote support" />
+    <summary>Check the two-computer Solo allowance and its annual payment. Use the separate support or endpoint management quote to budget for a two-technician team managing 40 client devices.</summary>
+  </entry>
   <entry>
     <title>Verify the quoted RMM plan covers the demo</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html#compare-demo-and-paid-plan</id>
