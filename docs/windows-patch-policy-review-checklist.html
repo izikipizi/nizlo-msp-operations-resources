@@ -192,6 +192,23 @@
         </div>
         <p>In a fictional pilot, the failure appears at 02:10 UTC, its alert reaches the correct queue at 02:13, and the technician accepts it at 02:20. Record three minutes to delivery and seven more to acknowledgment, then track recovery separately. If the technician has to find the failure on a dashboard, record manual review as part of the workflow and clarify who covers it after hours. Compare the alert, endpoint evidence and exported report before expanding the ring. <a href="https://learn.microsoft.com/en-us/intune/device-management/reports/overview#update-reports">Microsoft’s update report reference</a> illustrates how ring results and failure reports differ. Use the <a data-trial-campaign href="rmm-pilot-test-evidence-pack.html#alert-to-ticket-timing">alert-to-ticket timing exercise</a> to test the destination queue.</p>
       </section>
+      <section class="use" aria-labelledby="patch-exception-workload">
+        <h2 id="patch-exception-workload">Budget technician time for patch exceptions</h2>
+        <p>Before widening a patch ring, estimate how much hands-on time its exceptions will take. Group multiple alerts from the same device into one case when one investigation will resolve them. Keep separate cases for separate actions or owners. Measure the active minutes spent reading evidence, contacting a user, retrying an update, or validating recovery. Record unattended waits separately because they still affect the maintenance deadline.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Fictional handoff for a 100-device patch ring</caption>
+            <thead><tr><th scope="col">Disposition</th><th scope="col">Devices</th><th scope="col">Technician time</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Verified complete</th><td>92</td><td>No follow-up</td></tr>
+              <tr><th scope="row">Install failure</th><td>3</td><td>12 minutes each to triage and route</td></tr>
+              <tr><th scope="row">Restart pending</th><td>2</td><td>4 minutes each to contact the owner and confirm the window</td></tr>
+              <tr><th scope="row">Offline at cutoff</th><td>3</td><td>2 minutes each to record the next allowed check</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The open work needs 50 technician minutes. With 45 minutes left and 10 reserved for final service checks and handoff, only 35 are available. Pause promotion of the next ring, handle the most urgent client impact, and assign each remaining case a named owner and next check time. Keep any required client notifications within their agreed deadlines. Use the <a href="windows-patch-maintenance-window-calculator.html">maintenance-window calculator</a> alongside this estimate to confirm there is also time for unattended install and reboot work.</p>
+      </section>
       <section class="use" id="offline-patch-pilot" aria-labelledby="offline-patch-pilot-title">
         <h2 id="offline-patch-pilot-title">Test what happens after a Windows device misses its patch window</h2>
         <p>On an authorized pilot laptop, record the intended install and restart behavior before testing. Keep it offline through the scheduled window, then reconnect it outside that window. Record when it checks in, whether it queues or installs the update, and whether it restarts, prompts, or waits. Check the endpoint state after the next allowed window and compare it with the dashboard and exported report.</p>
