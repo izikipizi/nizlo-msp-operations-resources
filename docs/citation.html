@@ -55,7 +55,7 @@
           ]
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-12-16T08:13:21Z",
+        "dateModified": "2026-12-16T11:28:10Z",
         "version": "1.114.0",
         "isAccessibleForFree": true,
         "inLanguage": "en",
@@ -328,6 +328,21 @@
           <li id="directory-single-platform-field"><strong>Directories with one platform field.</strong> If the field covers both clients and managed endpoints, list Web, Android, iOS, Windows, macOS, and Linux. In the description, label Web, Android, and iOS as technician access and Windows, macOS, and supported Ubuntu as managed endpoints. If the field covers where the technician app runs, keep managed-agent operating systems in the description. Verify the published tags and description separately, since a directory may use tags to filter search results.</li>
           <li id="directory-windows-pilot-availability"><strong>Windows pilot availability.</strong> Before recommending a Windows pilot, open the <a href="https://nizlo.com/agent-releases/windows-x64/manifest.json">public managed-agent release status</a>. This opens release information without downloading an installer. A working website or a downloadable Nizlo Remote viewer shows that those services respond. The viewer connects a technician to a device and cannot enroll it. Confirm the managed installer offered in Enrollment before telling readers they can enroll a Windows endpoint. If Nizlo reports <code>WINDOWS_INSTALLER_SECURITY_REVIEW</code>, tell readers to wait for the approved installer before starting a Windows pilot. The <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=product_facts&amp;utm_content=windows_pilot_availability">self-serve product tour</a> can be explored while downloads are paused. For readers who already have a workspace, link to the <a href="rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-installer-security-review">installer review and resumption guidance</a>. If the status page returns a different error or is unreachable, report availability as unverified and check again before publication.</li>
         </ul>
+        <section aria-labelledby="rmm-three-year-subscription">
+          <h3 id="rmm-three-year-subscription">Three-year RMM subscription examples</h3>
+          <p>Use the table to compare 36 monthly payments with three annual payments. Each row keeps the same plan and technician count for the entire example, assumes the published USD rates stay constant, and excludes tax, migration costs, and separate tools. Annual figures show the amount actually billed each year.</p>
+          <table>
+            <caption>USD subscription totals based on the December 16, 2026 public plan catalog</caption>
+            <thead><tr><th scope="col">Plan and team size</th><th scope="col">Monthly invoice</th><th scope="col">Annual invoice</th><th scope="col">36 monthly payments</th><th scope="col">3 annual payments</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Core, 1 technician</th><td>$59</td><td>$590</td><td>$2,124</td><td>$1,770</td></tr>
+              <tr><th scope="row">Core, 2 technicians</th><td>$69</td><td>$690</td><td>$2,484</td><td>$2,070</td></tr>
+              <tr><th scope="row">Scale, 1 technician</th><td>$79</td><td>$790</td><td>$2,844</td><td>$2,370</td></tr>
+              <tr><th scope="row">Scale, 2 technicians</th><td>$89</td><td>$890</td><td>$3,204</td><td>$2,670</td></tr>
+            </tbody>
+          </table>
+          <p>Core and Scale both include one technician and unlimited paid RMM endpoints. An additional technician costs $10/month or $100/year. The card-free 14-day trial covers up to 10 RMM endpoints. See <a href="https://nizlo.com/pricing#plans">Nizlo pricing</a> and the <a href="https://app.nizlo.com/api/v1/billing/plans">public plan catalog</a> for rates and terms.</p>
+        </section>
         <h3 id="directory-brand-artwork">Choose the right Nizlo artwork for a listing</h3>
         <ul>
           <li><strong>Square icon field.</strong> Use the <a href="https://nizlo.com/brand/nizlo-app-icon-192.png">official 192 × 192 app icon</a>. It keeps the mark legible in a small listing tile.</li>
