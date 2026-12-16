@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T09:55:51Z</updated>
+  <updated>2026-12-16T09:59:19Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -14,31 +14,31 @@
   <entry>
     <title>RMM remote access session authorization checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_authorization&amp;utm_content=pdq_remote_desktop_agent_pilot#pdq-remote-desktop-agent-pilot" />
+    <link rel="related" title="Open the remote support session ticket template" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=session_ticket#remote-support-ticket-template" />
     <link rel="related" title="Prepare the pilot endpoint and technician PC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_pilot&amp;utm_content=two_computers#remote-pilot-two-computers" />
     <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#intune-remote-help-diagnostics" />
     <link rel="related" title="Test after-hours delivery, acknowledgement and escalation" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=after_hours_rmm_pilot&amp;utm_content=alert_drill#after-hours-alert-to-session" />
     <link rel="related" title="Test background tools and screen sharing separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_session_modes#background-tools-vs-screen-sharing" />
     <link rel="related" title="Test one-time support without enrolling the device" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html#one-time-support-vs-enrollment" />
-    <link rel="related" title="Check the PDQ Connect remote desktop agent and viewer" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_authorization&amp;utm_content=pdq_remote_desktop_agent_pilot#pdq-remote-desktop-agent-pilot" />
-    <updated>2026-12-16T09:55:51Z</updated>
+    <updated>2026-12-16T09:59:19Z</updated>
     <link rel="related" title="Test technician permissions across two sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_access_ticket_template&amp;utm_content=site_permission_check#remote-access-scope-check" />
     <category term="remote-access" />
     <category term="security" />
     <category term="checklist" />
     <link rel="related" title="Test a declined remote support request" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_consent#attended-consent-declined" />
-    <summary>Use the session ticket and a second reviewer to verify approved remote work. The two-site lab exercise shows how to check allowed access, site boundaries, and permission removal before rollout.</summary>
+    <summary>Check the separate PDQ Connect device agent and technician viewer on one approved endpoint. Confirm the workspace-wide auto-install setting before expanding the pilot.</summary>
     <link rel="related" title="Test remote support from a Mac to Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=mac_to_windows_support_pilot#mac-to-windows-support-pilot" />
     <link rel="related" title="Record both sessions across a technician shift change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=remote_support_handoff&amp;utm_content=session_ticket#remote-support-shift-handoff-record" />
   </entry>
   <entry>
     <title>Windows patch failure triage checklist for MSPs</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=december_windows_hello_pilot&amp;utm_content=sign_in_acceptance#december-2026-windows-hello-sign-in" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=pilot_evidence_reconciliation#patch-pilot-before-closure" />
+    <link rel="related" title="Verify Windows Hello sign-in after the December update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=december_windows_hello_pilot&amp;utm_content=sign_in_acceptance#december-2026-windows-hello-sign-in" />
     <link rel="related" title="Verify the December 10 IIS update by servicing channel" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=december_iis_update&amp;utm_content=servicing_channel_verification#december-2026-iis-update-verification" />
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-update-log-evidence-worksheet.csv" />
     <link rel="related" title="Check high CPU and slow sign-in after KB5132061" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-agent-high-cpu-memory-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=kb5132061_vdi_sign_in#kb5132061-vdi-sign-in-cpu" />
-    <link rel="related" title="Reconcile the evidence before closing the pilot ticket" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=pilot_evidence_reconciliation#patch-pilot-before-closure" />
     <updated>2026-12-16T09:50:19Z</updated>
     <link rel="related" title="Check whether the December Windows update fixed Bluetooth calling" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=december_windows_bluetooth_calling#december-2026-bluetooth-calling" />
     <link rel="related" title="Record who can release the next update ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction&amp;utm_content=patch_ring_decision_record#patch-ring-decision-record" />
@@ -50,7 +50,7 @@
     <category term="checklist" />
     <link rel="related" title="Test a business transaction before expanding a patch ring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_ring_business_transaction#patch-ring-business-transaction" />
     <link rel="related" title="Check the age of Windows update observations" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_reporting&amp;utm_content=observation_time#patch-report-observation-time" />
-    <summary>For KB5135566 installation failures with 0x800f081f, preserve the first error and servicing logs before retrying. Use the fictional eight-device pilot to record verified, failed and unknown results separately.</summary>
+    <summary>Reconcile a local post-reboot build and a stale RMM scan before closing a patch pilot ticket. Assign a fresh check-in and scan to an owner.</summary>
     <link rel="related" title="Check the Windows 11 disc driver boot fix and recovery update" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#windows-11-disc-driver-boot-fix" />
     <link rel="related" title="Triage KB5135566 error 0x800f081f" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=december_windows_update_failure&amp;utm_content=kb5135566#kb5135566-0x800f081f" />
     <link rel="related" title="Verify what Azure Update Manager attempted before the window ended" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#azure-update-manager-maintenance-window-exceeded" />
