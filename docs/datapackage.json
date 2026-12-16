@@ -6,7 +6,7 @@
   "title": "Nizlo RMM Operations Resources",
   "description": "Vendor-neutral CSV templates and source-dated snapshots of public RMM pricing.",
   "homepage": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-  "version": "1.113.0",
+  "version": "1.114.0",
   "created": "2026-11-01",
   "contributors": [
     {
@@ -96,6 +96,98 @@
     "MSP evidence readiness"
   ],
   "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "windows-patch-branch-bandwidth-pilot",
+      "title": "Windows patch branch bandwidth pilot worksheet",
+      "description": "Record pilot WAN bytes, one-minute peaks, the approved budget, endpoint outcomes, and the decision on whether to expand the rollout. Includes two fictional waves and a blank row.",
+      "path": "templates/windows-patch-branch-bandwidth-pilot.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 894,
+      "hash": "sha256:5236ec2e9044803c25407114fa8684ac8f965365fccc82fb1865348bd84ba9a8",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "wave_id",
+            "type": "string"
+          },
+          {
+            "name": "update_reference",
+            "type": "string"
+          },
+          {
+            "name": "pilot_device_count",
+            "type": "integer"
+          },
+          {
+            "name": "baseline_and_cache_state",
+            "type": "string"
+          },
+          {
+            "name": "start_and_timezone",
+            "type": "string"
+          },
+          {
+            "name": "duration_minutes",
+            "type": "integer"
+          },
+          {
+            "name": "wan_download_bytes",
+            "type": "integer"
+          },
+          {
+            "name": "average_mbps",
+            "type": "number"
+          },
+          {
+            "name": "peak_one_minute_mbps",
+            "type": "number"
+          },
+          {
+            "name": "approved_one_minute_limit_mbps",
+            "type": "number"
+          },
+          {
+            "name": "bandwidth_decision",
+            "type": "string"
+          },
+          {
+            "name": "devices_verified_current",
+            "type": "integer"
+          },
+          {
+            "name": "pending_restart",
+            "type": "integer"
+          },
+          {
+            "name": "unknown_or_failed",
+            "type": "integer"
+          },
+          {
+            "name": "evidence_reference",
+            "type": "string"
+          },
+          {
+            "name": "decision_owner",
+            "type": "string"
+          },
+          {
+            "name": "next_action",
+            "type": "string"
+          }
+        ]
+      }
+    },
     {
       "profile": "tabular-data-resource",
       "name": "rmm-psa-month-end-rehearsal",

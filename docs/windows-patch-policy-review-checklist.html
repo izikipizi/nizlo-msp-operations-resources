@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T08:47:42Z",
+        "dateModified":"2026-12-16T11:13:35Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -308,6 +308,9 @@
           <li><strong>Reconcile servers separately.</strong> Use the <a href="#arc-server-patch-pilot">server maintenance-window check</a> to record the approved restart, fresh assessment and application health. Keep a server pending until its required restart and health check are complete.</li>
         </ol>
         <p><strong>Fictional branch example.</strong> The network owner allows 20 Mbps of patch traffic in any one-minute sample. The first 60-minute workstation test moves 9.6 GB over the WAN, about 21.3 Mbps on average, and peaks at 28 Mbps. A staged repeat moves 4.8 GB, about 10.7 Mbps on average, and peaks at 18 Mbps. The repeat meets that network budget. A lab server with a pending restart remains open on the patch report.</p>
+        <h3 id="branch-patch-bandwidth-record">Record the decision before expanding the wave</h3>
+        <p><a href="templates/windows-patch-branch-bandwidth-pilot.csv" download>Download the branch patch bandwidth worksheet (CSV)</a>. It includes two fictional workstation waves and a blank row. Attach a gateway sample and the matching endpoint report to each wave. Keep the device count, update and effective policy comparable, and record any change in cache or baseline traffic.</p>
+        <p>Calculate the average as bytes multiplied by eight, divided by the elapsed seconds and by one million. Compare the highest one-minute sample directly against the agreed limit. If your gateway only measures total WAN traffic, record that scope and compare it with the site's total WAN budget. Separately reconcile the targeted devices against verified current, pending restart, and unknown or failed devices. In the staged example the peak is within budget, and one of ten devices still needs a restart.</p>
         <p>Use the <a data-trial-campaign href="windows-patch-maintenance-window-calculator.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=branch_patch_bandwidth&amp;utm_content=policy_review#scope-heading">maintenance-window calculator</a> with your measured download, install, restart and verification times. See <a href="https://learn.microsoft.com/en-us/windows/deployment/do/waas-delivery-optimization-setup#monitor-delivery-optimization">Microsoft’s Delivery Optimization monitoring guidance</a> and <a href="https://learn.microsoft.com/en-us/azure/update-center/scheduled-patching">Azure Update Manager’s scheduling guidance</a>.</p>
       </section>
       <section class="use" aria-labelledby="arc-server-patch-pilot">

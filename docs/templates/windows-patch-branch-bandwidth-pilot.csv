@@ -1,0 +1,4 @@
+record_type,site,wave_id,update_reference,pilot_device_count,baseline_and_cache_state,start_and_timezone,duration_minutes,wan_download_bytes,average_mbps,peak_one_minute_mbps,approved_one_minute_limit_mbps,bandwidth_decision,devices_verified_current,pending_restart,unknown_or_failed,evidence_reference,decision_owner,next_action
+Fictional example,Branch A lab,initial,Pilot update A,10,Comparable policy and cold cache,09:00 UTC,60,9600000000,21.3,28,20,Hold expansion,7,2,1,Gateway sample and device ledger A,Network and endpoint leads,Reduce concurrent downloads and retest
+Fictional example,Branch A lab,staged retest,Pilot update A,10,Comparable policy and cold cache,09:00 UTC the next day,60,4800000000,10.7,18,20,Within bandwidth limit,9,1,0,Gateway sample and device ledger B,Network and endpoint leads,Keep restart open and repeat the approved wave size
+Blank entry,,,,,,,,,,,,,,,,,,
