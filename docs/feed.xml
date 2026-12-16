@@ -6,11 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T15:09:59Z</updated>
+  <updated>2026-12-16T15:18:29Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify an AI service-desk approval across the ticket and RMM logs</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-audit-log-review-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-audit-log-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=service_desk_audit&amp;utm_content=approval_trace#service-desk-agent-approval-audit" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-audit-log-review-checklist.csv" />
+    <updated>2026-12-16T15:18:29Z</updated>
+    <category term="security" />
+    <category term="audit-logging" />
+    <category term="template" />
+    <summary>Use a lab ticket to verify an AI service-desk approval, the resulting task, a denied proposal, and the evidence that connects them.</summary>
+  </entry>
   <entry>
     <title>Test a vendor-approved KB list with a delegated server team</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -1577,17 +1588,6 @@
     <category term="SLA" />
     <category term="template" />
     <summary>Read a worked German-language example of an after-hours alert handoff. Check whether the backup responder takes over, then measure acknowledgement, restoration and resolution separately.</summary>
-  </entry>
-  <entry>
-    <title>RMM audit log review checklist: 24-control evidence register</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-audit-log-review-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-audit-log-review-checklist.html" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-audit-log-review-checklist.csv" />
-    <updated>2026-11-26T11:06:21Z</updated>
-    <category term="security" />
-    <category term="audit-logging" />
-    <category term="template" />
-    <summary>Use a free RMM audit log review checklist to test twenty-four controls for actor and tenant attribution, endpoint identity, privileged workflows, outcomes, retention, export, monitoring, investigation readiness, and exception closure. Includes a worked example for preserving evidence before retiring a device.</summary>
   </entry>
   <entry>
     <title>RMM cost calculator for small MSPs</title>
