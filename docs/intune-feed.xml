@@ -6,11 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-16T13:58:27Z</updated>
+  <updated>2026-12-16T16:35:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Recheck an Intune kiosk patch window after a late start</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html#intune-kiosk-start-delay</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=kiosk_start_delay#intune-kiosk-start-delay" />
+    <link rel="related" title="Microsoft Intune maintenance-window guidance" href="https://learn.microsoft.com/en-us/intune/device-updates/maintenance-windows" />
+    <updated>2026-12-16T16:35:33Z</updated>
+    <category term="Intune" /><category term="Windows updates" />
+    <summary>A fictional 10-kiosk pilot needs 71 minutes inside a 120-minute window. At 50 minutes elapsed, the plan overruns the cutoff by one minute. Recalculate an approved batch with its own timings or defer it.</summary>
+  </entry>
+  <entry>
+    <title>Verify Intune compliance after an RMM patch succeeds</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#patch-receipt-vs-device-compliance</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=patch_vs_compliance#patch-receipt-vs-device-compliance" />
+    <updated>2026-12-16T13:58:27Z</updated>
+    <category term="Intune" /><category term="RMM" /><category term="device compliance" />
+    <summary>Decide which work stays open when an RMM patch succeeds but the Intune evaluation is stale, another compliance setting fails, or an Entra sign-in is still blocked.</summary>
+  </entry>
   <entry>
     <title>Verify scan sources by update class after an RMM handoff</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#verify-scan-source-per-update-class</id>
@@ -63,14 +80,6 @@
     <summary>Reconcile three fictional devices with a successful install, a policy conflict, and an offline pilot. Assign ownership to each outcome and keep unresolved devices in scope.</summary>
   </entry>
   <entry>
-    <title>Verify Intune compliance after an RMM patch succeeds</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#patch-receipt-vs-device-compliance</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=patch_vs_compliance#patch-receipt-vs-device-compliance" />
-    <updated>2026-12-16T13:58:27Z</updated>
-    <category term="Intune" /><category term="RMM" /><category term="device compliance" />
-    <summary>Decide which work stays open when an RMM patch succeeds but the Intune evaluation is stale, another compliance setting fails, or an Entra sign-in is still blocked.</summary>
-  </entry>
-  <entry>
     <title>Verify Windows Autopilot ownership during a device handoff</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html#autopilot-transfer-evidence</id>
     <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=autopilot_transfer#autopilot-transfer-evidence" />
@@ -79,6 +88,19 @@
     <category term="intune" />
     <category term="device-offboarding" />
     <summary>Separate RMM agent removal, the outgoing organization’s Autopilot registration, and the receiving team’s acceptance. Use Microsoft’s documented procedure when the device permanently leaves the organization.</summary>
+  </entry>
+  <entry>
+    <title>Budget for Intune and RMM in the same stack</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#intune-rmm-budget</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=licensing_budget#intune-rmm-budget" />
+    <link rel="related" href="https://www.microsoft.com/en-us/security/business/endpoint-management/microsoft-intune" />
+    <link rel="related" href="https://learn.microsoft.com/en-us/intune/fundamentals/licensing" />
+    <link rel="related" title="Model ten new Intune licences when thirty users already have coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=intune-core-partial-coverage&amp;utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=partial_coverage#calculator-form" />
+    <link rel="related" title="Compare upfront invoices with first-year spend" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=intune_core_upfront_cash#intune-core-upfront-cash" />
+    <updated>2026-12-07T04:50:39Z</updated>
+    <category term="intune" />
+    <category term="licensing" />
+    <summary>Model 50 devices, 40 Intune users, and two RMM technicians. If only ten users need new licences, compare the $960 annual Intune invoice with either monthly or yearly RMM billing. The worked example separates the cash due on day one from first-year spend.</summary>
   </entry>
   <entry>
     <title>Reconcile Intune and RMM patch totals against the device roster</title>
@@ -122,19 +144,6 @@
     <category term="intune" />
     <category term="device-compliance" />
     <summary>Compare the last RMM heartbeat with Intune’s last compliance evaluation on one authorized test laptop. Close the offline ticket when the agent checks in again. Keep any policy failure with the compliance owner until a fresh evaluation clears it.</summary>
-  </entry>
-  <entry>
-    <title>Budget for Intune and RMM in the same stack</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#intune-rmm-budget</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=licensing_budget#intune-rmm-budget" />
-    <link rel="related" href="https://www.microsoft.com/en-us/security/business/endpoint-management/microsoft-intune" />
-    <link rel="related" href="https://learn.microsoft.com/en-us/intune/fundamentals/licensing" />
-    <link rel="related" title="Model ten new Intune licences when thirty users already have coverage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=intune-core-partial-coverage&amp;utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=partial_coverage#calculator-form" />
-    <link rel="related" title="Compare upfront invoices with first-year spend" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=intune_field_notes&amp;utm_content=intune_core_upfront_cash#intune-core-upfront-cash" />
-    <updated>2026-12-07T04:50:39Z</updated>
-    <category term="intune" />
-    <category term="licensing" />
-    <summary>Model 50 devices, 40 Intune users, and two RMM technicians. If only ten users need new licences, compare the $960 annual Intune invoice with either monthly or yearly RMM billing. The worked example separates the cash due on day one from first-year spend.</summary>
   </entry>
   <entry>
     <title>Verify an Intune maintenance window across two time zones</title>
