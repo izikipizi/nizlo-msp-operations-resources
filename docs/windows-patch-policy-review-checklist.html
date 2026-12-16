@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T11:57:48Z",
+        "dateModified":"2026-12-16T14:49:31Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -303,6 +303,18 @@
         <p>If your test PC is awaiting enrollment, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=approval_receipt_demo#product-tour">review Nizlo’s sample patch workflow</a> to see the review surface. Use your own authorized device and its job receipt to establish actual install and reboot evidence.</p>
         <p><a href="https://www.ninjaone.com/docs/patch-management/windows-patch-explained/">NinjaOne documents approvals by KB or by Patch ID</a>, including device and policy scope. One KB can refer to multiple patch IDs. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft says an Intune expedite policy can install a newer applicable update</a> in some cases. Ask the vendor to show the actual install and evidence for your workflow. For the Nizlo workflow, see <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=patch_checklist">Windows Update scan, approval, and installation receipts</a>.</p>
       </section>
+      <section class="use" aria-labelledby="delegated-server-kb-pilot">
+        <h2 id="delegated-server-kb-pilot">Test a vendor-approved KB list with a delegated server team</h2>
+        <p>Use three authorized nonproduction Windows servers. Place two in the product team's lab group and keep a similar third server outside it. Give the tester the role the product team would actually use. Save the vendor approval as a dated change record with the applicable Windows release, approved update identifiers, maintenance window, restart limits and decision owner.</p>
+        <ol>
+          <li><strong>Prove the team can work inside its scope.</strong> Sign in as the delegated operator. Confirm they can see and schedule the test deployment for the two lab servers. Confirm the third server is absent from their deployment choices and the operator cannot create or change a deployment for it. Have an independent reviewer verify the third server received no job.</li>
+          <li><strong>Test the approved item and the item left pending.</strong> Use a fresh scan to record an approved update and another applicable update awaiting vendor review. Run the monthly workflow and check the actual job receipt and resulting build. If a superseding update appears, record its identity and send it for the appropriate approval before changing the list.</li>
+          <li><strong>Make the reboot and the evidence visible.</strong> Record the first permitted start time, restart authorization and actual restart time. After the window, reconcile the two in-scope servers against a fresh scan and a product health check. Show the unapproved update, the out-of-scope result and any pending restart as separate evidence.</li>
+          <li><strong>Review emergency authorizations separately.</strong> Walk through the organization's emergency process using a separate lab change record. Verify that its approver, scope and audit trail are visible and that the ordinary monthly approval list remains unchanged.</li>
+        </ol>
+        <p><strong>Example decision.</strong> One in-scope server installed the approved KB and passed its product health check. The other still requires a restart. The out-of-scope server received no job. Record one verified and one pending out of the two targeted servers, then hold expansion until the second health check passes.</p>
+        <p>If Configuration Manager is already licensed, run the same pilot there before comparing additional tools. Microsoft documents how <a href="https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/configure-role-based-administration">roles, security scopes and collections</a> combine and how <a href="https://learn.microsoft.com/en-us/mem/configmgr/core/clients/manage/collections/use-maintenance-windows">overlapping maintenance windows</a> can extend the effective window.</p>
+      </section>
       <section class="use" aria-labelledby="windows-build-revision-five-digits">
         <h2 id="windows-build-revision-five-digits">Check that patch reports accept five-digit Windows build revisions</h2>
         <p>Microsoft’s December 2026 Windows 11 update shows five-digit revisions for 24H2, 25H2, and 26H2. For example, Windows 11 25H2 moved from <code>26200.9974</code> in the November security release to <code>26200.10248</code> in the December security release. A four-digit field can reject the newer build. A plain text comparison can put it before the older one.</p>
@@ -415,7 +427,7 @@
       <aside class="disclosure"><strong>Restaurant patching example:</strong> use the <a href="https://nizlo.com/solutions/rmm-for-restaurants?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_for_restaurants&amp;utm_content=patch_policy">RMM for restaurants guide</a> to separate point-of-sale, kitchen, office, manager, and shared Windows systems, then verify pilot rings, meal-service and event blackouts, restart notices, offline-device handling, vendor dependencies, exceptions, rollback, and per-device evidence before broader deployment.</aside>
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
-    <footer><div class="wrap">Maintained by Nizlo · Updated December 14, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
+    <footer><div class="wrap">Maintained by Nizlo · Updated December 16, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
   <script src="assets/trial-campaign.js?v=20261216-26h2" defer></script>
 </body>
 </html>
