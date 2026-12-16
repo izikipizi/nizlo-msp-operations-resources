@@ -6,11 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T00:26:40Z</updated>
+  <updated>2026-12-16T00:28:38Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Windows 11 Hotpatch KB5144098 by OS release</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#windows-11-kb5144098-hotpatch-check</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=windows_11_kb5144098#windows-11-kb5144098-hotpatch-check" />
+    <updated>2026-12-16T00:28:38Z</updated>
+    <summary>Check the installed builds for Windows 11 24H2, 25H2, and 26H2 separately from Windows Server 2025 Hotpatch.</summary>
+  </entry>
   <entry>
     <title>Verify Windows Server 2025 Hotpatch KB5143994</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#server-2025-kb5143994-hotpatch-check</id>

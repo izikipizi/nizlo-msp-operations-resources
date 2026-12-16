@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T00:26:40Z",
+        "dateModified":"2026-12-16T00:28:38Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -127,7 +127,7 @@
         <p class="lede">A retry is not a diagnosis. Use these 24 checks to identify the affected scope, preserve the original failure evidence, classify the cause, restore servicing health safely, validate the final state, and keep every unresolved endpoint visible until closure.</p>
         <p><a href="#pending-install-after-restart">Start here if the update still shows pending after a restart.</a></p>
         <p><a href="#december-2026-iis-update-verification">Check the December 10 IIS update across standard servicing and Hotpatch.</a></p>
-        <p><a href="#server-2025-kb5143994-hotpatch-check">Verify Windows Server 2025 Hotpatch KB5143994.</a></p>
+        <p>Check the December 14 startup Hotpatch for <a href="#windows-11-kb5144098-hotpatch-check">Windows 11 clients</a> or <a href="#server-2025-kb5143994-hotpatch-check">Windows Server 2025</a>.</p>
         <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
         <p><a href="#kb5135566-0x800f081f">KB5135566 fails to install with 0x800f081f?</a></p>
         <p><a href="#december-2026-windows-hello-sign-in">Windows Hello sign-in fails after KB5135566?</a></p>
@@ -266,6 +266,16 @@
         </ul>
         <p>For each affected host, record update coverage and an application check separately. Have the application owner repeat an approved normal workflow after deployment and any required restart, such as signing in and loading a page the test account is allowed to access. Record the time, owner and outcome alongside the installed update evidence. If Microsoft has not confirmed that the installed build contains the fix, keep coverage open even when the site loads.</p>
         <p><strong>Fictional handoff.</strong> Both Server 2025 hosts show the applicable update on their respective channels. One passes its application check. The other is awaiting a test account. Report two hosts with verified update coverage and one with confirmed application health. Give the untested host an owner and a retest time in the <a href="msp-cve-remediation-evidence-register.html">remediation evidence register</a>.</p>
+      </section>
+      <section class="use" aria-labelledby="windows-11-kb5144098-hotpatch-check">
+        <h2 id="windows-11-kb5144098-hotpatch-check">Verify Windows 11 Hotpatch KB5144098</h2>
+        <p><a href="https://support.microsoft.com/en-us/servicing/os/hotpatch/windows-11/2026/kb5144098-windows-11-24h2-25h2-26h2-security-update">Microsoft’s December 14 Windows 11 release note</a> lists KB5144098 for eligible Hotpatch devices and describes a fix for startup error <code>0xC0000428</code>. It takes effect without a restart. Microsoft lists baseline <strong>KB5127648</strong> and separate eligibility requirements. Confirm edition, architecture, and update policy for the specific device before counting it in the Hotpatch group.</p>
+        <ul>
+          <li><strong>Windows 11 24H2:</strong> OS Build <strong>26100.10191</strong>.</li>
+          <li><strong>Windows 11 25H2:</strong> OS Build <strong>26200.10191</strong>.</li>
+          <li><strong>Windows 11 26H2:</strong> OS Build <strong>26300.10191</strong>.</li>
+        </ul>
+        <p>In a mixed fleet, map each installed OS build and channel to its own release note. For example, a 25H2 Hotpatch client at 26200.10191 and a Server 2025 Hotpatch host at 26100.33923 have evidence for different updates. If a third device is offline with no fresh inventory, leave its coverage open. Keep the OS build, the servicing stack version, and the required service check in separate fields. Follow the <a href="#server-2025-kb5143994-hotpatch-check">Server 2025 check</a> for the server row.</p>
       </section>
       <section class="use" aria-labelledby="server-2025-kb5143994-hotpatch-check">
         <h2 id="server-2025-kb5143994-hotpatch-check">Check Windows Server 2025 Hotpatch KB5143994 before the next restart</h2>
