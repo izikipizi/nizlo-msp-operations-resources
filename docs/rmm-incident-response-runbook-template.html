@@ -28,7 +28,7 @@
         "description": "A vendor-neutral CSV with 30 controls for readiness, detection, containment, investigation, recovery, and post-incident improvement after a suspected RMM security event.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-13T15:49:58Z",
+        "dateModified": "2026-12-16T14:39:12Z",
         "subjectOf": [
           {
             "@type": "WebPage",
@@ -122,6 +122,15 @@
         <h2>Keep the first incident update concise</h2>
         <p>For a lightweight opening summary, Josh Beckman’s <cite><a href="https://www.joshbeckman.org/blog/practicing/my-foursometimes-five-bullet-incident-snapshot">“Four-(Sometimes Five-) Bullet” incident snapshot</a></cite> is a useful communication pattern: detection, mitigation, remediation, impact, and optional communication speed. It complements—but does not replace—the runbook’s evidence, authority, containment, recovery, notification, and post-incident controls.</p>
       </section>
+      <section aria-labelledby="incident-command-shift-handoff">
+        <h2 id="incident-command-shift-handoff">Hand off incident command while recovery is on hold</h2>
+        <p>Keep the current scope, open decisions and next update in a shared incident record available through an approved alternate channel. In a live handoff, the outgoing lead briefs the incoming lead and keeps command until the incoming lead explicitly accepts it. Record the acceptance time and tell the responders who now owns the incident. <a href="https://sre.google/sre-book/managing-incidents/#clear-live-handoff">Google SRE’s incident-management guide</a> describes this handoff.</p>
+        <div class="note">
+          <p><strong>Example shift log.</strong> At 18:00 UTC, the outgoing lead reports that three endpoints at one customer site remain out of the restored group. The restart schedule stays paused until the operations lead reconciles the queued jobs and brings the evidence back for review. The incoming lead acknowledges command at 18:04. The scribe records the new lead and the next review at 18:20 UTC in the approved incident channel.</p>
+          <p><strong>If the incoming lead is unavailable:</strong> update the incident record with the latest scope and decision and use the escalation path. Keep the current command assignment and recovery decision visible until the designated replacement acknowledges.</p>
+        </div>
+        <p>Rehearse this with the console and normal coordination channel assumed unavailable. During the <a data-trial-campaign href="rmm-incident-response-tabletop-exercise.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_incident_runbook&amp;utm_content=shift_handoff#first-three-scenarios">independent-coordination tabletop scenario</a>, have the observer check the acknowledgement and confirm that responders can identify the new decision owner.</p>
+      </section>
       <section aria-labelledby="first-recovery-device">
         <h2 id="first-recovery-device">Prove recovery on one endpoint before expanding</h2>
         <p>After the incident lead clears the recovery test, use one authorized, noncritical endpoint. Record the clean baseline under <strong>IR-024</strong>, the endpoint and approved recovery scope under <strong>IR-025</strong>, and the criteria and length of the observation period under <strong>IR-026</strong>.</p>
@@ -150,7 +159,7 @@
         </ul>
       </section>
     </main>
-    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 13, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
+    <footer><div class="wrap">Maintained by <a href="https://nizlo.com/">Nizlo</a> · Updated December 16, 2026 · <a href="citation.html">Citation and preservation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source repository</a></div></footer>
     <script src="assets/trial-campaign.js" defer></script>
   </body>
 </html>
