@@ -6,15 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T14:29:24Z</updated>
+  <updated>2026-12-16T14:33:52Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
   <entry>
-    <title>Budget Microsoft 365 workflows before changing Syncro plans</title>
+    <title>Compare RMM costs for 300 endpoints and three technicians</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_m365_replacement&amp;utm_content=two_technician_renewal#syncro-team-microsoft-365-replacement-budget" />
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=300_endpoint_quote#rmm-pricing-300-endpoints-three-technicians" />
+    <link rel="related" title="Budget Microsoft 365 workflows before changing Syncro plans" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=syncro_m365_replacement&amp;utm_content=two_technician_renewal#syncro-team-microsoft-365-replacement-budget" />
     <link rel="related" title="Compare per-device and technician quotes for 800 endpoints" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=800_endpoint_quotes#compare-rmm-quotes-800-endpoints" />
     <link rel="related" title="Quote Gorelo end-user access separately from technician seats" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=gorelo_role_pricing&amp;utm_content=end_user_access#gorelo-contact-vs-technician-access" />
     <link rel="related" title="Calculate a FlowRMM partial-month endpoint charge" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=flowrmm_endpoint_month_pricing&amp;utm_content=partial_month_example#flowrmm-endpoint-month-proration" />
@@ -91,7 +92,7 @@
     <link rel="related" title="Record retained network monitoring contract costs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#retained-monitoring-site-commitment" />
     <link rel="related" title="Open an editable 50-device pricing comparison" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=fifty_device_budget#fifty-endpoint-two-technician-budget" />
     <link rel="related" title="Start a comparable RMM vendor quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#start-your-rmm-quote" />
-    <updated>2026-12-16T14:29:24Z</updated>
+    <updated>2026-12-16T14:33:52Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -100,7 +101,7 @@
     <link rel="related" title="Compare the cost after an introductory RMM discount" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_intro_quote_renewal#intro-price-renewal-crossover" />
     <link rel="related" title="Test what happens when a billing line reaches zero devices" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_connectwise_psa_billing#connectwise-psa-zero-device-billing" />
     <link rel="related" title="Compare GenticFlow Smart with separately billed model usage" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_csv&amp;utm_content=genticflow_ai_usage#genticflow-ai-usage-quote" />
-    <summary>Compare two Core and Team seats and calculate how much the lower plan leaves for Microsoft 365 workflows, migration labor, and retained tools.</summary>
+    <summary>Compare workspace, technician and endpoint pricing with the same fleet and staffing. Budget for any PSA or other tools the team keeps.</summary>
     <link rel="related" title="Model selective replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=selective-stack-replacement#calculator-form" />
     <link rel="related" title="Model full suite replacement" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=full-stack-replacement#calculator-form" />
     <link rel="related" title="Compare annual RMM invoices for one technician" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_annual_term_monthly_invoices&amp;utm_content=solo_invoice#solo-annual-rmm-invoice" />
