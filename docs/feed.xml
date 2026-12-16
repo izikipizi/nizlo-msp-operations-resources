@@ -6,11 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T14:49:31Z</updated>
+  <updated>2026-12-16T14:52:52Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Review RMM access and queued jobs after a device changes groups</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_boundary_register&amp;utm_content=group_move_access#device-group-move-access-test" />
+    <link rel="related" title="Test the boundary between two customers" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_boundary_register#two-customer-access-test" />
+    <updated>2026-12-16T14:52:52Z</updated>
+    <category term="security" />
+    <category term="least-privilege" />
+    <link rel="related" title="Check the scope of customer-controlled access evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=customer_managed_access_review#customer-access-evidence-scope" />
+    <summary>Use the 29-field permissions matrix to verify the new device scope and reconcile jobs queued before a group move.</summary>
+  </entry>
   <entry>
     <title>Test a vendor-approved KB list with a delegated server team</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html</id>
@@ -1438,16 +1449,6 @@
     <category term="operations" /><category term="template" /><category term="planning" />
     <summary>Download a vendor-neutral 24-item register for turning business goals, evidence, lifecycle dates, risk, projects, dependencies, budgets, and ownership into a measurable MSP technology roadmap.</summary>
     <link rel="related" title="Carry a QBR decision into the technology roadmap" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-technology-roadmap-vcio-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_qbr_roadmap#roadmap-qbr-handoff" />
-  </entry>
-  <entry>
-    <title>RMM permissions matrix and technician access review</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_boundary_register#two-customer-access-test" />
-    <updated>2026-12-09T00:57:01Z</updated>
-    <category term="security" />
-    <category term="least-privilege" />
-    <link rel="related" title="Check the scope of customer-controlled access evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-access-review-matrix.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=customer_managed_access_review#customer-access-evidence-scope" />
-    <summary>Use a free 29-field RMM permissions matrix to review technician and role scope, privileged capabilities, business justification, MFA, approvals, review dates, exceptions, decisions, and remediation. A two-customer example shows how to verify both the allowed device and the excluded device. A new example distinguishes annual attestations, witnessed checks, and revocation-ticket acknowledgements.</summary>
   </entry>
   <rights>Copyright 2026 Nizlo. Resource titles and links may be used for discovery.</rights>
   <entry>

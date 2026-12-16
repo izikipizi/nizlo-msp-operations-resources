@@ -28,7 +28,7 @@
   "creator": { "@type": "Person", "name": "Kip Ecklund" },
   "publisher": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-15T22:34:15Z",
+  "dateModified": "2026-12-16T14:52:52Z",
   "version": "1.57.9",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "Public and ungated; no account or email address is required.",
@@ -94,8 +94,16 @@
     <li><strong>Decide whether to expand.</strong> Record time, test identity, supported access surface, expected and observed outcomes, and an approved evidence reference. If access lasts longer than agreed, hold the rollout until an owner documents the required termination step and completes a retest. Record unavailable audit events or untested surfaces as evidence gaps.</li>
   </ol>
   <p>Kip Ecklund walks through a full example in <a href="https://msp-channel.com/blogs/24996-the-rmm-boundary-register-every-msp-should-keep">The RMM boundary register every MSP should keep</a>, published by MSP Channel Insights.</p>
+  <h3 id="device-group-move-access-test">Check access and jobs after a device changes groups</h3>
+  <p>Use one authorized lab endpoint that represents a workstation moving between teams under the same customer. Record its device ID and effective groups before the move. Save a reference to any pending job and note which team can view the record, start a new job or approve a restart.</p>
+  <ol>
+    <li><strong>Verify the new assignment.</strong> After the change takes effect, have the destination operator confirm the device ID and assigned policy. Have the source operator check that the moved endpoint is outside their authorized scope. Record any different visibility needed for shared monitoring separately from the permissions to make a change.</li>
+    <li><strong>Reconcile work queued before the move.</strong> Check whether pending jobs were canceled, reconsidered using the new scope, or still need a decision. Use a harmless lab job or a scheduled job with execution held. Record who can approve resuming it and which maintenance window would apply.</li>
+    <li><strong>Close only after review.</strong> A change ticket can show the new group while a queued job still lists the old one. Keep that exception open until the job owner and a reviewer record the disposition and verify the intended result.</li>
+  </ol>
+  <p>For a patching handoff, use the <a data-trial-campaign href="windows-patch-policy-review-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_boundary_register&amp;utm_content=group_move_patch_pilot#delegated-server-kb-pilot">delegated server patch pilot</a> to check the approved update, out-of-scope control and post-restart health separately.</p>
 </section>
 <aside class="note"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this template. It is designed for use with any RMM or privileged-access workflow and does not claim that every product exposes every listed permission.</aside></main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 8, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 16, 2026</span><span><a href="templates/">Template library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources/tree/v1.57.9">Version 1.57.9</a></span></footer>
   <script src="assets/trial-campaign.js?v=20261215-boundary-register" defer></script>
 </body></html>
