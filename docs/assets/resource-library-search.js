@@ -35,26 +35,37 @@
     filterResources();
   }
 
-  function saveQuery() {
+  function saveQuery({ topic = false } = {}) {
     const url = new URL(window.location.href);
     const query = input.value.trim();
     if (query) {
       url.searchParams.set("q", query);
-      if (!url.hash) url.hash = "library";
+      if (topic || !url.hash) url.hash = "library";
     } else {
       url.searchParams.delete("q");
     }
     if (url.href !== window.location.href) {
-      window.history.replaceState(window.history.state, "", url);
+      if (topic) {
+        window.history.pushState(window.history.state, "", url);
+      } else {
+        window.history.replaceState(window.history.state, "", url);
+      }
     }
   }
 
   input.addEventListener("input", filterResources);
-  input.addEventListener("change", saveQuery);
+  input.addEventListener("change", () => saveQuery());
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     saveQuery();
   });
+  for (const button of form.querySelectorAll("[data-resource-query]")) {
+    button.addEventListener("click", () => {
+      input.value = button.dataset.resourceQuery;
+      filterResources();
+      saveQuery({ topic: true });
+    });
+  }
   window.addEventListener("popstate", restoreQuery);
   restoreQuery();
   form.hidden = false;

@@ -71,7 +71,7 @@
         "name": "Nizlo MSP Operations Resources",
         "description": "Free operational resources for managed service providers and IT teams.",
         "url": "https://izikipizi.github.io/nizlo-msp-operations-resources/",
-        "dateModified": "2026-12-15T20:59:33Z",
+        "dateModified": "2026-12-16T00:08:13Z",
         "image": "https://nizlo.com/opengraph-image",
         "isPartOf": {
           "@type": "WebSite",
@@ -1087,6 +1087,20 @@
         gap: 0.35rem 1rem;
         margin-top: 0.65rem;
       }
+      .library-topics button {
+        border: 0;
+        padding: 0;
+        background: none;
+        color: var(--teal);
+        font: inherit;
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+        cursor: pointer;
+      }
+      .library-topics button:focus-visible {
+        outline: 2px solid var(--teal);
+        outline-offset: 3px;
+      }
       .grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1471,12 +1485,12 @@
           <label for="resource-search">Search the resource library</label>
           <input id="resource-search" type="search" name="q" autocomplete="off" aria-controls="resource-cards" />
           <p id="resource-search-status" role="status"></p>
-          <nav class="library-topics" aria-label="Common resource searches">
-            <a data-trial-campaign href="?q=RMM+pricing#library">RMM pricing</a>
-            <a data-trial-campaign href="?q=first+endpoint#library">First endpoint</a>
-            <a data-trial-campaign href="?q=patch+compliance#library">Patch compliance</a>
-            <a data-trial-campaign href="?q=renewal+notice#library">Renewal notice</a>
-          </nav>
+          <div class="library-topics" role="group" aria-label="Common resource searches">
+            <button type="button" data-resource-query="RMM pricing">RMM pricing</button>
+            <button type="button" data-resource-query="first endpoint">First endpoint</button>
+            <button type="button" data-resource-query="patch compliance">Patch compliance</button>
+            <button type="button" data-resource-query="renewal notice">Renewal notice</button>
+          </div>
         </form>
 
         <div class="grid" id="resource-cards">
