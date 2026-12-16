@@ -27,7 +27,7 @@
   "identifier":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/msp-client-onboarding-evidence-register.csv",
   "creator":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-02","dateModified":"2026-12-15T01:54:49Z","version":"2026-11-26",
+  "datePublished":"2026-11-02","dateModified":"2026-12-16T12:37:28Z","version":"2026-11-26",
   "license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,
   "measurementTechnique":"Operator-entered MSP onboarding control review with named ownership, evidence, acceptance criteria, exceptions, and follow-up fields.",
   "keywords":["MSP onboarding checklist","MSP client onboarding checklist","MSP client go-live checklist","MSP service readiness checklist","MSP onboarding checklist template","MSP onboarding questionnaire","MSP onboarding process UK","managed services onboarding template","new client onboarding process","RMM deployment checklist","MSP onboarding evidence"],
@@ -194,10 +194,11 @@
 </section>
 <section class="register" aria-labelledby="mixed-management-pilot">
 <h2 id="mixed-management-pilot">Worked example: RMM reports online and Intune has not checked in</h2>
-<p>At a fictional 14:00 UTC handoff, a pilot laptop reports to the correct RMM customer at 13:58 UTC. Intune still shows a last check-in from the previous day. The client agreed that both consoles must report within the current test window, so the monitoring check passes and the device-policy check stays open.</p>
+<p>In this fictional pilot, the test window runs from 14:00 to 14:15 UTC. At 14:04, the laptop checks in under the correct RMM customer. At 14:05, Intune still shows a check-in from the previous day. The monitoring check passes. The Intune check stays open until the client verifies a fresh check-in and the expected policy result.</p>
 <ol>
 <li><strong>Match the records first.</strong> Compare the client asset tag and serial number, then record the RMM device ID and the Microsoft Entra device ID as separate identifiers in the linked inventory evidence. Capture each system's last check-in with its time zone. Confirm locally that both records describe the approved pilot laptop.</li>
 <li><strong>Record two outcomes.</strong> Link the fresh RMM check-in in ONB-014 of the <a href="templates/msp-client-onboarding-evidence-register.csv" download>onboarding evidence register</a>. Add an exception ticket for stale Intune evidence. Assign the client's Intune administrator to confirm a new check-in and verify the expected policy status before the agreed retest time.</li>
+<li><strong>Record the sync request and its result separately.</strong> The client Intune administrator can request an <a href="https://learn.microsoft.com/en-us/intune/device-management/actions/sync">approved sync for the pilot laptop</a>. If the request is sent at 14:06, Intune records a fresh check-in at 14:09, and the expected policy still shows pending at 14:15, record management connectivity as verified and keep the policy check open. For a check that needs current hardware or software inventory, record its refresh time separately. Microsoft documents a seven-day refresh interval for that inventory.</li>
 <li><strong>Keep the approved policy owner in place.</strong> Continue the approved monitoring pilot. Hold broader deployment or any policy handoff in scope until the Intune owner attaches fresh evidence and the client approves the decision. Escalate an unresolved exception instead of replacing the device record or enrolling the same laptop again.</li>
 </ol>
 <p>Compare the separate <a href="https://nizlo.com/guides/rmm-vs-intune?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_intune&amp;utm_content=client_onboarding_checkin">RMM and Intune responsibilities</a> before assigning patch or policy ownership. <a href="https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/device-details">Microsoft Learn documents where to find device IDs and last check-in</a>.</p>
