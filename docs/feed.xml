@@ -6,20 +6,11 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T17:27:38Z</updated>
+  <updated>2026-12-16T17:58:48Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
-  <entry>
-    <title>First-year RMM costs for 500 endpoints with a retained PSA</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#first-year-cost-with-retained-psa</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=first_year_retained_psa#first-year-cost-with-retained-psa" />
-    <link rel="related" title="Official Nizlo RMM and technician pricing" href="https://nizlo.com/pricing" />
-    <updated>2026-12-16T17:27:38Z</updated>
-    <category term="RMM pricing" />
-    <summary>A worked quote for three technicians separates the annual RMM invoice, the retained PSA and one-time migration costs. Replace the example costs with your invoices and compare when each payment is due.</summary>
-  </entry>
   <entry>
     <title>Compare RMM costs for 300 endpoints and three technicians</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
@@ -102,7 +93,8 @@
     <link rel="related" title="Open an editable 50-device pricing comparison" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=fifty_device_budget#fifty-endpoint-two-technician-budget" />
     <link rel="related" title="Start a comparable RMM vendor quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#start-your-rmm-quote" />
     <link rel="related" title="Calculate first-year RMM cost with a retained PSA" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=first_year_retained_psa#first-year-cost-with-retained-psa" />
-    <updated>2026-12-16T17:17:03Z</updated>
+    <link rel="related" title="Calculate the bill for a 50-device Level peak" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=level_fifty_device_peak#level-fifty-device-monthly-peak" />
+    <updated>2026-12-16T17:58:48Z</updated>
     <link rel="related" title="Check Syncro buyout credit invoice timing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_overlap&amp;utm_content=buyout_invoice_timing#contract-buyout-cash-timing" />
     <category term="pricing" />
     <category term="selection" />
@@ -125,6 +117,15 @@
     <link rel="related" title="Edit the quote with bundled network monitoring" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=50-endpoints-bundled-network&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_vs_connectwise_rmm&amp;utm_content=50-endpoints-bundled-network#calculator-form" />
     <link rel="related" title="Compare contractor seats by billed month" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_seasonal_seats&amp;utm_content=contractor_billing_months#contractor-seat-billing-months" />
     <link rel="related" title="Recheck the billing unit on an MSP360 renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp360_quote_basis&amp;utm_content=worksheet_billing_unit#recheck-msp360-quote-unit" />
+  </entry>
+  <entry>
+    <title>First-year RMM costs for 500 endpoints with a retained PSA</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#first-year-cost-with-retained-psa</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=first_year_retained_psa#first-year-cost-with-retained-psa" />
+    <link rel="related" title="Official Nizlo RMM and technician pricing" href="https://nizlo.com/pricing" />
+    <updated>2026-12-16T17:27:38Z</updated>
+    <category term="RMM pricing" />
+    <summary>A worked quote for three technicians separates the annual RMM invoice, the retained PSA and one-time migration costs. Replace the example costs with your invoices and compare when each payment is due.</summary>
   </entry>
   <entry>
     <title>Set up your first read-only RMM device request</title>
