@@ -245,6 +245,16 @@
     campaignFields.every((field) => referral.getAll(field).length === 1);
   const firstDayPlanPath = "/rmm-trial-first-24-hours-plan.html";
   const readinessSection = "#check-windows-agent-before-signup";
+  const firstPatchFeed = campaign === "windows_patch_policy" &&
+    inboundContent === "nizlo_trial_first_patch" && referral.size === 4 &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    ((source === "nizlo_resource_feed" && medium === "rss") ||
+     (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"));
+  const firstPatchArticle = firstPatchFeed &&
+    window.location.pathname.endsWith("/windows-patch-policy-review-checklist.html") &&
+    window.location.hash === "#nizlo-trial-first-patch";
+  const firstPatchReadiness = firstPatchFeed &&
+    window.location.pathname.endsWith(firstDayPlanPath) && window.location.hash === readinessSection;
   const remoteAccessGuide = window.location.pathname.endsWith(
     "/rmm-remote-access-not-connecting-troubleshooting-checklist.html",
   );
@@ -298,6 +308,13 @@
     const remoteEvidenceHandoff = remoteEvidenceArticle &&
       destination.origin === window.location.origin &&
       destination.pathname.endsWith(firstDayPlanPath) && destination.hash === readinessSection;
+    const firstPatchHandoff = firstPatchArticle && link.id === "first-patch-readiness" &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith(firstDayPlanPath) && destination.hash === readinessSection;
+    if (firstPatchHandoff || (firstPatchReadiness &&
+        destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
+      destination.searchParams.set("utm_content", inboundContent);
+    }
     if (quotedPlanFeed && link.id === "demo-scale-trial" &&
         destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup" &&
         destination.searchParams.get("plan") === "scale") {
