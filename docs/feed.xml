@@ -6,11 +6,37 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T09:59:19Z</updated>
+  <updated>2026-12-16T10:03:48Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Precios de Nizlo RMM y prueba de 14 días</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=primer_cliente_11_dispositivos#presupuesto-primer-cliente" />
+    <link rel="related" title="Consultar los precios de Core y Scale" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
+    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
+    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
+    <link rel="related" title="Calcular el presupuesto en pesos mexicanos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html#presupuesto-en-pesos-mexicanos" />
+    <link rel="related" hreflang="es" title="Consulta el estado antes de iniciar una prueba de Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=estado_instalador#estado-instalador-windows" />
+    <updated>2026-12-16T10:03:48Z</updated>
+    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
+    <summary>Compara el costo de tu primer cliente con 10, 11 o 35 dispositivos. Revisa los precios en USD y el límite de 10 dispositivos durante la prueba de Nizlo.</summary>
+    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
+    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
+  </entry>
+  <entry>
+    <title xml:lang="fr">Budget de supervision informatique pour une PME Windows</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</id>
+    <link hreflang="fr" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=budget_supervision_pme#budget-supervision-pme" />
+    <link rel="related" hreflang="fr" title="Conditions de l’essai RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=essai_rmm#essai-rmm" />
+    <link rel="related" hreflang="fr" title="Comparer des devis RMM en dollars et en euros" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=comparaison_usd_eur#comparer-devis-rmm-usd-eur" />
+    <link rel="related" hreflang="fr" title="Vérifiez l’état avant de démarrer un essai Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=etat_installateur#etat-installateur-windows" />
+    <updated>2026-12-16T10:03:48Z</updated>
+    <category term="pricing" />
+    <summary xml:lang="fr">Un exemple sur douze mois distingue le prix du RMM pour deux techniciens, la supervision réseau et la centralisation des journaux. Les montants réseau et journaux sont des hypothèses à remplacer par vos factures.</summary>
+  </entry>
   <entry>
     <title>RMM remote access session authorization checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html</id>
@@ -145,20 +171,6 @@
     <link rel="related" title="Choose the correct Atera-to-Syncro migration guide" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=importer_scope#atera-importer-documentation-scope" />
     <link rel="related" title="Verify Splashtop after moving from Atera to Syncro" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_remote_handoff#atera-syncro-splashtop-handoff" />
     <link rel="related" title="Check a shared contact address before migration" href="https://izikipizi.github.io/nizlo-msp-operations-resources/atera-to-syncro-export-validation-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_syncro_migration&amp;utm_content=shared_contact_address#atera-syncro-shared-contact-address" />
-  </entry>
-  <entry>
-    <title>Precios de Nizlo RMM y prueba de 14 días</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=primer_cliente_11_dispositivos#presupuesto-primer-cliente" />
-    <link rel="related" title="Consultar los precios de Core y Scale" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
-    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
-    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
-    <link rel="related" title="Calcular el presupuesto en pesos mexicanos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html#presupuesto-en-pesos-mexicanos" />
-    <updated>2026-12-16T09:30:05Z</updated>
-    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
-    <summary>Compara el costo de tu primer cliente con 10, 11 o 35 dispositivos. Revisa los precios en USD y el límite de 10 dispositivos durante la prueba de Nizlo.</summary>
-    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
-    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
   </entry>
   <entry>
     <title>What Business Premium replaces for remote help and app updates</title>
@@ -443,16 +455,6 @@
     <link rel="related" title="Trace Microsoft 365 companion apps that reappear after removal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=m365_companion_retirement&amp;utm_content=reinstalled_app#m365-companion-apps-reappear" />
     <link rel="related" title="Audit Windows 10 Enterprise LTSC 2021 before January servicing ends" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_10_ltsc_2021&amp;utm_content=edition_audit#windows-10-ltsc-2021-inventory" />
     <link rel="enclosure" type="text/csv" title="Windows 10 LTSC 2021 inventory audit worksheet" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-10-ltsc-2021-inventory-audit.csv" />
-  </entry>
-  <entry>
-    <title xml:lang="fr">Budget de supervision informatique pour une PME Windows</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html</id>
-    <link hreflang="fr" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=budget_supervision_pme#budget-supervision-pme" />
-    <link rel="related" hreflang="fr" title="Conditions de l’essai RMM" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=essai_rmm#essai-rmm" />
-    <link rel="related" hreflang="fr" title="Comparer des devis RMM en dollars et en euros" href="https://izikipizi.github.io/nizlo-msp-operations-resources/tarifs-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_tarifs_fr&amp;utm_content=comparaison_usd_eur#comparer-devis-rmm-usd-eur" />
-    <updated>2026-12-16T08:33:12Z</updated>
-    <category term="pricing" />
-    <summary xml:lang="fr">Un exemple sur douze mois distingue le prix du RMM pour deux techniciens, la supervision réseau et la centralisation des journaux. Les montants réseau et journaux sont des hypothèses à remplacer par vos factures.</summary>
   </entry>
   <entry>
     <title>Verify Nizlo pricing and product facts for software listings</title>
