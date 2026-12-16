@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-16T10:41:28Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-16T13:58:27Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -195,6 +195,13 @@
   <p>An RMM patch receipt proves the reported install result. To see whether the device meets the minimum OS build, check the <a href="https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings">assigned Intune Windows compliance setting</a> and its latest evaluation. Intune can also require conditions such as BitLocker. If a sign-in is part of the test, check its <a href="https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details">Microsoft Entra Conditional Access result</a> for the specific policy and app.</p>
   <p><strong>Worked example.</strong> At 09:10 an approved laptop reports a successful install and a pending restart. At 09:30, after the approved restart, the RMM shows the target build. The latest Intune evaluation is still from 08:45, so the patch owner can record the new build and the compliance owner keeps the policy check open. When Intune reports a fresh pass for the minimum build, test an authorized new sign-in and record the evaluated policy separately. A report-only result shows how a policy would evaluate without enforcing it.</p>
   <p>Give each result its own timestamp and owner in the <a href="templates/rmm-vs-mdm-responsibility-matrix.csv" download>RMM and MDM responsibility matrix</a>. If a fresh Intune evaluation fails on another setting, keep the compliance item open with that specific requirement.</p>
+  <h3>Decide which work stays open after the test</h3>
+  <ul>
+    <li><strong>The patch installed and the new build is visible, but Intune last evaluated before restart.</strong> Record the patch result. Keep the compliance check open until the device has a fresh evaluation.</li>
+    <li><strong>A fresh evaluation passes the minimum build and fails another assigned requirement.</strong> Record the passing build check and hand off the failing setting, such as encryption, with its owner and retest time.</li>
+    <li><strong>Intune shows Compliant and the user is still blocked.</strong> Match the user, device, resource, and time in the Entra sign-in record. Record the result for the policy that actually applied. An entry for a report-only policy shows what it would have done.</li>
+  </ul>
+  <p>Use one authorized device for the test. If you are setting up a fresh workspace, follow the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=intune_patch_compliance&amp;utm_content=patch_compliance#check-windows-agent-before-signup">one-device pilot plan and check current installer availability</a> before scheduling the Windows portion.</p>
 </aside>
 <aside class="note" aria-labelledby="google-workspace-mixed-fleet-pilot">
   <h2 id="google-workspace-mixed-fleet-pilot">Pilot RMM and MDM for Windows and Macs on Google Workspace</h2>
