@@ -6,11 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T18:50:26Z</updated>
+  <updated>2026-12-16T18:53:31Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>30 RMM vendor demo questions checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html" />
+    <link rel="related" title="Test RMM vendor support before you buy" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=trial_vendor_support#trial-vendor-support-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-demo-questions-checklist.csv" />
+    <link rel="related" title="Turn an RMM demo into a first-day trial plan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=carry_demo_into_trial#carry-demo-into-trial" />
+    <updated>2026-12-16T18:53:31Z</updated>
+    <category term="selection" /><category term="evaluation" /><category term="template" />
+    <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
+    <link rel="related" title="Choose a demo checklist, agenda or sample workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=demo_next_steps#demo-next-steps" />
+    <link rel="related" title="Verify the quoted RMM plan covers the demo" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=quoted_plan_entitlement#compare-demo-and-paid-plan" />
+  </entry>
   <entry>
     <title>Active RMM trial with an offline PC before remote access</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
@@ -257,18 +270,6 @@
     <link rel="related" title="Check the Windows signing queue or an expired job" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_signing_queue#windows-signing-queue-or-expired" />
     <link rel="related" title="Resume an evaluation after a Windows installer review" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html#windows-review-trial-already-ended" />
     <link rel="related" title="Windows setup shows a command but no MSI file" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_endpoint_download_recovery&amp;utm_content=windows_command_no_msi#windows-setup-command-no-msi" />
-  </entry>
-  <entry>
-    <title>30 RMM vendor demo questions checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html" />
-    <link rel="related" title="Test RMM vendor support before you buy" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=trial_vendor_support#trial-vendor-support-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-demo-questions-checklist.csv" />
-    <link rel="related" title="Turn an RMM demo into a first-day trial plan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=carry_demo_into_trial#carry-demo-into-trial" />
-    <updated>2026-12-16T16:04:32Z</updated>
-    <category term="selection" /><category term="evaluation" /><category term="template" />
-    <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
-    <link rel="related" title="Choose a demo checklist, agenda or sample workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=demo_next_steps#demo-next-steps" />
   </entry>
   <entry>
     <title>Endpoint inventory template and CMDB spreadsheet</title>
