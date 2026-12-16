@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T15:09:59Z",
+        "dateModified":"2026-12-16T19:23:08Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -302,6 +302,16 @@
         <p>On an authorized lab PC, a fresh scan finds a security update and an unrelated optional update. The effective pilot policy makes the security update eligible during the approved window. The optional update still awaits review. Record both identities and their starting states, select only the security update, then match the resulting job to the device and the selected update. If Windows reports that a restart is required, keep the installation open until the approved restart and follow-up scan confirm the result. If the optional update disappeared too, investigate whether another policy, dependency, or superseding update explains it before expanding.</p>
         <p>If your test PC is awaiting enrollment, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=approval_receipt_demo#product-tour">review Nizlo’s sample patch workflow</a> to see the review surface. Use your own authorized device and its job receipt to establish actual install and reboot evidence.</p>
         <p><a href="https://www.ninjaone.com/docs/patch-management/windows-patch-explained/">NinjaOne documents approvals by KB or by Patch ID</a>, including device and policy scope. One KB can refer to multiple patch IDs. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft says an Intune expedite policy can install a newer applicable update</a> in some cases. Ask the vendor to show the actual install and evidence for your workflow. For the Nizlo workflow, see <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=patch_checklist">Windows Update scan, approval, and installation receipts</a>.</p>
+      </section>
+      <section class="use" aria-labelledby="nizlo-trial-first-patch">
+        <h2 id="nizlo-trial-first-patch">Approve and verify your first Windows patch in a Nizlo trial</h2>
+        <p>The <a href="https://nizlo.com/solutions/rmm-free-trial">14-day trial</a> includes Scale access. Once one authorized Windows test device has checked in, you can test the <a href="https://nizlo.com/patch-management">Windows Update workflow</a> during the trial.</p>
+        <ol>
+          <li>In <strong>Devices</strong>, open the Windows test device, choose <strong>Patches</strong>, and select <strong>Scan for updates</strong>. Wait for the scan to return the applicable updates. This scan leaves updates and restart state unchanged.</li>
+          <li>On the workspace <strong>Patches</strong> page, open <strong>Approval &amp; maintenance policies</strong>. Check the policy that applies to the device, including its approved update classes, time zone, maintenance window and reboot rule. Saving a policy sets the conditions under which a technician can install an update.</li>
+          <li>Back on the device, look for a fresh scan and an open window under the effective policy. Select one approved update, click <strong>Install selected</strong>, and review the exact update before clicking <strong>Install approved updates</strong>. If the selection is unavailable, check your technician permissions, the scan age, and the effective policy before retrying.</li>
+          <li>Review the job's installation result for that update. If a restart is required, leave the check open until the approved restart and a fresh scan confirm the result. This selected-install action reports whether a restart is required and leaves restart execution to a separate action.</li>
+        </ol>
       </section>
       <section class="use" aria-labelledby="delegated-server-kb-pilot">
         <h2 id="delegated-server-kb-pilot">Test a vendor-approved KB list with a delegated server team</h2>
