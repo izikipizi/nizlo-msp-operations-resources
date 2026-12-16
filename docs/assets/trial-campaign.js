@@ -217,6 +217,26 @@
     window.location.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
     window.location.hash === "#check-windows-agent-before-signup";
 
+  // Keep the original reference distinct through the published first-day plan.
+  const remoteUpdateCampaign = campaign === "remote_access_recovery" &&
+    inboundContent === "platform_update" && referral.size === 4 &&
+    [...campaignFields, "utm_content"].every((field) => referral.getAll(field).length === 1) &&
+    ((source === "nizlo_resource_feed" && medium === "rss") ||
+     (["rss_mobi", "rssamp", "forrss"].includes(source) && medium === "referral"));
+  const gistBootCampaign = source === "github_gist" && medium === "referral" &&
+    campaign === "remote_access_triage" && referral.size === 3 &&
+    campaignFields.every((field) => referral.getAll(field).length === 1);
+  const firstDayPlanPath = "/rmm-trial-first-24-hours-plan.html";
+  const readinessSection = "#check-windows-agent-before-signup";
+  const remoteAccessGuide = window.location.pathname.endsWith(
+    "/rmm-remote-access-not-connecting-troubleshooting-checklist.html",
+  );
+  const remoteEvidenceArticle = remoteAccessGuide &&
+    ((remoteUpdateCampaign && window.location.hash === "#agent-disconnects-during-platform-update") ||
+     (gistBootCampaign && window.location.hash === "#boot-or-connect"));
+  const remoteEvidencePilot = (remoteUpdateCampaign || gistBootCampaign) &&
+    window.location.pathname.endsWith(firstDayPlanPath) && window.location.hash === readinessSection;
+
   // Leave the destination's plan and link placement intact for other traffic.
   for (const link of document.querySelectorAll("a[data-trial-campaign]")) {
     const destination = new URL(link.href);
@@ -247,6 +267,18 @@
       destination.origin === window.location.origin &&
       destination.pathname.endsWith("/rmm-trial-first-24-hours-plan.html") &&
       destination.hash === "#check-windows-agent-before-signup";
+    const remoteEvidenceHandoff = remoteEvidenceArticle &&
+      destination.origin === window.location.origin &&
+      destination.pathname.endsWith(firstDayPlanPath) && destination.hash === readinessSection;
+    if (remoteEvidenceHandoff || (remoteEvidencePilot &&
+        destination.origin === "https://app.nizlo.com" && destination.pathname === "/signup")) {
+      if (remoteUpdateCampaign) {
+        destination.searchParams.set("utm_content", inboundContent);
+      } else {
+        destination.searchParams.delete("utm_content");
+        if (remoteEvidencePilot) destination.searchParams.set("utm_content", "boot_or_connect");
+      }
+    }
     if (boundaryRegisterHandoff || toolHandoff || invoicePeriodHandoff || discountExampleHandoff || redditReadinessHandoff || producerPreviewHandoff || networkQuotePricing ||
         ((producerPreviewVideo || producerPreviewPlan || homepagePilot || patchScopeFeed || schoolBundle || server2016Feed || invoicePeriodPilot || toolHandoffPilot || boundaryRegisterPilot || fleetTablePilot || businessPremiumTrial ||
           redditRemoteSupportPilot || redditReadinessPilot || onboardingPilot || discountFeed || dattoInventoryReferral) &&
