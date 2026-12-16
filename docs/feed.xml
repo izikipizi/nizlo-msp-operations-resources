@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T17:58:48Z</updated>
+  <updated>2026-12-16T18:03:30Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Calculate a Level RMM invoice after a temporary device peak</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#level-fifty-device-monthly-peak</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=level_fifty_device_peak#level-fifty-device-monthly-peak" />
+    <published>2026-12-16T18:03:30Z</published>
+    <updated>2026-12-16T18:03:30Z</updated>
+    <summary>A 50-device peak costs $100 at Level’s published base rate, even if the fleet ends the month at 40. Use the worked invoice to compare monthly peaks and separately priced tools.</summary>
+  </entry>
   <entry>
     <title>Compare RMM costs for 300 endpoints and three technicians</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
