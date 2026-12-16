@@ -6,11 +6,22 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T15:23:50Z</updated>
+  <updated>2026-12-16T15:29:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM-Rechnung bei weniger Geräten vergleichen</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html</id>
+    <link hreflang="de" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=geraete_abmelden#rechnung-bei-weniger-geraeten" />
+    <link rel="related" hreflang="de" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=windows_installer_status#status-windows-installationspaket" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=scale_suite_backup#scale-suite-backup" />
+    <link rel="related" title="Monatsbudget in Euro planen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de#euro-budget" />
+    <updated>2026-12-16T15:29:41Z</updated>
+    <link rel="related" title="Workspace- und Endpunktpreise vergleichen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=abrechnungseinheit#abrechnungseinheit" />
+    <summary>Vergleiche die nächste Rechnung, wenn die Gerätezahl von 150 auf 80 sinkt. Das Beispiel zeigt die Wirkung einer Mindestmenge und warum der Umstellungstermin zählt.</summary>
+  </entry>
   <entry>
     <title>Active RMM trial with an offline PC before remote access</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-not-connecting-troubleshooting-checklist.html</id>
@@ -618,16 +629,6 @@
     <summary>Check which Microsoft 365 Business Premium workflows can replace paid tools. Test standard attended support in each client tenant and verify an installed version for both a catalog app and a manually packaged app before retiring a subscription.</summary>
     <link rel="related" title="Check the Windows pilot serial without WMIC" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=google_workspace_mixed_fleet&amp;utm_content=windows_serial_check#windows-inventory-serial-check" />
     <link rel="related" title="Pilot app protection on an unmanaged Windows laptop" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_mdm_app_protection&amp;utm_content=unmanaged_windows_pilot#windows-byod-app-protection" />
-  </entry>
-  <entry>
-    <title>Windows-Installationspaket für den Nizlo-Test prüfen</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html</id>
-    <link hreflang="de" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=windows_installer_status#status-windows-installationspaket" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=scale_suite_backup#scale-suite-backup" />
-    <link rel="related" title="Monatsbudget in Euro planen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de#euro-budget" />
-    <updated>2026-12-16T10:25:17Z</updated>
-    <link rel="related" title="Workspace- und Endpunktpreise vergleichen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/nizlo-rmm-preise-de.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_preise_de&amp;utm_content=abrechnungseinheit#abrechnungseinheit" />
-    <summary>Prüfe vor dem RMM-Test den Status des Windows-x64-Installationspakets. Ist die Freigabe noch offen, plane den Test und setze die Einrichtung später im bestehenden Workspace fort.</summary>
   </entry>
   <entry>
     <title>Sprawdź instalator Windows przed testem Nizlo RMM</title>
