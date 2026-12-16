@@ -25,7 +25,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},"publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-16T07:19:12Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
+  "datePublished":"2026-11-04","dateModified":"2026-12-16T09:27:12Z","isAccessibleForFree":true,"inLanguage":"en","version":"2026-11-21",
   "keywords":["RMM vs Intune","Microsoft Intune vs RMM","RMM vs remote support","RMM vs MDM","endpoint management comparison","remote support software","managed device enrollment"]
 },{"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the difference between RMM and MDM?","acceptedAnswer":{"@type":"Answer","text":"RMM primarily supports continuous endpoint operations such as health monitoring, alerting, patch workflows, automation, remote support, and multi-customer evidence. MDM primarily governs enrolled-device policy, compliance, applications, restrictions, identity posture, and retirement actions such as lock or wipe."}},
@@ -106,6 +106,12 @@
     <li><strong>Separate app access from device governance.</strong> On a company-managed comparison device, check the required device compliance policy separately. Microsoft says Windows app protection in this unmanaged-device flow does not apply after the device becomes managed. Record which policy applied for each device and client.</li>
     <li><strong>Keep the support decision separate.</strong> If the support team also needs inventory, patching or remote sessions, record who can authorize ongoing management before adding an RMM agent. Leave an unauthorized personal laptop outside the agent pilot. If the work runs inside Windows 365, test the <a href="#windows-365-cloud-pc-pilot">Cloud PC and its support workflow</a> on a separate row in the ownership matrix.</li>
   </ol>
+</aside>
+<aside class="note" aria-labelledby="shared-windows-shift-pilot">
+  <h2 id="shared-windows-shift-pilot">Who owns sign-out cleanup and device health on a shared Windows PC?</h2>
+  <p>For a front-desk or shift PC, put account cleanup under the device-policy owner and put monitoring under the RMM owner. <a href="https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-shared-device-settings-windows">Microsoft documents the sign-in and account deletion settings for shared Windows devices</a>. The result depends on the account type and deletion policy you choose.</p>
+  <p>On a company-owned spare with two authorized test accounts, have the first user save a harmless test file outside cloud sync and sign out. At the configured cleanup point, confirm the expected disposable profile state before the second user signs in. Separately verify that the RMM console still shows one endpoint in the correct site, with a fresh check-in after the shift change. Record the policy result and the endpoint result on separate rows in the <a href="#matrix-title">responsibility matrix</a>.</p>
+  <p>Use the <a href="https://nizlo.com/guides/rmm-vs-mdm?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=rmm_vs_mdm&amp;utm_content=shared_windows_shift_pilot">RMM vs MDM guide</a> to assign who signs off each result before you expand to production PCs.</p>
 </aside>
 <aside class="note" aria-labelledby="supervised-ipad-lost-mode-pilot">
   <h2 id="supervised-ipad-lost-mode-pilot">Can your MDM lock a missing company iPad and restore access?</h2>
