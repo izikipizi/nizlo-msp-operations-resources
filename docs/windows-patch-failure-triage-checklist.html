@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-15T22:54:53Z",
+        "dateModified":"2026-12-16T00:26:40Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -127,6 +127,7 @@
         <p class="lede">A retry is not a diagnosis. Use these 24 checks to identify the affected scope, preserve the original failure evidence, classify the cause, restore servicing health safely, validate the final state, and keep every unresolved endpoint visible until closure.</p>
         <p><a href="#pending-install-after-restart">Start here if the update still shows pending after a restart.</a></p>
         <p><a href="#december-2026-iis-update-verification">Check the December 10 IIS update across standard servicing and Hotpatch.</a></p>
+        <p><a href="#server-2025-kb5143994-hotpatch-check">Verify Windows Server 2025 Hotpatch KB5143994.</a></p>
         <p><a href="#december-2026-bluetooth-calling">Bluetooth paired but Windows 11 calls fail after the December update?</a></p>
         <p><a href="#kb5135566-0x800f081f">KB5135566 fails to install with 0x800f081f?</a></p>
         <p><a href="#december-2026-windows-hello-sign-in">Windows Hello sign-in fails after KB5135566?</a></p>
@@ -265,6 +266,16 @@
         </ul>
         <p>For each affected host, record update coverage and an application check separately. Have the application owner repeat an approved normal workflow after deployment and any required restart, such as signing in and loading a page the test account is allowed to access. Record the time, owner and outcome alongside the installed update evidence. If Microsoft has not confirmed that the installed build contains the fix, keep coverage open even when the site loads.</p>
         <p><strong>Fictional handoff.</strong> Both Server 2025 hosts show the applicable update on their respective channels. One passes its application check. The other is awaiting a test account. Report two hosts with verified update coverage and one with confirmed application health. Give the untested host an owner and a retest time in the <a href="msp-cve-remediation-evidence-register.html">remediation evidence register</a>.</p>
+      </section>
+      <section class="use" aria-labelledby="server-2025-kb5143994-hotpatch-check">
+        <h2 id="server-2025-kb5143994-hotpatch-check">Check Windows Server 2025 Hotpatch KB5143994 before the next restart</h2>
+        <p>Microsoft’s <a href="https://support.microsoft.com/en-us/servicing/os/hotpatch/windows-server-2025/2026/kb5143994-windows-server-2025-security-update">December 14 out-of-band release note</a> identifies KB5143994 as a Windows Server 2025 Hotpatch update for startup error <code>0xC0000428</code> following a restart on affected systems. Microsoft reports seeing the issue only on limited systems in its own environment. The fix takes effect without a restart and is distributed through Windows Update. Verify the server’s servicing channel before applying these checks.</p>
+        <ol>
+          <li><strong>Confirm the servicing channel.</strong> For Hotpatch, check that the baseline and servicing-stack prerequisites in the release note apply. For standard servicing, use the applicable release notes for that channel.</li>
+          <li><strong>Confirm the installed update.</strong> Microsoft identifies OS Build <strong>26100.33923</strong> for KB5143994. Check local update history and the OS build, or verify that a later applicable update includes the fix. Keep the independently listed servicing-stack version in its own evidence field.</li>
+          <li><strong>Keep the recovery decision separate.</strong> Record a fresh endpoint check-in and one required service result after the update. Leave offline servers unverified. If a server already fails to start, follow the customer's approved recovery procedure and confirm the cause with Microsoft support. Use the normal maintenance process for any planned restart.</li>
+        </ol>
+        <p>Use the <a href="templates/windows-update-log-evidence-worksheet.csv" download>Windows update evidence worksheet</a> to keep channel, installed update, observation time and unresolved servers visible.</p>
       </section>
       <section class="use" aria-labelledby="december-2026-bluetooth-calling">
         <h2 id="december-2026-bluetooth-calling">Windows 11 December 2026 update: Bluetooth pairs, but calls fail</h2>

@@ -6,11 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T00:21:19Z</updated>
+  <updated>2026-12-16T00:26:40Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Windows Server 2025 Hotpatch KB5143994</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#server-2025-kb5143994-hotpatch-check</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_failure_triage&amp;utm_content=server_2025_kb5143994#server-2025-kb5143994-hotpatch-check" />
+    <updated>2026-12-16T00:26:40Z</updated>
+    <summary>Confirm servicing channel, installed update, endpoint check-in and service evidence before closing the Windows Server 2025 Hotpatch check.</summary>
+  </entry>
   <entry>
     <title>Check a pending RMM payment before opening another checkout</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html#payment-pending-no-workspace-invoice</id>
