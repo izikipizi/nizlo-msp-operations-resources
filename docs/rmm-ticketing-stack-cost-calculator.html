@@ -19,7 +19,7 @@
   "description":"A browser-only calculator for comparing two RMM and ticketing or PSA stacks across recurring software, operating labor, implementation, annual, and 36-month cost.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"dateModified":"2026-12-16T08:50:58Z","inLanguage":"en",
+  "isAccessibleForFree":true,"dateModified":"2026-12-16T08:54:38Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Per-endpoint pricing","Per-technician pricing","Ticketing or PSA cost","Required add-ons","Operating labor","Implementation cost","First-year comparison","36-month comparison","CSV export"]
 }</script>
@@ -141,6 +141,7 @@
 
   <section class="formula" aria-labelledby="atera-annual-psa-budget">
     <h2 id="atera-annual-psa-budget">Set a retained PSA budget before you renew Atera</h2>
+    <p><a data-trial-campaign href="?example=atera-annual-psa-budget#comparison-heading">Load the annual renewal example</a>. Replace the retained PSA quote and one-time handoff cost to compare your first-year totals. Both examples use monthly equivalents of fixed three-technician annual quotes. If your team size changes, update both base fees to match your new quotes.</p>
     <p>For three technicians, <a href="https://www.sherpadesk.com/blog/atera-alternatives">SherpaDesk's Atera buyer guide</a> lists Atera MSP Pro at $129 per technician per month on annual billing, or $4,644 for a full year. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=external_resource&amp;utm_campaign=atera_renewal&amp;utm_content=retained_psa_budget">Nizlo Scale's yearly pricing</a> is $790 with one technician included, plus $100 each for two additional technicians, or $990 for the year. This leaves $3,654 per year ($304.50 per month) for a retained PSA and any extra work before the two costs match.</p>
     <p>If the PSA quote is $300 a month, the separate stack has only $54 left for the entire first year. Even a $180 one-time handoff would put it $126 over the bundle in year one. Compare the same one-year period and include any overlapping subscription bills, migration work, or additional ticket and invoice handling in your own numbers. Confirm renewal terms and feature coverage with each vendor. Rates checked December 16, 2026. Amounts are in USD before tax.</p>
   </section>
@@ -288,6 +289,12 @@ const examples = new Map([
   ["first-client-year-one-break-even", {
     ...firstClientExample,
     b: { ...firstClientExample.b, OneTime: 102 },
+  }],
+  ["atera-annual-psa-budget", {
+    currency: "USD",
+    scope: { endpoints: 0, technicians: 3, laborRate: 0 },
+    a: { Name: "Atera MSP Pro annual quote", Base: 387, Included: 3 },
+    b: { Name: "Nizlo Scale annual quote with retained PSA", Base: 82.5, Included: 3, Ticketing: 300, OneTime: 180 },
   }],
   ["eight-tech-month-end", {
     currency: "USD",
