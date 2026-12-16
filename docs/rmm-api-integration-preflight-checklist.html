@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-15T16:40:31Z","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-16T07:15:53Z","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -205,6 +205,16 @@ try {
 <label class="check"><input type="checkbox" /><span><h3>Capture acceptance and re-review triggers</h3><p>Approve the exact version and scope tested. Re-run preflight after permission, endpoint, schema, vendor, data-class, or workflow changes—and on a scheduled review date.</p><span class="evidence">Evidence: acceptance owner, date, version, exceptions, next review.</span></span></label>
 </div></section>
 </div>
+
+<section class="decision" aria-labelledby="webhook-multiline-alert-pilot">
+  <h2 id="webhook-multiline-alert-pilot">Test alert text with quotes and line breaks before enabling ticket routing</h2>
+  <p><a href="https://rmm.datto.com/help/en/Content/0HOME/ReleaseNotes/2026/ReleaseNotesDattoRMMv15.3.0.htm">Datto RMM 15.3.0</a> documents a fix for global webhook payloads that failed to send when alert text contained line breaks or unescaped quotation marks. Add both cases to an approved test route so you can verify the message arrives and the downstream ticket preserves the text.</p>
+  <ol>
+    <li>Send one synthetic alert with a short, single-line description to a test queue. Record its alert ID, the receiver’s delivery record and the resulting ticket ID.</li>
+    <li>Send a second alert through the same route with a fresh alert ID. Include quotation marks and a separate second line in the description. Verify that the receiver accepts the event and the ticket displays both lines under the intended customer and queue.</li>
+    <li>If the first succeeds and the second fails, record where the event stopped and verify the installed release and payload format before changing routing. If the receiver returned HTTP 204, <a href="rmm-alert-not-creating-ticket-troubleshooting-checklist.html#datto-rmm-webhook-204-ticket-check">trace the ticket before replaying</a>.</li>
+  </ol>
+</section>
 
 <section class="decision" aria-labelledby="server-group-membership-pilot">
   <h2 id="server-group-membership-pilot">Test whether an RMM server group stays accurate</h2>

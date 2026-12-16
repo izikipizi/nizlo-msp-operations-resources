@@ -6,11 +6,36 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T07:04:34Z</updated>
+  <updated>2026-12-16T07:15:53Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Set up your first read-only RMM device request</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=first_device_read_setup#first-device-read-setup" />
+    <link rel="related" title="Verify public and protected API results separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_and_protected_checks#api-catalog-public-read" />
+    <link rel="related" title="Rehearse inventory pagination in Node-RED" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=node_red#node-red-device-response-preflight" />
+    <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
+    <link rel="related" title="Test an open-alert report against customer inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
+    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
+    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
+    <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
+    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
+    <link rel="related" title="Check workspace and technician prices in the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog#public-plan-catalog-price-check" />
+    <link rel="related" title="Resume an inventory read after HTTP 429" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=rate_limit_checkpoint#http-429-inventory-checkpoint" />
+    <link rel="related" title="Test alert text with quotes and line breaks" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=webhook_multiline_alert#webhook-multiline-alert-pilot" />
+    <updated>2026-12-16T07:15:53Z</updated>
+    <category term="integration" />
+    <category term="security" />
+    <category term="checklist" />
+    <summary>Import a credential-free Node-RED sample and check whether two returned rows represent all three reported device matches before wiring a live inventory request.</summary>
+    <link rel="related" title="Check API response and browser access separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=api_directory_browser_access#api-directory-browser-vs-server" />
+  </entry>
   <entry>
     <title>RMM alert not creating a ticket: 24-step troubleshooting checklist</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-alert-not-creating-ticket-troubleshooting-checklist.html</id>
@@ -1222,30 +1247,6 @@
     <summary>Monatskosten für zwei Techniker und acht Windows-Geräte vergleichen. Die getrennte RMM-Testphase und die Kosten für Backup prüfen.</summary>
   </entry>
 
-  <entry>
-    <title>Set up your first read-only RMM device request</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=first_device_read_setup#first-device-read-setup" />
-    <link rel="related" title="Verify public and protected API results separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_and_protected_checks#api-catalog-public-read" />
-    <link rel="related" title="Rehearse inventory pagination in Node-RED" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=node_red#node-red-device-response-preflight" />
-    <link rel="related" title="Test that an RMM server group stays accurate" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_server_group_pilot#server-group-membership-pilot" />
-    <link rel="related" title="Test an open-alert report against customer inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_customer_alert_coverage&amp;utm_content=worked_example#customer-alert-coverage" />
-    <link rel="related" title="Test client mapping before syncing RMM inventory" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_client_inventory_mapping&amp;utm_content=synthetic_test#read-only-customer-mapping" />
-    <link rel="related" title="Verify RMM device access in PowerShell" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_powershell#powershell-first-read" />
-    <link rel="related" title="Run a read-only RMM inventory pilot in Rewst" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rewst_read_only_pilot#rewst-first-inventory-read" />
-    <link rel="related" title="Synthetic client inventory test data" type="application/json" href="https://izikipizi.github.io/nizlo-msp-operations-resources/data/rmm-client-inventory-mapping-fixture.json" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_stale_device_preflight#stale-device-inventory" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html#checklist" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-api-integration-preflight-checklist.csv" />
-    <link rel="related" title="Check workspace and technician prices in the public plan catalog" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=public_plan_catalog#public-plan-catalog-price-check" />
-    <link rel="related" title="Resume an inventory read after HTTP 429" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_api_preflight&amp;utm_content=rate_limit_checkpoint#http-429-inventory-checkpoint" />
-    <updated>2026-12-14T09:06:09Z</updated>
-    <category term="integration" />
-    <category term="security" />
-    <category term="checklist" />
-    <summary>Import a credential-free Node-RED sample and check whether two returned rows represent all three reported device matches before wiring a live inventory request.</summary>
-    <link rel="related" title="Check API response and browser access separately" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=api_directory_browser_access#api-directory-browser-vs-server" />
-  </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
