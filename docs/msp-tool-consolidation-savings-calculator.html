@@ -16,7 +16,7 @@
   "description":"A browser-only calculator for modeling recurring MSP software consolidation savings, transition costs, first-year value, 36-month value, and payback.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript","isAccessibleForFree":true,
-  "dateModified":"2026-12-09","inLanguage":"en","creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
+  "dateModified":"2026-12-16T00:57:21Z","inLanguage":"en","creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Current stack cost","Proposed stack cost","Retained tools","Administrative labor","Subscription overlap","Migration labor","Implementation fees","Payback period","First-year net savings","36-month net savings","CSV export"]
 }</script>
 <script type="application/ld+json">{
@@ -82,6 +82,12 @@
     <p>If a pilot shows the same recurring work dropping from 2.5 to 1 hour a month at a loaded rate of $60 per hour, enter those verified hours on the current and proposed sides. The $90 in modeled labor capacity offsets the $60 increase, leaving $30 per month before migration and overlap costs.</p>
     <p>If all $300 of existing licenses stay in the proposed stack, they add $0 in temporary license charges. Enter an overlap charge only for an extra bill you will pay during the transition. For example, an old $120 monthly license that stays active for two months after its replacement starts adds $240.</p>
   </aside>
+  <aside class="notice" aria-labelledby="keep-patch-tool-cost">
+    <h2 id="keep-patch-tool-cost">Calculate payback when the patch tool stays</h2>
+    <p>In this example, the old RMM costs $120 per month, the new RMM costs $90, and a separate $35 patch subscription remains in both stacks. Each takes one hour of monthly administration at $60 per hour. The current total is <strong>$215 per month</strong> and the proposed total is <strong>$185 per month</strong>.</p>
+    <p>Two months of the old $120 license plus one hour of migration labor cost $300. At $30 in monthly savings, payback takes <strong>10 months</strong>. The patch subscription is already included in both monthly totals and adds nothing to the overlap charge. <a data-trial-campaign href="?example=keep-patch-tool#consolidation-result">Load the editable example</a>.</p>
+    <p>Confirm who owns installs and restarts using the <a data-trial-campaign href="rmm-migration-workbook-template.html#retain-separate-patch-tool">two-device migration test</a>. If Nizlo is on your shortlist, <a data-trial-campaign href="rmm-trial-go-no-go-decision-checklist.html?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=retained_stack_cost&amp;utm_content=keep_patch_tool#before-starting-rmm-trial">check pilot readiness before starting a trial</a>.</p>
+  </aside>
   <section class="related"><h2>Continue the evaluation with evidence</h2><div class="related-grid">
     <p><a href="rmm-ticketing-stack-cost-calculator.html">Compare two complete stacks</a><br />Normalize endpoint, technician, ticketing, add-on, labor, and implementation costs.</p>
     <p><a href="rmm-migration-cost-calculator.html">Model migration ROI</a><br />Expand the switching model with recurring savings and multi-year value.</p>
@@ -91,7 +97,7 @@
     <p><a href="rmm-vendor-due-diligence-evidence-register.html">Review vendor evidence</a><br />Record claims, source evidence, findings, risks, remediation, and decisions.</p>
   </div></section>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 9, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 16, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://github.com/izikipizi/nizlo-msp-operations-resources">Source</a></span></footer>
 <script>
 const ids=["currentRmm","currentPsa","currentRemote","currentAutomation","currentOther","currentHours","proposedPlatform","retainedTools","proposedAddons","proposedHours","laborRate","overlapMonths","migrationHours","externalFees"];
 const el=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
@@ -132,6 +138,17 @@ function csv(){const rows=[["Metric","Value"],["Current recurring software month
 const examples = new Map([
   ["retained-tools", { currentRmm: 600, proposedPlatform: 430, retainedTools: 200 }],
   ["add-to-existing-stack", { currentOther: 300, proposedPlatform: 60, retainedTools: 300, laborRate: 60 }],
+  ["keep-patch-tool", {
+    currentRmm: 120,
+    currentOther: 35,
+    currentHours: 1,
+    proposedPlatform: 90,
+    retainedTools: 35,
+    proposedHours: 1,
+    laborRate: 60,
+    overlapMonths: 2,
+    migrationHours: 1
+  }],
 ]);
 const example = examples.get(new URLSearchParams(window.location.search).get("example"));
 if (example) {

@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T00:52:17Z</updated>
+  <updated>2026-12-16T00:57:21Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>MSP tool consolidation savings calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html?example=keep-patch-tool&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=retained_stack_cost&amp;utm_content=keep_patch_tool#consolidation-result" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html#retained-tools-example" />
+    <updated>2026-12-16T00:57:21Z</updated>
+    <category term="pricing" />
+    <category term="consolidation" />
+    <category term="calculator" />
+    <link rel="related" title="Model adding RMM alongside existing tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html?example=add-to-existing-stack&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=retained_stack_cost&amp;utm_content=add_rmm#consolidation-result" />
+    <summary>Compare a current MSP software stack with a proposed consolidated platform while preserving retained tools, administrative labor, subscription overlap, migration labor, implementation fees, payback, and first-year and 36-month net savings. The retained patch-tool preset counts its recurring subscription separately from temporary overlap on the old RMM.</summary>
+  </entry>
   <entry>
     <title>RMM migration plan template and checklist workbook</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html</id>
@@ -30,7 +42,7 @@
     <link rel="related" title="Export N-sight RMM devices and checks before switching" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=n_sight_migration&amp;utm_content=inventory_and_checks#n-sight-inventory-and-monitoring-checks" />
     <link rel="related" title="Verify Datto RMM metrics after a device changes sites" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_datto_migration&amp;utm_content=site_move_metric_evidence#datto-site-move-metric-evidence" />
     <link rel="related" title="Reconcile the Datto RMM device list export" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-migration-workbook-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=datto_migration_inventory&amp;utm_content=device_list_export#datto-device-list-export-reconciliation" />
-    <updated>2026-12-16T00:52:17Z</updated>
+    <updated>2026-12-16T00:57:21Z</updated>
     <category term="migration" />
     <category term="change-management" />
     <summary>Reconcile a Datto RMM device inventory that exceeds the CSV export cap. The worked example shows how one duplicate device ID can hide a missing record even when the batch totals match. Use the workbook to record the filters, reconcile IDs, and choose a small first migration wave.</summary>
@@ -1277,18 +1289,6 @@
     <category term="renewal" />
     <category term="vendor-management" />
     <summary>Compare a higher RMM renewal rate, a negotiated counteroffer, and a replacement with migration labor and overlapping invoices.</summary>
-  </entry>
-  <entry>
-    <title>MSP tool consolidation savings calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html#retained-tools-example" />
-    <updated>2026-12-09T14:19:16Z</updated>
-    <category term="pricing" />
-    <category term="consolidation" />
-    <category term="calculator" />
-    <link rel="related" title="Model adding RMM alongside existing tools" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-tool-consolidation-savings-calculator.html?example=add-to-existing-stack&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=retained_stack_cost&amp;utm_content=add_rmm#consolidation-result" />
-    <summary>Compare a current MSP software stack with a proposed consolidated platform while preserving retained tools, administrative labor, subscription overlap, migration labor, implementation fees, payback, and first-year and 36-month net savings. A second interactive example shows the cost of adding RMM while keeping all current subscriptions.</summary>
   </entry>
   <entry>
     <title>Three first-device decisions for a Windows RMM pilot</title>
