@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T08:45:38Z",
+        "dateModified":"2026-12-16T08:47:42Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -325,6 +325,7 @@
         <h2 id="app-pilot">Prove an update for one third-party app</h2>
         <p>Pick a representative app your team is responsible for updating. On one authorized test endpoint, record the installed version, the approved target version, and the source for the update. Before scheduling a trial, <a href="#third-party-app-coverage-questions">ask the vendor which plan covers that exact app</a>. Then verify which tool identifies the outdated version and which tool installs the approved update.</p>
         <p>After the test install, check that the running app reports the target version and that the user's essential workflow still works. Record any restart, failure, or stalled update separately. If the pilot only proves inventory, keep the app assigned to your existing patch tool with a named owner. See <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=rmm_patch_management&amp;utm_content=third_party_app_pilot">Nizlo's Windows Update scope and pilot checks</a> for an example of how a vendor documents that boundary.</p>
+        <p>Evaluating a staged Windows Update rollout on the same visit? <a href="#patch-pilot-membership-check">Compare the approved device list with the pilot group before dispatch</a>, then check the per-device result and restart evidence before expanding.</p>
         <h3 id="app-patch-evidence-example">Count a third-party update only after checking the running version</h3>
         <p>A catalog match tells you that a package is listed. For the app you need, record the supported update channel and architecture, then collect separate evidence of detection, installation and the running version on an authorized pilot device.</p>
         <p>For example, target the same app update on 12 pilot devices. Eight run the approved version and pass the smoke test. Two have an install receipt and still need an app restart before you can check the running version. One installation failed and one device is offline. Report <strong>8 of 12 verified updates</strong> and keep the four open outcomes separate. Assign an owner and a next check to each, then use the <a data-trial-campaign href="windows-patch-failure-triage-checklist.html#patch-coverage-example">fleet coverage example</a> when reporting the broader rollout.</p>

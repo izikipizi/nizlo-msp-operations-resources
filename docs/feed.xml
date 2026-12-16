@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T08:45:38Z</updated>
+  <updated>2026-12-16T08:47:42Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -32,7 +32,7 @@
     <link rel="related" title="Price the deployment tool your third-party patch pilot still needs" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html?example=first-year-quote-retained-deployment-50#calculator-form" />
     <link rel="related" title="Check which app copy a user actually launches" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=third_party_patch_question&amp;utm_content=app_install_scope_pilot#app-install-scope-pilot" />
     <link rel="related" title="Check patch pilot membership before dispatch" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_policy_review&amp;utm_content=pilot_membership_check#patch-pilot-membership-check" />
-    <updated>2026-12-16T08:45:38Z</updated>
+    <updated>2026-12-16T08:47:42Z</updated>
     <category term="patch-management" />
     <category term="policy" />
     <category term="checklist" />
