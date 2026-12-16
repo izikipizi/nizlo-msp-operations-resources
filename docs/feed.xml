@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T16:01:28Z</updated>
+  <updated>2026-12-16T16:04:32Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>30 RMM vendor demo questions checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html" />
+    <link rel="related" title="Test RMM vendor support before you buy" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=trial_vendor_support#trial-vendor-support-test" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-demo-questions-checklist.csv" />
+    <link rel="related" title="Turn an RMM demo into a first-day trial plan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=carry_demo_into_trial#carry-demo-into-trial" />
+    <updated>2026-12-16T16:04:32Z</updated>
+    <category term="selection" /><category term="evaluation" /><category term="template" />
+    <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
+    <link rel="related" title="Choose a demo checklist, agenda or sample workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=demo_next_steps#demo-next-steps" />
+  </entry>
   <entry>
     <title>Windows patch maintenance window calculator</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
@@ -1378,17 +1390,6 @@
 
 
 
-  <entry>
-    <title>30 RMM vendor demo questions checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html" />
-    <link rel="related" title="Test RMM vendor support before you buy" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=trial_vendor_support#trial-vendor-support-test" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-demo-questions-checklist.csv" />
-    <link rel="related" title="Turn an RMM demo into a first-day trial plan" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=carry_demo_into_trial#carry-demo-into-trial" />
-    <updated>2026-12-13T13:45:46Z</updated>
-    <category term="selection" /><category term="evaluation" /><category term="template" />
-    <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
-  </entry>
   <entry>
     <title>Easy RMM setup and technician training plan</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-technician-onboarding-training-plan.html</id>
