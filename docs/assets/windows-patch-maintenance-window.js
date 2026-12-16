@@ -215,8 +215,14 @@ const intuneKioskPilot = {
   failure: 10, retry: 15, reserve: 10,
 };
 
+const intuneKioskLateStart = { ...intuneKioskPilot, elapsed: 50 };
+
 document.getElementById("load-intune-kiosk-pilot").addEventListener("click", () => {
   loadExample(intuneKioskPilot);
+});
+
+document.getElementById("load-intune-kiosk-late-start").addEventListener("click", () => {
+  loadExample(intuneKioskLateStart);
 });
 
 const lastWave = {
@@ -254,5 +260,7 @@ document.getElementById("load-client-patch-window").addEventListener("click", ()
 });
 if (window.location.hash === "#intune-kiosk-pilot") {
   setExampleInputs(intuneKioskPilot);
+} else if (window.location.hash === "#intune-kiosk-start-delay") {
+  setExampleInputs(intuneKioskLateStart);
 }
 update();

@@ -6,11 +6,28 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T16:12:20Z</updated>
+  <updated>2026-12-16T16:37:56Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch maintenance window calculator</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html" />
+    <link rel="related" title="Plan a Windows patch window across the German spring clock change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=sommerzeit#wartungsfenster-sommerzeit" />
+    <link rel="related" title="Windows-Wartungsfenster in der doppelten Stunde berechnen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=herbst_zeitumstellung#wartungsfenster-winterzeit" />
+    <updated>2026-12-16T16:37:56Z</updated>
+    <link rel="related" title="Eingabefelder zur letzten Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=eingabefelder#eingabefelder-updatewelle" />
+    <category term="patching" /><category term="maintenance-window" /><category term="calculator" />
+    <link rel="related" title="Open the preloaded Intune kiosk patch window example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window#intune-kiosk-pilot" />
+    <link rel="related" title="Size a 45-minute client patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=client_patch_window#client-45-minute-window" />
+    <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
+    <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
+    <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
+    <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
+    <link rel="related" title="Recheck window fit after a late kiosk start" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window&amp;utm_content=start_delay#intune-kiosk-start-delay" />
+  </entry>
   <entry>
     <title>Where did first-device setup stop?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html</id>
@@ -71,23 +88,6 @@
     <category term="selection" /><category term="evaluation" /><category term="template" />
     <summary>Time a real trial support question from opening to a useful reply and verified resolution, then ask which escalation route is included in the paid plan.</summary>
     <link rel="related" title="Choose a demo checklist, agenda or sample workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-demo-questions-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_demo_questions&amp;utm_content=demo_next_steps#demo-next-steps" />
-  </entry>
-  <entry>
-    <title>Windows patch maintenance window calculator</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html" />
-    <link rel="related" title="Plan a Windows patch window across the German spring clock change" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=sommerzeit#wartungsfenster-sommerzeit" />
-    <link rel="related" title="Windows-Wartungsfenster in der doppelten Stunde berechnen" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=herbst_zeitumstellung#wartungsfenster-winterzeit" />
-    <updated>2026-12-16T16:01:28Z</updated>
-    <link rel="related" title="Eingabefelder zur letzten Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung&amp;utm_content=eingabefelder#eingabefelder-updatewelle" />
-    <category term="patching" /><category term="maintenance-window" /><category term="calculator" />
-    <link rel="related" title="Open the preloaded Intune kiosk patch window example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window#intune-kiosk-pilot" />
-    <link rel="related" title="Size a 45-minute client patch window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=client_patch_window#client-45-minute-window" />
-    <link rel="related" title="Exemple en français pour la dernière vague Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_window_fr#heure-limite-maintenance-windows" />
-    <link rel="related" title="Use the blank German update-wave handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_maintenance&amp;utm_content=blank_german_handoff#vorlage-updatewelle-uebergabe" />
-    <summary>Copy a blank German handoff for a deferred patch wave. Compare ten workstations with a five-device priority wave in a 45-minute window. The calculator also includes the ten-kiosk Intune example. Includes a French example for calculating the latest start for a patch wave.</summary>
-    <link rel="related" title="Windows-Neustartgrenze für die letzte Updatewelle" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_automatisierung#windows-neustartgrenze-updatewelle" />
-    <link rel="related" title="Recheck window fit after a late kiosk start" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-maintenance-window-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=intune_kiosk_window&amp;utm_content=start_delay#intune-kiosk-start-delay" />
   </entry>
   <entry>
     <title>Endpoint inventory template and CMDB spreadsheet</title>
