@@ -6,11 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T17:17:03Z</updated>
+  <updated>2026-12-16T17:20:41Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>First-year RMM costs for 500 endpoints with a retained PSA</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html#first-year-cost-with-retained-psa</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_quote_comparison&amp;utm_content=first_year_retained_psa#first-year-cost-with-retained-psa" />
+    <link rel="related" title="Official Nizlo RMM and technician pricing" href="https://nizlo.com/pricing" />
+    <updated>2026-12-16T17:20:41Z</updated>
+    <category term="RMM pricing" />
+    <summary>A worked quote for three technicians separates the annual RMM invoice, the retained PSA and one-time migration costs. Replace the example costs with your invoices and compare when each payment is due.</summary>
+  </entry>
   <entry>
     <title>Compare RMM costs for 300 endpoints and three technicians</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-comparison-worksheet.html</id>
