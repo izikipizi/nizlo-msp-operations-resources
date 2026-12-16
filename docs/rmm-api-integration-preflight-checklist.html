@@ -19,7 +19,7 @@
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-api-integration-preflight-checklist.html",
   "author":{"@type":"Person","name":"Kip Ecklund"},
   "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
-  "datePublished":"2026-11-04","dateModified":"2026-12-16T07:15:53Z","inLanguage":"en","isAccessibleForFree":true,
+  "datePublished":"2026-11-04","dateModified":"2026-12-16T17:03:57Z","inLanguage":"en","isAccessibleForFree":true,
   "about":["RMM API integration checklist","RMM API preflight","MSP integration","API security","endpoint management automation"],
   "citation":["https://api-security.owasp.org/editions/2023/en/0x11-t10/","https://doi.org/10.6028/NIST.SP.800-228"]
 }</script>
@@ -64,6 +64,13 @@
       <tr><th scope="row"><code>GET /devices</code></th><td>HTTP 401 without a token.</td><td>Use an approved trial workspace and a scoped technician token for the <a href="#powershell-first-read">first device read</a>. An authentication error does not mean the workspace is empty.</td></tr>
     </tbody>
   </table>
+  <h3 id="verify-openapi-import-before-live-requests">Test an OpenAPI import before connecting a workspace</h3>
+  <p>An API directory can help you find a contract. Import the provider's current definition into a separate local mock project and leave the production URL and credentials out of the mock environment. If you use API Dev Studio, its <a href="https://docs.apidevstudio.com/en/latest/features/openapi/">OpenAPI import guide</a> explains how its preview reports endpoints and unsupported features.</p>
+  <ol>
+    <li><strong>Compare the imported operations.</strong> The <a href="https://nizlo.com/openapi.json">Nizlo read contract</a> currently lists nine GET operations. Its route paths are relative to the <code>/api/v1</code> server URL. Check what your importer did with that prefix, and use the operation-level security rules to separate the public plan catalog from workspace data.</li>
+    <li><strong>Exercise two different outcomes.</strong> Configure a fictional empty inventory response with HTTP 200 and <code>items: []</code>. Then configure HTTP 401 on the same mock device route. The first should produce a successful empty report. The second should raise an authentication error and leave the last successful report intact.</li>
+    <li><strong>Record live acceptance separately.</strong> Repeat the <a href="#api-catalog-public-read">public and protected checks</a> against the documented server without a token. Use the <a href="#first-device-read-setup">first-device read steps</a> in an authorized test workspace when you need to prove a scoped token can read actual inventory.</li>
+  </ol>
   <h3 id="api-directory-browser-vs-server">Check the API response and browser access separately</h3>
   <p>An API directory’s browser sandbox can report a cross-origin error even when a public endpoint is reachable. Open the <a href="https://app.nizlo.com/api/v1/billing/plans">public plan catalog</a> directly, then record the HTTP result for a request from the sandbox’s origin. A browser script needs a matching <code>Access-Control-Allow-Origin</code> header to read a cross-origin response. See the <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS">MDN explanation of CORS</a>.</p>
   <p><strong>December 9 example.</strong> Nizlo’s public <code>GET /billing/plans</code> returned HTTP 200, including when the request specified the DevZar origin. That response had no <code>Access-Control-Allow-Origin</code> header. Record the public read and browser access as separate results. For workspace automation, use the <a href="https://nizlo.com/rmm-api">Nizlo API documentation</a> and an approved server-side integration that keeps the scoped technician token private.</p>
@@ -271,5 +278,5 @@ try {
 <aside class="disclosure"><strong>ManageEngine Endpoint Central MSP API scenario:</strong> use the <a href="https://nizlo.com/compare/manageengine-endpoint-central-msp-alternative?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=manageengine_endpoint_central_msp_alternative&amp;utm_content=api_integration_preflight">Endpoint Central MSP alternative comparison</a> to identify API, edition, deployment, tenant-boundary, authentication, permission, support, and pilot claims that need controlled integration tests and dated evidence.</aside>
 <aside class="disclosure"><strong>Relationship disclosure:</strong> Nizlo, a Windows-first RMM and IT-management platform, maintains this vendor-neutral checklist. It can be used to assess Nizlo or any other RMM API. It is an operational starting point, not a security certification, penetration test, legal opinion, or guarantee.</aside>
 </main>
-<footer class="wrap"><span>Maintained by Nizlo · Updated December 14, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
+<footer class="wrap"><span>Maintained by Nizlo · Updated December 16, 2026</span><span><a href="./">Resource library</a> · <a href="citation.html">Citation</a> · <a href="https://nizlo.com/rmm-api?utm_source=github_pages&amp;utm_medium=resource_footer&amp;utm_campaign=rmm_api_preflight">Nizlo RMM API</a></span></footer>
 <script src="assets/trial-campaign.js" defer></script></body></html>
