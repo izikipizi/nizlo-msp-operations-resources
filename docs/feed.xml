@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T10:03:48Z</updated>
+  <updated>2026-12-16T10:12:38Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM checkout and billing readiness checklist</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=yearly_first_invoice#yearly-first-invoice" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-checkout-billing-readiness-checklist.csv" />
+    <link rel="related" title="Check the 48-hour cutoff for trial-end billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=trial_billing_cutoff#trial-billing-cutoff-example" />
+    <link rel="related" title="Resume checkout when the approved plan or technician count changed" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=checkout_plan_changed#checkout-plan-changed" />
+    <link rel="related" title="Check an older discount before approving checkout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=verify_retired_offer#verify-retired-offer-before-checkout" />
+    <updated>2026-12-16T10:12:38Z</updated>
+    <category term="RMM checkout" /><category term="RMM billing" /><category term="trial conversion" />
+    <summary>A 48-hour cutoff can change the available checkout option on the same calendar day. Use the fictional example to check the time remaining, the amount due today and the first charge date. The worksheet also compares monthly and annual billing.</summary>
+  </entry>
   <entry>
     <title>Precios de Nizlo RMM y prueba de 14 días</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
@@ -1192,17 +1204,6 @@
     <category term="operations" />
     <category term="template" />
     <summary>Download a vendor-neutral fifteen-field CSV for recording endpoint, access, patching, security, monitoring, and service exceptions from request through approval, review, expiry, and closure.</summary>
-  </entry>
-  <entry>
-    <title>RMM checkout and billing readiness checklist</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=yearly_first_invoice#yearly-first-invoice" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-checkout-billing-readiness-checklist.csv" />
-    <link rel="related" title="Check the 48-hour cutoff for trial-end billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=trial_billing_cutoff#trial-billing-cutoff-example" />
-    <link rel="related" title="Resume checkout when the approved plan or technician count changed" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-checkout-billing-readiness-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_checkout_readiness&amp;utm_content=checkout_plan_changed#checkout-plan-changed" />
-    <updated>2026-12-15T05:29:03Z</updated>
-    <category term="RMM checkout" /><category term="RMM billing" /><category term="trial conversion" />
-    <summary>A 48-hour cutoff can change the available checkout option on the same calendar day. Use the fictional example to check the time remaining, the amount due today and the first charge date. The worksheet also compares monthly and annual billing.</summary>
   </entry>
   <entry>
     <title>MSP client offboarding checklist and evidence register</title>
