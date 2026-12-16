@@ -53,7 +53,7 @@
         "headline":"RMM Remote Access Session Authorization Checklist",
         "description":"A vendor-neutral 24-control checklist for authorizing, conducting, auditing, revoking, and reviewing RMM remote-access sessions.",
         "datePublished":"2026-11-04",
-        "dateModified":"2026-12-14T22:57:40Z",
+        "dateModified":"2026-12-16T09:34:33Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-remote-access-session-authorization-checklist.html",
@@ -156,6 +156,12 @@
         <p>Nizlo’s <a data-trial-campaign href="https://nizlo.com/downloads?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=mac_to_windows_support_pilot&amp;utm_content=technician_downloads">technician downloads page</a> documents its Windows technician viewer and the companion included with the Mac agent. Use the approved pilot to check whether the available workflow fits your help desk.</p>
       </section>
 
+      <section class="use" aria-labelledby="one-time-support-vs-enrollment">
+        <h2 id="one-time-support-vs-enrollment">Can a help-desk technician support a PC without enrolling it?</h2>
+        <p>Price one-time support for unmanaged PCs separately from recurring access to managed endpoints. <a href="https://www.ninjaone.com/docs/remote-and-quick-connect/quick-connect/quick-connect-remote-access/">NinjaOne documents Quick Connect for one-time support</a> and requires device-creation permission to deploy its persistent agent. <a href="https://www.manageengine.com/desktop-management-msp/remote-desktop-sharing.html">ManageEngine documents browser-based remote control through the Endpoint Central MSP agent</a>. Ask which one-time workflow, if any, each written quote includes.</p>
+        <p>Use a spare device you own and a help-desk test account approved for attended support only. Have the test user accept a session, close it, and verify that no new managed device was created. In the admin view, confirm the technician lacks enrollment permission. Record the session and enrollment results separately in the <a href="#remote-support-ticket-template">session record</a>. If you need both workflows, scope a separate enrollment pilot with the person authorized to approve it.</p>
+        <p>Use the <a href="https://nizlo.com/compare/ninjaone-vs-manageengine?utm_source=github_pages&amp;utm_medium=authority_bridge&amp;utm_campaign=ninjaone_vs_manageengine&amp;utm_content=one_time_support_scope">NinjaOne vs ManageEngine comparison</a> to carry that distinction into the same written quote.</p>
+      </section>
       <section class="use"><h2>Minimum session record</h2><p>A defensible record identifies the actor, approver, customer, endpoint, reason, ticket, access mode, start and end time, material actions, file transfers, outcome, evidence reference, and any exception or follow-up owner. A tool showing only “connected” and “disconnected” is not enough to prove authorization or explain what happened.</p></section>
       <section class="use" aria-labelledby="remote-support-ticket-template">
         <h2 id="remote-support-ticket-template">Remote support session ticket template</h2>
