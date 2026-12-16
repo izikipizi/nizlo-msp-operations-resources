@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T19:23:08Z",
+        "dateModified":"2026-12-16T20:49:34Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -324,6 +324,14 @@
         </ol>
         <p><strong>Example decision.</strong> One in-scope server installed the approved KB and passed its product health check. The other still requires a restart. The out-of-scope server received no job. Record one verified and one pending out of the two targeted servers, then hold expansion until the second health check passes.</p>
         <p>If Configuration Manager is already licensed, run the same pilot there before comparing additional tools. Microsoft documents how <a href="https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/configure-role-based-administration">roles, security scopes and collections</a> combine and how <a href="https://learn.microsoft.com/en-us/mem/configmgr/core/clients/manage/collections/use-maintenance-windows">overlapping maintenance windows</a> can extend the effective window.</p>
+        <h3 id="withdrawn-patch-approval">Check queued patches after approval is withdrawn</h3>
+        <p>During the delegated-server pilot, queue an approved test update for a lab server that is offline. Before that server reconnects, have the change owner withdraw approval for that update in the change record. While the original maintenance window is still open, let the lab server reconnect and check what happens to the existing queue entry.</p>
+        <ol>
+          <li>Record the withdrawal time, owner, update identifier, server scope and original job ID. Cancel or pause the queued job through the vendor's supported controls if those controls are required to enforce the withdrawal.</li>
+          <li>Record the first fresh heartbeat, then check the job history and endpoint evidence. The pilot passes when the withdrawn job cannot start or trigger a restart and the audit record shows how it was stopped. A queue label alone is insufficient if the endpoint shows work began.</li>
+          <li>Keep the server in the patch report. If the update still applies, record it as unverified and assign a decision owner. A new approval needs a fresh job and a clear link to the original cancelled attempt.</li>
+        </ol>
+        <p><strong>Worked example.</strong> The change window runs from 21:00 to 22:00 UTC. The owner withdraws approval at 21:20. The server reconnects at 21:25. At 21:40, job history and the fresh scan show the update never ran. Record the job as stopped and the device as still awaiting a decision. The open window alone gives no authority to run the withdrawn update. Keep the row visible in the <a href="rmm-patch-compliance-calculator.html#patch-report-verification-queue">post-patch verification queue</a>.</p>
       </section>
       <section class="use" aria-labelledby="windows-build-revision-five-digits">
         <h2 id="windows-build-revision-five-digits">Check that patch reports accept five-digit Windows build revisions</h2>
