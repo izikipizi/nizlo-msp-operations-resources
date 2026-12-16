@@ -6,11 +6,25 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T09:27:12Z</updated>
+  <updated>2026-12-16T09:30:05Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Precios de Nizlo RMM y prueba de 14 días</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=primer_cliente_11_dispositivos#presupuesto-primer-cliente" />
+    <link rel="related" title="Consultar los precios de Core y Scale" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
+    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
+    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
+    <link rel="related" title="Calcular el presupuesto en pesos mexicanos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html#presupuesto-en-pesos-mexicanos" />
+    <updated>2026-12-16T09:30:05Z</updated>
+    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
+    <summary>Compara el costo de tu primer cliente con 10, 11 o 35 dispositivos. Revisa los precios en USD y el límite de 10 dispositivos durante la prueba de Nizlo.</summary>
+    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
+    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
+  </entry>
   <entry>
     <title>What Business Premium replaces for remote help and app updates</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html</id>
@@ -1044,19 +1058,6 @@
     <category term="alert-tuning" />
     <category term="alert-fatigue" />
     <summary>In an illustrative 50-incident pilot, count the seven cases that recur alongside the 25 handled directly. Compare 32 technician-handled incidents against the original 50, and check that the fallback still reaches a named owner.</summary>
-  </entry>
-  <entry>
-    <title>Precios de Nizlo RMM y prueba de 14 días</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=primer_cliente_11_dispositivos#presupuesto-primer-cliente" />
-    <link rel="related" title="Consultar los precios de Core y Scale" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es#precio-por-plan" />
-    <link rel="related" title="Recuperar el enlace de verificación" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=verificacion#verificar-correo" />
-    <link rel="related" title="Comparar el pago mensual y anual" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=facturacion_anual#facturacion-anual" />
-    <updated>2026-12-15T13:20:00Z</updated>
-    <link rel="related" title="Calcular el presupuesto según el número de técnicos" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es_calculadora&amp;utm_content=presupuesto_tecnicos#presupuesto-tecnicos" />
-    <summary>Compara el costo de tu primer cliente con 10, 11 o 35 dispositivos. Revisa los precios en USD y el límite de 10 dispositivos durante la prueba de Nizlo.</summary>
-    <link rel="related" title="Elegir el equipo de prueba" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=seleccion_de_equipo#equipo-de-prueba" />
-    <link rel="related" title="Retomar la instalación en Windows" href="https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=nizlo_precio_es&amp;utm_content=retomar_instalacion#retomar-instalacion" />
   </entry>
 
 
