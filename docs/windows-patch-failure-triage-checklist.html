@@ -64,7 +64,7 @@
         "headline":"Windows Patch Failure Triage Checklist for MSPs",
         "description":"A vendor-neutral 24-control checklist for scoping, diagnosing, remediating, validating, and closing failed Windows update work.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T14:08:21Z",
+        "dateModified":"2026-12-16T19:47:37Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html",
@@ -270,6 +270,13 @@
           <li><strong>Windows Server servicing.</strong> Microsoft lists KB5143580 for Windows Server 2025 standard servicing, KB5143588 for its Hotpatch channel and KB5143584 for Windows Server 2022. Check the release table for other Windows releases and for Windows 11 Hotpatch. <a href="https://learn.microsoft.com/en-us/windows/release-health/windows-message-center">Microsoft’s Windows release table</a></li>
         </ul>
         <p>For each affected host, record update coverage and an application check separately. Have the application owner repeat an approved normal workflow after deployment and any required restart, such as signing in and loading a page the test account is allowed to access. Record the time, owner and outcome alongside the installed update evidence. If Microsoft has not confirmed that the installed build contains the fix, keep coverage open even when the site loads.</p>
+        <h3 id="kb5143579-installed-build-check">Match KB5143579 to the installed Windows 11 build</h3>
+        <p>On one authorized Windows 11 26H2 test PC, Windows Update history recorded a successful KB5143579 installation and a separate local check reported OS build <strong>26300.10251</strong>. Both match <a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update">Microsoft’s December 10 release note</a>. The same KB maps to <strong>26200.10251</strong> on 25H2 and <strong>26100.10251</strong> on eligible 24H2 devices.</p>
+        <ol>
+          <li>In <strong>Settings → Windows Update → Update history</strong>, find the exact security update and installation date. A recorded success describes that attempt.</li>
+          <li>Run <code>winver</code> to read the Windows version and full OS build. Compare both with the release notes for the device’s servicing channel. If the build differs, check whether Microsoft lists a later applicable cumulative update before calling the earlier package missing.</li>
+          <li>Record the update evidence and the separate application check. The example establishes the installed December 10 build. The December 11 follow-up has its own build and Bluetooth calling test. <a href="#december-2026-bluetooth-calling">Verify the follow-up separately</a>.</li>
+        </ol>
         <p><strong>Fictional handoff.</strong> Both Server 2025 hosts show the applicable update on their respective channels. One passes its application check. The other is awaiting a test account. Report two hosts with verified update coverage and one with confirmed application health. Give the untested host an owner and a retest time in the <a href="msp-cve-remediation-evidence-register.html">remediation evidence register</a>.</p>
       </section>
       <section class="use" aria-labelledby="windows-11-kb5144098-hotpatch-check">

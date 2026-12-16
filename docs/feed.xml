@@ -6,11 +6,19 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T19:23:08Z</updated>
+  <updated>2026-12-16T19:47:37Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify Windows 11 KB5143579 against the installed build</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#kb5143579-installed-build-check</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=windows_patch_triage&amp;utm_content=kb5143579_installed_build#kb5143579-installed-build-check" />
+    <updated>2026-12-16T19:47:37Z</updated>
+    <category term="patching" /><category term="Windows" />
+    <summary>Match the exact update history record to Microsoft’s build for 24H2, 25H2 or 26H2 and verify application recovery separately.</summary>
+  </entry>
   <entry>
     <title>Approve and verify the first Windows patch in a Nizlo trial</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#nizlo-trial-first-patch</id>
