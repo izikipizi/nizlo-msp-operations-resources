@@ -26,6 +26,9 @@
     ["rmm-pricing-dataset", "https://github.com/", datasetPublisher ?? "github", "rmm_pricing_dataset"],
     ["windows-patch-failure-triage", "https://github.com/unixorn/sysadmin-reading-list", "sysadmin_reading_list", "windows_patch_failure_triage"],
     ["rmm-vendor-due-diligence", "https://github.com/traztech-inc/awesome-soc2", "awesome_soc2", "rmm_vendor_due_diligence"],
+    // A GitHub origin alone cannot identify the referring repository.
+    ["windows-patch-failure-triage", "https://github.com/", "github", "windows_patch_failure_triage"],
+    ["rmm-vendor-due-diligence", "https://github.com/", "github", "rmm_vendor_due_diligence"],
   ].find(([name, origin]) => {
     const prefix = origin.endsWith("/") ? origin : origin + "/";
     return name === placement && (referrerPath === origin || referrerPath.startsWith(prefix));
