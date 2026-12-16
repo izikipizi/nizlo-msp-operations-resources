@@ -19,7 +19,7 @@
   "description":"A browser-only calculator that calculates comparable monthly, annual, first-year, contract, and per-endpoint costs in the selected quote currency, USD, EUR, GBP or INR.",
   "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-quote-normalization-calculator.html",
   "applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"JavaScript",
-  "isAccessibleForFree":true,"offers":{"@type":"Offer","price":0},"dateModified":"2026-12-16T12:54:59Z","inLanguage":"en",
+  "isAccessibleForFree":true,"offers":{"@type":"Offer","price":0},"dateModified":"2026-12-16T20:23:34Z","inLanguage":"en",
   "creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
   "featureList":["Base fee normalization","Endpoint overage calculation","Technician overage calculation","Monthly minimum handling","Add-on normalization","Contract discount","One-time fee allocation","Per-endpoint effective cost","USD, EUR, GBP and INR amount formatting","Comparison worksheet CSV export"]
 }</script>
@@ -75,6 +75,7 @@
     <p id="workspace-ownership-context" class="hint" hidden>These examples start with 40 devices and two named technicians. In the two-workspace estimate, Other required monthly fees includes the second workspace and its technician charges. Edit that fee separately if its quote changes. In the yearly example, the second workspace adds a $57.50 monthly equivalent. Yearly Core subscriptions are paid upfront. Use one worksheet row per subscription for purchase approval. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#customer-sites-vs-workspaces">Check the ownership and billing assumptions</a>.</p>
     <p id="intune-budget-context" class="hint" hidden>These examples model 50 devices, 40 Intune users and two RMM technicians. The full standalone case adds $320 per month for comparison, and the partial-coverage case adds $80 for ten users who still need Plan 1. Record the actual $3,840 or $960 annual Microsoft invoice in the worksheet. The already-licensed case shows incremental RMM spend. <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#intune-rmm-budget">Check the licensing assumptions</a>.</p>
     <p id="inr-example-context" class="hint" hidden>This example estimates two Core technicians at an illustrative ₹85 per USD. It uses ₹5,015 for the $59 base and ₹850 for the $10 extra technician. This is a budgeting example before taxes and fees. Nizlo bills in USD. <a data-trial-campaign href="citation.html#local-currency-rmm-listings">Check the original price and billing period</a>.</p>
+    <p id="xcellerate-cloud-context" class="hint" hidden>This Xcellerate Cloud example starts with ten included devices and €1.25 per additional device per month. Confirm current terms and add separate costs for any retained tools. <a href="public-rmm-pricing-dataset.html#xcellerate-rmm-cloud-self-hosted-cost">See the source and self-hosted comparison</a>.</p>
     <p id="fx-budget-context" class="hint" hidden>This example starts with an amount already in USD. The exchange rates in the <a data-trial-campaign href="rmm-quote-comparison-worksheet.html#eur-usd-rmm-quote-sensitivity">EUR-to-USD comparison</a> are illustrative. Replace the monthly figure with your converted quote on the same tax basis before adding fees.</p>
     <p id="netlock-cloud-context" class="hint" hidden>This EUR example uses NetLock’s Cloud Enterprise base fee for the first 1,000 devices. Change the endpoint count to model the charge for devices above 1,000. The yearly preset shows a monthly equivalent and the yearly amount. At 1,000 devices or fewer, check Cloud Professional. Above 25,000, request a quote. <a data-trial-campaign href="public-rmm-pricing-dataset.html#netlock-cloud-annual-billing">Check the rate, billing term and switch-offer assumptions</a>.</p>
     <h2>Enter one vendor quote</h2><p class="hint">Choose USD, EUR, GBP or INR and enter every quote in the same currency. The calculator formats amounts without converting them. Use zero where a charge does not apply, then download a row for the comparison worksheet.</p>
@@ -334,6 +335,11 @@ const breezeVolumeExamples = new Map([
   ["breeze-2499-devices", { ...fiftyDeviceExample, "endpoints": 2499, "endpoint-rate": 3, "term": 1 }],
   ["breeze-2500-devices", { ...fiftyDeviceExample, "endpoints": 2500, "endpoint-rate": 2.5, "term": 1 }],
 ]);
+const xcellerateCloud50 = { ...fiftyDeviceExample, "included-endpoints": 10, "endpoint-rate": 1.25, "term": 1 };
+const xcellerateCloudExamples = new Map([
+  ["xcellerate-cloud-50", xcellerateCloud50],
+  ["xcellerate-cloud-250", { ...xcellerateCloud50, "endpoints": 250 }],
+]);
 const denwenProfessionalExamples = new Map([
   ["denwen-professional-monthly", { ...fiftyDeviceExample, "endpoint-rate": 3.6, "term": 1 }],
   ["denwen-professional-yearly", { ...fiftyDeviceExample, "endpoint-rate": 34.8, "endpoint-rate-period": "year", "term": 12 }],
@@ -436,6 +442,7 @@ const examples = new Map([
   ...workspaceOwnershipExamples,
   ...intuneBudgetExamples,
   ...breezeVolumeExamples,
+  ...xcellerateCloudExamples,
   ...denwenProfessionalExamples,
   ...heliosTierExamples,
   ...medullaExamples,
@@ -572,8 +579,9 @@ const isNSightFeatureExample = exampleName === "n-sight-charged-feature-units" |
 const isNetworkDiscoveryExample = ["atera-pro-network-discovery-2-techs", "syncro-team-network-discovery-2-techs"].includes(exampleName);
 const usesSourceUsd = isFiveTechnicianQuoteExample || isBreezeVolumeExample || exampleName === "mantisrmm-agent-packs" || isNetworkDiscoveryExample || isGenticFlowQuoteExample || isFortyEndpointComparison || isNizloCoreSoloAnnual || isSuiteReplacementExample || isGoreloRoleExample || isManageEngineExample || isBillingUnitExample || isRetainedToolExample || isWorkspaceComparison || isWorkspaceOwnershipExample || isIntuneBudgetExample || isStandaloneBackupExample || isSuiteBackupExample || isQuoteCeilingExample || isMixedFleetExample || isSyncroSoloExample || isNSightFeatureExample || isScreenConnectConcurrentExample || isFathomRoleExample;
 const isMedullaExample = medullaExamples.has(exampleName);
+const isXcellerateCloudExample = xcellerateCloudExamples.has(exampleName);
 const sourceCurrency = (isInrExample && "INR") || ((isHeliosTierExample || isDenwenProfessionalExample) && "GBP") ||
-  ((isMedullaExample || isNetlockCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
+  ((isMedullaExample || isNetlockCloudExample || isXcellerateCloudExample) && "EUR") || ((usesSourceUsd || isFxBudgetExample) && "USD") || null;
 
 function resetExample() {
   for (const [id, amount] of Object.entries(defaults)) {
@@ -592,6 +600,7 @@ document.getElementById("five-technician-quote-context").hidden = !isFiveTechnic
 document.getElementById("inr-example-context").hidden = !isInrExample;
 document.getElementById("fx-budget-context").hidden = !isFxBudgetExample;
 document.getElementById("netlock-cloud-context").hidden = !isNetlockCloudExample;
+document.getElementById("xcellerate-cloud-context").hidden = !isXcellerateCloudExample;
 document.getElementById("manageengine-example-context").hidden = !isManageEngineExample;
 document.getElementById("sherpadesk-ninjaone-context").hidden = !isSherpaDeskNinjaOneExample;
 document.getElementById("manageengine-rmm-central-tier-context").hidden = !rmmCentralTierNote;
