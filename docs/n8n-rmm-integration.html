@@ -26,7 +26,7 @@
     "author":{"@type":"Person","name":"Kip Ecklund"},
     "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
     "datePublished":"2026-11-07",
-    "dateModified":"2026-12-16T05:26:45Z",
+    "dateModified":"2026-12-16T10:14:49Z",
     "inLanguage":"en",
     "hasPart":[{"@type":"MediaObject","name":"n8n critical-alert workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-active-critical-alerts-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n offline Windows endpoint workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-offline-windows-endpoints-http.json","encodingFormat":"application/json","isAccessibleForFree":true},{"@type":"MediaObject","name":"n8n active customer sites workflow","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/downloads/n8n-nizlo-customer-sites-http.json","encodingFormat":"application/json","isAccessibleForFree":true}],
     "isAccessibleForFree":true,
@@ -109,6 +109,9 @@ npm install 'git+https://github.com/izikipizi/n8n-nodes-nizlo.git#v0.1.0'</code>
         <li>If the worker reports an unknown node, check the installed version and persistent data directory on that worker. If it reports a credential error, check the worker’s n8n credential configuration and the Nizlo token scope separately. Keep credential values out of logs and tickets.</li>
         <li>Compare the result with the <a href="#built-in-http-template">built-in HTTP Request example</a> using equivalent permissions. Leave recurring triggers off until the worker returns the expected data.</li>
       </ol>
+      <h3 id="queue-worker-credential-check">Separate credential decryption from Nizlo API access</h3>
+      <p>If a manual test works but a queued test fails before making an HTTP request, confirm that a worker actually ran the job. If it reports a credential decryption error, ask the n8n deployment owner to verify that the main instance, workers and webhook processors use the same existing n8n encryption key. Compare secret references through the approved configuration system. Keep actual key values out of terminal output, logs and tickets. See <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode#set-encryption-key">n8n’s queue-mode credential requirements</a>.</p>
+      <p>If the worker reached the Nizlo API and received HTTP 401 or 403, record the returned status and follow the <a href="#verify-first-manual-run">token and permission checks</a>. A successful editor test alone is incomplete. Before scheduling, record the worker identifier, package version, time and result of one queued read in the intended test workspace.</p>
       <p>Repeat the check with a newly started worker before rolling the package out to the entire pool.</p>
     </section>
 
