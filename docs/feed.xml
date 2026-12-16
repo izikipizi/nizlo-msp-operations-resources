@@ -6,26 +6,11 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T08:59:50Z</updated>
+  <updated>2026-12-16T09:05:33Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
-  <entry>
-    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_ticket_handoff&amp;utm_content=late_recovery#late-recovery-new-ticket" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
-    <link rel="related" title="Test the backup month-end approver" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=backup_approver#month-end-backup-approver" />
-    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
-    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
-    <link rel="related" title="Price the billing gap when you keep your PSA at renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_renewal&amp;utm_content=psa_guide#retained-psa-renewal-budget" />
-    <updated>2026-12-16T08:59:50Z</updated>
-    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
-    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
-    <summary>Test what happens when an earlier recovery event reaches the ticketing system after a new incident opens. Keep the newer incident actionable and verify that it retains its owner and response clock.</summary>
-    <link rel="related" title="Rehearse the month-end close" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
-  </entry>
   <entry>
     <title>What can your internal MSP tool afford in monthly upkeep?</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html</id>
@@ -47,9 +32,24 @@
     <link rel="related" title="Set a switch budget for your first client" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-year-one-break-even&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=year_one_break_even#first-client-switch-budget" />
     <link rel="related" title="Test whether retained escalation time changes a help desk quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_support_quote_scope&amp;utm_content=retained_labor_sensitivity#help-desk-retained-labor-sensitivity" />
     <link rel="related" title="Calculate how much you can spend on a retained PSA at Atera renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_renewal&amp;utm_content=retained_psa_budget#atera-annual-psa-budget" />
-    <updated>2026-12-16T08:56:25Z</updated>
+    <updated>2026-12-16T09:05:33Z</updated>
     <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
     <summary>Give a second technician the runbook, time a handoff, and compare that work with your year-one and ongoing upkeep budgets.</summary>
+  </entry>
+  <entry>
+    <title>RMM vs PSA software: differences, integration, and buyer checks</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_ticket_handoff&amp;utm_content=late_recovery#late-recovery-new-ticket" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-psa-all-in-one-decision-matrix.csv" />
+    <link rel="related" title="Test the backup month-end approver" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=backup_approver#month-end-backup-approver" />
+    <link rel="related" title="Reconcile the monthly customer report" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=customer_report#month-end-report-reconciliation" />
+    <link rel="related" title="Test the month-end time-zone cutoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=reporting_cutoff#month-end-timezone-cutoff" />
+    <link rel="related" title="Price the billing gap when you keep your PSA at renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_renewal&amp;utm_content=psa_guide#retained-psa-renewal-budget" />
+    <updated>2026-12-16T08:59:50Z</updated>
+    <category term="selection" /><category term="PSA" /><category term="RMM" /><category term="all-in-one" /><category term="integration" />
+    <link rel="related" title="Rehearse a credit after posting a test invoice" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end&amp;utm_content=invoice_correction#month-end-invoice-correction" />
+    <summary>Test what happens when an earlier recovery event reaches the ticketing system after a new incident opens. Keep the newer incident actionable and verify that it retains its owner and response clock.</summary>
+    <link rel="related" title="Rehearse the month-end close" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-psa-software.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_psa_month_end#month-end-close-test" />
   </entry>
   <entry>
     <title>Verify a managed Windows 11 26H2 rollout</title>
