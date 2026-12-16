@@ -6,11 +6,20 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/intune-feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-support-vs-mdm-vs-endpoint-management.html" />
-  <updated>2026-12-16T02:25:22Z</updated>
+  <updated>2026-12-16T11:39:44Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Verify scan sources by update class after an RMM handoff</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#verify-scan-source-per-update-class</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html?utm_source=nizlo_intune_feed&amp;utm_medium=rss&amp;utm_campaign=windows_update_source_handoff&amp;utm_content=per_update_class#verify-scan-source-per-update-class" />
+    <link rel="related" title="Microsoft Windows Update and WSUS source policies" href="https://learn.microsoft.com/en-us/windows/deployment/update/wufb-wsus" />
+    <updated>2026-12-16T11:39:44Z</updated>
+    <category term="Intune" /><category term="Windows updates" />
+    <summary>Match each intended update source to fresh pilot evidence. Keep a feature update on the exception list if quality updates use Windows Update while the feature source remains WSUS.</summary>
+  </entry>
   <entry>
     <title>Verify an approved Windows 11 26H2 feature update pilot</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html#windows-11-26h2-feature-update-pilot</id>
