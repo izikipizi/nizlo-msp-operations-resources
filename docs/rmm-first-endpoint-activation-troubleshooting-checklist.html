@@ -2,7 +2,7 @@
 <html lang="en" data-resource-feed-campaign="first_endpoint_troubleshooting"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>RMM Agent Not Checking In? Troubleshooting Checklist</title>
-<meta name="description" content="RMM agent not checking in? Find the step where setup stopped, from a stalled installer download to a missing device or stale dashboard inventory." />
+<meta name="description" content="Diagnose a Windows MSI that won't download, an installer error, or an RMM agent that isn't checking in. Check Nizlo Windows installer availability before retrying." />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-first-endpoint-activation-troubleshooting-checklist.html" />
 <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
@@ -49,9 +49,9 @@
 <h2 id="choose-installer-stage">Where did setup stop?</h2>
 <ul class="setup-quick">
 <li><a href="#verified-no-installer">My email is verified, but I haven’t downloaded the agent</a></li>
-<li><a href="#windows-installer-security-review">Windows downloads are paused for security review</a></li>
+<li><a href="#windows-installer-signing">Windows is waiting for signing</a> or <a href="#windows-installer-security-review">downloads are paused</a></li>
 <li><a href="#setup-ready-but-no-installer">Enrollment opened, but no installer was offered</a></li>
-<li><a href="#prepared-installer-no-file">I don’t have a completed download</a></li>
+<li><a href="#windows-installer-download-error">The Windows MSI won’t download</a> or <a href="#prepared-installer-no-file">another installer hasn’t saved</a></li>
 <li><a href="#run-saved-installer">The installer file saved and I’m ready to open it</a></li>
 <li><a href="#windows-msi-event-evidence">The Windows MSI opened and reported an error</a></li>
 <li><a href="#agent-installed-no-check-in">Setup finished but the device is missing</a></li>
@@ -74,6 +74,7 @@
 <li><a href="#windows-agent-system-type">The Windows installer may not match the device architecture</a></li>
 <li><a href="#windows-review-trial-already-ended">The trial ended during Windows installer review</a></li>
 <li><a href="#windows-installer-signing">Nizlo is still preparing the Windows installer</a></li>
+<li><a href="#installer-ready-email-but-download-paused">The MSI-ready email arrived but the download is unavailable</a></li>
 <li><a href="#signing-finished-after-you-left">I left Windows installer setup before the file was saved</a></li>
 <li><a href="#download-started-no-check-in">The download started, but my first device is missing</a></li>
 <li><a href="#windows-installer-copied-to-another-pc">I downloaded the Windows installer on a different PC</a></li>
@@ -305,7 +306,7 @@
 <p>Keep the existing workspace for the follow-up. Wait for Support to confirm which evaluation options are available for that workspace and whether an approved Windows agent can be used. Record any unfinished work as <strong>pending</strong> in the <a data-trial-campaign href="rmm-trial-go-no-go-decision-checklist.html#installer-review-decision">pilot decision checklist</a>.</p>
 <p id="windows-review-support-email">If you cannot open the setup form, <a href="mailto:support@nizlo.com?subject=Windows%20installer%20review%20during%20my%20Nizlo%20trial&amp;body=Workspace%20name%3A%20%0D%0ATrial%20end%20date%20shown%20in%20the%20workspace%3A%20%0D%0ADate%2C%20time%20and%20time%20zone%20of%20the%20installer%20attempt%3A%20%0D%0AExact%20installer%20notice%3A%20%0D%0AWindows%20workflow%20still%20to%20test%3A%20%0D%0A%0D%0APlease%20let%20me%20know%20when%20an%20approved%20package%20is%20available%20and%20what%20evaluation%20options%20are%20available%20for%20this%20workspace.">open a prefilled email about your Windows trial</a>. Fill in the blanks from your affected workspace. Send from the address you used to sign up and keep installer files, download links and enrollment tokens out of the message.</p>
 <h3 id="windows-installer-download-error">If the signed installer could not be downloaded</h3>
-<p><strong>Check current Windows agent availability before retrying.</strong> A generic download error can also mean the service cannot deliver a package. Check the notice in your workspace and the <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html#check-windows-agent-before-signup">public Windows availability check</a>. If you still cannot confirm availability, ask Nizlo Support before choosing another download option or opening a saved installer.</p>
+<p><strong>Check current Windows agent availability before retrying.</strong> Open the <a href="https://nizlo.com/agent-releases/windows-x64/manifest.json">public Windows x64 installer status</a>. This opens a status response in your browser. If it shows <code>WINDOWS_INSTALLER_SECURITY_REVIEW</code>, follow the <a href="#windows-installer-security-review">signing-review instructions</a> and leave the Windows trial test pending. If the status is unavailable or the approved package is still unclear in your workspace, ask Nizlo Support before choosing another download option or opening a saved installer.</p>
 <p>Open the browser's Downloads list on the Windows computer that requested the file. Match the status to one of these cases.</p>
 <ul>
 <li id="windows-installer-sign-in-required"><strong>A saved link asks you to sign in or shows Unauthorized (401).</strong> Return to the <a href="https://app.nizlo.com/admin/enrollment?wizard=1&amp;first=1">first-endpoint setup in your workspace</a> and sign in with your usual account. Select the intended customer, site and Windows device. A sign-in prompt only tells you the link requires authentication. Confirm the approved agent is available to your workspace before using it. If Enrollment still refuses the download, ask the workspace owner to check your access or send support the exact error.</li>
