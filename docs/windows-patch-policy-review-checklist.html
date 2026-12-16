@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T03:02:06Z",
+        "dateModified":"2026-12-16T08:45:38Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -127,6 +127,12 @@
         </ol></section>
       </div>
 
+      <section class="use" aria-labelledby="patch-pilot-membership-check">
+        <h2 id="patch-pilot-membership-check">Check pilot group membership again before dispatch</h2>
+        <p>Approve a list of device IDs, the customer and site, the update, the window, and the restart rule. Just before dispatch, compare that list with the group’s current members and verify the effective policy on each approved device. A group can keep the same name and device count while its membership changes.</p>
+        <p><strong>Lab example.</strong> At approval, the Branch pilot contains devices A, B, and C. At dispatch, C has left and an unapproved loaner D has joined. The group still contains three devices. Hold the group job until an authorized reviewer restores and verifies the intended target list or approves a new one. Keep D out of the pilot until it is explicitly approved.</p>
+        <p>For the devices you actually approve and target, reconcile the per-device result, any pending restart, and the first healthy check-in against the same device IDs before approving the next group. Keep a device with a failure or unverified restart open in the change record. <a href="https://nizlo.com/patch-management">Nizlo’s Windows Update workflow</a> describes group policy targeting, effective policy and installation receipts. Use the <a href="rmm-change-window-rollback-plan.html">change window plan</a> to record who can approve changes to scope.</p>
+      </section>
       <section class="use" aria-labelledby="emergency-windows-patch-ring">
         <h2 id="emergency-windows-patch-ring">Run an emergency Windows patch ring</h2>
         <p>Keep a separate approval path for an actively exploited issue that affects your fleet. Record the vendor advisory, affected builds, which devices are exposed, the fix or vendor-approved mitigation, and the person who can stop the rollout. Give the person approving the change a deadline and assign one system to install and restart each device.</p>
