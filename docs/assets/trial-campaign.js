@@ -52,7 +52,10 @@
     ["https://forrss.com/", "forrss"],
   ].find(([origin]) => document.referrer.startsWith(origin))?.[1];
   const [source, medium, campaign] = explicitCampaign;
-  const isIntuneFeed = source === "nizlo_intune_feed" && campaign === "intune_field_notes";
+  const isIntuneFeed = source === "nizlo_intune_feed" &&
+    (campaign === "intune_field_notes" ||
+      (campaign === "windows_11_26h2" && referral.get("utm_content") === "managed_feature_pilot" &&
+        placement === "windows-patch-policy-review"));
   const isResourceFeed = source === "nizlo_resource_feed" && Boolean(campaign);
   const cleanFeedCampaign = document.documentElement.dataset.resourceFeedCampaign;
 

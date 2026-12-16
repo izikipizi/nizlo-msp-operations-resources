@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-referral-placement="windows-patch-policy-review">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T02:17:09Z",
+        "dateModified":"2026-12-16T02:28:42Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -144,6 +144,7 @@
         </ol>
         <p><strong>Fictional example.</strong> A managed 25H2 workstation has the current quality update but still reports a feature safeguard. It stays open for 26H2. An unmanaged loaner has already moved to 26H2, so it goes on the inventory reconciliation list. Only the managed pilot workstation that confirms 26H2, checks in, and passes the line-of-business app test counts as complete in the managed rollout.</p>
         <p>Use the <a href="rmm-change-window-rollback-plan.html">change window and rollback plan</a> to record who approves the next group and what would stop expansion.</p>
+        <p>Evaluating Nizlo alongside Intune? Use the <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=windows_11_26h2&amp;utm_content=patch_review_demo#product-tour">sample workspace tour</a> to see where a technician reviews endpoint health and patch exceptions. Keep the feature upgrade assigned to your existing policy owner. <a href="rmm-trial-first-24-hours-plan.html#check-windows-agent-before-signup">Check Windows agent availability</a> before starting a hands-on test.</p>
       </section>
 
       <section class="use" aria-labelledby="defender-update-channel-evidence">
@@ -381,6 +382,6 @@
       <aside class="disclosure"><strong>Relationship disclosure:</strong> this checklist is maintained by the Nizlo team. Nizlo is a Windows-first RMM and IT-management platform. The checklist is vendor-neutral and does not claim that Nizlo—or any other product—passes every control.</aside>
     </main>
     <footer><div class="wrap">Maintained by Nizlo · Updated December 14, 2026 · <a href="./">Browse all MSP operations resources</a></div></footer>
-  <script src="assets/trial-campaign.js" defer></script>
+  <script src="assets/trial-campaign.js?v=20261216-26h2" defer></script>
 </body>
 </html>
