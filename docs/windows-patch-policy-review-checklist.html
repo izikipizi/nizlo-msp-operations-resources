@@ -51,7 +51,7 @@
         "headline":"RMM Patch Management Policy Checklist for Windows",
         "description":"A vendor-neutral 24-control checklist for reviewing an RMM patch management policy across Windows scope, rings, deadlines, reboots, exceptions, rollback, evidence, ownership, and approval.",
         "datePublished":"2026-11-03",
-        "dateModified":"2026-12-16T02:28:42Z",
+        "dateModified":"2026-12-16T03:02:06Z",
         "author":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "publisher":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},
         "mainEntityOfPage":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-policy-review-checklist.html",
@@ -271,6 +271,9 @@
           <li><strong>Run the single-device case.</strong> On the first device, record whether the operator approves an item, assigns a policy, or starts the install directly. Save the exact target scope and the device's update and restart results.</li>
           <li><strong>Repeat with a small separate group.</strong> Use a second set of comparable devices that still need the target update. Reconcile the intended and actual device counts before dispatch. Compare results on the group with a separate lab device outside the target. Verify whether the unselected update stayed untouched, and explain any superseding update or unexpected install before expanding.</li>
         </ol>
+        <h3 id="selected-update-receipt">Worked example: one approved update and one awaiting review</h3>
+        <p>On an authorized lab PC, a fresh scan finds a security update and an unrelated optional update. The effective pilot policy makes the security update eligible during the approved window. The optional update still awaits review. Record both identities and their starting states, select only the security update, then match the resulting job to the device and the selected update. If Windows reports that a restart is required, keep the installation open until the approved restart and follow-up scan confirm the result. If the optional update disappeared too, investigate whether another policy, dependency, or superseding update explains it before expanding.</p>
+        <p>If your test PC is awaiting enrollment, <a data-trial-campaign href="https://nizlo.com/demo?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=approval_receipt_demo#product-tour">review Nizlo’s sample patch workflow</a> to see the review surface. Use your own authorized device and its job receipt to establish actual install and reboot evidence.</p>
         <p><a href="https://www.ninjaone.com/docs/patch-management/windows-patch-explained/">NinjaOne documents approvals by KB or by Patch ID</a>, including device and policy scope. One KB can refer to multiple patch IDs. <a href="https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy">Microsoft says an Intune expedite policy can install a newer applicable update</a> in some cases. Ask the vendor to show the actual install and evidence for your workflow. For the Nizlo workflow, see <a data-trial-campaign href="https://nizlo.com/patch-management?utm_source=github_pages&amp;utm_medium=resource&amp;utm_campaign=selected_windows_update_pilot&amp;utm_content=patch_checklist">Windows Update scan, approval, and installation receipts</a>.</p>
       </section>
       <section class="use" aria-labelledby="windows-build-revision-five-digits">
