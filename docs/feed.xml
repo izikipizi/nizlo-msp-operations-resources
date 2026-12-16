@@ -6,11 +6,33 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T06:21:30Z</updated>
+  <updated>2026-12-16T06:26:10Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM vendor exit checklist: verify VSA 10 custom-field procedures</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=vsa9_retirement_cutover&amp;utm_content=custom_field_pilot#vsa-10-custom-field-procedure-pilot" />
+    <link rel="related" title="Verify the NinjaOne exit export window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_exit_export&amp;utm_content=export_window#ninjaone-exit-export-window" />
+    <link rel="related" title="Run the RMM cutover tabletop" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=tabletop_exercise#rmm-cutover-tabletop" />
+    <link rel="related" title="Plan an exit when the old console is unavailable" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=pilot_plan#outgoing-console-unavailable" />
+    <link rel="related" title="Decide who owns a queued reboot during a console lockout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=patch_owner#patch-owner-during-console-lockout" />
+    <link rel="related" title="Verify archived approval evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=archive_evidence#verify-archived-record-links" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
+    <link rel="related" title="Print the RMM console lockout exercise (PDF)" type="application/pdf" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-console-lockout-pilot-worksheet.pdf" />
+    <link rel="related" title="Download the two-record archive verification example" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-exit-archived-evidence-sample.csv" />
+    <link rel="related" title="Plan the Kaseya VSA 9 retirement cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=vsa9_retirement_cutover#kaseya-vsa-9-retirement-cutover" />
+    <link rel="related" title="Rehearse an open customer ticket during an MSP handoff" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_customer_update_handoff#msp-customer-update-handoff" />
+    <updated>2026-12-16T06:26:10Z</updated>
+    <link rel="related" title="Verify deployment without the outgoing RMM console" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=independent_delivery#deploy-without-outgoing-console" />
+    <link rel="related" title="Download the two-device console lockout worksheet" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=two_device_worksheet#console-lockout-pilot-worksheet" />
+    <category term="migration" />
+    <category term="vendor-exit" />
+    <category term="template" />
+    <summary>Adds a two-device VSA 10 pilot that verifies imported custom-field procedures, destination values and fresh run results. Use the printable two-device worksheet to decide whether an MSP can proceed when an old RMM console is unavailable. The cases cover a reused laptop hostname, duplicate alerts and a healthy server with an unverified reboot. The broader exit checklist includes a fictional 40-device cutover and a downloadable exit-plan CSV.</summary>
+  </entry>
   <entry>
     <title>RMM vs remote desktop software: 8 buyer checks</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vs-remote-desktop-software.html</id>
@@ -43,7 +65,7 @@
     <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
     <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
         <link rel="related" title="Record an urgent patch approval and its verification" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html#patch-approval-exception" />
-<updated>2026-12-16T06:21:30Z</updated>
+<updated>2026-12-16T06:06:01Z</updated>
     <category term="patch-management" />
     <category term="template" />
     <category term="exception-management" />
@@ -812,27 +834,6 @@
     <link rel="related" title="Schedule the billing handoff before the owner is away" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=billing_owner_availability#billing-owner-unavailable" />
     <link rel="related" title="Finish the first-endpoint test before scheduled billing" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=trial_go_no_go&amp;utm_content=billing_first_endpoint#billing-connected-first-endpoint-pending" />
     <link rel="related" title="Resume a trial decision in the existing workspace" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-trial-go-no-go-decision-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_trial_go_no_go&amp;utm_content=resume_trial_decision#resume-trial-decision" />
-  </entry>
-  <entry>
-    <title>RMM vendor exit checklist: verify VSA 10 custom-field procedures</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=vsa9_retirement_cutover&amp;utm_content=custom_field_pilot#vsa-10-custom-field-procedure-pilot" />
-    <link rel="related" title="Verify the NinjaOne exit export window" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=ninjaone_exit_export&amp;utm_content=export_window#ninjaone-exit-export-window" />
-    <link rel="related" title="Run the RMM cutover tabletop" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=tabletop_exercise#rmm-cutover-tabletop" />
-    <link rel="related" title="Plan an exit when the old console is unavailable" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=pilot_plan#outgoing-console-unavailable" />
-    <link rel="related" title="Decide who owns a queued reboot during a console lockout" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=patch_owner#patch-owner-during-console-lockout" />
-    <link rel="related" title="Verify archived approval evidence" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_migration_handoff&amp;utm_content=archive_evidence#verify-archived-record-links" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-vendor-exit-plan.csv" />
-    <link rel="related" title="Print the RMM console lockout exercise (PDF)" type="application/pdf" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-console-lockout-pilot-worksheet.pdf" />
-    <link rel="related" title="Download the two-record archive verification example" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-exit-archived-evidence-sample.csv" />
-    <link rel="related" title="Plan the Kaseya VSA 9 retirement cutover" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=vsa9_retirement_cutover#kaseya-vsa-9-retirement-cutover" />
-    <updated>2026-12-15T17:05:37Z</updated>
-    <link rel="related" title="Verify deployment without the outgoing RMM console" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=independent_delivery#deploy-without-outgoing-console" />
-    <link rel="related" title="Download the two-device console lockout worksheet" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-vendor-exit-plan-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=rmm_exit_without_console&amp;utm_content=two_device_worksheet#console-lockout-pilot-worksheet" />
-    <category term="migration" />
-    <category term="vendor-exit" />
-    <category term="template" />
-    <summary>Adds a two-device VSA 10 pilot that verifies imported custom-field procedures, destination values and fresh run results. Use the printable two-device worksheet to decide whether an MSP can proceed when an old RMM console is unavailable. The cases cover a reused laptop hostname, duplicate alerts and a healthy server with an unverified reboot. The broader exit checklist includes a fictional 40-device cutover and a downloadable exit-plan CSV.</summary>
   </entry>
   <entry>
     <title>Price the PDQ cloud 100-device minimum for a 50-device fleet</title>
