@@ -6,11 +6,30 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T05:56:05Z</updated>
+  <updated>2026-12-16T06:06:01Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>Windows patch exception review and closure template</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
+    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
+    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
+    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
+    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
+        <link rel="related" title="Record an urgent patch approval and its verification" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html#patch-approval-exception" />
+<updated>2026-12-16T06:06:01Z</updated>
+    <category term="patch-management" />
+    <category term="template" />
+    <category term="exception-management" />
+    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
+    <link rel="related" title="Check the Azure window before assigning a retry" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html#azure-update-manager-maintenance-window-exceeded" />
+  </entry>
   <entry>
     <title>Windows patch failure triage checklist for MSPs</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-failure-triage-checklist.html</id>
@@ -714,24 +733,6 @@
     <category term="calculator" />
     <category term="reporting" />
     <summary>See how to report an urgent update that missed automatic approval. The worked example tracks eight verified servers and two still waiting for an approved window, with owners and next checks recorded.</summary>
-  </entry>
-  <entry>
-    <title>Windows patch exception review and closure template</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout#patch-window-fleet-reconciliation" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#policy-exception-handoff" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#dotnet-runtime-exception" />
-    <link rel="related" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html#pending-restart-evidence" />
-    <link rel="related" href="https://www.cybersecurity-insiders.com/patch-counts-do-not-prove-exposure-closure/" />
-    <link rel="related" title="Record a patch exposure reopened by a restore" href="https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_window_closeout&amp;utm_content=reopened_patch_exposure#reopened-patch-exposure" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv" />
-    <link rel="related" title="Compare patch compliance after approved device retirements" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=patch_compliance_denominator&amp;utm_content=approved_retirements#patch-scope-change" />
-        <link rel="related" title="Record an urgent patch approval and its verification" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-patch-compliance-calculator.html#patch-approval-exception" />
-<updated>2026-12-15T19:21:41Z</updated>
-    <category term="patch-management" />
-    <category term="template" />
-    <category term="exception-management" />
-    <summary>Reconcile a 100-laptop Windows patch window. Report 86 verified outcomes and assign follow-up for six laptops without a fresh check-in, five failed installs, and three pending restarts.</summary>
   </entry>
   <entry>
     <title>What Business Premium replaces for remote help and app updates</title>

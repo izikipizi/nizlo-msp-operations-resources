@@ -16,7 +16,7 @@
 "@context":"https://schema.org","@type":"Dataset","name":"Windows patch exception review and closure template",
 "description":"A vendor-neutral CSV with eighteen controls for recording patch exception scope, risk, approval, compensating controls, monitoring, expiry, retest, and closure evidence.",
 "url":"https://izikipizi.github.io/nizlo-msp-operations-resources/windows-patch-exception-review-template.html",
-"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-15T19:21:41Z","isAccessibleForFree":true,"inLanguage":"en",
+"creator":{"@type":"Organization","name":"Nizlo","url":"https://nizlo.com/"},"dateModified":"2026-12-16T06:06:01Z","isAccessibleForFree":true,"inLanguage":"en",
 "keywords":["Windows patch exception template","patch waiver register","patch deferral checklist","MSP patch management","patch exception expiry"],
 "variableMeasured":["Phase","Control ID","Control","Owner","Status","Evidence","Exception owner","Due date","Risk","Notes"],
 "distribution":{"@type":"DataDownload","contentUrl":"https://izikipizi.github.io/nizlo-msp-operations-resources/templates/windows-patch-exception-review.csv","encodingFormat":"text/csv"}}
@@ -51,6 +51,7 @@
 <li><strong>3 waiting to restart:</strong> The customer’s device owner approves a restart slot. Record the restart and verify the expected build with a fresh scan.</li>
 </ul>
 <p>Count each endpoint once. When a device reconnects and reports a failed install, move it from the check-in group to the failure group. Keep the denominator at 100 unless the customer approves and documents a change to the original scope. Record the report timestamp so a later update does not overwrite what was known on Monday. Use the <a href="rmm-patch-compliance-calculator.html#patch-scope-change">before-and-after roster example</a> to distinguish a genuine closure from a smaller approved scope.</p>
+<p>For Windows servers managed by Azure Update Manager, an expired maintenance window can leave both failed installs and updates that never started. Check the deployment result for each server before assigning a retry. Use the <a href="windows-patch-failure-triage-checklist.html#azure-update-manager-maintenance-window-exceeded">Azure maintenance-window example</a> to record which work remains and keep its next approved window visible.</p>
 </section>
 <section class="note" aria-labelledby="reopened-patch-exposure">
 <h2 id="reopened-patch-exposure">Reopen a patch exception after a restore</h2>
