@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T08:54:38Z</updated>
+  <updated>2026-12-16T08:56:25Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
@@ -32,7 +32,7 @@
     <link rel="related" title="Set a switch budget for your first client" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?example=first-client-year-one-break-even&amp;utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=first_client_tool_cost&amp;utm_content=year_one_break_even#first-client-switch-budget" />
     <link rel="related" title="Test whether retained escalation time changes a help desk quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_support_quote_scope&amp;utm_content=retained_labor_sensitivity#help-desk-retained-labor-sensitivity" />
     <link rel="related" title="Calculate how much you can spend on a retained PSA at Atera renewal" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-ticketing-stack-cost-calculator.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=atera_renewal&amp;utm_content=retained_psa_budget#atera-annual-psa-budget" />
-    <updated>2026-12-16T08:54:38Z</updated>
+    <updated>2026-12-16T08:56:25Z</updated>
     <category term="RMM pricing" /><category term="ticketing" /><category term="PSA" /><category term="calculator" />
     <summary>Give a second technician the runbook, time a handoff, and compare that work with your year-one and ongoing upkeep budgets.</summary>
   </entry>
