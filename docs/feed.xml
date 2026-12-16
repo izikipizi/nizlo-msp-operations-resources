@@ -6,11 +6,23 @@
   <link rel="self" type="application/atom+xml" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://izikipizi.github.io/nizlo-msp-operations-resources/" />
-  <updated>2026-12-16T14:12:36Z</updated>
+  <updated>2026-12-16T14:16:39Z</updated>
   <author>
     <name>Nizlo</name>
     <uri>https://nizlo.com/</uri>
   </author>
+  <entry>
+    <title>RMM network device monitoring checklist: 24 acceptance tests</title>
+    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html</id>
+    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=network_monitoring_quote#three-site-network-monitoring-quote" />
+    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-network-device-monitoring-acceptance-checklist.csv" />
+        <link rel="related" title="Compare a Domotz 12-month site commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=network_monitoring_quote&amp;utm_content=domotz_site_commitment#domotz-site-commitment" />
+    <link rel="related" title="Check the NetMRI renewal and replacement quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netmri_renewal_quote#netmri-renewal-quote" />
+    <link rel="related" title="Test SNMP interface rates after a counter reset" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=network_monitoring_acceptance&amp;utm_content=snmp_counter_reset#snmp-counter-reset" />
+    <updated>2026-12-16T14:16:39Z</updated>
+    <category term="operations" /><category term="network monitoring" /><category term="SNMP" /><category term="RMM" />
+    <summary>Use 24 vendor-neutral tests to validate device scope, discovery, pollers, SNMP security, stable identity, metrics, alert routing, dependency failures, outages, recovery, and acceptance. Compare collectors for a three-site quote and check the NetMRI renewal timeline.</summary>
+  </entry>
   <entry>
     <title>Precios de Nizlo RMM y prueba de 14 días</title>
     <id>https://izikipizi.github.io/nizlo-msp-operations-resources/precios-rmm-nizlo.html</id>
@@ -138,17 +150,6 @@
     <link rel="related" title="Use a repair-bench pilot example" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=repair_bench_pilot#repair-bench-to-managed-pilot" />
     <summary>When a restore fails during onboarding, keep that service with the prior provider while you decide whether workstations can transfer separately. The filled worksheet records six readiness gates, a blocked restore, the pending handoff, and who owns the next checks. A second example separates RMM check-in, Intune sync, policy status and inventory freshness during a pilot. It also shows how to document a one-device pilot separately from a one-time repair.</summary>
     <link rel="related" title="Find a missing device when the agent count matches" href="https://izikipizi.github.io/nizlo-msp-operations-resources/msp-client-onboarding-evidence-register.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=msp_client_onboarding&amp;utm_content=matching_agent_count#matching-agent-total-missing-device" />
-  </entry>
-  <entry>
-    <title>RMM network device monitoring checklist: 24 acceptance tests</title>
-    <id>https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html</id>
-    <link href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=network_monitoring_quote#three-site-network-monitoring-quote" />
-    <link rel="enclosure" type="text/csv" href="https://izikipizi.github.io/nizlo-msp-operations-resources/templates/rmm-network-device-monitoring-acceptance-checklist.csv" />
-        <link rel="related" title="Compare a Domotz 12-month site commitment" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=network_monitoring_quote&amp;utm_content=domotz_site_commitment#domotz-site-commitment" />
-    <link rel="related" title="Check the NetMRI renewal and replacement quote" href="https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html?utm_source=nizlo_resource_feed&amp;utm_medium=rss&amp;utm_campaign=netmri_renewal_quote#netmri-renewal-quote" />
-    <updated>2026-12-16T12:30:44Z</updated>
-    <category term="operations" /><category term="network monitoring" /><category term="SNMP" /><category term="RMM" />
-    <summary>Use 24 vendor-neutral tests to validate device scope, discovery, pollers, SNMP security, stable identity, metrics, alert routing, dependency failures, outages, recovery, and acceptance. Compare collectors for a three-site quote and check the NetMRI renewal timeline.</summary>
   </entry>
   <entry>
     <title>Where did first-device setup stop?</title>
