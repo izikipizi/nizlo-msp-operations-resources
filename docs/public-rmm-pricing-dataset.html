@@ -3,24 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>RMM Pricing Comparison: 14 Products, 4 Fleet Sizes</title>
-    <meta name="description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
+    <title>RMM Pricing Comparison by Endpoint and Technician</title>
+    <meta name="description" content="Compare monthly RMM costs at 10, 50, 100 and 500 endpoints. See which vendors price by device or technician, which require a quote, and download the CSV." />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <link rel="canonical" href="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html" />
     <link rel="alternate" type="application/atom+xml" title="Nizlo MSP Operations Resources" href="https://izikipizi.github.io/nizlo-msp-operations-resources/feed.xml" />
     <link rel="alternate" type="application/ld+json" href="data/public-rmm-pricing-comparison-2026-12-09.jsonld" title="Dataset metadata" />
     <link rel="alternate" type="application/ld+json" href="data/public-rmm-pricing-comparison-2026-12-09-croissant.json" title="MLCommons Croissant metadata" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="RMM Pricing Comparison: 14 Products, 4 Fleet Sizes" />
-    <meta property="og:description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
+    <meta property="og:title" content="RMM Pricing Comparison by Endpoint and Technician" />
+    <meta property="og:description" content="Compare monthly RMM costs at 10, 50, 100 and 500 endpoints. See which vendors price by device or technician, which require a quote, and download the CSV." />
     <meta property="og:url" content="https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html" />
     <meta property="og:image" content="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="RMM pricing transparency findings across 14 products" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="RMM Pricing Comparison: 14 Products, 4 Fleet Sizes" />
-    <meta name="twitter:description" content="Compare 14 published RMM pricing disclosures. Six support cost estimates at 10, 50, 100, and 500 endpoints. Download the source-dated CSV." />
+    <meta name="twitter:title" content="RMM Pricing Comparison by Endpoint and Technician" />
+    <meta name="twitter:description" content="Compare monthly RMM costs at 10, 50, 100 and 500 endpoints. See which vendors price by device or technician, which require a quote, and download the CSV." />
     <meta name="twitter:image" content="https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png" />
     <script type="application/ld+json">
       {
@@ -33,7 +33,7 @@
         "mainEntityOfPage": "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html",
         "image": "https://izikipizi.github.io/nizlo-msp-operations-resources/assets/rmm-pricing-transparency-2026.png",
         "creator": { "@type": "Organization", "name": "Nizlo", "url": "https://nizlo.com/" },
-        "dateModified": "2026-12-16T08:39:46Z",
+        "dateModified": "2026-12-16T09:12:03Z",
         "version": "2026-12-09",
         "isAccessibleForFree": true,
         "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -128,6 +128,7 @@
       <p class="eyebrow" id="current-pricing-snapshot">Public dataset · Corrected December 9, 2026 snapshot</p>
       <h1>RMM pricing comparison: per endpoint vs per technician</h1>
       <p class="lede">Compare 14 source-dated RMM pricing disclosures at 10, 50, 100, and 500 endpoints for a one-technician team. Six records publish enough numeric pricing for all four scenarios. See how <a href="#five-hundred-device-pricing">staffing changes the bill at 500 devices</a>, <a href="#nonprofit-endpoint-management-cost">compare discounted nonprofit costs</a>, and <a href="#eight-hundred-endpoint-example">compare two billing models at 800 endpoints</a>.</p>
+      <p id="compare-rmm-by-fleet-size">Jump to monthly prices for <a href="?endpoints=10#pricing-by-endpoint-count">10 endpoints</a>, <a href="?endpoints=50#pricing-by-endpoint-count">50 endpoints</a>, <a href="?endpoints=100#pricing-by-endpoint-count">100 endpoints</a>, or <a href="?endpoints=500#pricing-by-endpoint-count">500 endpoints</a>. If a vendor does not publish a price for your fleet size, use the <a href="#quote-where-public-pricing-stops">quote comparison</a>.</p>
       <p id="rmm-pricing-at-50-endpoints"><strong>At 50 endpoints:</strong> The <a href="#level-billing-options">published Level per-device rate</a> comes to <strong>$100/month</strong> at a steady 50 devices. <a data-trial-campaign href="https://nizlo.com/pricing?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=50_endpoint_example#plans">Nizlo Core</a> is <strong>$59/month</strong> for one technician. Compare what each subscription includes and price any tools you would keep separately.</p>
       <p>The comparison models paid subscriptions. For evaluation, <a href="#nizlo-paid-plan-and-trial">check Nizlo’s separate trial allowance</a> and <a data-trial-campaign href="rmm-trial-first-24-hours-plan.html?utm_source=github_pages&amp;utm_medium=dataset&amp;utm_campaign=rmm_pricing_transparency&amp;utm_content=pricing_dataset_windows_readiness#windows-release-status-in-browser">check Windows installer readiness before starting a trial</a>.</p>
       <div class="actions">
